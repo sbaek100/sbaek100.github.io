@@ -1,0 +1,14 @@
+# 미국 문서 4종 요약
+- IR 8547 = **최종본 2026-10** (승인 10-21). 양자취약 공개키(ECDSA/RSA서명, FFDH/MQV, ECDH/MQV, RSA 키설정 ≥112bit; EdDSA ≥128bit) 2030 이후 deprecated, 2035 이후 disallowed. 800-57의 '112bit 2031 금지' 대체(p15). 표2·4 p15-17
+- 고위험(HVA·high impact·고민감) 연방: 키설정 2030-12-31, 서명 2031-12-31 (IR p1,13 / OMB p4-5). 전체 2035(NSM-10)
+- 대칭 112bit 2030 금지, SHA-1 2030 이후 FIPS모듈 금지, ≥128bit 대칭 유지(p18)
+- TLS 1.3 기한 2030-01-02 (OMB 부록A p3, EO 14306)
+- OMB M-26-15 (2026-06-24, Vought): 5단계 2026-27 전략·인벤토리/27-28 시범/28-30 우선 키설정/2031 서명/2035 전체; 120일 내 계획; NSS 미적용; GSA 60일 FICAM WG; 계획항목 9; 부록A 민첩성 정의 4요소(OpenSSL3 provider, 설정기반, 협상+다운그레이드방지, KMS/HSM); 자동 인벤토리→중앙 CBOM; 제로트러스트 기둥별(TPM, TLS/IPsec, JWT, 재암호화); 하이브리드 = 'stopgap'
+- EO 14412 'Securing the Nation Against Advanced Cryptographic Attacks' 2026-06-22
+- ML-KEM-768 = NIST 권장 기본(IR p17). 승인 KEM은 ML-KEM 하나, HQC FIPS 작성 중. FN-DSA(FIPS 206) 2026-10 기준 미확정. 승인 서명: ML-DSA, SLH-DSA, LMS/HSS, XMSS(상태형은 펌웨어용). ML-DSA-44 = 범주 2
+- 범주 1=AES-128 / 2=SHA-256 충돌 / 3=AES-192 / 4=SHA3-384 충돌 / 5=AES-256 (표1 p15). 용어 acceptable/deprecated/disallowed/legacy use
+- 하이브리드(IR §3.2 p10-12): 임시조치, SP 800-56C Z||T(T||Z 허용), 하나만 승인이어도 FIPS140 가능, combiner SP 800-227, 이중서명 모두 검증
+- NSA CSA PP-26-4956 (2026-12, v1.0) 즉시조치 6: 인벤토리 / TLS1.3+승인 프로파일 / PQC CA·루트 / 인증서·코드서명 재발급 / SW·FW 업데이트로 PQC 활성(비PQC 기본값 금지) / 불가 시스템 격리·약한 암호 탐지. 하이브리드는 필요 시 RFC 10024, IKE group 22-24 제거. CNSA 2.0: ML-KEM-1024, ML-DSA-87, AES-256, SHA-384/512, LMS/XMSS 펌웨어. CNSA 2.0 연도별 일정은 4문서에 없음
+- DoW PQC Strategy (2026-04-01 서명): 2030-12-31 모든 시스템 PQC 지원 or 퇴출, 2031-12-31 PQC 사용; 5 LOE; in-place/re-platform/retire; QKD·키길이 증가 RSA 불인정, 비고보증 대칭 PSK 2030 퇴출, PQC 프록시 지양, CMMC에 PQC
+- 수치: 과거 전환 10-20년, CRQC '향후 10년 내' 가능(OMB p2)
+- 현행 충돌: 1강 연표 2026 사건 없음 / 2강 '업계 답은 하이브리드' 과장 / 3강 '표준 5개' → 최종 FIPS 3개+SP800-208, 206·HQC 작성중, ML-DSA-44 'AES-128급' 오류 / 6강 Chrome 124 오류(124=Kyber768, 131=MLKEM 확인필요) / 계획서 deprecated='폐기' 오역 → '사용 비권장'
