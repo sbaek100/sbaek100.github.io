@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 512" width="660" height="512" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3F7D3A"/></marker><marker id="ahp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7A4E9A"/></marker></defs>
+<text x="330" y="26" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">선택 정렬 6, 5, 7, 2, 8, 9 — 범위에서 최솟값을 찾아 맨 앞과 교환</text>
+<text x="44" y="78" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">초기</text>
+<rect x="90" y="56" width="40" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="110.0" y="77.76" font-size="16" fill="#222" text-anchor="middle">6</text>
+<rect x="130" y="56" width="40" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="150.0" y="77.76" font-size="16" fill="#222" text-anchor="middle">5</text>
+<rect x="170" y="56" width="40" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="190.0" y="77.76" font-size="16" fill="#222" text-anchor="middle">7</text>
+<rect x="210" y="56" width="40" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="230.0" y="77.76" font-size="16" fill="#222" text-anchor="middle">2</text>
+<rect x="250" y="56" width="40" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="270.0" y="77.76" font-size="16" fill="#222" text-anchor="middle">8</text>
+<rect x="290" y="56" width="40" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="310.0" y="77.76" font-size="16" fill="#222" text-anchor="middle">9</text>
+<text x="44" y="150" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">1회전</text>
+<rect x="90" y="128" width="40" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/><text x="110.0" y="149.76" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">2</text>
+<rect x="130" y="128" width="40" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="150.0" y="149.76" font-size="16" fill="#222" text-anchor="middle">5</text>
+<rect x="170" y="128" width="40" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="190.0" y="149.76" font-size="16" fill="#222" text-anchor="middle">7</text>
+<rect x="210" y="128" width="40" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="230.0" y="149.76" font-size="16" fill="#222" text-anchor="middle">6</text>
+<rect x="250" y="128" width="40" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="270.0" y="149.76" font-size="16" fill="#222" text-anchor="middle">8</text>
+<rect x="290" y="128" width="40" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="310.0" y="149.76" font-size="16" fill="#222" text-anchor="middle">9</text>
+<path d="M93,164 V168 H327 V164" stroke="#5B6B7F" stroke-width="1.3" fill="none"/>
+<text x="210.0" y="183" font-size="11" fill="#5B6B7F" text-anchor="middle">찾는 범위</text>
+<circle cx="110.0" cy="144" r="15" fill="none" stroke="#e03131" stroke-width="2"/>
+<path d="M113.0,125 Q170.0,106 227.0,124" stroke="#B77A3E" stroke-width="1.6" fill="none" marker-end="url(#aho)" marker-start="url(#aho)"/>
+<text x="336" y="149" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold">최솟값 2, 6 ↔ 2</text>
+<text x="44" y="222" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">2회전</text>
+<rect x="90" y="200" width="40" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/><text x="110.0" y="221.76" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">2</text>
+<rect x="130" y="200" width="40" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/><text x="150.0" y="221.76" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">5</text>
+<rect x="170" y="200" width="40" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="190.0" y="221.76" font-size="16" fill="#222" text-anchor="middle">7</text>
+<rect x="210" y="200" width="40" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="230.0" y="221.76" font-size="16" fill="#222" text-anchor="middle">6</text>
+<rect x="250" y="200" width="40" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="270.0" y="221.76" font-size="16" fill="#222" text-anchor="middle">8</text>
+<rect x="290" y="200" width="40" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="310.0" y="221.76" font-size="16" fill="#222" text-anchor="middle">9</text>
+<path d="M133,236 V240 H327 V236" stroke="#5B6B7F" stroke-width="1.3" fill="none"/>
+<text x="230.0" y="255" font-size="11" fill="#5B6B7F" text-anchor="middle">찾는 범위</text>
+<circle cx="150.0" cy="216" r="15" fill="none" stroke="#e03131" stroke-width="2"/>
+<text x="336" y="221" font-size="14" fill="#5B6B7F" text-anchor="start">최솟값 5, 제자리</text>
+<text x="44" y="294" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">3회전</text>
+<rect x="90" y="272" width="40" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/><text x="110.0" y="293.76" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">2</text>
+<rect x="130" y="272" width="40" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/><text x="150.0" y="293.76" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">5</text>
+<rect x="170" y="272" width="40" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/><text x="190.0" y="293.76" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">6</text>
+<rect x="210" y="272" width="40" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="230.0" y="293.76" font-size="16" fill="#222" text-anchor="middle">7</text>
+<rect x="250" y="272" width="40" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="270.0" y="293.76" font-size="16" fill="#222" text-anchor="middle">8</text>
+<rect x="290" y="272" width="40" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="310.0" y="293.76" font-size="16" fill="#222" text-anchor="middle">9</text>
+<path d="M173,308 V312 H327 V308" stroke="#5B6B7F" stroke-width="1.3" fill="none"/>
+<text x="250.0" y="327" font-size="11" fill="#5B6B7F" text-anchor="middle">찾는 범위</text>
+<circle cx="190.0" cy="288" r="15" fill="none" stroke="#e03131" stroke-width="2"/>
+<path d="M193.0,269 Q210.0,250 227.0,268" stroke="#B77A3E" stroke-width="1.6" fill="none" marker-end="url(#aho)" marker-start="url(#aho)"/>
+<text x="336" y="293" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold">최솟값 6, 7 ↔ 6</text>
+<text x="44" y="366" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">4회전</text>
+<rect x="90" y="344" width="40" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/><text x="110.0" y="365.76" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">2</text>
+<rect x="130" y="344" width="40" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/><text x="150.0" y="365.76" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">5</text>
+<rect x="170" y="344" width="40" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/><text x="190.0" y="365.76" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">6</text>
+<rect x="210" y="344" width="40" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/><text x="230.0" y="365.76" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">7</text>
+<rect x="250" y="344" width="40" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="270.0" y="365.76" font-size="16" fill="#222" text-anchor="middle">8</text>
+<rect x="290" y="344" width="40" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="310.0" y="365.76" font-size="16" fill="#222" text-anchor="middle">9</text>
+<path d="M213,380 V384 H327 V380" stroke="#5B6B7F" stroke-width="1.3" fill="none"/>
+<text x="270.0" y="399" font-size="11" fill="#5B6B7F" text-anchor="middle">찾는 범위</text>
+<circle cx="230.0" cy="360" r="15" fill="none" stroke="#e03131" stroke-width="2"/>
+<text x="336" y="365" font-size="14" fill="#5B6B7F" text-anchor="start">최솟값 7, 제자리</text>
+<text x="44" y="438" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">5회전</text>
+<rect x="90" y="416" width="40" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/><text x="110.0" y="437.76" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">2</text>
+<rect x="130" y="416" width="40" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/><text x="150.0" y="437.76" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">5</text>
+<rect x="170" y="416" width="40" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/><text x="190.0" y="437.76" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">6</text>
+<rect x="210" y="416" width="40" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/><text x="230.0" y="437.76" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">7</text>
+<rect x="250" y="416" width="40" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/><text x="270.0" y="437.76" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">8</text>
+<rect x="290" y="416" width="40" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="310.0" y="437.76" font-size="16" fill="#222" text-anchor="middle">9</text>
+<path d="M253,452 V456 H327 V452" stroke="#5B6B7F" stroke-width="1.3" fill="none"/>
+<text x="290.0" y="471" font-size="11" fill="#5B6B7F" text-anchor="middle">찾는 범위</text>
+<circle cx="270.0" cy="432" r="15" fill="none" stroke="#e03131" stroke-width="2"/>
+<text x="336" y="437" font-size="14" fill="#5B6B7F" text-anchor="start">최솟값 8, 제자리</text>
+<rect x="90" y="488" width="16" height="14" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/><text x="112" y="500" font-size="12" fill="#5B6B7F" text-anchor="start">자리가 확정된 앞부분</text>
+<circle cx="262" cy="495" r="8" fill="none" stroke="#e03131" stroke-width="2"/><text x="276" y="500" font-size="12" fill="#5B6B7F" text-anchor="start">찾은 최솟값</text>
+<path d="M360,495 H392" stroke="#B77A3E" stroke-width="1.6" fill="none" marker-end="url(#aho)" marker-start="url(#aho)"/><text x="400" y="500" font-size="12" fill="#5B6B7F" text-anchor="start">교환한 두 값</text>
+</svg>

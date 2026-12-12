@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 440" width="700" height="440" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3F7D3A"/></marker><marker id="ahp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7A4E9A"/></marker></defs>
+<text x="350" y="26" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">기수 정렬 27, 15, 43, 31, 9, 52 — 일의 자리 → 십의 자리 순서로 버킷에 분배</text>
+<rect x="16" y="42" width="668" height="184" rx="8" fill="#ffffff" stroke="#D5DCE5" stroke-width="1"/>
+<text x="30" y="66" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">① 일의 자리로 분배</text>
+<rect x="380" y="48" width="48" height="30" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="404.0" y="69" font-size="16" fill="#222" text-anchor="middle">2<tspan fill="#e03131" font-weight="bold">7</tspan></text>
+<rect x="428" y="48" width="48" height="30" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="452.0" y="69" font-size="16" fill="#222" text-anchor="middle">1<tspan fill="#e03131" font-weight="bold">5</tspan></text>
+<rect x="476" y="48" width="48" height="30" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="500.0" y="69" font-size="16" fill="#222" text-anchor="middle">4<tspan fill="#e03131" font-weight="bold">3</tspan></text>
+<rect x="524" y="48" width="48" height="30" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="548.0" y="69" font-size="16" fill="#222" text-anchor="middle">3<tspan fill="#e03131" font-weight="bold">1</tspan></text>
+<rect x="572" y="48" width="48" height="30" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="596.0" y="69" font-size="16" fill="#222" text-anchor="middle"><tspan fill="#e03131" font-weight="bold">9</tspan></text>
+<rect x="620" y="48" width="48" height="30" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="644.0" y="69" font-size="16" fill="#222" text-anchor="middle">5<tspan fill="#e03131" font-weight="bold">2</tspan></text>
+<line x1="350" y1="86" x2="350" y2="104" stroke="#5B6B7F" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="362" y="100" font-size="12" fill="#5B6B7F" text-anchor="start">일의 자리(붉은 숫자) 번호의 버킷에 넣기</text>
+<path d="M65,112 V152 H113 V112" stroke="#9BAABD" stroke-width="1.6" fill="none"/>
+<text x="89.0" y="170" font-size="13" fill="#9BAABD" text-anchor="middle">0</text>
+<path d="M123,112 V152 H171 V112" stroke="#244F83" stroke-width="1.6" fill="none"/>
+<rect x="127" y="120" width="40" height="28" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1"/><text x="147.0" y="140" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">31</text>
+<text x="147.0" y="170" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">1</text>
+<path d="M181,112 V152 H229 V112" stroke="#244F83" stroke-width="1.6" fill="none"/>
+<rect x="185" y="120" width="40" height="28" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1"/><text x="205.0" y="140" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">52</text>
+<text x="205.0" y="170" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">2</text>
+<path d="M239,112 V152 H287 V112" stroke="#244F83" stroke-width="1.6" fill="none"/>
+<rect x="243" y="120" width="40" height="28" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1"/><text x="263.0" y="140" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">43</text>
+<text x="263.0" y="170" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">3</text>
+<path d="M297,112 V152 H345 V112" stroke="#9BAABD" stroke-width="1.6" fill="none"/>
+<text x="321.0" y="170" font-size="13" fill="#9BAABD" text-anchor="middle">4</text>
+<path d="M355,112 V152 H403 V112" stroke="#244F83" stroke-width="1.6" fill="none"/>
+<rect x="359" y="120" width="40" height="28" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1"/><text x="379.0" y="140" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">15</text>
+<text x="379.0" y="170" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">5</text>
+<path d="M413,112 V152 H461 V112" stroke="#9BAABD" stroke-width="1.6" fill="none"/>
+<text x="437.0" y="170" font-size="13" fill="#9BAABD" text-anchor="middle">6</text>
+<path d="M471,112 V152 H519 V112" stroke="#244F83" stroke-width="1.6" fill="none"/>
+<rect x="475" y="120" width="40" height="28" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1"/><text x="495.0" y="140" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">27</text>
+<text x="495.0" y="170" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">7</text>
+<path d="M529,112 V152 H577 V112" stroke="#9BAABD" stroke-width="1.6" fill="none"/>
+<text x="553.0" y="170" font-size="13" fill="#9BAABD" text-anchor="middle">8</text>
+<path d="M587,112 V152 H635 V112" stroke="#244F83" stroke-width="1.6" fill="none"/>
+<rect x="591" y="120" width="40" height="28" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1"/><text x="611.0" y="140" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">9</text>
+<text x="611.0" y="170" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">9</text>
+<text x="30" y="210" font-size="13" fill="#5B6B7F" text-anchor="start">0번 버킷부터 꺼내기 →</text>
+<rect x="200" y="188" width="50" height="30" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/><text x="225.0" y="208.76" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">31</text>
+<rect x="250" y="188" width="50" height="30" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/><text x="275.0" y="208.76" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">52</text>
+<rect x="300" y="188" width="50" height="30" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/><text x="325.0" y="208.76" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">43</text>
+<rect x="350" y="188" width="50" height="30" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/><text x="375.0" y="208.76" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">15</text>
+<rect x="400" y="188" width="50" height="30" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/><text x="425.0" y="208.76" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">27</text>
+<rect x="450" y="188" width="50" height="30" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/><text x="475.0" y="208.76" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">9</text>
+<rect x="16" y="242" width="668" height="184" rx="8" fill="#ffffff" stroke="#D5DCE5" stroke-width="1"/>
+<text x="30" y="266" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">② 십의 자리로 분배</text>
+<rect x="380" y="248" width="48" height="30" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="404.0" y="269" font-size="16" fill="#222" text-anchor="middle"><tspan fill="#e03131" font-weight="bold">3</tspan>1</text>
+<rect x="428" y="248" width="48" height="30" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="452.0" y="269" font-size="16" fill="#222" text-anchor="middle"><tspan fill="#e03131" font-weight="bold">5</tspan>2</text>
+<rect x="476" y="248" width="48" height="30" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="500.0" y="269" font-size="16" fill="#222" text-anchor="middle"><tspan fill="#e03131" font-weight="bold">4</tspan>3</text>
+<rect x="524" y="248" width="48" height="30" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="548.0" y="269" font-size="16" fill="#222" text-anchor="middle"><tspan fill="#e03131" font-weight="bold">1</tspan>5</text>
+<rect x="572" y="248" width="48" height="30" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="596.0" y="269" font-size="16" fill="#222" text-anchor="middle"><tspan fill="#e03131" font-weight="bold">2</tspan>7</text>
+<rect x="620" y="248" width="48" height="30" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="644.0" y="269" font-size="16" fill="#222" text-anchor="middle">9</text>
+<line x1="350" y1="286" x2="350" y2="304" stroke="#5B6B7F" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="362" y="300" font-size="12" fill="#5B6B7F" text-anchor="start">십의 자리 번호의 버킷에 넣기(9는 0번)</text>
+<path d="M65,312 V352 H113 V312" stroke="#244F83" stroke-width="1.6" fill="none"/>
+<rect x="69" y="320" width="40" height="28" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1"/><text x="89.0" y="340" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">9</text>
+<text x="89.0" y="370" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">0</text>
+<path d="M123,312 V352 H171 V312" stroke="#244F83" stroke-width="1.6" fill="none"/>
+<rect x="127" y="320" width="40" height="28" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1"/><text x="147.0" y="340" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">15</text>
+<text x="147.0" y="370" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">1</text>
+<path d="M181,312 V352 H229 V312" stroke="#244F83" stroke-width="1.6" fill="none"/>
+<rect x="185" y="320" width="40" height="28" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1"/><text x="205.0" y="340" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">27</text>
+<text x="205.0" y="370" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">2</text>
+<path d="M239,312 V352 H287 V312" stroke="#244F83" stroke-width="1.6" fill="none"/>
+<rect x="243" y="320" width="40" height="28" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1"/><text x="263.0" y="340" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">31</text>
+<text x="263.0" y="370" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">3</text>
+<path d="M297,312 V352 H345 V312" stroke="#244F83" stroke-width="1.6" fill="none"/>
+<rect x="301" y="320" width="40" height="28" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1"/><text x="321.0" y="340" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">43</text>
+<text x="321.0" y="370" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">4</text>
+<path d="M355,312 V352 H403 V312" stroke="#244F83" stroke-width="1.6" fill="none"/>
+<rect x="359" y="320" width="40" height="28" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1"/><text x="379.0" y="340" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">52</text>
+<text x="379.0" y="370" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">5</text>
+<path d="M413,312 V352 H461 V312" stroke="#9BAABD" stroke-width="1.6" fill="none"/>
+<text x="437.0" y="370" font-size="13" fill="#9BAABD" text-anchor="middle">6</text>
+<path d="M471,312 V352 H519 V312" stroke="#9BAABD" stroke-width="1.6" fill="none"/>
+<text x="495.0" y="370" font-size="13" fill="#9BAABD" text-anchor="middle">7</text>
+<path d="M529,312 V352 H577 V312" stroke="#9BAABD" stroke-width="1.6" fill="none"/>
+<text x="553.0" y="370" font-size="13" fill="#9BAABD" text-anchor="middle">8</text>
+<path d="M587,312 V352 H635 V312" stroke="#9BAABD" stroke-width="1.6" fill="none"/>
+<text x="611.0" y="370" font-size="13" fill="#9BAABD" text-anchor="middle">9</text>
+<text x="30" y="410" font-size="13" fill="#5B6B7F" text-anchor="start">0번 버킷부터 꺼내기 →</text>
+<rect x="200" y="388" width="50" height="30" rx="0" fill="#FDECEC" stroke="#e03131" stroke-width="1.2"/><text x="225.0" y="408.76" font-size="16" fill="#e03131" text-anchor="middle" font-weight="bold">9</text>
+<rect x="250" y="388" width="50" height="30" rx="0" fill="#FDECEC" stroke="#e03131" stroke-width="1.2"/><text x="275.0" y="408.76" font-size="16" fill="#e03131" text-anchor="middle" font-weight="bold">15</text>
+<rect x="300" y="388" width="50" height="30" rx="0" fill="#FDECEC" stroke="#e03131" stroke-width="1.2"/><text x="325.0" y="408.76" font-size="16" fill="#e03131" text-anchor="middle" font-weight="bold">27</text>
+<rect x="350" y="388" width="50" height="30" rx="0" fill="#FDECEC" stroke="#e03131" stroke-width="1.2"/><text x="375.0" y="408.76" font-size="16" fill="#e03131" text-anchor="middle" font-weight="bold">31</text>
+<rect x="400" y="388" width="50" height="30" rx="0" fill="#FDECEC" stroke="#e03131" stroke-width="1.2"/><text x="425.0" y="408.76" font-size="16" fill="#e03131" text-anchor="middle" font-weight="bold">43</text>
+<rect x="450" y="388" width="50" height="30" rx="0" fill="#FDECEC" stroke="#e03131" stroke-width="1.2"/><text x="475.0" y="408.76" font-size="16" fill="#e03131" text-anchor="middle" font-weight="bold">52</text>
+<text x="560" y="413" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">정렬 완료</text>
+</svg>

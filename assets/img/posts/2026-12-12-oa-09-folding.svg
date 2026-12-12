@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 346" width="680" height="346" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker></defs>
+<text x="20" y="26" font-size="16" fill="#244F83" text-anchor="start" font-weight="bold">중첩(폴딩) 방법 — 키 123456789를 세 자리씩 나누기(테이블 크기 1,000)</text>
+<text x="226" y="64" font-size="14" fill="#222" text-anchor="end" font-weight="bold">키 123456789 →</text>
+<rect x="236" y="44" width="70" height="32" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2" rx="0"/>
+<text x="271" y="65" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">123</text>
+<rect x="306" y="44" width="70" height="32" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2" rx="0"/>
+<text x="341" y="65" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">456</text>
+<rect x="376" y="44" width="70" height="32" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2" rx="0"/>
+<text x="411" y="65" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">789</text>
+<line x1="320" y1="78" x2="180" y2="104" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ah)"/>
+<line x1="360" y1="78" x2="500" y2="104" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="20" y="106" width="310" height="228" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2" rx="6"/>
+<rect x="30" y="114" width="290" height="30" fill="#244F83" stroke="#244F83" stroke-width="1.2" rx="4"/>
+<text x="175" y="134" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">이동 폴딩(조각을 그대로 더함)</text>
+<text x="175" y="172" font-size="13" fill="#5B6B7F" text-anchor="middle">세 조각을 그대로 줄 맞춰 더한다</text>
+<text x="220" y="208" font-size="16" fill="#222" text-anchor="end" font-family="Consolas,'Courier New',monospace">123</text>
+<text x="220" y="232" font-size="16" fill="#222" text-anchor="end" font-family="Consolas,'Courier New',monospace">+ 456</text>
+<text x="220" y="256" font-size="16" fill="#222" text-anchor="end" font-family="Consolas,'Courier New',monospace">+ 789</text>
+<line x1="140" y1="264" x2="224" y2="264" stroke="#222" stroke-width="1.2"/>
+<text x="220" y="287" font-size="16" text-anchor="end" font-family="Consolas,'Courier New',monospace" font-weight="bold"><tspan fill="#9BAABD">1</tspan><tspan fill="#e03131">368</tspan></text>
+<text x="175" y="318" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">아래 3자리 → 홈 주소 368</text>
+<rect x="350" y="106" width="310" height="228" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2" rx="6"/>
+<rect x="360" y="114" width="290" height="30" fill="#244F83" stroke="#244F83" stroke-width="1.2" rx="4"/>
+<text x="505" y="134" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">경계 폴딩(가운데 조각을 뒤집음)</text>
+<rect x="400" y="154" width="56" height="28" fill="#fff" stroke="#9BAABD" stroke-width="1.2" rx="0"/>
+<text x="428" y="173" font-size="15" fill="#222" text-anchor="middle" font-weight="bold" font-family="Consolas,'Courier New',monospace">456</text>
+<path d="M462,160 Q500,146 538,160" stroke="#B77A3E" stroke-width="1.8" fill="none" marker-end="url(#aho)"/>
+<text x="500" y="178" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">뒤집기</text>
+<rect x="544" y="154" width="56" height="28" fill="#FFF4E8" stroke="#B77A3E" stroke-width="1.6" rx="0"/>
+<text x="572" y="173" font-size="15" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="Consolas,'Courier New',monospace">654</text>
+<text x="550" y="208" font-size="16" fill="#222" text-anchor="end" font-family="Consolas,'Courier New',monospace">123</text>
+<text x="550" y="232" font-size="16" fill="#B77A3E" text-anchor="end" font-family="Consolas,'Courier New',monospace">+ 654</text>
+<text x="550" y="256" font-size="16" fill="#222" text-anchor="end" font-family="Consolas,'Courier New',monospace">+ 789</text>
+<line x1="470" y1="264" x2="554" y2="264" stroke="#222" stroke-width="1.2"/>
+<text x="550" y="287" font-size="16" text-anchor="end" font-family="Consolas,'Courier New',monospace" font-weight="bold"><tspan fill="#9BAABD">1</tspan><tspan fill="#e03131">566</tspan></text>
+<text x="505" y="318" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">아래 3자리 → 홈 주소 566</text>
+</svg>
