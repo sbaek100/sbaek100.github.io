@@ -24,6 +24,9 @@ mermaid: false
 | 5. 형 변환 | `int()`, `float()`, `str()`, `bool()`은 어떤 결과를 내는가 |
 | 6. 코드 추적 | 인덱싱·슬라이싱·형 변환이 섞인 코드의 결과는 무엇인가 |
 
+> <b style="color:#e03131">붉은 글씨</b>는 2026년 1·2회 필기 기출에 나온 키워드입니다. 시험 직전에는 붉은 글씨부터 외웁니다.
+{: .prompt-danger }
+
 
 # 1. 숫자형
 
@@ -115,11 +118,11 @@ TypeError: 'str' object does not support item assignment
 
 | 메서드 | 하는 일 | 예 | 결과 |
 |---|---|---|---|
-| `upper()` / `lower()` | 대문자 / 소문자로 | `"abc".upper()` | `'ABC'` |
-| `title()` / `capitalize()` | 단어마다 / 맨 앞만 대문자로 | `"hello world".title()` | `'Hello World'` |
+| <code style="color:#e03131">upper()</code> / <code style="color:#e03131">lower()</code> | 대문자 / 소문자로 | `"abc".upper()` | `'ABC'` |
+| <code style="color:#e03131">title()</code> / <code style="color:#e03131">capitalize()</code> | <b style="color:#e03131">단어마다</b> / <b style="color:#e03131">맨 앞만</b> 대문자로 | `"hello world".title()` | `'Hello World'` |
 | `strip()` | 양쪽 공백 제거(`lstrip`, `rstrip`은 한쪽) | `"  hi  ".strip()` | `'hi'` |
 | `replace(a, b)` | a를 b로 바꿈 | `"Hello, World".replace("World", "Python")` | `'Hello, Python'` |
-| `split(구분자)` | 구분자로 잘라 **리스트**로 | `"Hello, World".split(", ")` | `['Hello', 'World']` |
+| <code style="color:#e03131">split(구분자)</code> | <b style="color:#e03131">구분자로 잘라</b> **리스트**로 | `"Hello, World".split(", ")` | `['Hello', 'World']` |
 | `구분자.join(리스트)` | 리스트를 구분자로 이어 **문자열**로 | `"-".join(["a", "b", "c"])` | `'a-b-c'` |
 | `find(x)` | x의 첫 위치, 없으면 **-1** | `"Hello, World".find("z")` | `-1` |
 | `index(x)` | x의 첫 위치, 없으면 **오류** | `"Hello, World".index("W")` | `7` |

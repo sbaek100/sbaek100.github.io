@@ -24,6 +24,9 @@ mermaid: false
 | 5. 하위 질의 | 질의 안에 질의를 넣으면 어떤 순서로 실행되는가 |
 | 6. 조인 | 두 테이블을 공통 열로 어떻게 연결하는가 |
 
+> <b style="color:#e03131">붉은 글씨</b>는 2026년 1·2회 필기 기출에 나온 키워드입니다. 시험 직전에는 붉은 글씨부터 외웁니다.
+{: .prompt-danger }
+
 **예제 데이터** — 이 글의 모든 예제는 다음 두 테이블을 씁니다. STUDENT는 학생(학번 sno, 이름 name, 학년 year, 학과 dept, 사는 곳 city), ENROLL은 수강 성적(학번 sno, 과목번호 cno, 과목이름 cname, 학점 grade, 점수 score)입니다. 106번 Han은 사는 곳이 비어 있고(NULL), 아무 과목도 듣지 않습니다.
 
 STUDENT:
@@ -65,11 +68,11 @@ FROM table_list
 
 | 절 | 하는 일 | 실제 처리 순서 |
 |---|---|---|
-| **FROM** | 검색할 테이블 지정 | 1 |
-| **WHERE** | 행(튜플)에 대한 조건 — 조건에 맞는 행만 남김 | 2 |
-| **GROUP BY** | 지정한 열의 값이 같은 행끼리 그룹으로 묶음 | 3 |
+| <b style="color:#e03131">FROM</b> | 검색할 테이블 지정 | 1 |
+| <b style="color:#e03131">WHERE</b> | 행(튜플)에 대한 조건 — 조건에 맞는 행만 남김 | 2 |
+| <b style="color:#e03131">GROUP BY</b> | 지정한 열의 값이 같은 행끼리 그룹으로 묶음 | 3 |
 | **HAVING** | 그룹에 대한 조건 — 조건에 맞는 그룹만 남김 | 4 |
-| **SELECT** | 출력할 열 지정 | 5 |
+| <b style="color:#e03131">SELECT</b> | 출력할 열 지정 | 5 |
 | **ORDER BY** | 결과를 정렬(**ASC** 오름차순, **DESC** 내림차순) | 6 |
 
 | 키워드 | 뜻 |
@@ -248,7 +251,7 @@ SELECT sno, name FROM STUDENT WHERE name LIKE '_a%';
 
 **BETWEEN — 범위 검색**
 
-`BETWEEN a AND b` 는 **a 이상 b 이하**의 구간 조건입니다. `score BETWEEN 85 AND 92` 는 `score >= 85 AND score <= 92` 와 같습니다.
+<code style="color:#e03131">BETWEEN a AND b</code> 는 <b style="color:#e03131">a 이상 b 이하</b>의 구간 조건입니다. `score BETWEEN 85 AND 92` 는 <code style="color:#e03131">score &gt;= 85 AND score &lt;= 92</code> 와 같습니다.
 
 **예제 1 — 점수가 85점부터 92점까지인 수강 기록.**
 
@@ -317,8 +320,8 @@ SELECT sno, name FROM STUDENT WHERE city IS NULL;
 
 | 키워드 | 뜻 |
 |---|---|
-| **ASC**(Ascending) | **오름차순**(작은 값 → 큰 값, A → Z). **생략하면 ASC** |
-| **DESC**(Descending) | **내림차순**(큰 값 → 작은 값, Z → A) |
+| <b style="color:#e03131">ASC</b>(Ascending) | <b style="color:#e03131">오름차순</b>(작은 값 → 큰 값, A → Z). **생략하면 ASC** |
+| <b style="color:#e03131">DESC</b>(Descending) | <b style="color:#e03131">내림차순</b>(큰 값 → 작은 값, Z → A) |
 
 **예제 1 — 점수 내림차순.**
 
@@ -367,11 +370,11 @@ ORDER BY year DESC, name ASC;
 
 | 함수 | 하는 일 | 표현 |
 |---|---|---|
-| **COUNT** | 행의 **개수** | `COUNT(*)`, `COUNT(열)` |
-| **SUM** | 열 값의 **합계** | `SUM(열)` |
-| **AVG** | 열 값의 **평균** | `AVG(열)` |
-| **MAX** | 열 값의 **최댓값** | `MAX(열)` |
-| **MIN** | 열 값의 **최솟값** | `MIN(열)` |
+| <b style="color:#e03131">COUNT</b> | 행의 **개수** | `COUNT(*)`, `COUNT(열)` |
+| <b style="color:#e03131">SUM</b> | 열 값의 **합계** | `SUM(열)` |
+| <b style="color:#e03131">AVG</b> | 열 값의 **평균** | `AVG(열)` |
+| <b style="color:#e03131">MAX</b> | 열 값의 **최댓값** | `MAX(열)` |
+| <b style="color:#e03131">MIN</b> | 열 값의 **최솟값** | `MIN(열)` |
 
 **예제 1 — ENROLL 전체 점수의 집계.**
 

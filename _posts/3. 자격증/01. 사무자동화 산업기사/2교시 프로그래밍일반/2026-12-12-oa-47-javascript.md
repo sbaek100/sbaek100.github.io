@@ -24,6 +24,9 @@ mermaid: false
 | 5. 객체와 배열 | instanceof·delete·in 같은 연산자와 push·pop·shift·slice·splice·sort는 무엇을 하는가 |
 | 6. DOM·출력 메서드·이벤트 | DOM은 무엇이고, getElementById·innerHTML·console.log·document.write·alert은 어떻게 다른가 |
 
+> <b style="color:#e03131">붉은 글씨</b>는 2026년 1·2회 필기 기출에 나온 키워드입니다. 시험 직전에는 붉은 글씨부터 외웁니다.
+{: .prompt-danger }
+
 
 # 1. 자바스크립트의 개요와 특징
 
@@ -66,13 +69,13 @@ mermaid: false
 
 # 2. HTML에 삽입하는 방법
 
-자바스크립트 코드는 HTML 문서 안에서 **`<script>` ~ `</script>` 태그**로 감싸 작성합니다. 넣는 방법은 다음 세 가지입니다.
+자바스크립트 코드는 HTML 문서 안에서 <code style="color:#e03131">&lt;script&gt;</code> ~ <code style="color:#e03131">&lt;/script&gt;</code> <b style="color:#e03131">태그</b>로 감싸 작성합니다. 넣는 방법은 다음 세 가지입니다.
 
 | 방법 | 형태 | 특징 |
 |---|---|---|
-| **내부(Internal) 방식** | `<head>` 또는 `<body>` 안에 `<script>코드</script>` | 그 문서에서만 사용. `<head>`에 넣거나 `<body>` 태그 **끝**에 넣음 |
-| **외부(External) 방식** | 별도의 **.js 파일**을 만들고 `<script src="파일.js"></script>`로 연결 | **같은 코드를 여러 HTML 페이지에서 재사용** 가능. 유지보수가 쉬움 |
-| 인라인 이벤트 속성 | `<button onclick="myFunction()">` | HTML 태그의 이벤트 속성에 짧은 코드나 함수 호출을 직접 씀 |
+| <b style="color:#e03131">내부(Internal) 방식</b> | `<head>` 또는 `<body>` 안에 `<script>코드</script>` | 그 문서에서만 사용. `<head>`에 넣거나 `<body>` 태그 **끝**에 넣음 |
+| <b style="color:#e03131">외부(External) 방식</b> | 별도의 **.js 파일**을 만들고 <code style="color:#e03131">&lt;script src="파일.js"&gt;&lt;/script&gt;</code>로 연결 | **같은 코드를 여러 HTML 페이지에서 재사용** 가능. 유지보수가 쉬움 |
+| <b style="color:#e03131">인라인 이벤트 속성</b> | `<button onclick="myFunction()">` | HTML 태그의 이벤트 속성에 짧은 코드나 함수 호출을 직접 씀 |
 
 **예 1** — `<head>` 안에 함수를 정의하고, 버튼의 onclick 속성으로 호출하는 내부 방식입니다.
 
@@ -488,7 +491,7 @@ true function Array() { [native code] }
 
 | 속성·메서드 | 설명 |
 |---|---|
-| `length` | 배열에 저장된 **원소의 개수**. `numbers.length` → 5 |
+| <code style="color:#e03131">length</code> | 배열에 저장된 <b style="color:#e03131">원소의 개수</b>. `numbers.length` → 5 |
 | `prototype` | 모든 배열이 함께 쓰는 **기본 메서드(push, pop 등)를 정의해 둔 곳**. `Array.prototype`으로 접근하며, 각 배열은 여기 정의된 메서드를 물려받아 씀 |
 | `constructor` | 그 배열을 만든 **생성자 함수(Array)** 를 참조 |
 | `Symbol.iterator` | 배열을 **반복 가능한(iterable) 객체**로 만드는 메서드. 덕분에 `for...of`로 원소를 하나씩 꺼낼 수 있음 |
@@ -503,13 +506,13 @@ true function Array() { [native code] }
 | 메서드 | 하는 일 | 반환값 | 원본 변경 |
 |---|---|---|---|
 | `push(x)` | 배열 **맨 끝에** 원소 추가 | 새 길이 | O |
-| `pop()` | **맨 끝** 원소를 삭제하고 반환. 길이 1 감소 | 삭제한 원소 | O |
+| <code style="color:#e03131">pop()</code> | <b style="color:#e03131">맨 끝</b> 원소를 삭제하고 반환. 길이 1 감소 | 삭제한 원소 | O |
 | `shift()` | **맨 앞** 원소를 삭제하고 반환. 길이 1 감소 | 삭제한 원소 | O |
 | `unshift(x)` | 배열 **맨 앞에** 원소 추가 | 새 길이 | O |
-| `slice(시작, 끝)` | 지정 범위(끝 - 1까지)를 **새 배열로** 반환 | 새 배열 | **X**(원본 그대로) |
-| `splice(시작, 개수, 넣을값…)` | 지정 범위를 **삭제하고** 새 데이터를 **삽입** | 삭제된 원소 배열 | O |
+| <code style="color:#e03131">slice(시작, 끝)</code> | 지정 범위(끝 - 1까지)를 <b style="color:#e03131">새 배열로</b> 반환 | 새 배열 | **X**(원본 그대로) |
+| <code style="color:#e03131">splice(시작, 개수, 넣을값…)</code> | 지정 범위를 <b style="color:#e03131">삭제하고</b> 새 데이터를 <b style="color:#e03131">삽입</b> | 삭제된 원소 배열 | O |
 | `concat(배열…)` | 여러 배열을 이어 **새 배열**로 반환 | 새 배열 | X |
-| `join(구분자)` | 원소들을 구분자로 이어 **하나의 문자열**로 | 문자열 | X |
+| <code style="color:#e03131">join(구분자)</code> | 원소들을 구분자로 이어 <b style="color:#e03131">하나의 문자열</b>로 | 문자열 | X |
 | `sort(비교함수)` | 원소들을 정렬(**정렬 기준을 직접 지정** 가능) | 정렬된 원본 | O |
 | `reverse()` | 원소 순서를 **거꾸로** | 뒤집힌 원본 | O |
 | `indexOf(x)` / `includes(x)` | x의 위치(없으면 -1) / 포함 여부 | 숫자 / 논리값 | X |
