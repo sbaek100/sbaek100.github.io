@@ -153,6 +153,45 @@ public class Main {
 
 main 메소드가 실행을 시작하면 `new`로 객체 두 개가 생성되고, 참조 변수 b1·b2로 `setValue()`·`getValue()`를 호출해 각 객체의 필드에 값을 넣고 꺼냅니다. 두 객체는 같은 클래스로 만들었어도 **필드를 따로** 가집니다.
 
+## 1.4 String 클래스의 주요 메소드
+
+Java의 문자열은 기본형이 아니라 **String 클래스의 객체**입니다. 따라서 문자열을 다룰 때는 `참조변수.메소드()` 형태로 String 클래스가 제공하는 메소드를 호출합니다. 위치(인덱스)는 **0부터** 셉니다.
+
+| 메소드 | 하는 일 | 예(s = "Java Office") | 결과 |
+|---|---|---|---|
+| <code style="color:#e03131">length()</code> | 문자열의 <b style="color:#e03131">길이(글자 수)</b>를 반환 | `s.length()` | 11 |
+| <code style="color:#e03131">charAt(i)</code> | <b style="color:#e03131">i번 위치의 문자 하나</b>를 반환 | `s.charAt(2)` | `'v'` |
+| <code style="color:#e03131">substring(a, b)</code> | a번부터 b-1번까지 <b style="color:#e03131">일부를 잘라 낸</b> 문자열을 반환(b를 생략하면 끝까지) | `s.substring(0, 4)` | `"Java"` |
+| <code style="color:#e03131">split(구분자)</code> | <b style="color:#e03131">구분자로 나누어</b> 문자열 **배열**로 반환 | `s.split(" ")` | `"Java"`, `"Office"` 두 칸짜리 배열 |
+| <code style="color:#e03131">equals(t)</code> | <b style="color:#e03131">대소문자를 구분</b>하여 내용이 같으면 true | `s.equals("java office")` | false |
+| <code style="color:#e03131">equalsIgnoreCase(t)</code> | <b style="color:#e03131">대소문자를 구분하지 않고</b> 비교 | `s.equalsIgnoreCase("java office")` | true |
+| <code style="color:#e03131">compareTo(t)</code> | 사전 순으로 비교하여 <b style="color:#e03131">같으면 0</b>, 앞 문자열이 크면 **양수**, 작으면 **음수** | `"B".compareTo("A")` | 1 |
+
+```java
+public class Main {
+    public static void main(String[] args) {
+        String s = "Java Office";
+        System.out.println(s.length() + " " + s.charAt(2));
+        System.out.println(s.substring(5) + " " + s.substring(0, 4));
+        String[] parts = s.split(" ");
+        System.out.println(parts.length + " " + parts[1]);
+        System.out.println(s.equals("java office") + " " + s.equalsIgnoreCase("java office"));
+        System.out.println("B".compareTo("A") + " " + "A".compareTo("A") + " " + "A".compareTo("C"));
+    }
+}
+```
+
+```text
+11 v
+Office Java
+2 Office
+false true
+1 0 -2
+```
+
+> **substring은 위치로 잘라 내기, split은 구분자로 나누기**입니다. 시험에서는 두 설명을 바꿔 써 놓고 틀린 것을 고르게 합니다. compareTo는 같으면 **0**이고, 다르면 1이 아니라 처음 다른 문자의 **코드값 차이**를 돌려줍니다("A"와 "C"는 65 - 67 = -2, 한쪽이 다른 쪽의 앞부분이면 길이의 차이). 또 문자열의 내용이 같은지는 `==`가 아니라 equals로 비교합니다.
+{: .prompt-tip }
+
 
 # 2. 생성자와 this
 
@@ -1011,3 +1050,38 @@ main()이 static이므로, 객체를 만들지 않고 바로 부르려면 `make(
 {: .prompt-tip }
 
 **정답:** **②** 추상 클래스와 인터페이스는 객체를 직접 만들 수 없다. 자식 클래스가 추상 메소드를 구현한 뒤 그 자식으로 객체를 만든다(5절).
+
+**▶ 2026년 1·2회 기출 변형 문제**
+
+> **13.** (2026-1회 기출 변형) Java의 생성자(Constructor)에 대한 설명으로 옳은 것은?
+>    ① `new`로 객체를 만들 때 자동으로 호출되어 필드 등을 초기화한다.
+>    ② 반환값이 없으므로 반환형 자리에 반드시 void를 쓴다.
+>    ③ 이름은 클래스 이름과 관계없이 자유롭게 지을 수 있다.
+>    ④ 자식 클래스는 부모 클래스의 생성자를 그대로 물려받는다.
+{: .prompt-tip }
+
+**정답:** **①** 생성자는 객체가 생성될 때 초기화를 맡는다. 반환형을 아예 쓰지 않으며(void를 쓰면 일반 메소드가 됨), 이름은 클래스 이름과 같아야 하고, 상속되지 않는다(2.1절).
+
+> **14.** (2026-2회 기출 변형) Java String 클래스의 메소드에 대한 설명으로 옳지 **않은** 것은?
+>    ① `charAt(i)`: i번 위치에 있는 문자 하나를 반환한다.
+>    ② `length()`: 문자열의 글자 수를 반환한다.
+>    ③ `split(구분자)`: 시작 위치와 끝 위치를 지정해 문자열의 일부를 잘라 낸다.
+>    ④ `equals(t)`: 대소문자를 구분하여 두 문자열의 내용이 같으면 true를 반환한다.
+{: .prompt-tip }
+
+**정답:** **③** 위치를 지정해 일부를 잘라 내는 것은 substring()이다. split()은 구분자를 기준으로 문자열을 나누어 배열로 돌려준다(1.4절).
+
+> **15.** (2026-2회 기출 변형) 다음 문장의 실행 결과는?
+>
+> ```java
+> String a = "Data", b = "data";
+> System.out.println(a.equals(b) + " " + a.equalsIgnoreCase(b) + " " + a.compareTo("Data"));
+> ```
+>
+>    ① true true 0
+>    ② false true 0
+>    ③ false true 1
+>    ④ false false 0
+{: .prompt-tip }
+
+**정답:** **②** equals는 대소문자를 구분하므로 "Data"와 "data"는 false, equalsIgnoreCase는 대소문자를 무시하므로 true이다. compareTo는 두 문자열이 같으면 0을 반환한다(1.4절).

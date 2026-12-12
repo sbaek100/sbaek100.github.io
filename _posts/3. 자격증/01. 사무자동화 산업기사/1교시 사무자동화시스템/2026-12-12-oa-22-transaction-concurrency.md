@@ -498,3 +498,23 @@ Ta는 로크를 모두 얻은 뒤에만 풀기 시작하므로 2PL을 지킵니�
 {: .prompt-tip }
 
 **정답:** **③** 그림자 페이지 테이블로 되돌리므로 Undo·Redo가 필요 없다(2.3절).
+
+**▶ 2026년 1·2회 기출 변형 문제**
+
+> **13.** (2026-1회 기출 변형) 계좌 이체 트랜잭션에서 출금과 입금이 함께 반영되거나 함께 취소되어야 하며, 일부만 실행된 채로 끝날 수 없다는 성질은?
+>    ① 영속성(Durability)
+>    ② 격리성(Isolation)
+>    ③ 원자성(Atomicity)
+>    ④ 일관성(Consistency)
+{: .prompt-tip }
+
+**정답:** **③** 전부 실행되거나 전혀 실행되지 않아야 한다(All or Nothing)는 성질은 원자성이다(1.2절).
+
+> **14.** (2026-2회 기출 변형) 트랜잭션의 ACID 특성에 포함되지 **않는** 것은?
+>    ① 지속성(Durability)
+>    ② 분산성(Distribution)
+>    ③ 일관성(Consistency)
+>    ④ 고립성(Isolation)
+{: .prompt-tip }
+
+**정답:** **②** ACID는 원자성(Atomicity)·일관성(Consistency)·고립성(Isolation)·지속성(Durability)이다(1.2절).

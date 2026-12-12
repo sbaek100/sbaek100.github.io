@@ -133,6 +133,8 @@ TypeError: 'str' object does not support item assignment
 > `split()`은 **문자열 → 리스트**, `join()`은 **리스트 → 문자열**입니다. `join`은 `리스트.join("-")`이 아니라 **`"-".join(리스트)`** 처럼 구분자 쪽에 붙인다는 점이 자주 틀리는 부분입니다.
 {: .prompt-tip }
 
+**[참고] input()과 split()을 함께 쓰기** — input()은 한 줄 전체를 **문자열 하나**로 받습니다. 한 줄에 공백으로 띄어 입력한 값 여러 개를 따로 받으려면 <code style="color:#e03131">x, y = input().split()</code>처럼 <b style="color:#e03131">split()으로 나눈 뒤</b> 변수 여러 개에 차례로 넣습니다. `5 10`을 입력하면 x = `'5'`, y = `'10'`이 되며, 나뉜 값은 문자열이므로 계산하려면 int()로 바꿉니다(43번 4절). slice·map·list 같은 이름은 문자열을 공백으로 나누는 메서드가 아닙니다.
+
 
 # 3. 인덱싱
 
@@ -558,3 +560,35 @@ print(str(n)[::-1], int(str(n)[::-1]) + 1)
 {: .prompt-tip }
 
 **정답:** **gda** -1은 6번 `g`이고, 스텝 -3으로 6, 3, 0번을 꺼내므로 `g`, `d`, `a`이다(4.3절).
+
+**▶ 2026년 1·2회 기출 변형 문제**
+
+> **11.** (2026-1회 기출 변형) 실행한 뒤 키보드로 `4 6`을 입력했을 때 `24`가 출력되도록 괄호에 들어갈 메서드는?
+>
+> ```python
+> a, b = input("a b: ").(   )()
+> print(int(a) * int(b))
+> ```
+>
+>    ① join
+>    ② strip
+>    ③ split
+>    ④ replace
+{: .prompt-tip }
+
+**정답:** **③** input()은 한 줄 전체를 문자열 `'4 6'`으로 받는다. split()으로 공백을 기준으로 나누면 `['4', '6']`이 되어 a, b에 하나씩 들어가고, int()로 바꿔 곱하면 24이다(2.3절).
+
+> **12.** (2026-1회 기출 변형) 다음 코드의 실행 결과는?
+>
+> ```python
+> s = "good morning"
+> print(s.capitalize(), s.title())
+> ```
+>
+>    ① Good morning Good Morning
+>    ② Good Morning Good morning
+>    ③ GOOD MORNING Good Morning
+>    ④ Good Morning Good Morning
+{: .prompt-tip }
+
+**정답:** **①** capitalize()는 문자열 **맨 앞 글자만** 대문자로, title()은 **각 단어의 첫 글자**를 대문자로 바꾼다. 모든 글자를 대문자로 바꾸는 것은 upper()이다(2.3절).

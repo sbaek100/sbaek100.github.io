@@ -1001,4 +1001,150 @@ public class Main {
 {: .prompt-tip }
 
 **정답:** **②** 85 / 10 = 8(정수 나눗셈)이라 `case 8`로 들어가 cnt = 2가 되고, break가 없어 `case 7`까지 실행해 cnt = 3이 된 뒤 break로 빠져나온다(5.1절).
+
+**▶ 2026년 1·2회 기출 변형 문제**
+
+> **13.** (2026-2회 기출 변형) Java의 변수와 자료형에 대한 설명으로 틀린 것은?
+>    ① boolean형은 true와 false 두 값만 가진다.
+>    ② char형은 문자 1개를 저장하며 크기는 2바이트이다.
+>    ③ 실수형 자료형에는 byte, short, float가 있다.
+>    ④ 변수는 값을 주기억장치에 저장해 두기 위한 공간이다.
+{: .prompt-tip }
+
+**정답:** **③** Java의 실수형은 float와 double이다. byte와 short는 정수형이다(1.2절).
+
+> **14.** (2026-2회 기출 변형) 다음 프로그램의 실행 결과는?
+>
+> ```java
+> public class Main {
+>     public static void main(String[] args) {
+>         int x = 8, y = 0, z = 0;
+>         y = ++x;
+>         z = x--;
+>         System.out.print(x + ", " + y + ", " + z);
+>     }
+> }
+> ```
+>
+>    ① 9, 9, 8
+>    ② 8, 9, 9
+>    ③ 8, 8, 9
+>    ④ 9, 9, 9
+{: .prompt-tip }
+
+**정답:** **②** `y = ++x`는 x를 먼저 9로 올린 뒤 대입하므로 y = 9이다. `z = x--`는 현재 값 9를 먼저 대입한 뒤 x를 8로 줄이므로 z = 9, x = 8이다(4.3절).
+
+> **15.** (2026-1회 기출 변형) 다음 프로그램의 실행 결과는?
+>
+> ```java
+> public class Main {
+>     public static void main(String[] args) {
+>         int[][] t = new int[4][2];
+>         System.out.println(t.length);
+>     }
+> }
+> ```
+>
+>    ① 8
+>    ② 2
+>    ③ 6
+>    ④ 4
+{: .prompt-tip }
+
+**정답:** **④** 2차원 배열에서 `배열명.length`는 **행의 수**이므로 4이다. 열의 수는 `t[0].length`로 구하며 2이고, 전체 원소 수 8은 length로 바로 나오지 않는다(5.3절).
+
+> **16.** (2026-2회 기출 변형) 다음 프로그램의 실행 결과는?
+>
+> ```java
+> public class Main {
+>     public static void main(String[] args) {
+>         int m[][] = {
+>             {3, 6, 9},
+>             {12, 15, 18} };
+>         int sum = 0;
+>         for (int[] r : m) {
+>             for (int v : r) {
+>                 sum += v / 3;
+>             }
+>         }
+>         System.out.println(sum);
+>     }
+> }
+> ```
+>
+>    ① 63
+>    ② 18
+>    ③ 21
+>    ④ 6
+{: .prompt-tip }
+
+**정답:** **③** 바깥 향상된 for는 행(1차원 배열)을 하나씩, 안쪽 향상된 for는 그 행의 원소를 하나씩 꺼낸다. 원소를 3으로 나눈 몫 1, 2, 3, 4, 5, 6을 모두 더하면 21이다(5.2절, 5.3절).
+
+> **17.** (2026-2회 기출 변형) 다음 if-else 문과 같은 동작을 하도록 조건(삼항) 연산자로 바르게 바꾼 것은?
+>
+> ```java
+> int a = 4, b = 11, m;
+> if (a < b)
+>     m = b - a;
+> else
+>     m = a + b;
+> ```
+>
+>    ① `m = (a < b) ? (b - a) : (a + b);`
+>    ② `m = (a > b) ? (b - a) : (a + b);`
+>    ③ `m = (a < b) ? (a + b) : (b - a);`
+>    ④ `m = (a < b) : (b - a) ? (a + b);`
+{: .prompt-tip }
+
+**정답:** **①** `조건 ? 값1 : 값2`는 조건이 참이면 값1, 거짓이면 값2이다. if의 조건 a < b를 그대로 쓰고, 참일 때의 b - a를 `?` 뒤에, 거짓일 때의 a + b를 `:` 뒤에 쓴다. a = 4, b = 11이면 m = 7이다(4.6절).
+
+> **18.** (2026-2회 기출 변형) 다음 프로그램의 실행 결과는?
+>
+> ```java
+> public class Main {
+>     public static void main(String[] args) {
+>         int base = 72, bonus = 15;
+>         boolean late = true;
+>         int total = (base + bonus) > 100 ? 100 : (base + bonus);
+>         if ((total >= 85 && !late) || (base >= 70)) {
+>             System.out.println(total + bonus);
+>         } else {
+>             System.out.println(total - bonus);
+>         }
+>     }
+> }
+> ```
+>
+>    ① 87
+>    ② 102
+>    ③ 100
+>    ④ 72
+{: .prompt-tip }
+
+**정답:** **②** 72 + 15 = 87은 100보다 크지 않으므로 total = 87이다. `total >= 85 && !late`는 late가 true라 거짓이지만, 논리합의 오른쪽 `base >= 70`이 참이므로 전체가 참이 되어 87 + 15 = 102를 출력한다(4.6절, 4.4절).
+
+> **19.** (2026-1회 기출 변형) 다음 프로그램의 실행 결과는?
+>
+> ```java
+> public class Main {
+>     public static void main(String[] args) {
+>         for (int i = 1, s = 0; i <= 12; i++) {
+>             if (i % 2 == 0) {
+>                 s += i;
+>             }
+>             if (i == 12) {
+>                 System.out.println(s);
+>             }
+>         }
+>     }
+> }
+> ```
+>
+>    ① 30
+>    ② 36
+>    ③ 78
+>    ④ 42
+{: .prompt-tip }
+
+**정답:** **④** i가 짝수일 때만 더하므로 s = 2 + 4 + 6 + 8 + 10 + 12 = 42이고, i가 12일 때 그 값을 한 번 출력한다(5.2절, 4.2절).
 {% endraw %}

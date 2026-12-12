@@ -675,6 +675,32 @@ FROM STUDENT S LEFT OUTER JOIN ENROLL E ON S.sno = E.sno;
 
 **[참고] 조인 조건을 빠뜨리면** — `SELECT * FROM STUDENT, ENROLL;` 처럼 조인 조건 없이 두 테이블을 나열하면 **교차 조인(카티션 곱)** 이 되어 STUDENT 6행 × ENROLL 7행 = **42행**이 나옵니다. Kim이 남의 성적과도 모두 짝지어지므로 의미 없는 결과입니다.
 
+**[참고] SQL 집합 연산자** — 조인이 테이블을 **옆으로** 붙인다면, 집합 연산자는 두 SELECT 문의 결과를 **위아래로** 합치거나 비교합니다. 두 SELECT 문의 열 개수와 자료형이 같아야 합니다(19번의 합병 가능 조건).
+
+| 연산자 | 결과 | 관계 대수(19번) |
+|---|---|---|
+| <b style="color:#e03131">UNION</b> | 두 결과를 합치고 <b style="color:#e03131">중복 행은 한 번만</b> 출력 | 합집합 ∪ |
+| <b style="color:#e03131">UNION ALL</b> | 두 결과를 <b style="color:#e03131">중복 행까지 모두</b> 출력 | — |
+| <b style="color:#e03131">INTERSECT</b> | 두 결과에 <b style="color:#e03131">공통으로 있는 행만</b> 출력 | 교집합 ∩ |
+| <b style="color:#e03131">EXCEPT</b>(Oracle은 MINUS) | 첫 번째 결과에서 두 번째 결과에 있는 행을 뺀 <b style="color:#e03131">차집합</b>. 첫 번째 결과의 행 수보다 많아질 수 없음 | 차집합 − |
+
+UNION은 **교차곱(카티션 곱)이 아닙니다.** 공통 행이 많을수록 UNION의 결과 행 수는 줄어듭니다.
+
+- 예: CS 학과 학번 {101, 104}와 C20 과목 수강 학번 {102, 103, 104}를 각각 SELECT하여 연산하면 다음과 같습니다.
+
+```sql
+SELECT sno FROM STUDENT WHERE dept = 'CS'
+UNION
+SELECT sno FROM ENROLL WHERE cno = 'C20';
+```
+
+| 연산 | 결과 학번 | 행 수 |
+|---|---|---|
+| UNION | 101, 102, 103, 104 | 4 |
+| UNION ALL | 101, 104, 102, 103, 104 | 5 |
+| INTERSECT | 104 | 1 |
+| EXCEPT | 101 | 1 |
+
 
 # 7. 확인 문제
 
@@ -796,3 +822,53 @@ FROM STUDENT S LEFT OUTER JOIN ENROLL E ON S.sno = E.sno;
 {: .prompt-tip }
 
 **정답:** **②** COUNT(\*)는 NULL과 상관없이 행 수 5를 세고, COUNT(phone)는 NULL을 빼고 3을 센다(4.1절).
+
+**▶ 2026년 1·2회 기출 변형 문제**
+
+> **13.** (2026-1회 기출 변형) WHERE 절의 `price BETWEEN 100 AND 200` 과 같은 의미의 조건은?
+>    ① `price > 100 AND price < 200`
+>    ② `price >= 100 OR price <= 200`
+>    ③ `price >= 100 AND price <= 200`
+>    ④ `price > 100 AND price <= 200`
+{: .prompt-tip }
+
+**정답:** **③** BETWEEN은 양 끝값을 포함하는 이상·이하 조건을 AND로 묶은 것이다(2.2절).
+
+> **14.** (2026-1회 기출 변형) SQL의 집계 함수가 **아닌** 것은?
+>    ① ALTER
+>    ② MIN
+>    ③ MAX
+>    ④ SUM
+{: .prompt-tip }
+
+**정답:** **①** ALTER는 테이블 구조를 바꾸는 DDL 명령이다. 집계 함수는 COUNT·SUM·AVG·MAX·MIN이다(4.1절).
+
+> **15.** (2026-2회 기출 변형) 다음 SELECT 문의 빈칸 ㉠~㉣에 들어갈 내용으로 옳게 짝지은 것은?
+>
+>    `SELECT (㉠) FROM (㉡) WHERE (㉢) GROUP BY (㉣);`
+>
+>    ① ㉠ 테이블, ㉡ 열 이름, ㉢ 조건, ㉣ 그룹 기준 열
+>    ② ㉠ 열 이름, ㉡ 조건, ㉢ 테이블, ㉣ 정렬 기준 열
+>    ③ ㉠ 조건, ㉡ 테이블, ㉢ 열 이름, ㉣ 그룹 기준 열
+>    ④ ㉠ 열 이름, ㉡ 테이블, ㉢ 조건, ㉣ 그룹 기준 열
+{: .prompt-tip }
+
+**정답:** **④** SELECT 뒤에는 출력할 열, FROM 뒤에는 테이블, WHERE 뒤에는 조건, GROUP BY 뒤에는 그룹으로 묶을 열이 온다(1절).
+
+> **16.** (2026-2회 기출 변형) EMP 테이블에서 부서(dept)가 'Sales'인 사원만 골라 이름(name)과 급여(salary)를 급여가 **높은 순**으로 출력하는 SQL 문으로 옳은 것은?
+>    ① `SELECT name, salary FROM EMP WHERE dept = 'Sales' ORDER BY salary ASC;`
+>    ② `SELECT name, salary FROM EMP WHERE dept = 'Sales' ORDER BY salary DESC;`
+>    ③ `SELECT name, salary FROM EMP ORDER BY salary DESC;`
+>    ④ `SELECT * FROM EMP WHERE dept = 'Sales' ORDER BY salary DESC;`
+{: .prompt-tip }
+
+**정답:** **②** 높은 순은 DESC(내림차순)이다. ①은 오름차순, ③은 부서 조건이 없고, ④는 모든 열을 출력한다(3절).
+
+> **17.** (2026-2회 기출 변형) SQL 집합 연산자에 대한 설명으로 옳지 **않은** 것은?
+>    ① UNION ALL은 두 SELECT 결과를 중복 행까지 모두 출력한다.
+>    ② INTERSECT는 두 SELECT 결과에 공통으로 있는 행만 출력한다.
+>    ③ EXCEPT는 첫 번째 결과에서 두 번째 결과에 있는 행을 빼므로 첫 번째 결과보다 행이 많아질 수 없다.
+>    ④ UNION은 두 결과의 모든 행을 서로 짝지은 교차곱을 만들므로 공통 행 수와 관계없다.
+{: .prompt-tip }
+
+**정답:** **④** UNION은 합집합이며 중복 행을 한 번만 출력한다. 교차곱은 카티션 곱(교차 조인)이다(6절 [참고]).
