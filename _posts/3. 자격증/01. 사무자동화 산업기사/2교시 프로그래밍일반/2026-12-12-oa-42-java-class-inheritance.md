@@ -1,0 +1,1010 @@
+---
+title: "[사무자동화산업기사] 42. Java 클래스·생성자·상속과 코드 실행"
+date: 2026-12-12 09:42:00 +0900
+categories:
+  - 3.자격증
+  - 사무자동화산업기사
+  - 프로그래밍일반
+tags:
+  - 사무자동화산업기사
+  - 프로그래밍일반
+  - Java
+math: false
+mermaid: false
+---
+
+이 글에서는 40번에서 개념으로 배운 클래스·객체·상속·다형성을 Java 문법으로 직접 다룹니다. 클래스 선언과 객체 생성, 생성자와 this, 접근 제어자와 static, extends와 super, 오버라이딩과 오버로딩, 추상 클래스와 인터페이스를 정리하고, 생성자 호출 순서·정적 변수·동적 바인딩처럼 실행 결과를 묻는 코드를 단계별로 따라갑니다. 모든 예제는 실제로 실행해 확인한 결과입니다.
+
+| 포인트 | 핵심 질문 |
+|---|---|
+| 1. 클래스와 객체 | 클래스는 무엇으로 이루어지고, new와 참조 변수는 어떻게 동작하는가 |
+| 2. 생성자와 this | 생성자는 언제 호출되고, 기본 생성자·this·this()는 무엇인가 |
+| 3. 접근 제어자와 static | public·protected·default·private의 범위는 어디까지이고, static 변수는 왜 공유되는가 |
+| 4. 상속 | extends·super는 어떻게 쓰고, 생성자 호출 순서와 오버라이딩 결과는 어떻게 되는가 |
+| 5. 추상 클래스와 인터페이스 | abstract와 interface는 어떻게 다른가 |
+| 6. 코드 실행 추적 | 정적 변수·오버라이딩·참조 전달이 섞인 코드의 결과를 어떻게 구하는가 |
+
+
+# 1. 클래스와 객체
+
+## 1.1 클래스 선언
+
+**클래스(Class)** 는 객체지향 기법에서 비슷한 객체들을 묶어 **공통된 특성을 표현한 자료 추상화**의 단위이며, **객체를 만들기 위한 설계도(틀)** 입니다. Java의 클래스는 다음 세 가지로 구성됩니다.
+
+| 구성 요소 | 다른 이름 | 하는 일 |
+|---|---|---|
+| **필드(Field)** | 멤버 변수 | 객체의 **상태 값**을 저장 |
+| **메소드(Method)** | 멤버 함수 | 객체의 **행위**를 구현 |
+| **생성자(Constructor)** | — | 객체를 만들 때 필드를 **초기화**. 모든 클래스에 반드시 하나 이상 있음(2절) |
+
+클래스 선언의 모양은 다음과 같습니다.
+
+```java
+public class ClassName {    // access modifier: public or (none = default)
+    int field;              // field (member variable)
+
+    ClassName() { }         // constructor
+
+    void method() { }       // method (member function)
+}
+```
+
+클래스 앞에 붙는 접근 지정자는 **public**이거나 **아무것도 쓰지 않는 것(default)** 두 가지 중 하나만 쓸 수 있습니다.
+
+## 1.2 객체 생성과 참조 변수
+
+클래스를 선언했으면 **`new` 연산자**로 객체를 만들고, 그 객체를 가리키는 **참조 변수(레퍼런스 변수)** 를 선언해 사용합니다.
+
+```text
+Box b1 = new Box();
+ |   |    |
+ |   |    +-- new: create an object in memory (heap) and call the constructor
+ |   +------- reference variable: holds where the object is
+ +----------- type: class name
+```
+
+참조 변수에는 객체 자체가 아니라 **객체가 있는 곳(참조)** 이 들어 있습니다. 그래서 참조 변수를 다른 변수에 대입하면 객체가 복사되는 것이 아니라 **같은 객체를 함께 가리키게** 됩니다.
+
+```java
+class Box {
+    int value;
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Box a = new Box();
+        Box b = a;
+        Box c = new Box();
+        a.value = 10;
+        b.value = 20;
+        c.value = 30;
+        System.out.println(a.value + " " + b.value + " " + c.value);
+        System.out.println((a == b) + " " + (a == c));
+    }
+}
+```
+
+```text
+20 20 30
+true false
+```
+
+| 문장 | 객체1 (a, b가 가리킴) | 객체2 (c가 가리킴) |
+|---|---|---|
+| `Box b = a;` | a와 b가 **같은 객체**를 가리킴 | — |
+| `a.value = 10;` | 10 | 0 |
+| `b.value = 20;` | **20** (같은 객체라 a.value도 20) | 0 |
+| `c.value = 30;` | 20 | 30 |
+| `a == b` / `a == c` | 같은 객체 → true | 다른 객체 → false |
+
+> 참조 변수는 **객체를 가리키는 리모컨**입니다. `b = a`는 리모컨을 하나 더 만든 것이지 TV를 한 대 더 산 것이 아니므로, 어느 리모컨으로 채널을 바꾸든 같은 TV가 바뀝니다.
+{: .prompt-info }
+
+## 1.3 main 메소드와 기본 예제
+
+**main() 메소드**는 Java 프로그램을 실행할 때 **가장 먼저 실행**되는 메소드입니다. 안의 명령문을 순서대로 실행하며, main()이 끝나면 프로그램도 끝납니다. 즉 **실행의 시작점이자 종료점**입니다. 모양은 항상 다음과 같습니다.
+
+```java
+public static void main(String[] args) {
+    // ...
+}
+```
+
+main()을 포함하는 클래스는 접근 지정자를 **public**으로 하고, 그 **클래스 이름으로 파일을 저장**합니다(예: `Main` 클래스 → `Main.java`).
+
+다음은 private 필드를 메소드로만 읽고 쓰는 기본 예제입니다.
+
+```java
+class Box {
+    private int value;
+
+    void setValue(int v) {
+        value = v;
+    }
+
+    int getValue() {
+        return value;
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Box b1 = new Box();
+        Box b2 = new Box();
+        b1.setValue(250);
+        b2.setValue(b1.getValue() / 2);
+        System.out.println(b1.getValue() + " " + b2.getValue());
+    }
+}
+```
+
+```text
+250 125
+```
+
+| 단계 | 문장 | b1.value | b2.value |
+|---|---|---|---|
+| 1 | `new Box()` 두 번 | 0 | 0 |
+| 2 | `b1.setValue(250)` | 250 | 0 |
+| 3 | `b2.setValue(250 / 2)` | 250 | 125 |
+
+main 메소드가 실행을 시작하면 `new`로 객체 두 개가 생성되고, 참조 변수 b1·b2로 `setValue()`·`getValue()`를 호출해 각 객체의 필드에 값을 넣고 꺼냅니다. 두 객체는 같은 클래스로 만들었어도 **필드를 따로** 가집니다.
+
+
+# 2. 생성자와 this
+
+## 2.1 생성자
+
+**생성자(Constructor)** 는 `new`로 객체를 만들 때 **자동으로 한 번 호출**되어 필드를 초기화하는 특별한 메소드입니다.
+
+| 규칙 | 내용 |
+|---|---|
+| 이름 | **클래스 이름과 같아야** 함 |
+| 반환형 | **없음**(`void`도 쓰지 않음) |
+| 호출 시점 | `new`로 객체를 만들 때 자동 호출. 직접 부를 수 없음 |
+| 개수 | 매개 변수를 달리해 **여러 개** 만들 수 있음(생성자 오버로딩) |
+| **기본 생성자** | 생성자를 **하나도 쓰지 않으면** 컴파일러가 매개 변수 없는 기본 생성자 `클래스명() { }`를 바이트코드 파일에 **자동으로 추가** |
+| 주의 | 매개 변수가 있는 생성자를 하나라도 만들면 기본 생성자는 **자동으로 추가되지 않음** → `new 클래스명()`은 컴파일 오류 |
+| 상속 | 생성자는 **상속되지 않음**(4.1절) |
+
+## 2.2 this와 this()
+
+| 표현 | 뜻 | 쓰는 곳 |
+|---|---|---|
+| **this** | **객체 자기 자신**을 가리키는 참조 | 필드와 매개 변수의 이름이 같을 때 `this.x = x;`처럼 필드를 구별 |
+| **this()** | **같은 클래스의 다른 생성자**를 호출 | 생성자 안에서 **첫 줄**에만 쓸 수 있음 |
+
+```java
+class Point {
+    int x, y;
+
+    Point() {
+        this(1, 1);
+        System.out.println("Point()");
+    }
+
+    Point(int x, int y) {
+        this.x = x;
+        this.y = y;
+        System.out.println("Point(int,int)");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Point p1 = new Point();
+        Point p2 = new Point(3, 4);
+        System.out.println((p1.x + p1.y) + " " + (p2.x + p2.y));
+    }
+}
+```
+
+```text
+Point(int,int)
+Point()
+Point(int,int)
+2 7
+```
+
+| 단계 | 일어나는 일 | 출력 |
+|---|---|---|
+| 1 | `new Point()` → `Point()` 생성자 진입, 첫 줄 `this(1, 1)`로 `Point(int,int)` 호출 | — |
+| 2 | `Point(int,int)`가 x = 1, y = 1을 넣고 출력 | Point(int,int) |
+| 3 | `Point()`로 돌아와 나머지 실행 | Point() |
+| 4 | `new Point(3, 4)` → `Point(int,int)` 직접 호출 | Point(int,int) |
+| 5 | p1: 1 + 1 = 2, p2: 3 + 4 = 7 | 2 7 |
+
+> `this(1, 1)`이 먼저 실행되므로 **"Point(int,int)"가 "Point()"보다 먼저** 출력됩니다. 호출받은 생성자가 끝나야 호출한 생성자의 나머지가 실행되기 때문입니다.
+{: .prompt-tip }
+
+
+# 3. 접근 제어자와 static
+
+## 3.1 접근 제어자
+
+**접근 제어자(접근 지정자)** 는 클래스·필드·메소드를 **어디서 사용할 수 있는지** 정합니다. 40번의 **정보 은닉**을 실현하는 도구입니다.
+
+| 접근 제어자 | 허용 범위 |
+|---|---|
+| **public** | **모든 접근**을 허용 |
+| **protected** | **같은 패키지**의 클래스와, 다른 패키지라도 **상속받은 하위 클래스**에서 접근 가능 |
+| **default**(아무것도 안 씀) | **같은 패키지**에 있는 클래스만 허용 |
+| **private** | **현재 클래스 내부**에서만 허용 |
+
+| 접근 제어자 | 같은 클래스 | 같은 패키지 | 다른 패키지의 하위 클래스 | 다른 패키지의 일반 클래스 |
+|---|---|---|---|---|
+| public | O | O | O | O |
+| protected | O | O | O | X |
+| default | O | O | X | X |
+| private | O | X | X | X |
+
+> 넓은 순서로 "**public > protected > default > private**"입니다. Java의 접근 제어자는 이 네 가지뿐이므로 `internal`, `friend`, `global` 같은 단어가 보기에 나오면 Java의 접근 제어자가 아닙니다(`internal`은 C#에서 씁니다).
+{: .prompt-tip }
+
+## 3.2 static — 클래스 변수와 클래스 메소드
+
+필드나 메소드 앞에 **`static`** 을 붙이면 객체마다 따로 생기지 않고 **클래스에 하나만** 생깁니다.
+
+| 구분 | 인스턴스 변수(static 없음) | 정적 변수·클래스 변수(static) |
+|---|---|---|
+| 생기는 때 | `new`로 객체를 만들 때마다 | 클래스가 처음 메모리에 올라올 때 **한 번** |
+| 개수 | 객체마다 **따로** | 클래스에 **하나**, 모든 객체가 **공유** |
+| 사용 | `참조변수.필드` | **`클래스명.필드`** (참조 변수로도 접근은 가능) |
+| 예 | 회원마다 다른 번호 | 전체 회원 수 |
+
+```java
+class Member {
+    static int count = 0;
+    int id;
+
+    Member() {
+        count++;
+        id = count;
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Member a = new Member();
+        Member b = new Member();
+        Member c = new Member();
+        System.out.println(a.id + " " + b.id + " " + c.id);
+        System.out.println(Member.count + " " + a.count);
+    }
+}
+```
+
+```text
+1 2 3
+3 3
+```
+
+| 생성 | count (공유) | 새 객체의 id |
+|---|---|---|
+| `new Member()` → a | 1 | 1 |
+| `new Member()` → b | 2 | 2 |
+| `new Member()` → c | 3 | 3 |
+
+`count`는 세 객체가 **하나를 공유**하므로 마지막 값 3이 `Member.count`로 읽어도, `a.count`로 읽어도 같습니다. 반면 `id`는 객체마다 따로 있어 1, 2, 3으로 다릅니다.
+
+두 번째 예로, static 변수와 인스턴스 변수를 생성자에서 똑같이 1씩 늘려 보면 차이가 분명해집니다.
+
+```java
+class Cnt {
+    static int s = 0;
+    int n = 0;
+
+    Cnt() {
+        s++;
+        n++;
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Cnt x = new Cnt();
+        Cnt y = new Cnt();
+        Cnt z = new Cnt();
+        System.out.println(z.s + " " + z.n);
+    }
+}
+```
+
+```text
+3 1
+```
+
+`s`는 객체 3개가 공유하며 세 번 증가해 3이고, `n`은 객체마다 새로 0에서 시작해 한 번씩만 증가하므로 z.n은 1입니다.
+
+**static 메소드(클래스 메소드)** 는 객체 없이 `클래스명.메소드()`로 부릅니다. main()이 static인 이유도 객체를 만들기 전에 JVM이 호출해야 하기 때문입니다. static 메소드 안에서는 **인스턴스 변수나 `this`를 쓸 수 없습니다**(어느 객체의 것인지 정해지지 않았기 때문). 예를 들어 main() 안에서 static이 아닌 필드를 바로 쓰면 컴파일 오류가 납니다.
+
+**[참고] final** — `final` 변수는 값을 바꿀 수 없는 **상수**, `final` 메소드는 **오버라이딩할 수 없는** 메소드, `final` 클래스는 **상속할 수 없는** 클래스입니다(예: `String`은 final 클래스).
+
+
+# 4. 상속
+
+## 4.1 extends와 super
+
+**상속(Inheritance)** 은 부모 클래스의 속성(필드)과 메소드를 자식 클래스가 물려받는 것입니다. 부모 클래스는 **상위·슈퍼·기반(Base)** 클래스, 자식 클래스는 **하위·서브·파생(Derived)** 클래스라고도 부릅니다. Java에서는 예약어 **`extends`** 로 상속합니다.
+
+```java
+class Parent {
+    // fields
+    // methods
+}
+class Child extends Parent {
+    // inherits fields and methods of Parent
+}
+```
+
+| 규칙 | 내용 |
+|---|---|
+| 물려받는 것 | 부모의 필드와 메소드. 자식 클래스 안에서 **따로 선언하지 않고** 바로 사용 가능 |
+| 물려받지 못하는 것 | 부모의 **생성자**와 **private 멤버** |
+| **단일 상속** | Java의 클래스는 **부모를 하나만** 가질 수 있음(`extends A, B`는 컴파일 오류) |
+| 최상위 클래스 | 모든 클래스는 `extends`를 쓰지 않아도 **`java.lang.Object`** 클래스를 자동으로 상속받음 |
+
+**super**는 부모를 가리키는 말입니다.
+
+| 표현 | 뜻 |
+|---|---|
+| **super.필드**, **super.메소드()** | 자식에서 가려진 **부모의 필드·메소드**를 사용 |
+| **super()** | **부모의 생성자**를 호출. 자식 생성자의 **첫 줄**에만 쓸 수 있음 |
+
+**생성자 호출 순서** — 자식 객체를 만들면 **부모 생성자가 먼저** 실행되고 자식 생성자가 나중에 실행됩니다. 자식 생성자에 `super(...)`를 쓰지 않으면 컴파일러가 첫 줄에 **`super()`(부모의 기본 생성자 호출)를 자동으로** 넣습니다.
+
+```java
+class A {
+    A() { System.out.println("A"); }
+}
+class B extends A {
+    B() { System.out.println("B"); }
+}
+class C extends B {
+    C() {
+        super();
+        System.out.println("C");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        new C();
+    }
+}
+```
+
+```text
+A
+B
+C
+```
+
+| 단계 | 일어나는 일 |
+|---|---|
+| 1 | `new C()` → C() 첫 줄 `super()`로 B() 호출 |
+| 2 | B() 첫 줄에 자동으로 들어간 `super()`로 A() 호출 |
+| 3 | A() 첫 줄의 자동 `super()`로 Object() 호출 후, A() 본문 실행 → "A" |
+| 4 | B()로 돌아와 본문 실행 → "B" |
+| 5 | C()로 돌아와 본문 실행 → "C" |
+
+두 번째 예는 `super(n)`으로 **매개 변수가 있는 부모 생성자**를 고르는 경우입니다.
+
+```java
+class Parent {
+    Parent() { System.out.println("P()"); }
+    Parent(int n) { System.out.println("P(" + n + ")"); }
+}
+class Child extends Parent {
+    Child() { System.out.println("C()"); }
+    Child(int n) {
+        super(n);
+        System.out.println("C(" + n + ")");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        new Child();
+        new Child(5);
+    }
+}
+```
+
+```text
+P()
+C()
+P(5)
+C(5)
+```
+
+`new Child()`는 super()가 자동으로 들어가 **P()** 가, `new Child(5)`는 `super(n)`이 있어 **P(5)** 가 먼저 실행됩니다.
+
+> 생성자 호출은 **자식부터 시작**하지만 **출력은 부모부터** 나옵니다. 건물을 지을 때 위층(자식)을 주문해도 1층(부모)부터 올라가는 것과 같습니다.
+{: .prompt-info }
+
+## 4.2 오버라이딩과 오버로딩
+
+**메소드 오버라이딩(Overriding, 재정의)** 은 부모 클래스에서 상속받은 메소드를 자식 클래스에서 **같은 모양으로 다시 정의**하여 자식 객체에 적용하는 것입니다. 오버라이딩해도 **부모 클래스의 정의는 바뀌지 않습니다.** 부모로부터 물려받은 메소드를 재정의해 같은 메시지에 다르게 반응하게 하는 것이 40번의 **다형성**입니다.
+
+```java
+class Car {
+    String name = "Car";
+
+    void run() {
+        System.out.println("Drive");
+    }
+}
+class Truck extends Car {
+    void run() {
+        System.out.println("Carry");
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Truck t = new Truck();
+        System.out.print(t.name + ",");
+        t.run();
+    }
+}
+```
+
+```text
+Car,Carry
+```
+
+`Truck`은 `name` 필드를 선언하지 않았지만 부모 `Car`에서 물려받아 "Car"를 출력합니다. `run()`은 자식이 재정의했으므로 참조 변수 t가 가리키는 Truck 객체의 `run()`이 실행되어 "Carry"가 출력됩니다.
+
+재정의한 메소드 안에서 부모의 원래 메소드도 쓰고 싶으면 **`super.메소드()`** 로 부릅니다.
+
+```java
+class Phone {
+    String info() {
+        return "Phone";
+    }
+}
+class SmartPhone extends Phone {
+    String info() {
+        return super.info() + "+App";
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Phone p = new Phone();
+        Phone s = new SmartPhone();
+        System.out.println(p.info());
+        System.out.println(s.info());
+    }
+}
+```
+
+```text
+Phone
+Phone+App
+```
+
+**동적 바인딩** — 부모형 참조 변수에 자식 객체를 넣을 수 있습니다(`Parent p = new Child();`). 이때 **메소드는 실제 객체(자식)의 것**이 실행되지만, **필드와 static 메소드는 참조 변수의 형(부모)** 을 따릅니다.
+
+```java
+class P {
+    int v = 1;
+    void show() { System.out.println("P.show " + v); }
+    static void st() { System.out.println("P.st"); }
+}
+class C extends P {
+    int v = 2;
+    void show() { System.out.println("C.show " + v); }
+    static void st() { System.out.println("C.st"); }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        P obj = new C();
+        obj.show();
+        System.out.println(obj.v);
+        obj.st();
+    }
+}
+```
+
+```text
+C.show 2
+1
+P.st
+```
+
+| 호출 | 결정 기준 | 결과 |
+|---|---|---|
+| `obj.show()` | 인스턴스 메소드 → **실제 객체(C)** | C.show 2 (C 안에서 v는 C의 v = 2) |
+| `obj.v` | 필드 → **참조 변수의 형(P)** | 1 |
+| `obj.st()` | static 메소드는 오버라이딩되지 않음 → **참조 변수의 형(P)** | P.st |
+
+> "**메소드는 객체를 따라가고, 필드와 static은 변수의 형을 따라간다**"로 외웁니다. Java에서 static 메소드는 오버라이딩을 허용하지 않으므로 자식에 같은 이름의 static 메소드가 있어도 부모형 변수로 부르면 부모 것이 실행됩니다.
+{: .prompt-tip }
+
+오버라이딩의 규칙은 다음과 같습니다.
+
+| 규칙 | 내용 |
+|---|---|
+| 모양 | 메소드 **이름·매개 변수 개수·타입**이 부모와 **같아야** 함(반환형도 같게) |
+| 접근 범위 | 부모보다 **같거나 넓어야** 함(부모가 public인데 자식이 default면 컴파일 오류) |
+| 불가 | **static** 메소드, **final** 메소드, **private** 메소드(상속이 안 되므로)는 오버라이딩 불가 |
+| 표시 | 메소드 위에 `@Override`를 붙이면 컴파일러가 올바르게 재정의했는지 검사해 줌 |
+
+**메소드 오버로딩(Overloading)** 은 한 클래스 안에 이름은 같고 **매개 변수의 개수나 타입이 다른** 메소드를 여러 개 두는 것입니다(비교표는 40번 2.5절). 호출할 때 넘긴 인수에 가장 잘 맞는 메소드가 선택됩니다.
+
+```java
+class Calc {
+    int add(int a, int b) { return a + b; }
+    double add(double a, double b) { return a + b; }
+    String add(String a, String b) { return a + b; }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Calc c = new Calc();
+        System.out.println(c.add(2, 3));
+        System.out.println(c.add(2.0, 3));
+        System.out.println(c.add("2", "3"));
+        System.out.println(c.add('A', 1));
+    }
+}
+```
+
+```text
+5
+5.0
+23
+66
+```
+
+| 호출 | 선택된 메소드 | 결과 |
+|---|---|---|
+| `add(2, 3)` | int, int | 5 |
+| `add(2.0, 3)` | double, double (3이 3.0으로 변환) | 5.0 |
+| `add("2", "3")` | String, String → 문자열 연결 | 23 |
+| `add('A', 1)` | char 'A'가 int 65로 변환되어 int, int | 66 |
+
+
+# 5. 추상 클래스와 인터페이스
+
+**추상 메소드**는 몸체(`{ }`) 없이 **선언만 있는** 메소드이고, 추상 메소드를 하나라도 가진 클래스는 **추상 클래스**(`abstract class`)여야 합니다. 추상 클래스는 **객체를 직접 만들 수 없고(`new` 불가)**, 상속받은 자식 클래스가 추상 메소드를 **반드시 오버라이딩**해야 객체를 만들 수 있습니다. 40번의 **추상화**를 문법으로 표현한 것입니다.
+
+```java
+abstract class Shape {
+    abstract int area();
+
+    void print() {
+        System.out.println("area=" + area());
+    }
+}
+class Rect extends Shape {
+    int w, h;
+    Rect(int w, int h) { this.w = w; this.h = h; }
+    int area() { return w * h; }
+}
+class Tri extends Shape {
+    int b, h;
+    Tri(int b, int h) { this.b = b; this.h = h; }
+    int area() { return b * h / 2; }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Shape[] list = { new Rect(3, 4), new Tri(5, 3) };
+        for (Shape s : list) {
+            s.print();
+        }
+    }
+}
+```
+
+```text
+area=12
+area=7
+```
+
+`print()`는 부모 `Shape`에 있지만, 그 안에서 부르는 `area()`는 실제 객체의 것이 실행됩니다. Rect는 3 × 4 = 12, Tri는 5 × 3 / 2 = 15 / 2 = **7**(정수 나눗셈)입니다.
+
+**인터페이스(Interface)** 는 구현할 메소드의 **목록(약속)** 만 정해 둔 것입니다. 클래스는 **`implements`** 로 인터페이스를 구현하며, **여러 인터페이스를 동시에** 구현할 수 있어 Java의 단일 상속 제약을 보완합니다.
+
+```java
+interface Flyable {
+    void fly();
+}
+interface Swimmable {
+    void swim();
+}
+class Duck implements Flyable, Swimmable {
+    public void fly() { System.out.println("Duck flies"); }
+    public void swim() { System.out.println("Duck swims"); }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Duck d = new Duck();
+        Flyable f = d;
+        f.fly();
+        d.swim();
+    }
+}
+```
+
+```text
+Duck flies
+Duck swims
+```
+
+| 구분 | 추상 클래스 | 인터페이스 |
+|---|---|---|
+| 선언 | `abstract class` | `interface` |
+| 물려받는 예약어 | **extends** | **implements** |
+| 다중 상속 | 불가(하나만 extends) | **여러 개 implements 가능** |
+| 내용 | 일반 필드·일반 메소드·추상 메소드를 모두 가질 수 있음 | 추상 메소드 중심(필드는 자동으로 `public static final` 상수) |
+| 객체 생성 | 불가 | 불가 |
+| 공통점 | 둘 다 **부모형 참조 변수**로 써서 다형성을 구현 | |
+
+> 인터페이스의 메소드는 자동으로 `public`이므로, 구현하는 클래스에서도 반드시 **public**을 붙여야 합니다(접근 범위를 좁힐 수 없다는 오버라이딩 규칙). 위 예에서 `public void fly()`의 public을 빼면 컴파일 오류입니다.
+{: .prompt-tip }
+
+
+# 6. 코드 실행 추적
+
+**예시 1 — static 변수와 생성자**
+
+```java
+class Item {
+    static int total = 0;
+    int price;
+
+    Item(int price) {
+        this.price = price;
+        total += price;
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        new Item(100);
+        new Item(250);
+        Item c = new Item(50);
+        System.out.println(c.price + " " + Item.total);
+    }
+}
+```
+
+| 생성 | this.price | total (공유) |
+|---|---|---|
+| `new Item(100)` | 100 | 100 |
+| `new Item(250)` | 250 | 350 |
+| `new Item(50)` → c | 50 | 400 |
+
+```text
+50 400
+```
+
+생성자의 `this.price = price;`에서 왼쪽 `this.price`는 필드, 오른쪽 `price`는 매개 변수입니다. `total`은 static이라 세 객체의 가격이 누적됩니다.
+
+**예시 2 — 오버라이딩과 오버로딩이 섞인 경우**
+
+```java
+class A {
+    int calc(int x) { return x * 2; }
+}
+class B extends A {
+    int calc(int x) { return x * 3; }
+    int calc(int x, int y) { return x + y; }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        A a = new B();
+        B b = new B();
+        System.out.println(a.calc(4) + " " + b.calc(4, 5) + " " + new A().calc(4));
+    }
+}
+```
+
+| 호출 | 판단 | 값 |
+|---|---|---|
+| `a.calc(4)` | 변수는 A형이지만 실제 객체가 B → B가 **오버라이딩**한 calc(int) | 4 × 3 = 12 |
+| `b.calc(4, 5)` | B에 **오버로딩**된 calc(int, int) | 4 + 5 = 9 |
+| `new A().calc(4)` | 실제 객체가 A → A의 calc(int) | 4 × 2 = 8 |
+
+```text
+12 9 8
+```
+
+**예시 3 — 값 전달과 참조 전달**
+
+```java
+public class Main {
+    static void change(int n, int[] arr) {
+        n = 100;
+        arr[0] = 100;
+    }
+
+    public static void main(String[] args) {
+        int n = 1;
+        int[] arr = {1, 2};
+        change(n, arr);
+        System.out.println(n + " " + arr[0]);
+    }
+}
+```
+
+```text
+1 100
+```
+
+| 인수 | 전달되는 것 | 메소드 안의 변경이 main에 반영? |
+|---|---|---|
+| `n` (기본형 int) | **값의 복사본** | 반영 안 됨 → main의 n은 1 그대로 |
+| `arr` (배열, 참조형) | **같은 배열을 가리키는 참조**의 복사본 | 같은 배열을 고쳤으므로 반영됨 → arr[0] = 100 |
+
+**예시 4 — 지역 변수·this·super의 같은 이름**
+
+```java
+class P {
+    int x = 10;
+}
+class C extends P {
+    int x = 20;
+
+    void show() {
+        int x = 30;
+        System.out.println(x + " " + this.x + " " + super.x);
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        new C().show();
+    }
+}
+```
+
+```text
+30 20 10
+```
+
+`x`는 가장 가까운 **지역 변수**(30), `this.x`는 **자기 클래스의 필드**(20), `super.x`는 **부모 클래스의 필드**(10)입니다.
+
+**예시 5 — 배열을 돌려주는 static 메소드**
+
+```java
+public class Main {
+    static int[] make() {
+        int[] t = new int[5];
+        for (int i = 0; i < t.length; i++) {
+            t[i] = i * 2;
+        }
+        return t;
+    }
+
+    public static void main(String[] args) {
+        int[] r = make();
+        for (int i = 1; i < r.length; i += 2) {
+            System.out.print(r[i] + " ");
+        }
+    }
+}
+```
+
+| 단계 | 내용 |
+|---|---|
+| `make()` | t = {0, 2, 4, 6, 8}을 만들어 참조를 돌려줌 |
+| 출력 반복 | i = 1, 3만 돌고(i += 2), i = 5에서 5 < 5가 거짓이라 끝 |
+| 출력 | r[1] = 2, r[3] = 6 |
+
+```text
+2 6 
+```
+
+main()이 static이므로, 객체를 만들지 않고 바로 부르려면 `make()`도 **static**이어야 합니다.
+
+
+# 7. 확인 문제
+
+> **1.** Java에서 클래스를 상속할 때 사용하는 예약어는? (단답형)
+{: .prompt-tip }
+
+**정답:** **extends** `class 자식 extends 부모`처럼 쓴다. 인터페이스를 구현할 때는 implements를 쓴다(4.1절, 5절).
+
+> **2.** Java에서 클래스를 선언한 뒤 객체를 생성할 때 사용하는 연산자는? (단답형)
+{: .prompt-tip }
+
+**정답:** **new** `Box b = new Box();`처럼 new 연산자로 객체를 만들고 생성자를 호출한 뒤, 참조 변수로 그 객체를 사용한다(1.2절).
+
+> **3.** Java의 접근 제어자에 해당하지 **않는** 것은?
+>    ① protected
+>    ② public
+>    ③ internal
+>    ④ private
+{: .prompt-tip }
+
+**정답:** **③** Java의 접근 제어자는 public·protected·default·private 네 가지이다. internal은 Java의 접근 제어자가 아니다(3.1절).
+
+> **4.** Java의 접근 제어자에 대한 설명으로 옳지 **않은** 것은?
+>    ① public은 모든 접근을 허용한다.
+>    ② private은 현재 클래스 내부에서만 접근을 허용한다.
+>    ③ 아무것도 쓰지 않은 default는 같은 패키지에 있는 클래스만 접근을 허용한다.
+>    ④ protected는 다른 패키지의 모든 클래스에서 자유롭게 접근할 수 있다.
+{: .prompt-tip }
+
+**정답:** **④** protected는 같은 패키지의 클래스와, 다른 패키지라면 **상속받은 하위 클래스**에서만 접근할 수 있다(3.1절).
+
+> **5.** Java의 생성자에 대한 설명으로 옳지 **않은** 것은?
+>    ① 생성자의 이름은 클래스 이름과 같아야 한다.
+>    ② 생성자는 값을 돌려주지 않으므로 반환형 자리에 void를 써야 한다.
+>    ③ 생성자를 하나도 작성하지 않으면 컴파일러가 기본 생성자를 자동으로 추가한다.
+>    ④ 매개 변수를 달리하여 생성자를 여러 개 정의할 수 있다.
+{: .prompt-tip }
+
+**정답:** **②** 생성자에는 반환형을 아예 쓰지 않는다. void를 붙이면 생성자가 아니라 이름이 같은 일반 메소드가 되어 버린다(2.1절).
+
+> **6.** Java의 상속에 대한 설명으로 옳지 **않은** 것은?
+>    ① 모든 클래스는 java.lang.Object 클래스를 암묵적으로 상속받는다.
+>    ② 자식 클래스는 부모 클래스의 생성자와 private 멤버를 제외한 멤버를 물려받는다.
+>    ③ extends 뒤에 부모 클래스를 쉼표로 여러 개 나열하여 다중 상속할 수 있다.
+>    ④ 자식 생성자에서 super()를 쓰지 않으면 부모의 기본 생성자가 자동으로 먼저 호출된다.
+{: .prompt-tip }
+
+**정답:** **③** Java의 클래스는 단일 상속만 가능하다. 여러 부모의 기능이 필요하면 인터페이스를 여러 개 implements한다(4.1절, 5절).
+
+> **7.** 다음 프로그램의 실행 결과는?
+>
+> ```java
+> class Base {
+>     static int cnt = 0;
+>     Base() { cnt++; }
+> }
+> class Sub extends Base {
+>     Sub() { cnt += 10; }
+> }
+>
+> public class Main {
+>     public static void main(String[] args) {
+>         new Base();
+>         new Sub();
+>         new Sub();
+>         System.out.println(Base.cnt);
+>     }
+> }
+> ```
+>
+>    ① 21
+>    ② 3
+>    ③ 23
+>    ④ 20
+{: .prompt-tip }
+
+**정답:** **③** cnt는 static이라 하나를 공유한다. `new Base()` → 1. `new Sub()`는 부모 생성자 Base()가 먼저 실행되어 2, 이어서 Sub()에서 +10 → 12. 다시 `new Sub()` → 13 → 23이다(3.2절, 4.1절).
+
+> **8.** 다음 프로그램의 실행 결과는?
+>
+> ```java
+> class X {
+>     X() { System.out.print("x"); }
+>     X(int n) { System.out.print("X" + n); }
+> }
+> class Y extends X {
+>     Y() { System.out.print("y"); }
+>     Y(int n) {
+>         super(n * 2);
+>         System.out.print("Y" + n);
+>     }
+> }
+>
+> public class Main {
+>     public static void main(String[] args) {
+>         new Y();
+>         System.out.print(" ");
+>         new Y(3);
+>     }
+> }
+> ```
+>
+>    ① y Y3
+>    ② xy X6Y3
+>    ③ yx Y3X6
+>    ④ xy xY3
+{: .prompt-tip }
+
+**정답:** **②** `new Y()`는 자동 super()로 X()가 먼저 실행되어 "x", 다음 "y". `new Y(3)`은 `super(3 * 2)`로 X(int)가 먼저 실행되어 "X6", 다음 "Y3"이다(4.1절).
+
+> **9.** 다음 프로그램의 실행 결과는?
+>
+> ```java
+> class Animal {
+>     String name() { return "animal"; }
+>     void speak() { System.out.println(name() + " sound"); }
+> }
+> class Dog extends Animal {
+>     String name() { return "dog"; }
+> }
+>
+> public class Main {
+>     public static void main(String[] args) {
+>         Animal a = new Dog();
+>         a.speak();
+>     }
+> }
+> ```
+>
+>    ① animal sound
+>    ② dog sound
+>    ③ sound
+>    ④ 컴파일 오류
+{: .prompt-tip }
+
+**정답:** **②** speak()는 Animal에 있지만, 그 안에서 부르는 name()은 실제 객체(Dog)가 오버라이딩한 메소드가 실행되어 "dog"를 돌려준다(4.2절).
+
+> **10.** 다음 프로그램의 실행 결과는?
+>
+> ```java
+> class A {
+>     int calc(int x) { return x * 2; }
+> }
+> class B extends A {
+>     int calc(int x) { return x * 3; }
+>     int calc(int x, int y) { return x + y; }
+> }
+>
+> public class Main {
+>     public static void main(String[] args) {
+>         A a = new B();
+>         System.out.println(a.calc(5) + new B().calc(1, 2));
+>     }
+> }
+> ```
+>
+>    ① 13
+>    ② 153
+>    ③ 18
+>    ④ 10 3
+{: .prompt-tip }
+
+**정답:** **③** `a.calc(5)`는 실제 객체 B가 오버라이딩한 calc(int)로 5 × 3 = 15, `new B().calc(1, 2)`는 오버로딩된 calc(int, int)로 1 + 2 = 3이다. 둘 다 int이므로 문자열 연결이 아니라 덧셈이 되어 18을 출력한다(4.2절, 6절 예시 2).
+
+> **11.** 다음 프로그램의 실행 결과는?
+>
+> ```java
+> public class Main {
+>     static int[] build() {
+>         int[] t = new int[4];
+>         for (int i = 0; i < t.length; i++) {
+>             t[i] = i + 1;
+>         }
+>         return t;
+>     }
+>
+>     public static void main(String[] args) {
+>         int[] r = build();
+>         int s = 0;
+>         for (int i = 0; i < r.length; i++) {
+>             s += r[i] * i;
+>         }
+>         System.out.println(s);
+>     }
+> }
+> ```
+>
+>    ① 10
+>    ② 20
+>    ③ 30
+>    ④ 24
+{: .prompt-tip }
+
+**정답:** **②** r = {1, 2, 3, 4}이다. s = 1×0 + 2×1 + 3×2 + 4×3 = 0 + 2 + 6 + 12 = 20이다(6절 예시 5).
+
+> **12.** 추상 클래스와 인터페이스에 대한 설명으로 옳지 **않은** 것은?
+>    ① 추상 메소드를 하나라도 가진 클래스는 abstract로 선언해야 한다.
+>    ② 추상 클래스는 new 연산자로 객체를 직접 생성할 수 있다.
+>    ③ 한 클래스가 여러 인터페이스를 동시에 implements할 수 있다.
+>    ④ 추상 클래스를 상속받은 일반 클래스는 추상 메소드를 모두 오버라이딩해야 한다.
+{: .prompt-tip }
+
+**정답:** **②** 추상 클래스와 인터페이스는 객체를 직접 만들 수 없다. 자식 클래스가 추상 메소드를 구현한 뒤 그 자식으로 객체를 만든다(5절).
