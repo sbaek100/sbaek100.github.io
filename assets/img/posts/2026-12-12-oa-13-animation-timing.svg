@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 370" width="680" height="370" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="20" y="26" font-size="15" font-weight="bold" fill="#244F83">예 1</text>
+<text x="20" y="59" font-size="14" fill="#222">① 제목</text>
+<text x="232" y="59" font-size="12" fill="#5B6B7F" text-anchor="end">클릭할 때</text>
+<rect x="240" y="40" width="100" height="26" rx="3" fill="#EAF1FB" stroke="#244F83"/><text x="290" y="58" font-size="13" fill="#244F83" text-anchor="middle">0 ~ 1초</text>
+<text x="20" y="93" font-size="14" fill="#222">② 그림</text>
+<text x="232" y="93" font-size="12" fill="#5B6B7F" text-anchor="end">이전 효과와 함께</text>
+<rect x="240" y="74" width="200" height="26" rx="3" fill="#EAF1FB" stroke="#244F83"/><text x="340" y="92" font-size="13" fill="#244F83" text-anchor="middle">0 ~ 2초</text>
+<text x="20" y="127" font-size="14" fill="#222">③ 도형</text>
+<text x="232" y="127" font-size="12" fill="#5B6B7F" text-anchor="end">이전 효과 다음에</text>
+<rect x="440" y="108" width="50" height="26" fill="#ffffff" stroke="#B77A3E" stroke-dasharray="4 3"/><text x="465" y="125" font-size="11" fill="#B77A3E" text-anchor="middle">지연</text>
+<rect x="490" y="108" width="100" height="26" rx="3" fill="#EAF1FB" stroke="#244F83"/><text x="540" y="126" font-size="13" fill="#244F83" text-anchor="middle">2.5 ~ 3.5초</text>
+<path d="M590,32 V144" stroke="#e03131" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="596" y="32" font-size="13" font-weight="bold" fill="#e03131" text-anchor="start">모두 끝: 3.5초</text>
+<path d="M240,146 H640" stroke="#5B6B7F" stroke-width="1.2"/>
+<path d="M240,146 V151" stroke="#5B6B7F"/>
+<text x="240" y="164" font-size="12" fill="#5B6B7F" text-anchor="middle">0</text>
+<path d="M290,146 V151" stroke="#5B6B7F"/>
+<text x="290" y="164" font-size="12" fill="#5B6B7F" text-anchor="middle">0.5</text>
+<path d="M340,146 V151" stroke="#5B6B7F"/>
+<text x="340" y="164" font-size="12" fill="#5B6B7F" text-anchor="middle">1</text>
+<path d="M390,146 V151" stroke="#5B6B7F"/>
+<text x="390" y="164" font-size="12" fill="#5B6B7F" text-anchor="middle">1.5</text>
+<path d="M440,146 V151" stroke="#5B6B7F"/>
+<text x="440" y="164" font-size="12" fill="#5B6B7F" text-anchor="middle">2</text>
+<path d="M490,146 V151" stroke="#5B6B7F"/>
+<text x="490" y="164" font-size="12" fill="#5B6B7F" text-anchor="middle">2.5</text>
+<path d="M540,146 V151" stroke="#5B6B7F"/>
+<text x="540" y="164" font-size="12" fill="#5B6B7F" text-anchor="middle">3</text>
+<path d="M590,146 V151" stroke="#5B6B7F"/>
+<text x="590" y="164" font-size="12" fill="#5B6B7F" text-anchor="middle">3.5</text>
+<path d="M640,146 V151" stroke="#5B6B7F"/>
+<text x="640" y="164" font-size="12" fill="#5B6B7F" text-anchor="middle">4</text>
+<text x="20" y="200" font-size="15" font-weight="bold" fill="#244F83">예 2</text>
+<text x="20" y="233" font-size="14" fill="#222">① 제목</text>
+<text x="232" y="233" font-size="12" fill="#5B6B7F" text-anchor="end">클릭할 때</text>
+<rect x="240" y="214" width="100" height="26" rx="3" fill="#EAF1FB" stroke="#244F83"/><text x="290" y="232" font-size="13" fill="#244F83" text-anchor="middle">0 ~ 1초</text>
+<text x="20" y="267" font-size="14" fill="#222">② 그림</text>
+<text x="232" y="267" font-size="12" fill="#5B6B7F" text-anchor="end">이전 효과와 함께</text>
+<rect x="240" y="248" width="200" height="26" rx="3" fill="#EAF1FB" stroke="#244F83"/><text x="340" y="266" font-size="13" fill="#244F83" text-anchor="middle">0 ~ 2초</text>
+<text x="20" y="301" font-size="14" fill="#222">③ 도형</text>
+<text x="232" y="301" font-size="12" fill="#5B6B7F" text-anchor="end">이전 효과와 함께</text>
+<rect x="240" y="282" width="50" height="26" fill="#ffffff" stroke="#B77A3E" stroke-dasharray="4 3"/><text x="265" y="299" font-size="11" fill="#B77A3E" text-anchor="middle">지연</text>
+<rect x="290" y="282" width="100" height="26" rx="3" fill="#EAF1FB" stroke="#244F83"/><text x="340" y="300" font-size="13" fill="#244F83" text-anchor="middle">0.5 ~ 1.5초</text>
+<path d="M440,206 V318" stroke="#e03131" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="446" y="206" font-size="13" font-weight="bold" fill="#e03131" text-anchor="start">모두 끝: 2초</text>
+<path d="M240,320 H640" stroke="#5B6B7F" stroke-width="1.2"/>
+<path d="M240,320 V325" stroke="#5B6B7F"/>
+<text x="240" y="338" font-size="12" fill="#5B6B7F" text-anchor="middle">0</text>
+<path d="M290,320 V325" stroke="#5B6B7F"/>
+<text x="290" y="338" font-size="12" fill="#5B6B7F" text-anchor="middle">0.5</text>
+<path d="M340,320 V325" stroke="#5B6B7F"/>
+<text x="340" y="338" font-size="12" fill="#5B6B7F" text-anchor="middle">1</text>
+<path d="M390,320 V325" stroke="#5B6B7F"/>
+<text x="390" y="338" font-size="12" fill="#5B6B7F" text-anchor="middle">1.5</text>
+<path d="M440,320 V325" stroke="#5B6B7F"/>
+<text x="440" y="338" font-size="12" fill="#5B6B7F" text-anchor="middle">2</text>
+<path d="M490,320 V325" stroke="#5B6B7F"/>
+<text x="490" y="338" font-size="12" fill="#5B6B7F" text-anchor="middle">2.5</text>
+<path d="M540,320 V325" stroke="#5B6B7F"/>
+<text x="540" y="338" font-size="12" fill="#5B6B7F" text-anchor="middle">3</text>
+<path d="M590,320 V325" stroke="#5B6B7F"/>
+<text x="590" y="338" font-size="12" fill="#5B6B7F" text-anchor="middle">3.5</text>
+<path d="M640,320 V325" stroke="#5B6B7F"/>
+<text x="640" y="338" font-size="12" fill="#5B6B7F" text-anchor="middle">4</text>
+<text x="440" y="356" font-size="12" fill="#5B6B7F" text-anchor="middle">시간(초) — 0초에 클릭</text>
+</svg>

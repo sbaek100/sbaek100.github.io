@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 250" width="680" height="250" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker><marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker><marker id="o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker></defs>
+<rect x="20" y="90" width="90" height="50" rx="8" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.6"/><text x="65" y="120" font-size="14" font-weight="bold" fill="#222" text-anchor="middle">Kim</text>
+<rect x="570" y="90" width="90" height="50" rx="8" fill="#244F83" stroke="#244F83" stroke-width="1.6"/><text x="615" y="120" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">Lee</text>
+<rect x="150" y="90" width="110" height="50" rx="8" fill="#ffffff" stroke="#9BAABD" stroke-width="1.6"/><text x="205" y="120" font-size="14"  fill="#222" text-anchor="middle">평문</text>
+<rect x="310" y="90" width="110" height="50" rx="8" fill="#FFF8F0" stroke="#B77A3E" stroke-width="1.6"/><text x="365" y="120" font-size="14" font-weight="bold" fill="#222" text-anchor="middle">암호문</text>
+<rect x="460" y="90" width="80" height="50" rx="8" fill="#ffffff" stroke="#9BAABD" stroke-width="1.6"/><text x="500" y="120" font-size="14"  fill="#222" text-anchor="middle">평문</text>
+<path d="M112,115 H146" stroke="#5B6B7F" stroke-width="2" marker-end="url(#g)"/>
+<path d="M262,115 H306" stroke="#244F83" stroke-width="2" marker-end="url(#b)"/>
+<path d="M422,115 H456" stroke="#244F83" stroke-width="2" marker-end="url(#b)"/>
+<path d="M542,115 H566" stroke="#5B6B7F" stroke-width="2" marker-end="url(#g)"/>
+<circle cx="270" cy="60" r="9" fill="none" stroke="#244F83" stroke-width="3"/><path d="M279,60 h26 m-6,0 v8 m-8,-8 v6" stroke="#244F83" stroke-width="3" fill="none"/><text x="282" y="44" font-size="13" font-weight="bold" fill="#244F83" text-anchor="middle">Lee의 공개키</text>
+<path d="M284,70 V100" stroke="#244F83" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="284" y="160" font-size="13" fill="#244F83" text-anchor="middle">② 암호화</text>
+<circle cx="425" cy="60" r="9" fill="none" stroke="#e03131" stroke-width="3"/><path d="M434,60 h26 m-6,0 v8 m-8,-8 v6" stroke="#e03131" stroke-width="3" fill="none"/><text x="437" y="44" font-size="13" font-weight="bold" fill="#e03131" text-anchor="middle">Lee의 개인키</text>
+<path d="M439,70 V100" stroke="#e03131" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="439" y="160" font-size="13" fill="#e03131" text-anchor="middle">④ 복호화</text>
+<text x="20" y="196" font-size="13" fill="#222">① Lee는 공개키를 모두에게 공개하고 개인키는 혼자 보관</text>
+<text x="20" y="218" font-size="13" fill="#222">③ 중간에 암호문을 가로채도 Lee의 개인키가 없으면 풀 수 없음</text>
+<text x="20" y="240" font-size="13" fill="#5B6B7F">암호화 키(공개키) ≠ 복호화 키(개인키)</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 290" width="680" height="290" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+  </defs>
+  <text x="340" y="28" text-anchor="middle" font-size="17" font-weight="bold" fill="#244F83">같은 일 "C = A + B"를 세 수준의 언어로</text>
+
+  <g font-size="15" font-weight="bold" text-anchor="middle" fill="#244F83">
+    <text x="95" y="68">고급 언어(C)</text>
+    <text x="340" y="68">어셈블리어</text>
+    <text x="585" y="68">기계어</text>
+  </g>
+  <rect x="20" y="80" width="150" height="110" rx="5" fill="#EAF1FB" stroke="#5B6B7F"/>
+  <rect x="265" y="80" width="150" height="110" rx="5" fill="#F4F6F8" stroke="#5B6B7F"/>
+  <rect x="510" y="80" width="150" height="110" rx="5" fill="#F4F6F8" stroke="#5B6B7F"/>
+
+  <g font-family="Consolas,'Courier New',monospace" font-size="15" text-anchor="middle" fill="#1f2d3d">
+    <text x="95" y="140">c = a + b;</text>
+    <text x="340" y="115">LOAD  A</text>
+    <text x="340" y="140">ADD   B</text>
+    <text x="340" y="165">STORE C</text>
+    <text x="585" y="115">0001 1000</text>
+    <text x="585" y="140">0010 1001</text>
+    <text x="585" y="165">0011 1010</text>
+  </g>
+
+  <g stroke="#5B6B7F" stroke-width="1.5" fill="none">
+    <line x1="172" y1="135" x2="262" y2="110" marker-end="url(#a)"/>
+    <line x1="172" y1="135" x2="262" y2="135" marker-end="url(#a)"/>
+    <line x1="172" y1="135" x2="262" y2="160" marker-end="url(#a)"/>
+    <line x1="417" y1="110" x2="507" y2="110" marker-end="url(#a)"/>
+    <line x1="417" y1="135" x2="507" y2="135" marker-end="url(#a)"/>
+    <line x1="417" y1="160" x2="507" y2="160" marker-end="url(#a)"/>
+  </g>
+  <g font-size="13" text-anchor="middle">
+    <text x="217" y="98" fill="#244F83" font-weight="bold">컴파일러</text>
+    <text x="217" y="183" fill="#B77A3E">1줄 → 여러 개</text>
+    <text x="462" y="98" fill="#244F83" font-weight="bold">어셈블러</text>
+    <text x="462" y="183" fill="#e03131" font-weight="bold">1 : 1 대응</text>
+  </g>
+
+  <line x1="30" y1="225" x2="650" y2="225" stroke="#9BAABD" stroke-width="2" marker-start="url(#a)" marker-end="url(#a)"/>
+  <g font-size="13" fill="#5B6B7F">
+    <text x="20" y="252">사람 중심: 배우고 쓰기 쉬움, 호환성 좋음</text>
+    <text x="660" y="252" text-anchor="end">기계 중심: 실행 속도 빠름</text>
+    <text x="340" y="278" text-anchor="middle" fill="#9BAABD">(어셈블리어·기계어는 설명용 가상 CPU 기준)</text>
+  </g>
+</svg>

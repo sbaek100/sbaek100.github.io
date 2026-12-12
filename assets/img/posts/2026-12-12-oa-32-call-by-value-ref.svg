@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+  </defs>
+  <text x="340" y="24" text-anchor="middle" font-size="17" font-weight="bold" fill="#244F83">값 호출과 참조 호출 (a = 3, b = 7)</text>
+  <line x1="340" y1="36" x2="340" y2="290" stroke="#9BAABD" stroke-dasharray="5 4"/>
+
+  <g font-family="Consolas,'Courier New',monospace" font-size="14" font-weight="bold" text-anchor="middle">
+    <text x="175" y="52" fill="#244F83">swap_value(a, b)</text>
+    <text x="510" y="52" fill="#e03131">swap_ref(&amp;a, &amp;b)</text>
+  </g>
+
+  <!-- frames -->
+  <g fill="#F4F6F8" stroke="#9BAABD">
+    <rect x="25" y="74" width="295" height="50" rx="5"/><rect x="25" y="182" width="295" height="50" rx="5"/>
+    <rect x="360" y="74" width="295" height="50" rx="5"/><rect x="360" y="182" width="295" height="50" rx="5"/>
+  </g>
+  <g font-family="Consolas,'Courier New',monospace" font-size="13" fill="#5B6B7F">
+    <text x="30" y="69">main</text><text x="30" y="177">swap_value</text>
+    <text x="365" y="69">main</text><text x="365" y="177">swap_ref</text>
+  </g>
+
+  <!-- cells: name part + value part -->
+  <g stroke="#244F83" stroke-width="1.3">
+    <g fill="#244F83">
+      <rect x="45" y="84" width="30" height="30"/><rect x="185" y="84" width="30" height="30"/>
+      <rect x="45" y="192" width="30" height="30"/><rect x="185" y="192" width="30" height="30"/>
+      <rect x="380" y="84" width="30" height="30"/><rect x="520" y="84" width="30" height="30"/>
+      <rect x="380" y="192" width="30" height="30"/><rect x="520" y="192" width="30" height="30"/>
+    </g>
+    <g fill="#ffffff">
+      <rect x="75" y="84" width="90" height="30"/><rect x="215" y="84" width="90" height="30"/>
+      <rect x="75" y="192" width="90" height="30"/><rect x="215" y="192" width="90" height="30"/>
+      <rect x="410" y="84" width="90" height="30"/><rect x="550" y="84" width="90" height="30"/>
+      <rect x="410" y="192" width="90" height="30"/><rect x="550" y="192" width="90" height="30"/>
+    </g>
+  </g>
+  <g font-family="Consolas,'Courier New',monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#ffffff">
+    <text x="60" y="104">a</text><text x="200" y="104">b</text><text x="60" y="212">x</text><text x="200" y="212">y</text>
+    <text x="395" y="104">a</text><text x="535" y="104">b</text><text x="395" y="212">x</text><text x="535" y="212">y</text>
+  </g>
+  <g font-family="Consolas,'Courier New',monospace" font-size="15" text-anchor="middle" fill="#1f2d3d">
+    <text x="120" y="104">3</text><text x="260" y="104">7</text>
+    <text x="120" y="212">3 → 7</text><text x="260" y="212">7 → 3</text>
+    <text x="455" y="104" fill="#e03131" font-weight="bold">3 → 7</text><text x="595" y="104" fill="#e03131" font-weight="bold">7 → 3</text>
+    <text x="455" y="212">&amp;a</text><text x="595" y="212">&amp;b</text>
+  </g>
+
+  <!-- arrows -->
+  <g fill="none" stroke-width="1.8">
+    <line x1="120" y1="116" x2="120" y2="188" stroke="#5B6B7F" stroke-dasharray="5 4" marker-end="url(#g)"/>
+    <line x1="260" y1="116" x2="260" y2="188" stroke="#5B6B7F" stroke-dasharray="5 4" marker-end="url(#g)"/>
+    <line x1="455" y1="190" x2="455" y2="118" stroke="#e03131" marker-end="url(#r)"/>
+    <line x1="595" y1="190" x2="595" y2="118" stroke="#e03131" marker-end="url(#r)"/>
+  </g>
+  <text x="190" y="157" text-anchor="middle" font-size="13" fill="#5B6B7F">값 복사</text>
+  <text x="525" y="150" text-anchor="middle" font-size="13" fill="#e03131">주소로</text>
+  <text x="525" y="167" text-anchor="middle" font-size="13" fill="#e03131">원본을 가리킴</text>
+
+  <g font-size="14" text-anchor="middle">
+    <text x="175" y="258" fill="#1f2d3d">복사본만 바뀜 → a = 3, b = 7 그대로</text>
+    <text x="510" y="258" fill="#1f2d3d">원본이 바뀜 → a = 7, b = 3 교환</text>
+  </g>
+  <g font-family="Consolas,'Courier New',monospace" font-size="13" text-anchor="middle" fill="#5B6B7F">
+    <text x="175" y="282">value: a=3 b=7</text>
+    <text x="510" y="282">ref:   a=7 b=3</text>
+  </g>
+</svg>

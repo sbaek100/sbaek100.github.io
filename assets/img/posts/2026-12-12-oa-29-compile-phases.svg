@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 310" width="680" height="310" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+  </defs>
+  <text x="340" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#244F83">컴파일 단계: 어 → 구 → 의 → 중 → 최 → 코</text>
+
+  <text x="30" y="56" font-size="14" font-weight="bold" fill="#244F83">분석 단계 (원시 프로그램의 뜻을 알아냄)</text>
+  <text x="30" y="160" font-size="14" font-weight="bold" fill="#B77A3E">생성(합성) 단계</text>
+
+  <!-- row 1 -->
+  <rect x="30" y="66" width="100" height="34" rx="4" fill="#F4F6F8" stroke="#5B6B7F"/>
+  <rect x="155" y="66" width="100" height="34" rx="4" fill="#EAF1FB" stroke="#244F83"/>
+  <g fill="#244F83"><rect x="280" y="66" width="100" height="34" rx="4"/><rect x="405" y="66" width="100" height="34" rx="4"/><rect x="530" y="66" width="100" height="34" rx="4"/></g>
+  <!-- row 2 -->
+  <g fill="#B77A3E"><rect x="530" y="170" width="100" height="34" rx="4"/><rect x="405" y="170" width="100" height="34" rx="4"/><rect x="280" y="170" width="100" height="34" rx="4"/></g>
+  <rect x="155" y="170" width="100" height="34" rx="4" fill="#F4F6F8" stroke="#5B6B7F"/>
+  <rect x="30" y="170" width="100" height="34" rx="4" fill="#F4F6F8" stroke="#5B6B7F" stroke-dasharray="5 3"/>
+
+  <g font-size="13" text-anchor="middle">
+    <text x="80" y="88" fill="#1f2d3d">원시 코드</text>
+    <text x="205" y="88" fill="#244F83">선행 처리</text>
+    <text x="330" y="88" fill="#ffffff" font-weight="bold">어휘 분석</text>
+    <text x="455" y="88" fill="#ffffff" font-weight="bold">구문 분석</text>
+    <text x="580" y="88" fill="#ffffff" font-weight="bold">의미 분석</text>
+    <text x="580" y="192" fill="#ffffff" font-weight="bold">중간 코드 생성</text>
+    <text x="455" y="192" fill="#ffffff" font-weight="bold">코드 최적화</text>
+    <text x="330" y="192" fill="#ffffff" font-weight="bold">코드 생성</text>
+    <text x="205" y="192" fill="#1f2d3d">목적 코드</text>
+    <text x="80" y="192" fill="#1f2d3d">실행 코드</text>
+  </g>
+  <g font-size="13" text-anchor="middle" fill="#5B6B7F">
+    <text x="205" y="118">확장된 원시 코드</text>
+    <text x="330" y="118">→ 토큰</text>
+    <text x="455" y="118">→ 파스 트리</text>
+    <text x="580" y="118">형 검사</text>
+    <text x="580" y="222">→ 중간 코드</text>
+    <text x="455" y="222">→ 최적화된 코드</text>
+    <text x="330" y="222">→ 기계어</text>
+    <text x="142" y="222">링크(+라이브러리)</text>
+  </g>
+
+  <g fill="none" stroke="#5B6B7F" stroke-width="1.6">
+    <line x1="130" y1="83" x2="153" y2="83" marker-end="url(#a)"/>
+    <line x1="255" y1="83" x2="278" y2="83" marker-end="url(#a)"/>
+    <line x1="380" y1="83" x2="403" y2="83" marker-end="url(#a)"/>
+    <line x1="505" y1="83" x2="528" y2="83" marker-end="url(#a)"/>
+    <path d="M630,83 H660 V187 H632" marker-end="url(#a)"/>
+    <line x1="530" y1="187" x2="507" y2="187" marker-end="url(#a)"/>
+    <line x1="405" y1="187" x2="382" y2="187" marker-end="url(#a)"/>
+    <line x1="280" y1="187" x2="257" y2="187" marker-end="url(#a)"/>
+    <line x1="155" y1="187" x2="132" y2="187" marker-end="url(#a)" stroke-dasharray="4 3"/>
+  </g>
+
+  <!-- shared helpers -->
+  <rect x="20" y="240" width="640" height="58" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-dasharray="5 4"/>
+  <text x="36" y="274" font-size="13" fill="#5B6B7F">모든 단계가 함께 사용</text>
+  <rect x="200" y="252" width="200" height="34" rx="4" fill="#EAF1FB" stroke="#244F83"/>
+  <text x="300" y="274" text-anchor="middle" font-size="13" fill="#244F83" font-weight="bold">기호표(Symbol Table)</text>
+  <rect x="430" y="252" width="200" height="34" rx="4" fill="#EAF1FB" stroke="#244F83"/>
+  <text x="530" y="274" text-anchor="middle" font-size="13" fill="#244F83" font-weight="bold">오류 처리기</text>
+</svg>

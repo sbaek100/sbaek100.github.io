@@ -130,6 +130,8 @@ mermaid: false
 
 `( )` 는 단말, `[ ]` 는 처리, `< >` 는 판단, `/ /` 는 입출력 기호를 나타냅니다. 반복할 때마다 변수 값이 다음처럼 바뀝니다.
 
+![1부터 5까지의 합을 구하는 순서도를 단말·처리·판단·입출력 기호로 그린 그림](/assets/img/posts/2026-12-12-oa-28-flowchart-sum.svg){: width="560" height="430" }
+
 | 반복 | 조건 I <= 5 | TOTAL = TOTAL + I | I = I + 1 |
 |---|---|---|---|
 | 1회 | 1 <= 5 참 | 0 + 1 = 1 | 2 |
@@ -328,6 +330,8 @@ Source Program --(compile)--> Object Program --(linker)--> Load Module --(loader
 - **재배치 형태의 기계어로 된 프로그램**을 묶어서 **로드 모듈**을 만듭니다.
 
 예를 들어 `main.c` 와 `calc.c` 를 각각 번역해 `main.o`, `calc.o` 두 목적 프로그램이 생겼고, 프로그램 안에서 `printf` 같은 라이브러리 함수를 쓴다면, 링커가 `main.o` + `calc.o` + 라이브러리의 `printf` 코드를 하나로 합쳐 실행 파일(로드 모듈)을 만듭니다.
+
+![원시 프로그램이 컴파일러, 링커, 로더를 거쳐 주기억장치에 적재되기까지의 흐름](/assets/img/posts/2026-12-12-oa-28-build-pipeline.svg){: width="700" height="300" }
 
 **링키지 에디터(Linkage Editor)** 는 링커와 같은 역할을 하는 프로그램입니다.
 

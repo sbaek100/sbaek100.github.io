@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 250" width="660" height="250" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="330" y="24" text-anchor="middle" font-size="17" font-weight="bold" fill="#244F83">집합 연산: A = {1, 2, 3, 4}, B = {3, 4, 5}</text>
+  <defs>
+    <clipPath id="ca0"><circle cx="59" cy="125" r="44"/></clipPath>
+    <clipPath id="ca1"><circle cx="222" cy="125" r="44"/></clipPath>
+    <clipPath id="ca2"><circle cx="385" cy="125" r="44"/></clipPath>
+    <clipPath id="ca3"><circle cx="548" cy="125" r="44"/></clipPath>
+  </defs>
+  <circle cx="59" cy="125" r="44" fill="#F2C9A0"/>
+  <circle cx="111" cy="125" r="44" fill="#F2C9A0"/>
+  <circle cx="59" cy="125" r="44" fill="none" stroke="#244F83" stroke-width="1.6"/>
+  <circle cx="111" cy="125" r="44" fill="none" stroke="#B77A3E" stroke-width="1.6"/>
+  <text x="19" y="87" font-size="14" font-weight="bold" fill="#244F83">A</text>
+  <text x="141" y="87" font-size="14" font-weight="bold" fill="#B77A3E">B</text>
+  <text x="39" y="121" font-family="Consolas,'Courier New',monospace" font-size="14" font-weight="bold" fill="#1f2d3d" text-anchor="middle">1</text><text x="39" y="141" font-family="Consolas,'Courier New',monospace" font-size="14" font-weight="bold" fill="#1f2d3d" text-anchor="middle">2</text>
+  <text x="85" y="121" font-family="Consolas,'Courier New',monospace" font-size="14" font-weight="bold" fill="#1f2d3d" text-anchor="middle">3</text><text x="85" y="141" font-family="Consolas,'Courier New',monospace" font-size="14" font-weight="bold" fill="#1f2d3d" text-anchor="middle">4</text>
+  <text x="131" y="131" font-family="Consolas,'Courier New',monospace" font-size="14" font-weight="bold" fill="#1f2d3d" text-anchor="middle">5</text>
+  <text x="85" y="60" text-anchor="middle" font-size="14" font-weight="bold" fill="#244F83">합집합</text>
+  <text x="85" y="198" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="14" font-weight="bold" fill="#1f2d3d">A | B</text>
+  <text x="85" y="222" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="14" fill="#e03131">{1, 2, 3, 4, 5}</text>
+  <circle cx="274" cy="125" r="44" fill="#F2C9A0" clip-path="url(#ca1)"/>
+  <circle cx="222" cy="125" r="44" fill="none" stroke="#244F83" stroke-width="1.6"/>
+  <circle cx="274" cy="125" r="44" fill="none" stroke="#B77A3E" stroke-width="1.6"/>
+  <text x="182" y="87" font-size="14" font-weight="bold" fill="#244F83">A</text>
+  <text x="304" y="87" font-size="14" font-weight="bold" fill="#B77A3E">B</text>
+  <text x="202" y="121" font-family="Consolas,'Courier New',monospace" font-size="14" font-weight="bold" fill="#1f2d3d" text-anchor="middle">1</text><text x="202" y="141" font-family="Consolas,'Courier New',monospace" font-size="14" font-weight="bold" fill="#1f2d3d" text-anchor="middle">2</text>
+  <text x="248" y="121" font-family="Consolas,'Courier New',monospace" font-size="14" font-weight="bold" fill="#1f2d3d" text-anchor="middle">3</text><text x="248" y="141" font-family="Consolas,'Courier New',monospace" font-size="14" font-weight="bold" fill="#1f2d3d" text-anchor="middle">4</text>
+  <text x="294" y="131" font-family="Consolas,'Courier New',monospace" font-size="14" font-weight="bold" fill="#1f2d3d" text-anchor="middle">5</text>
+  <text x="248" y="60" text-anchor="middle" font-size="14" font-weight="bold" fill="#244F83">교집합</text>
+  <text x="248" y="198" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="14" font-weight="bold" fill="#1f2d3d">A &amp; B</text>
+  <text x="248" y="222" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="14" fill="#e03131">{3, 4}</text>
+  <circle cx="385" cy="125" r="44" fill="#F2C9A0"/>
+  <circle cx="437" cy="125" r="44" fill="#ffffff" clip-path="url(#ca2)"/>
+  <circle cx="385" cy="125" r="44" fill="none" stroke="#244F83" stroke-width="1.6"/>
+  <circle cx="437" cy="125" r="44" fill="none" stroke="#B77A3E" stroke-width="1.6"/>
+  <text x="345" y="87" font-size="14" font-weight="bold" fill="#244F83">A</text>
+  <text x="467" y="87" font-size="14" font-weight="bold" fill="#B77A3E">B</text>
+  <text x="365" y="121" font-family="Consolas,'Courier New',monospace" font-size="14" font-weight="bold" fill="#1f2d3d" text-anchor="middle">1</text><text x="365" y="141" font-family="Consolas,'Courier New',monospace" font-size="14" font-weight="bold" fill="#1f2d3d" text-anchor="middle">2</text>
+  <text x="411" y="121" font-family="Consolas,'Courier New',monospace" font-size="14" font-weight="bold" fill="#1f2d3d" text-anchor="middle">3</text><text x="411" y="141" font-family="Consolas,'Courier New',monospace" font-size="14" font-weight="bold" fill="#1f2d3d" text-anchor="middle">4</text>
+  <text x="457" y="131" font-family="Consolas,'Courier New',monospace" font-size="14" font-weight="bold" fill="#1f2d3d" text-anchor="middle">5</text>
+  <text x="411" y="60" text-anchor="middle" font-size="14" font-weight="bold" fill="#244F83">차집합</text>
+  <text x="411" y="198" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="14" font-weight="bold" fill="#1f2d3d">A - B</text>
+  <text x="411" y="222" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="14" fill="#e03131">{1, 2}</text>
+  <circle cx="548" cy="125" r="44" fill="#F2C9A0"/>
+  <circle cx="600" cy="125" r="44" fill="#F2C9A0"/>
+  <circle cx="600" cy="125" r="44" fill="#ffffff" clip-path="url(#ca3)"/>
+  <circle cx="548" cy="125" r="44" fill="none" stroke="#244F83" stroke-width="1.6"/>
+  <circle cx="600" cy="125" r="44" fill="none" stroke="#B77A3E" stroke-width="1.6"/>
+  <text x="508" y="87" font-size="14" font-weight="bold" fill="#244F83">A</text>
+  <text x="630" y="87" font-size="14" font-weight="bold" fill="#B77A3E">B</text>
+  <text x="528" y="121" font-family="Consolas,'Courier New',monospace" font-size="14" font-weight="bold" fill="#1f2d3d" text-anchor="middle">1</text><text x="528" y="141" font-family="Consolas,'Courier New',monospace" font-size="14" font-weight="bold" fill="#1f2d3d" text-anchor="middle">2</text>
+  <text x="574" y="121" font-family="Consolas,'Courier New',monospace" font-size="14" font-weight="bold" fill="#1f2d3d" text-anchor="middle">3</text><text x="574" y="141" font-family="Consolas,'Courier New',monospace" font-size="14" font-weight="bold" fill="#1f2d3d" text-anchor="middle">4</text>
+  <text x="620" y="131" font-family="Consolas,'Courier New',monospace" font-size="14" font-weight="bold" fill="#1f2d3d" text-anchor="middle">5</text>
+  <text x="574" y="60" text-anchor="middle" font-size="14" font-weight="bold" fill="#244F83">대칭차집합</text>
+  <text x="574" y="198" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="14" font-weight="bold" fill="#1f2d3d">A ^ B</text>
+  <text x="574" y="222" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="14" fill="#e03131">{1, 2, 5}</text>
+  <text x="330" y="244" text-anchor="middle" font-size="13" fill="#5B6B7F">색칠한 부분이 결과. 대칭차집합은 한쪽에만 있는 원소</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 320" width="660" height="320" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker></defs>
+<rect x="30" y="14" width="350" height="46" rx="8" fill="#F4F6F8" stroke="#244F83" stroke-width="1.6"/>
+<text x="44" y="42" font-size="15" font-weight="bold" fill="#244F83">1. 요구 조건 분석</text>
+<text x="368" y="42" font-size="13" fill="#5B6B7F" text-anchor="end">요구 조건 명세서</text>
+<path d="M60,60 V72" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="30" y="74" width="350" height="46" rx="8" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+<text x="44" y="102" font-size="15" font-weight="bold" fill="#e03131">2. 개념적 설계</text>
+<text x="368" y="102" font-size="13" fill="#5B6B7F" text-anchor="end">개념 스키마(E-R 다이어그램)</text>
+<path d="M60,120 V132" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="30" y="134" width="350" height="46" rx="8" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+<text x="44" y="162" font-size="15" font-weight="bold" fill="#e03131">3. 논리적 설계</text>
+<text x="368" y="162" font-size="13" fill="#5B6B7F" text-anchor="end">논리 스키마(테이블 구조)</text>
+<path d="M60,180 V192" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="30" y="194" width="350" height="46" rx="8" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+<text x="44" y="222" font-size="15" font-weight="bold" fill="#e03131">4. 물리적 설계</text>
+<text x="368" y="222" font-size="13" fill="#5B6B7F" text-anchor="end">저장 구조(레코드 양식·인덱스)</text>
+<path d="M60,240 V252" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#a)"/>
+<rect x="30" y="254" width="350" height="46" rx="8" fill="#F4F6F8" stroke="#244F83" stroke-width="1.6"/>
+<text x="44" y="282" font-size="15" font-weight="bold" fill="#244F83">5. 구현</text>
+<text x="368" y="282" font-size="13" fill="#5B6B7F" text-anchor="end">DDL로 실제 데이터베이스 생성</text>
+<path d="M394,78 h8 V116 h-8" stroke="#B77A3E" stroke-width="2" fill="none"/>
+<text x="410" y="102" font-size="14" font-weight="bold" fill="#B77A3E">DBMS에 독립적</text>
+<path d="M394,138 h8 V236 h-8" stroke="#244F83" stroke-width="2" fill="none"/>
+<text x="410" y="192" font-size="14" font-weight="bold" fill="#244F83">목표 DBMS에 종속적</text>
+<path d="M620,44 V270" stroke="#9BAABD" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#a)"/>
+<text x="620" y="32" font-size="13" fill="#5B6B7F" text-anchor="middle">추상적</text>
+<text x="620" y="288" font-size="13" fill="#5B6B7F" text-anchor="middle">구체적</text>
+</svg>

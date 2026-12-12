@@ -103,6 +103,8 @@ true false
 > 참조 변수는 **객체를 가리키는 리모컨**입니다. `b = a`는 리모컨을 하나 더 만든 것이지 TV를 한 대 더 산 것이 아니므로, 어느 리모컨으로 채널을 바꾸든 같은 TV가 바뀝니다.
 {: .prompt-info }
 
+![a와 b가 같은 Box 객체를, c가 다른 객체를 가리켜 a == b는 true, a == c는 false인 모습](/assets/img/posts/2026-12-12-oa-42-reference-variables.svg){: width="600" height="270" }
+
 ## 1.3 main 메소드와 기본 예제
 
 **main() 메소드**는 Java 프로그램을 실행할 때 **가장 먼저 실행**되는 메소드입니다. 안의 명령문을 순서대로 실행하며, main()이 끝나면 프로그램도 끝납니다. 즉 **실행의 시작점이자 종료점**입니다. 모양은 항상 다음과 같습니다.
@@ -329,6 +331,8 @@ public class Main {
 
 `count`는 세 객체가 **하나를 공유**하므로 마지막 값 3이 `Member.count`로 읽어도, `a.count`로 읽어도 같습니다. 반면 `id`는 객체마다 따로 있어 1, 2, 3으로 다릅니다.
 
+![static 변수 count는 클래스에 하나만 있어 세 객체가 공유하고, id는 객체마다 따로 있는 모습](/assets/img/posts/2026-12-12-oa-42-static-shared.svg){: width="600" height="290" }
+
 두 번째 예로, static 변수와 인스턴스 변수를 생성자에서 똑같이 1씩 늘려 보면 차이가 분명해집니다.
 
 ```java
@@ -429,6 +433,8 @@ C
 | 3 | A() 첫 줄의 자동 `super()`로 Object() 호출 후, A() 본문 실행 → "A" |
 | 4 | B()로 돌아와 본문 실행 → "B" |
 | 5 | C()로 돌아와 본문 실행 → "C" |
+
+![new C()에서 super()를 따라 A()까지 올라간 뒤 A, B, C 순서로 본문이 실행되는 생성자 호출 순서](/assets/img/posts/2026-12-12-oa-42-constructor-order.svg){: width="600" height="310" }
 
 두 번째 예는 `super(n)`으로 **매개 변수가 있는 부모 생성자**를 고르는 경우입니다.
 

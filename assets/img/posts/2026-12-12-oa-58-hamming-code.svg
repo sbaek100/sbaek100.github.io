@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 310" width="680" height="310" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">해밍 코드 만들기: 데이터 1011 (짝수 패리티)</text>
+<text x="20" y="69.04" font-size="14" fill="#1f2933" text-anchor="start" font-weight="bold">위치</text>
+<text x="20" y="101.04" font-size="14" fill="#1f2933" text-anchor="start" font-weight="bold">종류</text>
+<text x="20" y="133.04" font-size="14" fill="#1f2933" text-anchor="start" font-weight="bold">해밍 코드</text>
+<rect x="130" y="48" width="48" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="154" y="69.04" font-size="14" fill="#1f2933" text-anchor="middle">1</text>
+<rect x="130" y="80" width="48" height="32" rx="0" fill="#f8efe5" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="154" y="101.04" font-size="14" fill="#1f2933" text-anchor="middle">P1</text>
+<rect x="130" y="112" width="48" height="32" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="154" y="133.4" font-size="15" fill="#e03131" text-anchor="middle">0</text>
+<rect x="178" y="48" width="48" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="202" y="69.04" font-size="14" fill="#1f2933" text-anchor="middle">2</text>
+<rect x="178" y="80" width="48" height="32" rx="0" fill="#f8efe5" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="202" y="101.04" font-size="14" fill="#1f2933" text-anchor="middle">P2</text>
+<rect x="178" y="112" width="48" height="32" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="202" y="133.4" font-size="15" fill="#e03131" text-anchor="middle">1</text>
+<rect x="226" y="48" width="48" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="250" y="69.04" font-size="14" fill="#1f2933" text-anchor="middle">3</text>
+<rect x="226" y="80" width="48" height="32" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="250" y="101.04" font-size="14" fill="#1f2933" text-anchor="middle">D</text>
+<rect x="226" y="112" width="48" height="32" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="250" y="133.4" font-size="15" fill="#1f2933" text-anchor="middle">1</text>
+<rect x="274" y="48" width="48" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="298" y="69.04" font-size="14" fill="#1f2933" text-anchor="middle">4</text>
+<rect x="274" y="80" width="48" height="32" rx="0" fill="#f8efe5" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="298" y="101.04" font-size="14" fill="#1f2933" text-anchor="middle">P4</text>
+<rect x="274" y="112" width="48" height="32" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="298" y="133.4" font-size="15" fill="#e03131" text-anchor="middle">0</text>
+<rect x="322" y="48" width="48" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="346" y="69.04" font-size="14" fill="#1f2933" text-anchor="middle">5</text>
+<rect x="322" y="80" width="48" height="32" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="346" y="101.04" font-size="14" fill="#1f2933" text-anchor="middle">D</text>
+<rect x="322" y="112" width="48" height="32" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="346" y="133.4" font-size="15" fill="#1f2933" text-anchor="middle">0</text>
+<rect x="370" y="48" width="48" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="394" y="69.04" font-size="14" fill="#1f2933" text-anchor="middle">6</text>
+<rect x="370" y="80" width="48" height="32" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="394" y="101.04" font-size="14" fill="#1f2933" text-anchor="middle">D</text>
+<rect x="370" y="112" width="48" height="32" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="394" y="133.4" font-size="15" fill="#1f2933" text-anchor="middle">1</text>
+<rect x="418" y="48" width="48" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="442" y="69.04" font-size="14" fill="#1f2933" text-anchor="middle">7</text>
+<rect x="418" y="80" width="48" height="32" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="442" y="101.04" font-size="14" fill="#1f2933" text-anchor="middle">D</text>
+<rect x="418" y="112" width="48" height="32" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="442" y="133.4" font-size="15" fill="#1f2933" text-anchor="middle">1</text>
+<text x="20" y="185.04" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">P1 검사</text>
+<rect x="130" y="164" width="48" height="32" rx="0" fill="#f8efe5" stroke="#244F83" stroke-width="1.6"/>
+<text x="154" y="185.04" font-size="14" fill="#1f2933" text-anchor="middle">P1</text>
+<rect x="178" y="164" width="48" height="32" rx="0" fill="#ffffff" stroke="#d5dce5" stroke-width="1.2"/>
+<rect x="226" y="164" width="48" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+<text x="250" y="185.04" font-size="14" fill="#1f2933" text-anchor="middle">1</text>
+<rect x="274" y="164" width="48" height="32" rx="0" fill="#ffffff" stroke="#d5dce5" stroke-width="1.2"/>
+<rect x="322" y="164" width="48" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+<text x="346" y="185.04" font-size="14" fill="#1f2933" text-anchor="middle">0</text>
+<rect x="370" y="164" width="48" height="32" rx="0" fill="#ffffff" stroke="#d5dce5" stroke-width="1.2"/>
+<rect x="418" y="164" width="48" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+<text x="442" y="185.04" font-size="14" fill="#1f2933" text-anchor="middle">1</text>
+<text x="478" y="184.68" font-size="13" fill="#1f2933" text-anchor="start">3·5·7 = 1, 0, 1 → P1 = 0</text>
+<text x="20" y="225.04" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">P2 검사</text>
+<rect x="130" y="204" width="48" height="32" rx="0" fill="#ffffff" stroke="#d5dce5" stroke-width="1.2"/>
+<rect x="178" y="204" width="48" height="32" rx="0" fill="#f8efe5" stroke="#244F83" stroke-width="1.6"/>
+<text x="202" y="225.04" font-size="14" fill="#1f2933" text-anchor="middle">P2</text>
+<rect x="226" y="204" width="48" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+<text x="250" y="225.04" font-size="14" fill="#1f2933" text-anchor="middle">1</text>
+<rect x="274" y="204" width="48" height="32" rx="0" fill="#ffffff" stroke="#d5dce5" stroke-width="1.2"/>
+<rect x="322" y="204" width="48" height="32" rx="0" fill="#ffffff" stroke="#d5dce5" stroke-width="1.2"/>
+<rect x="370" y="204" width="48" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+<text x="394" y="225.04" font-size="14" fill="#1f2933" text-anchor="middle">1</text>
+<rect x="418" y="204" width="48" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+<text x="442" y="225.04" font-size="14" fill="#1f2933" text-anchor="middle">1</text>
+<text x="478" y="224.68" font-size="13" fill="#1f2933" text-anchor="start">3·6·7 = 1, 1, 1 → P2 = 1</text>
+<text x="20" y="265.04" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">P4 검사</text>
+<rect x="130" y="244" width="48" height="32" rx="0" fill="#ffffff" stroke="#d5dce5" stroke-width="1.2"/>
+<rect x="178" y="244" width="48" height="32" rx="0" fill="#ffffff" stroke="#d5dce5" stroke-width="1.2"/>
+<rect x="226" y="244" width="48" height="32" rx="0" fill="#ffffff" stroke="#d5dce5" stroke-width="1.2"/>
+<rect x="274" y="244" width="48" height="32" rx="0" fill="#f8efe5" stroke="#244F83" stroke-width="1.6"/>
+<text x="298" y="265.04" font-size="14" fill="#1f2933" text-anchor="middle">P4</text>
+<rect x="322" y="244" width="48" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+<text x="346" y="265.04" font-size="14" fill="#1f2933" text-anchor="middle">0</text>
+<rect x="370" y="244" width="48" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+<text x="394" y="265.04" font-size="14" fill="#1f2933" text-anchor="middle">1</text>
+<rect x="418" y="244" width="48" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+<text x="442" y="265.04" font-size="14" fill="#1f2933" text-anchor="middle">1</text>
+<text x="478" y="264.68" font-size="13" fill="#1f2933" text-anchor="start">5·6·7 = 0, 1, 1 → P4 = 0</text>
+<rect x="130" y="280" width="336" height="26" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="298" y="298.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">완성된 해밍 코드: 0110011</text>
+</svg>

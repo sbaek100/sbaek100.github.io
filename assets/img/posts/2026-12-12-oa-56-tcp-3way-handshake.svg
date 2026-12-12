@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="300" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">TCP 3-웨이 핸드셰이크</text>
+<rect x="60" y="46" width="140" height="40" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="130" y="71.4" font-size="15" fill="#244F83" text-anchor="middle">클라이언트</text>
+<line x1="130" y1="86" x2="130" y2="286" stroke="#9BAABD" stroke-width="1.2" stroke-dasharray="4,4"/>
+<rect x="400" y="46" width="140" height="40" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="470" y="71.4" font-size="15" fill="#244F83" text-anchor="middle">서버</text>
+<line x1="470" y1="86" x2="470" y2="286" stroke="#9BAABD" stroke-width="1.2" stroke-dasharray="4,4"/>
+<text x="300" y="116" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">① SYN: “연결하고 싶습니다”</text>
+<line x1="132" y1="128" x2="466" y2="128" stroke="#244F83" stroke-width="2.2" marker-end="url(#m-blue)"/>
+<text x="300" y="168" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">② SYN + ACK: “요청 받았고, 나도 연결하겠습니다”</text>
+<line x1="468" y1="180" x2="134" y2="180" stroke="#B77A3E" stroke-width="2.2" marker-end="url(#m-org)"/>
+<text x="300" y="220" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">③ ACK: “확인했습니다”</text>
+<line x1="132" y1="232" x2="466" y2="232" stroke="#244F83" stroke-width="2.2" marker-end="url(#m-blue)"/>
+<rect x="150" y="252" width="300" height="30" rx="4" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="300" y="272.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">연결 완료 → 이제 데이터 전송</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 290" width="600" height="290" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="300" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#244F83">static 변수는 클래스에 하나, 인스턴스 변수는 객체마다 하나</text>
+
+  <rect x="180" y="46" width="240" height="70" rx="6" fill="#FFF6EC" stroke="#B77A3E" stroke-width="1.8"/>
+  <text x="300" y="68" text-anchor="middle" font-size="13" fill="#B77A3E" font-weight="bold">Member 클래스(한 번만 올라옴)</text>
+  <text x="300" y="98" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="16" fill="#1f2d3d">static count = <tspan font-weight="bold" fill="#e03131">3</tspan></text>
+
+  <g stroke="#B77A3E" stroke-width="1.6" stroke-dasharray="5 4" fill="none">
+    <line x1="110" y1="170" x2="240" y2="118"/>
+    <line x1="300" y1="170" x2="300" y2="118"/>
+    <line x1="490" y1="170" x2="360" y2="118"/>
+  </g>
+  <text x="318" y="148" font-size="13" fill="#B77A3E">세 객체가 공유</text>
+
+  <g fill="#EAF1FB" stroke="#244F83" stroke-width="1.6">
+    <rect x="50" y="172" width="120" height="56" rx="5"/><rect x="240" y="172" width="120" height="56" rx="5"/><rect x="430" y="172" width="120" height="56" rx="5"/>
+  </g>
+  <g font-size="13" text-anchor="middle" fill="#244F83" font-weight="bold">
+    <text x="110" y="190">객체 a</text><text x="300" y="190">객체 b</text><text x="490" y="190">객체 c</text>
+  </g>
+  <g font-family="Consolas,'Courier New',monospace" font-size="15" text-anchor="middle" fill="#1f2d3d">
+    <text x="110" y="216">id = 1</text><text x="300" y="216">id = 2</text><text x="490" y="216">id = 3</text>
+  </g>
+
+  <g font-family="Consolas,'Courier New',monospace" font-size="13" fill="#1f2d3d">
+    <text x="50" y="258">a.id b.id c.id → 1 2 3 (객체마다 다름)</text>
+    <text x="50" y="280">Member.count, a.count → 3 3 (같은 변수)</text>
+  </g>
+</svg>

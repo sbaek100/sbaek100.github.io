@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 310" width="680" height="310" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">FDM은 주파수를, TDM은 시간을 나눈다</text>
+<text x="170" y="56" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">FDM: 주파수 대역을 나눔</text>
+<line x1="60" y1="262" x2="300" y2="262" stroke="#5B6B7F" stroke-width="1.5" marker-end="url(#m-gray)"/>
+<line x1="60" y1="262" x2="60" y2="80" stroke="#5B6B7F" stroke-width="1.5" marker-end="url(#m-gray)"/>
+<text x="54" y="76" font-size="13" fill="#5B6B7F" text-anchor="end">주파수</text>
+<text x="300" y="280" font-size="13" fill="#5B6B7F" text-anchor="end">시간</text>
+<rect x="62" y="214" width="196" height="48" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="160" y="242.68" font-size="13" fill="#1f2933" text-anchor="middle">Ch1 (4 kHz)</text>
+<rect x="62" y="202" width="196" height="12" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2" stroke-dasharray="3,2"/>
+<text x="264" y="212.32" font-size="12" fill="#5B6B7F" text-anchor="start">보호 대역</text>
+<rect x="62" y="154" width="196" height="48" rx="0" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="160" y="182.68" font-size="13" fill="#1f2933" text-anchor="middle">Ch2 (4 kHz)</text>
+<rect x="62" y="142" width="196" height="12" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2" stroke-dasharray="3,2"/>
+<text x="264" y="152.32" font-size="12" fill="#5B6B7F" text-anchor="start">보호 대역</text>
+<rect x="62" y="94" width="196" height="48" rx="0" fill="#e3f2e8" stroke="#4f8a63" stroke-width="1.2"/>
+<text x="160" y="122.68" font-size="13" fill="#1f2933" text-anchor="middle">Ch3 (4 kHz)</text>
+<text x="180" y="296" font-size="13" fill="#1f2933" text-anchor="middle">예 1: 3 × 4 + 2 × 1 = 14 kHz</text>
+<text x="515" y="56" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">TDM: 시간을 타임 슬롯으로 나눔</text>
+<line x1="380" y1="262" x2="660" y2="262" stroke="#5B6B7F" stroke-width="1.5" marker-end="url(#m-gray)"/>
+<line x1="380" y1="262" x2="380" y2="80" stroke="#5B6B7F" stroke-width="1.5" marker-end="url(#m-gray)"/>
+<text x="386" y="76" font-size="13" fill="#5B6B7F" text-anchor="start">주파수</text>
+<text x="660" y="280" font-size="13" fill="#5B6B7F" text-anchor="end">시간</text>
+<rect x="382" y="110" width="44" height="152" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="404" y="190.68" font-size="13" fill="#1f2933" text-anchor="middle">Ch1</text>
+<rect x="426" y="110" width="44" height="152" rx="0" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="448" y="190.68" font-size="13" fill="#1f2933" text-anchor="middle">Ch2</text>
+<rect x="470" y="110" width="44" height="152" rx="0" fill="#e3f2e8" stroke="#4f8a63" stroke-width="1.2"/>
+<text x="492" y="190.68" font-size="13" fill="#1f2933" text-anchor="middle">Ch3</text>
+<rect x="514" y="110" width="44" height="152" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="536" y="190.68" font-size="13" fill="#1f2933" text-anchor="middle">Ch1</text>
+<rect x="558" y="110" width="44" height="152" rx="0" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="580" y="190.68" font-size="13" fill="#1f2933" text-anchor="middle">Ch2</text>
+<rect x="602" y="110" width="44" height="152" rx="0" fill="#e3f2e8" stroke="#4f8a63" stroke-width="1.2"/>
+<text x="624" y="190.68" font-size="13" fill="#1f2933" text-anchor="middle">Ch3</text>
+<path d="M384,108 L384,102 L512,102 L512,108" fill="none" stroke="#5B6B7F" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="448" y="95" font-size="13" fill="#1f2933" text-anchor="middle">프레임 1</text>
+<path d="M516,108 L516,102 L644,102 L644,108" fill="none" stroke="#5B6B7F" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="580" y="95" font-size="13" fill="#1f2933" text-anchor="middle">프레임 2</text>
+<text x="520" y="296" font-size="13" fill="#1f2933" text-anchor="middle">모든 채널이 같은 대역을 번갈아 사용</text>
+</svg>

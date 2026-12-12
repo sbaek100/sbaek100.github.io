@@ -471,6 +471,8 @@ HAVING COUNT(*) >= 1;
 | Database | 1 |
 | Network | 2 |
 
+![4.2절 예제 2의 처리 순서: FROM으로 7행을 읽고 WHERE로 3행을 남긴 뒤 cname별로 묶고 HAVING을 거쳐 SELECT로 출력한다](/assets/img/posts/2026-12-12-oa-21-query-order.svg){: width="700" height="300" }
+
 **예제 3 — 평균이 90 이상인 과목.**
 
 ```sql
@@ -672,6 +674,8 @@ FROM STUDENT S LEFT OUTER JOIN ENROLL E ON S.sno = E.sno;
 | Han | **NULL** |
 
 동등 조인(7행)과 달리, 왼쪽 테이블(STUDENT)의 Han이 **NULL과 짝지어** 남아 8행이 됩니다.
+
+![STUDENT와 ENROLL을 sno로 연결하면 INNER JOIN은 짝이 없는 Han이 빠져 7행, LEFT OUTER JOIN은 Han이 NULL과 짝지어 남아 8행이 된다](/assets/img/posts/2026-12-12-oa-21-join-compare.svg){: width="700" height="300" }
 
 **[참고] 조인 조건을 빠뜨리면** — `SELECT * FROM STUDENT, ENROLL;` 처럼 조인 조건 없이 두 테이블을 나열하면 **교차 조인(카티션 곱)** 이 되어 STUDENT 6행 × ENROLL 7행 = **42행**이 나옵니다. Kim이 남의 성적과도 모두 짝지어지므로 의미 없는 결과입니다.
 

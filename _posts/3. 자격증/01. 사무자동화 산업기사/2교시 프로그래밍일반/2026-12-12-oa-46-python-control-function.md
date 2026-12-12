@@ -116,6 +116,8 @@ ABC
 | 증감이 음수 | 거꾸로 | `range(10, 0, -3)` | 10, 7, 4, 1 |
 | 시작 ≥ 끝(증감 양수) | 없음 | `range(5, 1)` | (빈 범위) |
 
+![range(5), range(2, 6), range(1, 10, 3), range(10, 0, -3)이 만드는 수를 수직선에 표시하고 끝 값은 제외됨을 보여 주는 그림](/assets/img/posts/2026-12-12-oa-46-range.svg){: width="620" height="300" }
+
 ```python
 print(list(range(5)), list(range(2, 6)), list(range(1, 10, 3)), list(range(10, 0, -3)), list(range(5, 1)))
 ```

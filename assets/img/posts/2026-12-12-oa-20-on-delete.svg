@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 300" width="700" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="15" y="10" width="210" height="28" rx="6" fill="#244F83"/><text x="120" y="29" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">ON DELETE CASCADE</text>
+<text x="55" y="60" font-size="13" font-weight="bold" fill="#5B6B7F">STUDENT</text>
+<rect x="55" y="66" width="60" height="24" fill="#244F83" stroke="#ffffff"/><text x="85" y="83" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">sno</text>
+<rect x="115" y="66" width="70" height="24" fill="#244F83" stroke="#ffffff"/><text x="150" y="83" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">name</text>
+<rect x="55" y="90" width="60" height="24" fill="#FFF5F5" stroke="#9BAABD"/><text x="85" y="107" font-size="12" fill="#E8A0A0" text-anchor="middle" >101</text>
+<rect x="115" y="90" width="70" height="24" fill="#FFF5F5" stroke="#9BAABD"/><text x="150" y="107" font-size="12" fill="#E8A0A0" text-anchor="middle" >Kim</text>
+<path d="M59,102 H181" stroke="#e03131" stroke-width="1.8"/>
+<rect x="55" y="114" width="60" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="85" y="131" font-size="12" fill="#222" text-anchor="middle" >102</text>
+<rect x="115" y="114" width="70" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="150" y="131" font-size="12" fill="#222" text-anchor="middle" >Lee</text>
+<text x="30" y="154" font-size="13" font-weight="bold" fill="#5B6B7F">ENROLL</text>
+<rect x="30" y="160" width="60" height="24" fill="#244F83" stroke="#ffffff"/><text x="60" y="177" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">sno</text>
+<rect x="90" y="160" width="60" height="24" fill="#244F83" stroke="#ffffff"/><text x="120" y="177" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">cno</text>
+<rect x="150" y="160" width="60" height="24" fill="#244F83" stroke="#ffffff"/><text x="180" y="177" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">score</text>
+<rect x="30" y="184" width="60" height="24" fill="#FFF5F5" stroke="#9BAABD"/><text x="60" y="201" font-size="12" fill="#E8A0A0" text-anchor="middle" >101</text>
+<rect x="90" y="184" width="60" height="24" fill="#FFF5F5" stroke="#9BAABD"/><text x="120" y="201" font-size="12" fill="#E8A0A0" text-anchor="middle" >C10</text>
+<rect x="150" y="184" width="60" height="24" fill="#FFF5F5" stroke="#9BAABD"/><text x="180" y="201" font-size="12" fill="#E8A0A0" text-anchor="middle" >85</text>
+<path d="M34,196 H206" stroke="#e03131" stroke-width="1.8"/>
+<rect x="30" y="208" width="60" height="24" fill="#FFF5F5" stroke="#9BAABD"/><text x="60" y="225" font-size="12" fill="#E8A0A0" text-anchor="middle" >101</text>
+<rect x="90" y="208" width="60" height="24" fill="#FFF5F5" stroke="#9BAABD"/><text x="120" y="225" font-size="12" fill="#E8A0A0" text-anchor="middle" >C20</text>
+<rect x="150" y="208" width="60" height="24" fill="#FFF5F5" stroke="#9BAABD"/><text x="180" y="225" font-size="12" fill="#E8A0A0" text-anchor="middle" >90</text>
+<path d="M34,220 H206" stroke="#e03131" stroke-width="1.8"/>
+<rect x="30" y="232" width="60" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="60" y="249" font-size="12" fill="#222" text-anchor="middle" >102</text>
+<rect x="90" y="232" width="60" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="120" y="249" font-size="12" fill="#222" text-anchor="middle" >C10</text>
+<rect x="150" y="232" width="60" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="180" y="249" font-size="12" fill="#222" text-anchor="middle" >70</text>
+<text x="120" y="278" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">101과 이를 참조하는 두 행 삭제</text>
+<rect x="245" y="10" width="210" height="28" rx="6" fill="#244F83"/><text x="350" y="29" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">ON DELETE SET NULL</text>
+<text x="285" y="60" font-size="13" font-weight="bold" fill="#5B6B7F">STUDENT</text>
+<rect x="285" y="66" width="60" height="24" fill="#244F83" stroke="#ffffff"/><text x="315" y="83" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">sno</text>
+<rect x="345" y="66" width="70" height="24" fill="#244F83" stroke="#ffffff"/><text x="380" y="83" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">name</text>
+<rect x="285" y="90" width="60" height="24" fill="#FFF5F5" stroke="#9BAABD"/><text x="315" y="107" font-size="12" fill="#E8A0A0" text-anchor="middle" >101</text>
+<rect x="345" y="90" width="70" height="24" fill="#FFF5F5" stroke="#9BAABD"/><text x="380" y="107" font-size="12" fill="#E8A0A0" text-anchor="middle" >Kim</text>
+<path d="M289,102 H411" stroke="#e03131" stroke-width="1.8"/>
+<rect x="285" y="114" width="60" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="315" y="131" font-size="12" fill="#222" text-anchor="middle" >102</text>
+<rect x="345" y="114" width="70" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="380" y="131" font-size="12" fill="#222" text-anchor="middle" >Lee</text>
+<text x="260" y="154" font-size="13" font-weight="bold" fill="#5B6B7F">ENROLL</text>
+<rect x="260" y="160" width="60" height="24" fill="#244F83" stroke="#ffffff"/><text x="290" y="177" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">sno</text>
+<rect x="320" y="160" width="60" height="24" fill="#244F83" stroke="#ffffff"/><text x="350" y="177" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">cno</text>
+<rect x="380" y="160" width="60" height="24" fill="#244F83" stroke="#ffffff"/><text x="410" y="177" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">score</text>
+<rect x="260" y="184" width="60" height="24" fill="#FFF8F0" stroke="#9BAABD"/><text x="290" y="201" font-size="12" fill="#B77A3E" text-anchor="middle" font-weight="bold">NULL</text>
+<rect x="320" y="184" width="60" height="24" fill="#FFF8F0" stroke="#9BAABD"/><text x="350" y="201" font-size="12" fill="#222" text-anchor="middle" >C10</text>
+<rect x="380" y="184" width="60" height="24" fill="#FFF8F0" stroke="#9BAABD"/><text x="410" y="201" font-size="12" fill="#222" text-anchor="middle" >85</text>
+<rect x="260" y="208" width="60" height="24" fill="#FFF8F0" stroke="#9BAABD"/><text x="290" y="225" font-size="12" fill="#B77A3E" text-anchor="middle" font-weight="bold">NULL</text>
+<rect x="320" y="208" width="60" height="24" fill="#FFF8F0" stroke="#9BAABD"/><text x="350" y="225" font-size="12" fill="#222" text-anchor="middle" >C20</text>
+<rect x="380" y="208" width="60" height="24" fill="#FFF8F0" stroke="#9BAABD"/><text x="410" y="225" font-size="12" fill="#222" text-anchor="middle" >90</text>
+<rect x="260" y="232" width="60" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="290" y="249" font-size="12" fill="#222" text-anchor="middle" >102</text>
+<rect x="320" y="232" width="60" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="350" y="249" font-size="12" fill="#222" text-anchor="middle" >C10</text>
+<rect x="380" y="232" width="60" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="410" y="249" font-size="12" fill="#222" text-anchor="middle" >70</text>
+<text x="350" y="278" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">101 삭제, 자식의 sno는 NULL로</text>
+<rect x="475" y="10" width="210" height="28" rx="6" fill="#244F83"/><text x="580" y="29" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">ON DELETE RESTRICT</text>
+<text x="515" y="60" font-size="13" font-weight="bold" fill="#5B6B7F">STUDENT</text>
+<rect x="515" y="66" width="60" height="24" fill="#244F83" stroke="#ffffff"/><text x="545" y="83" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">sno</text>
+<rect x="575" y="66" width="70" height="24" fill="#244F83" stroke="#ffffff"/><text x="610" y="83" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">name</text>
+<rect x="515" y="90" width="60" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="545" y="107" font-size="12" fill="#222" text-anchor="middle" >101</text>
+<rect x="575" y="90" width="70" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="610" y="107" font-size="12" fill="#222" text-anchor="middle" >Kim</text>
+<rect x="515" y="114" width="60" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="545" y="131" font-size="12" fill="#222" text-anchor="middle" >102</text>
+<rect x="575" y="114" width="70" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="610" y="131" font-size="12" fill="#222" text-anchor="middle" >Lee</text>
+<text x="490" y="154" font-size="13" font-weight="bold" fill="#5B6B7F">ENROLL</text>
+<rect x="490" y="160" width="60" height="24" fill="#244F83" stroke="#ffffff"/><text x="520" y="177" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">sno</text>
+<rect x="550" y="160" width="60" height="24" fill="#244F83" stroke="#ffffff"/><text x="580" y="177" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">cno</text>
+<rect x="610" y="160" width="60" height="24" fill="#244F83" stroke="#ffffff"/><text x="640" y="177" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">score</text>
+<rect x="490" y="184" width="60" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="520" y="201" font-size="12" fill="#222" text-anchor="middle" >101</text>
+<rect x="550" y="184" width="60" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="580" y="201" font-size="12" fill="#222" text-anchor="middle" >C10</text>
+<rect x="610" y="184" width="60" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="640" y="201" font-size="12" fill="#222" text-anchor="middle" >85</text>
+<rect x="490" y="208" width="60" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="520" y="225" font-size="12" fill="#222" text-anchor="middle" >101</text>
+<rect x="550" y="208" width="60" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="580" y="225" font-size="12" fill="#222" text-anchor="middle" >C20</text>
+<rect x="610" y="208" width="60" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="640" y="225" font-size="12" fill="#222" text-anchor="middle" >90</text>
+<rect x="490" y="232" width="60" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="520" y="249" font-size="12" fill="#222" text-anchor="middle" >102</text>
+<rect x="550" y="232" width="60" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="580" y="249" font-size="12" fill="#222" text-anchor="middle" >C10</text>
+<rect x="610" y="232" width="60" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="640" y="249" font-size="12" fill="#222" text-anchor="middle" >70</text>
+<text x="580" y="278" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">참조 중이므로 삭제 거부(변화 없음)</text>
+<rect x="515" y="88" width="130" height="24" fill="none" stroke="#e03131" stroke-width="2"/>
+<text x="651" y="104" font-size="18" fill="#e03131" font-weight="bold">✕</text>
+<path d="M230,48 V285 M460,48 V285" stroke="#E3E7EC" stroke-width="2"/>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" width="700" height="330" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="5" y="8" width="340" height="30" rx="6" fill="#244F83"/><text x="175" y="29" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">깊이 우선 탐색(DFS) · 스택</text>
+<path d="M175,60 L95,120" stroke="#9BAABD" stroke-width="2"/>
+<path d="M175,60 L255,120" stroke="#9BAABD" stroke-width="2"/>
+<path d="M95,120 L45,185" stroke="#9BAABD" stroke-width="2"/>
+<path d="M95,120 L95,185" stroke="#9BAABD" stroke-width="2"/>
+<path d="M95,120 L145,185" stroke="#9BAABD" stroke-width="2"/>
+<path d="M255,120 L225,185" stroke="#9BAABD" stroke-width="2"/>
+<path d="M255,120 L295,185" stroke="#9BAABD" stroke-width="2"/>
+<path d="M145,185 L145,250" stroke="#9BAABD" stroke-width="2"/>
+<path d="M295,185 L295,250" stroke="#9BAABD" stroke-width="2"/>
+<circle cx="175" cy="60" r="17" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/><text x="175" y="65" font-size="15" font-weight="bold" fill="#244F83" text-anchor="middle">a</text>
+<circle cx="192" cy="45" r="9" fill="#e03131"/><text x="192" y="49" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+<circle cx="95" cy="120" r="17" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/><text x="95" y="125" font-size="15" font-weight="bold" fill="#244F83" text-anchor="middle">b</text>
+<circle cx="112" cy="105" r="9" fill="#e03131"/><text x="112" y="109" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+<circle cx="255" cy="120" r="17" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/><text x="255" y="125" font-size="15" font-weight="bold" fill="#244F83" text-anchor="middle">c</text>
+<circle cx="272" cy="105" r="9" fill="#e03131"/><text x="272" y="109" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">7</text>
+<circle cx="45" cy="185" r="17" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/><text x="45" y="190" font-size="15" font-weight="bold" fill="#244F83" text-anchor="middle">d</text>
+<circle cx="62" cy="170" r="9" fill="#e03131"/><text x="62" y="174" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+<circle cx="95" cy="185" r="17" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/><text x="95" y="190" font-size="15" font-weight="bold" fill="#244F83" text-anchor="middle">e</text>
+<circle cx="112" cy="170" r="9" fill="#e03131"/><text x="112" y="174" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+<circle cx="145" cy="185" r="17" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/><text x="145" y="190" font-size="15" font-weight="bold" fill="#244F83" text-anchor="middle">f</text>
+<circle cx="162" cy="170" r="9" fill="#e03131"/><text x="162" y="174" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">5</text>
+<circle cx="225" cy="185" r="17" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/><text x="225" y="190" font-size="15" font-weight="bold" fill="#244F83" text-anchor="middle">g</text>
+<circle cx="242" cy="170" r="9" fill="#e03131"/><text x="242" y="174" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">8</text>
+<circle cx="295" cy="185" r="17" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/><text x="295" y="190" font-size="15" font-weight="bold" fill="#244F83" text-anchor="middle">h</text>
+<circle cx="312" cy="170" r="9" fill="#e03131"/><text x="312" y="174" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">9</text>
+<circle cx="145" cy="250" r="17" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/><text x="145" y="255" font-size="15" font-weight="bold" fill="#244F83" text-anchor="middle">i</text>
+<circle cx="162" cy="235" r="9" fill="#e03131"/><text x="162" y="239" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">6</text>
+<circle cx="295" cy="250" r="17" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/><text x="295" y="255" font-size="15" font-weight="bold" fill="#244F83" text-anchor="middle">j</text>
+<circle cx="312" cy="235" r="9" fill="#e03131"/><text x="312" y="239" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">10</text>
+<text x="175" y="305" font-size="15" fill="#222" text-anchor="middle">방문 순서: <tspan font-weight="bold" fill="#e03131">a b d e f i c g h j</tspan></text>
+<rect x="360" y="8" width="340" height="30" rx="6" fill="#244F83"/><text x="530" y="29" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">너비 우선 탐색(BFS) · 큐</text>
+<path d="M530,60 L450,120" stroke="#9BAABD" stroke-width="2"/>
+<path d="M530,60 L610,120" stroke="#9BAABD" stroke-width="2"/>
+<path d="M450,120 L400,185" stroke="#9BAABD" stroke-width="2"/>
+<path d="M450,120 L450,185" stroke="#9BAABD" stroke-width="2"/>
+<path d="M450,120 L500,185" stroke="#9BAABD" stroke-width="2"/>
+<path d="M610,120 L580,185" stroke="#9BAABD" stroke-width="2"/>
+<path d="M610,120 L650,185" stroke="#9BAABD" stroke-width="2"/>
+<path d="M500,185 L500,250" stroke="#9BAABD" stroke-width="2"/>
+<path d="M650,185 L650,250" stroke="#9BAABD" stroke-width="2"/>
+<circle cx="530" cy="60" r="17" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/><text x="530" y="65" font-size="15" font-weight="bold" fill="#244F83" text-anchor="middle">a</text>
+<circle cx="547" cy="45" r="9" fill="#e03131"/><text x="547" y="49" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">1</text>
+<circle cx="450" cy="120" r="17" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/><text x="450" y="125" font-size="15" font-weight="bold" fill="#244F83" text-anchor="middle">b</text>
+<circle cx="467" cy="105" r="9" fill="#e03131"/><text x="467" y="109" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+<circle cx="610" cy="120" r="17" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/><text x="610" y="125" font-size="15" font-weight="bold" fill="#244F83" text-anchor="middle">c</text>
+<circle cx="627" cy="105" r="9" fill="#e03131"/><text x="627" y="109" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">3</text>
+<circle cx="400" cy="185" r="17" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/><text x="400" y="190" font-size="15" font-weight="bold" fill="#244F83" text-anchor="middle">d</text>
+<circle cx="417" cy="170" r="9" fill="#e03131"/><text x="417" y="174" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">4</text>
+<circle cx="450" cy="185" r="17" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/><text x="450" y="190" font-size="15" font-weight="bold" fill="#244F83" text-anchor="middle">e</text>
+<circle cx="467" cy="170" r="9" fill="#e03131"/><text x="467" y="174" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">5</text>
+<circle cx="500" cy="185" r="17" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/><text x="500" y="190" font-size="15" font-weight="bold" fill="#244F83" text-anchor="middle">f</text>
+<circle cx="517" cy="170" r="9" fill="#e03131"/><text x="517" y="174" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">6</text>
+<circle cx="580" cy="185" r="17" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/><text x="580" y="190" font-size="15" font-weight="bold" fill="#244F83" text-anchor="middle">g</text>
+<circle cx="597" cy="170" r="9" fill="#e03131"/><text x="597" y="174" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">7</text>
+<circle cx="650" cy="185" r="17" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/><text x="650" y="190" font-size="15" font-weight="bold" fill="#244F83" text-anchor="middle">h</text>
+<circle cx="667" cy="170" r="9" fill="#e03131"/><text x="667" y="174" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">8</text>
+<circle cx="500" cy="250" r="17" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/><text x="500" y="255" font-size="15" font-weight="bold" fill="#244F83" text-anchor="middle">i</text>
+<circle cx="517" cy="235" r="9" fill="#e03131"/><text x="517" y="239" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">9</text>
+<circle cx="650" cy="250" r="17" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/><text x="650" y="255" font-size="15" font-weight="bold" fill="#244F83" text-anchor="middle">j</text>
+<circle cx="667" cy="235" r="9" fill="#e03131"/><text x="667" y="239" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">10</text>
+<text x="530" y="305" font-size="15" fill="#222" text-anchor="middle">방문 순서: <tspan font-weight="bold" fill="#e03131">a b c d e f g h i j</tspan></text>
+</svg>

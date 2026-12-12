@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 300" width="620" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs><marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker></defs>
+  <text x="310" y="24" text-anchor="middle" font-size="17" font-weight="bold" fill="#244F83">range()가 만드는 수: 끝 값은 포함하지 않음</text>
+  <text x="20" y="74" font-family="Consolas,'Courier New',monospace" font-size="14" font-weight="bold" fill="#1f2d3d">range(5)</text>
+  <text x="20" y="92" font-size="13" fill="#B77A3E">→ 0, 1, 2, 3, 4</text>
+  <line x1="188" y1="70" x2="572" y2="70" stroke="#9BAABD" stroke-width="1.3"/>
+  <line x1="200" y1="66" x2="200" y2="74" stroke="#9BAABD"/>
+  <text x="200" y="92" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">0</text>
+  <line x1="236" y1="66" x2="236" y2="74" stroke="#9BAABD"/>
+  <text x="236" y="92" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">1</text>
+  <line x1="272" y1="66" x2="272" y2="74" stroke="#9BAABD"/>
+  <text x="272" y="92" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">2</text>
+  <line x1="308" y1="66" x2="308" y2="74" stroke="#9BAABD"/>
+  <text x="308" y="92" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">3</text>
+  <line x1="344" y1="66" x2="344" y2="74" stroke="#9BAABD"/>
+  <text x="344" y="92" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">4</text>
+  <line x1="380" y1="66" x2="380" y2="74" stroke="#9BAABD"/>
+  <text x="380" y="92" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">5</text>
+  <line x1="416" y1="66" x2="416" y2="74" stroke="#9BAABD"/>
+  <text x="416" y="92" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">6</text>
+  <line x1="452" y1="66" x2="452" y2="74" stroke="#9BAABD"/>
+  <text x="452" y="92" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">7</text>
+  <line x1="488" y1="66" x2="488" y2="74" stroke="#9BAABD"/>
+  <text x="488" y="92" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">8</text>
+  <line x1="524" y1="66" x2="524" y2="74" stroke="#9BAABD"/>
+  <text x="524" y="92" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">9</text>
+  <line x1="560" y1="66" x2="560" y2="74" stroke="#9BAABD"/>
+  <text x="560" y="92" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">10</text>
+  <circle cx="200" cy="70" r="7" fill="#244F83"/>
+  <circle cx="236" cy="70" r="7" fill="#244F83"/>
+  <circle cx="272" cy="70" r="7" fill="#244F83"/>
+  <circle cx="308" cy="70" r="7" fill="#244F83"/>
+  <circle cx="344" cy="70" r="7" fill="#244F83"/>
+  <circle cx="380" cy="70" r="7" fill="#ffffff" stroke="#e03131" stroke-width="2"/>
+  <text x="380" y="58" text-anchor="middle" font-size="13" font-weight="bold" fill="#e03131">끝(제외)</text>
+  <text x="20" y="130" font-family="Consolas,'Courier New',monospace" font-size="14" font-weight="bold" fill="#1f2d3d">range(2, 6)</text>
+  <text x="20" y="148" font-size="13" fill="#B77A3E">→ 2, 3, 4, 5</text>
+  <line x1="188" y1="126" x2="572" y2="126" stroke="#9BAABD" stroke-width="1.3"/>
+  <line x1="200" y1="122" x2="200" y2="130" stroke="#9BAABD"/>
+  <text x="200" y="148" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">0</text>
+  <line x1="236" y1="122" x2="236" y2="130" stroke="#9BAABD"/>
+  <text x="236" y="148" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">1</text>
+  <line x1="272" y1="122" x2="272" y2="130" stroke="#9BAABD"/>
+  <text x="272" y="148" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">2</text>
+  <line x1="308" y1="122" x2="308" y2="130" stroke="#9BAABD"/>
+  <text x="308" y="148" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">3</text>
+  <line x1="344" y1="122" x2="344" y2="130" stroke="#9BAABD"/>
+  <text x="344" y="148" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">4</text>
+  <line x1="380" y1="122" x2="380" y2="130" stroke="#9BAABD"/>
+  <text x="380" y="148" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">5</text>
+  <line x1="416" y1="122" x2="416" y2="130" stroke="#9BAABD"/>
+  <text x="416" y="148" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">6</text>
+  <line x1="452" y1="122" x2="452" y2="130" stroke="#9BAABD"/>
+  <text x="452" y="148" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">7</text>
+  <line x1="488" y1="122" x2="488" y2="130" stroke="#9BAABD"/>
+  <text x="488" y="148" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">8</text>
+  <line x1="524" y1="122" x2="524" y2="130" stroke="#9BAABD"/>
+  <text x="524" y="148" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">9</text>
+  <line x1="560" y1="122" x2="560" y2="130" stroke="#9BAABD"/>
+  <text x="560" y="148" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">10</text>
+  <circle cx="272" cy="126" r="7" fill="#244F83"/>
+  <circle cx="308" cy="126" r="7" fill="#244F83"/>
+  <circle cx="344" cy="126" r="7" fill="#244F83"/>
+  <circle cx="380" cy="126" r="7" fill="#244F83"/>
+  <circle cx="416" cy="126" r="7" fill="#ffffff" stroke="#e03131" stroke-width="2"/>
+  <text x="416" y="114" text-anchor="middle" font-size="13" font-weight="bold" fill="#e03131">끝(제외)</text>
+  <text x="20" y="186" font-family="Consolas,'Courier New',monospace" font-size="14" font-weight="bold" fill="#1f2d3d">range(1, 10, 3)</text>
+  <text x="20" y="204" font-size="13" fill="#B77A3E">→ 1, 4, 7</text>
+  <line x1="188" y1="182" x2="572" y2="182" stroke="#9BAABD" stroke-width="1.3"/>
+  <line x1="200" y1="178" x2="200" y2="186" stroke="#9BAABD"/>
+  <text x="200" y="204" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">0</text>
+  <line x1="236" y1="178" x2="236" y2="186" stroke="#9BAABD"/>
+  <text x="236" y="204" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">1</text>
+  <line x1="272" y1="178" x2="272" y2="186" stroke="#9BAABD"/>
+  <text x="272" y="204" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">2</text>
+  <line x1="308" y1="178" x2="308" y2="186" stroke="#9BAABD"/>
+  <text x="308" y="204" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">3</text>
+  <line x1="344" y1="178" x2="344" y2="186" stroke="#9BAABD"/>
+  <text x="344" y="204" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">4</text>
+  <line x1="380" y1="178" x2="380" y2="186" stroke="#9BAABD"/>
+  <text x="380" y="204" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">5</text>
+  <line x1="416" y1="178" x2="416" y2="186" stroke="#9BAABD"/>
+  <text x="416" y="204" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">6</text>
+  <line x1="452" y1="178" x2="452" y2="186" stroke="#9BAABD"/>
+  <text x="452" y="204" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">7</text>
+  <line x1="488" y1="178" x2="488" y2="186" stroke="#9BAABD"/>
+  <text x="488" y="204" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">8</text>
+  <line x1="524" y1="178" x2="524" y2="186" stroke="#9BAABD"/>
+  <text x="524" y="204" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">9</text>
+  <line x1="560" y1="178" x2="560" y2="186" stroke="#9BAABD"/>
+  <text x="560" y="204" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">10</text>
+  <path d="M244,174 Q290,152 336,173" fill="none" stroke="#B77A3E" stroke-width="1.4" marker-end="url(#o)"/>
+  <path d="M352,174 Q398,152 444,173" fill="none" stroke="#B77A3E" stroke-width="1.4" marker-end="url(#o)"/>
+  <circle cx="236" cy="182" r="7" fill="#244F83"/>
+  <circle cx="344" cy="182" r="7" fill="#244F83"/>
+  <circle cx="452" cy="182" r="7" fill="#244F83"/>
+  <circle cx="560" cy="182" r="7" fill="#ffffff" stroke="#e03131" stroke-width="2"/>
+  <text x="572" y="186" font-size="13" font-weight="bold" fill="#e03131">끝(제외)</text>
+  <text x="20" y="242" font-family="Consolas,'Courier New',monospace" font-size="14" font-weight="bold" fill="#1f2d3d">range(10, 0, -3)</text>
+  <text x="20" y="260" font-size="13" fill="#B77A3E">→ 10, 7, 4, 1</text>
+  <line x1="188" y1="238" x2="572" y2="238" stroke="#9BAABD" stroke-width="1.3"/>
+  <line x1="200" y1="234" x2="200" y2="242" stroke="#9BAABD"/>
+  <text x="200" y="260" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">0</text>
+  <line x1="236" y1="234" x2="236" y2="242" stroke="#9BAABD"/>
+  <text x="236" y="260" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">1</text>
+  <line x1="272" y1="234" x2="272" y2="242" stroke="#9BAABD"/>
+  <text x="272" y="260" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">2</text>
+  <line x1="308" y1="234" x2="308" y2="242" stroke="#9BAABD"/>
+  <text x="308" y="260" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">3</text>
+  <line x1="344" y1="234" x2="344" y2="242" stroke="#9BAABD"/>
+  <text x="344" y="260" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">4</text>
+  <line x1="380" y1="234" x2="380" y2="242" stroke="#9BAABD"/>
+  <text x="380" y="260" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">5</text>
+  <line x1="416" y1="234" x2="416" y2="242" stroke="#9BAABD"/>
+  <text x="416" y="260" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">6</text>
+  <line x1="452" y1="234" x2="452" y2="242" stroke="#9BAABD"/>
+  <text x="452" y="260" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">7</text>
+  <line x1="488" y1="234" x2="488" y2="242" stroke="#9BAABD"/>
+  <text x="488" y="260" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">8</text>
+  <line x1="524" y1="234" x2="524" y2="242" stroke="#9BAABD"/>
+  <text x="524" y="260" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">9</text>
+  <line x1="560" y1="234" x2="560" y2="242" stroke="#9BAABD"/>
+  <text x="560" y="260" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#9BAABD">10</text>
+  <path d="M552,230 Q506,208 460,229" fill="none" stroke="#B77A3E" stroke-width="1.4" marker-end="url(#o)"/>
+  <path d="M444,230 Q398,208 352,229" fill="none" stroke="#B77A3E" stroke-width="1.4" marker-end="url(#o)"/>
+  <path d="M336,230 Q290,208 244,229" fill="none" stroke="#B77A3E" stroke-width="1.4" marker-end="url(#o)"/>
+  <circle cx="560" cy="238" r="7" fill="#244F83"/>
+  <circle cx="452" cy="238" r="7" fill="#244F83"/>
+  <circle cx="344" cy="238" r="7" fill="#244F83"/>
+  <circle cx="236" cy="238" r="7" fill="#244F83"/>
+  <circle cx="200" cy="238" r="7" fill="#ffffff" stroke="#e03131" stroke-width="2"/>
+  <text x="200" y="226" text-anchor="middle" font-size="13" font-weight="bold" fill="#e03131">끝(제외)</text>
+  <g font-size="13" fill="#5B6B7F"><circle cx="210" cy="286" r="6" fill="#244F83"/><text x="222" y="290">만들어지는 수</text><circle cx="330" cy="286" r="6" fill="#ffffff" stroke="#e03131" stroke-width="2"/><text x="342" y="290">끝 값(포함 안 함)</text></g>
+</svg>

@@ -44,6 +44,8 @@ Java의 자료형은 크게 **기본형(Primitive Type)** 과 **참조형(Refere
 > "기본형은 무엇인가"를 묻는 문제에서 **배열형·클래스형·인터페이스형**은 모두 참조형이므로 고르면 안 됩니다. 보기 중 **논리형(boolean)** 이나 정수형·실수형·문자형이 기본형입니다. `String`도 기본형이 아니라 **클래스(참조형)** 입니다.
 {: .prompt-tip }
 
+![기본형 변수에는 값이, 참조형 변수에는 객체를 가리키는 참조가 저장되는 모습](/assets/img/posts/2026-12-12-oa-41-primitive-reference.svg){: width="640" height="250" }
+
 ## 1.2 기본 자료형 8가지
 
 | 분류 | 예약어 | 크기 | 값의 범위·비고 |
@@ -725,6 +727,8 @@ public class Main {
 | 첫째 줄 | 값을 넣지 않은 arr[0]·arr[2]·arr[4]는 기본값 0, arr[3] = 7 × 2 = 14 |
 | 둘째 줄 | 길이 3, 합 225, 평균 225 / 3 = 75(정수 나눗셈) |
 | 셋째 줄 | 2행, 3열, m[1][2]는 둘째 행의 셋째 값 6 |
+
+![Java 2차원 배열 m이 두 행 배열을 가리키는 구조와 m.length, m[0].length, m[1][2]](/assets/img/posts/2026-12-12-oa-41-java-2d-array.svg){: width="620" height="270" }
 
 > 길이 5인 배열의 마지막 인덱스는 **4**입니다. `arr[5]`에 접근하면 실행 중 `ArrayIndexOutOfBoundsException` 예외가 납니다. 반복문 조건을 `i <= arr.length`로 쓰는 실수를 조심합니다.
 {: .prompt-tip }

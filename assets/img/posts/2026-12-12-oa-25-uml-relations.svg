@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 380" width="660" height="380" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="330" y="30" text-anchor="middle" font-size="17" font-weight="bold" fill="#244F83">UML 관계 7가지: 선 모양 + 머리 모양</text>
+
+  <g stroke="#E3E8EF" stroke-width="1">
+    <line x1="15" y1="93" x2="645" y2="93"/><line x1="15" y1="139" x2="645" y2="139"/><line x1="15" y1="185" x2="645" y2="185"/>
+    <line x1="15" y1="231" x2="645" y2="231"/><line x1="15" y1="277" x2="645" y2="277"/><line x1="15" y1="323" x2="645" y2="323"/>
+  </g>
+
+  <!-- names -->
+  <g font-size="14" font-weight="bold" fill="#244F83">
+    <text x="20" y="75">단방향 연관</text>
+    <text x="20" y="121">양방향 연관</text>
+    <text x="20" y="167">의존</text>
+    <text x="20" y="213">일반화(상속)</text>
+    <text x="20" y="259">실체화</text>
+    <text x="20" y="305">집합</text>
+    <text x="20" y="351">포함</text>
+  </g>
+
+  <!-- boxes -->
+  <g fill="#EAF1FB" stroke="#5B6B7F">
+    <rect x="170" y="57" width="80" height="26"/><rect x="360" y="57" width="80" height="26"/>
+    <rect x="170" y="103" width="80" height="26"/><rect x="360" y="103" width="80" height="26"/>
+    <rect x="170" y="149" width="80" height="26"/><rect x="360" y="149" width="80" height="26"/>
+    <rect x="170" y="195" width="80" height="26"/><rect x="360" y="195" width="80" height="26"/>
+    <rect x="170" y="241" width="80" height="26"/><rect x="360" y="241" width="80" height="26"/>
+    <rect x="170" y="287" width="80" height="26"/><rect x="360" y="287" width="80" height="26"/>
+    <rect x="170" y="333" width="80" height="26"/><rect x="360" y="333" width="80" height="26"/>
+  </g>
+  <g font-size="13" text-anchor="middle" fill="#1f2d3d">
+    <text x="210" y="75">A</text><text x="400" y="75">B</text>
+    <text x="210" y="121">A</text><text x="400" y="121">B</text>
+    <text x="210" y="167">A</text><text x="400" y="167">B</text>
+    <text x="210" y="213">자식</text><text x="400" y="213">부모</text>
+    <text x="210" y="259">클래스</text><text x="400" y="259">인터페이스</text>
+    <text x="210" y="305">전체</text><text x="400" y="305">부분</text>
+    <text x="210" y="351">전체</text><text x="400" y="351">부분</text>
+  </g>
+
+  <g stroke="#244F83" stroke-width="1.8" fill="none">
+    <!-- 1 unidirectional -->
+    <line x1="250" y1="70" x2="359" y2="70"/>
+    <path d="M346,63 L359,70 L346,77"/>
+    <!-- 2 bidirectional -->
+    <line x1="250" y1="116" x2="360" y2="116"/>
+    <!-- 3 dependency -->
+    <line x1="250" y1="162" x2="358" y2="162" stroke-dasharray="6 4"/>
+    <path d="M346,155 L359,162 L346,169"/>
+    <!-- 4 generalization -->
+    <line x1="250" y1="208" x2="344" y2="208"/>
+    <path d="M344,199 L360,208 L344,217 z" fill="#ffffff"/>
+    <!-- 5 realization -->
+    <line x1="250" y1="254" x2="344" y2="254" stroke-dasharray="6 4"/>
+    <path d="M344,245 L360,254 L344,263 z" fill="#ffffff"/>
+    <!-- 6 aggregation -->
+    <path d="M250,300 L265,293 L280,300 L265,307 z" fill="#ffffff"/>
+    <line x1="280" y1="300" x2="360" y2="300"/>
+    <!-- 7 composition -->
+    <path d="M250,346 L265,339 L280,346 L265,353 z" fill="#244F83"/>
+    <line x1="280" y1="346" x2="360" y2="346"/>
+  </g>
+
+  <g font-size="13" fill="#5B6B7F">
+    <text x="455" y="75">실선 + 열린 화살표</text>
+    <text x="455" y="121">실선만(서로 앎)</text>
+    <text x="455" y="167">점선 + 열린 화살표</text>
+    <text x="455" y="213">실선 + 빈 삼각형</text>
+    <text x="455" y="259">점선 + 빈 삼각형</text>
+    <text x="455" y="305">실선 + 빈 마름모(전체 쪽)</text>
+    <text x="455" y="351">실선 + 찬 마름모(전체 쪽)</text>
+  </g>
+</svg>

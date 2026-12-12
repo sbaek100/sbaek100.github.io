@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="330" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">같은 시간에 보내는 비트 수: 모노비트와 디비트</text>
+<text x="20" y="78" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold">모노비트</text>
+<text x="20" y="98" font-size="13" fill="#5B6B7F" text-anchor="start">신호당 1비트</text>
+<rect x="140" y="64" width="60" height="40" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="170" y="89.4" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold">1</text>
+<rect x="200" y="64" width="60" height="40" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="230" y="89.4" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold">0</text>
+<rect x="260" y="64" width="60" height="40" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="290" y="89.4" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold">1</text>
+<rect x="320" y="64" width="60" height="40" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="350" y="89.4" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold">1</text>
+<rect x="380" y="64" width="60" height="40" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="410" y="89.4" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold">0</text>
+<rect x="440" y="64" width="60" height="40" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="470" y="89.4" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold">1</text>
+<rect x="500" y="64" width="60" height="40" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="530" y="89.4" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold">0</text>
+<rect x="560" y="64" width="60" height="40" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="590" y="89.4" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold">0</text>
+<text x="20" y="152" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold">디비트</text>
+<text x="20" y="172" font-size="13" fill="#5B6B7F" text-anchor="start">신호당 2비트</text>
+<rect x="140" y="138" width="120" height="40" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="200" y="163.4" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold">10</text>
+<rect x="260" y="138" width="120" height="40" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="320" y="163.4" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold">11</text>
+<rect x="380" y="138" width="120" height="40" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="440" y="163.4" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold">01</text>
+<rect x="500" y="138" width="120" height="40" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="560" y="163.4" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold">00</text>
+<path d="M140,186 L140,192 L620,192 L620,186" fill="none" stroke="#5B6B7F" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="380" y="209" font-size="13" fill="#1f2933" text-anchor="middle">같은 시간 (네모 한 칸 = 단위 신호 하나 = 신호 변화 1번)</text>
+<text x="20" y="244" font-size="14" fill="#1f2933" text-anchor="start">모노비트: 신호 변화 8번으로 8비트 → bps = baud</text>
+<text x="20" y="268" font-size="14" fill="#1f2933" text-anchor="start">디비트: 신호 변화 4번으로 8비트 → bps = 2 × baud</text>
+<text x="20" y="292" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold">예 1: 1,200 baud × 2비트 = 2,400 bps</text>
+</svg>

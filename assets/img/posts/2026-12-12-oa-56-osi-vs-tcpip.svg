@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 322" width="660" height="322" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="330" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">OSI 7계층과 TCP/IP 4계층의 대응</text>
+<text x="110" y="58" font-size="14" fill="#5B6B7F" text-anchor="middle" font-weight="bold">OSI 7계층</text>
+<text x="300" y="58" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">TCP/IP 4계층</text>
+<text x="522" y="58" font-size="14" fill="#5B6B7F" text-anchor="middle" font-weight="bold">대표 프로토콜</text>
+<rect x="20" y="70" width="180" height="34" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="110" y="92.04" font-size="14" fill="#1f2933" text-anchor="middle">7 응용 계층</text>
+<rect x="20" y="104" width="180" height="34" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="110" y="126.04" font-size="14" fill="#1f2933" text-anchor="middle">6 표현 계층</text>
+<rect x="20" y="138" width="180" height="34" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="110" y="160.04" font-size="14" fill="#1f2933" text-anchor="middle">5 세션 계층</text>
+<rect x="20" y="172" width="180" height="34" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="110" y="194.04" font-size="14" fill="#1f2933" text-anchor="middle">4 전송 계층</text>
+<rect x="20" y="206" width="180" height="34" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="110" y="228.04" font-size="14" fill="#1f2933" text-anchor="middle">3 네트워크 계층</text>
+<rect x="20" y="240" width="180" height="34" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="110" y="262.04" font-size="14" fill="#1f2933" text-anchor="middle">2 데이터 링크 계층</text>
+<rect x="20" y="274" width="180" height="34" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="110" y="296.04" font-size="14" fill="#1f2933" text-anchor="middle">1 물리 계층</text>
+<rect x="220" y="72" width="160" height="98" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/>
+<text x="300" y="126.4" font-size="15" fill="#244F83" text-anchor="middle">응용 계층</text>
+<rect x="400" y="72" width="245" height="98" rx="4" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="522" y="116.18" font-size="13" fill="#1f2933" text-anchor="middle">FTP, SMTP, SNMP,</text>
+<text x="522" y="135.18" font-size="13" fill="#1f2933" text-anchor="middle">Telnet, HTTP, DNS</text>
+<line x1="200" y1="121" x2="220" y2="121" stroke="#9BAABD" stroke-width="1"/>
+<rect x="220" y="174" width="160" height="30" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/>
+<text x="300" y="194.4" font-size="15" fill="#244F83" text-anchor="middle">전송 계층</text>
+<rect x="400" y="174" width="245" height="30" rx="4" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="522" y="193.68" font-size="13" fill="#1f2933" text-anchor="middle">TCP, UDP</text>
+<line x1="200" y1="189" x2="220" y2="189" stroke="#9BAABD" stroke-width="1"/>
+<rect x="220" y="208" width="160" height="30" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/>
+<text x="300" y="228.4" font-size="15" fill="#244F83" text-anchor="middle">인터넷 계층</text>
+<rect x="400" y="208" width="245" height="30" rx="4" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="522" y="227.68" font-size="13" fill="#1f2933" text-anchor="middle">IP, <tspan fill="#e03131" font-weight="bold">ICMP</tspan>, IGMP, ARP, RARP</text>
+<line x1="200" y1="223" x2="220" y2="223" stroke="#9BAABD" stroke-width="1"/>
+<rect x="220" y="242" width="160" height="64" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/>
+<text x="300" y="279.4" font-size="15" fill="#244F83" text-anchor="middle">링크 계층</text>
+<rect x="400" y="242" width="245" height="64" rx="4" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="522" y="269.18" font-size="13" fill="#1f2933" text-anchor="middle"><tspan fill="#e03131" font-weight="bold">Ethernet</tspan>, IEEE 802, <tspan fill="#e03131" font-weight="bold">HDLC</tspan>,</text>
+<text x="522" y="288.18" font-size="13" fill="#1f2933" text-anchor="middle">X.25, RS-232C</text>
+<line x1="200" y1="274" x2="220" y2="274" stroke="#9BAABD" stroke-width="1"/>
+</svg>

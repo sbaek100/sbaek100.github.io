@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+  </defs>
+  <text x="330" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#244F83">코루틴: 두 모듈이 제어를 주고받으며 번갈아 실행</text>
+
+  <g stroke="#9BAABD" stroke-dasharray="4 4">
+    <line x1="100" y1="90" x2="640" y2="90"/><line x1="100" y1="190" x2="640" y2="190"/>
+  </g>
+  <g font-family="Consolas,'Courier New',monospace" font-size="14" font-weight="bold">
+    <text x="15" y="95" fill="#244F83">producer</text>
+    <text x="15" y="195" fill="#B77A3E">consumer</text>
+  </g>
+
+  <g fill="#EAF1FB" stroke="#244F83" stroke-width="1.5">
+    <rect x="110" y="74" width="70" height="32" rx="4"/><rect x="290" y="74" width="70" height="32" rx="4"/><rect x="470" y="74" width="70" height="32" rx="4"/>
+  </g>
+  <g fill="#FFF6EC" stroke="#B77A3E" stroke-width="1.5">
+    <rect x="200" y="174" width="70" height="32" rx="4"/><rect x="380" y="174" width="70" height="32" rx="4"/><rect x="560" y="174" width="70" height="32" rx="4"/>
+  </g>
+  <g font-family="Consolas,'Courier New',monospace" font-size="13" text-anchor="middle" fill="#1f2d3d">
+    <text x="145" y="95">make A</text><text x="325" y="95">make B</text><text x="505" y="95">make C</text>
+    <text x="235" y="195">use A</text><text x="415" y="195">use B</text><text x="595" y="195">use C</text>
+  </g>
+
+  <g fill="none" stroke-width="1.8">
+    <line x1="168" y1="107" x2="212" y2="171" stroke="#B77A3E" marker-end="url(#o)"/>
+    <line x1="348" y1="107" x2="392" y2="171" stroke="#B77A3E" marker-end="url(#o)"/>
+    <line x1="528" y1="107" x2="572" y2="171" stroke="#B77A3E" marker-end="url(#o)"/>
+    <line x1="258" y1="173" x2="302" y2="109" stroke="#244F83" marker-end="url(#b)"/>
+    <line x1="438" y1="173" x2="482" y2="109" stroke="#244F83" marker-end="url(#b)"/>
+  </g>
+  <g font-size="13" font-weight="bold">
+    <text x="150" y="150" fill="#B77A3E">yield</text>
+    <text x="330" y="150" fill="#B77A3E">yield</text>
+    <text x="510" y="150" fill="#B77A3E">yield</text>
+    <text x="284" y="150" fill="#244F83">재개</text>
+    <text x="464" y="150" fill="#244F83">재개</text>
+  </g>
+  <text x="325" y="64" text-anchor="middle" font-size="13" fill="#244F83">멈췄던 반복문 안에서 이어서</text>
+
+  <line x1="110" y1="226" x2="640" y2="226" stroke="#9BAABD" stroke-width="1.5" marker-end="url(#g)"/>
+  <text x="616" y="244" font-size="13" fill="#9BAABD">시간</text>
+
+  <g font-size="13" fill="#1f2d3d">
+    <text x="20" y="266"><tspan font-weight="bold" fill="#5B6B7F">서브루틴</tspan>: 호출될 때마다 처음부터 끝까지 실행한 뒤 복귀(주종 관계)</text>
+    <text x="20" y="288"><tspan font-weight="bold" fill="#244F83">코루틴</tspan>: 제어를 넘겼다가 다시 받으면 멈춘 곳부터 이어서 실행(대등 관계)</text>
+  </g>
+</svg>

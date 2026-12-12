@@ -257,6 +257,8 @@ for (initialization; condition; increment) {
 
 실행 순서는 **① → ② → ③ → ④ → ② → ③ → ④ → … → ②(거짓) → 종료**입니다.
 
+![for (i = 1; i <= 10; i = i + 2) 문의 ① 초기식, ② 조건식, ③ 본문, ④ 증감식 실행 순서](/assets/img/posts/2026-12-12-oa-35-for-flow.svg){: width="660" height="370" }
+
 **예 1 — 1부터 10까지 홀수의 합**
 
 ```c
@@ -407,6 +409,8 @@ do {
     statements;
 } while (condition);
 ```
+
+![조건을 먼저 검사하는 while 문과 본문을 먼저 실행하는 do-while 문의 순서도 비교](/assets/img/posts/2026-12-12-oa-35-while-dowhile.svg){: width="620" height="320" }
 
 ## 4.3 세 반복문 비교
 

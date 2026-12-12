@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 260" width="660" height="260" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker></defs>
+<rect x="20" y="30" width="30" height="28" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/><text x="35" y="49" font-size="14"  fill="#222" text-anchor="middle"></text>
+<rect x="50" y="30" width="90" height="28" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/><text x="95" y="49" font-size="14"  fill="#5B6B7F" text-anchor="middle">A</text>
+<rect x="140" y="30" width="90" height="28" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/><text x="185" y="49" font-size="14"  fill="#5B6B7F" text-anchor="middle">B</text>
+<rect x="230" y="30" width="90" height="28" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/><text x="275" y="49" font-size="14"  fill="#5B6B7F" text-anchor="middle">C</text>
+<rect x="20" y="58" width="30" height="32" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/><text x="35" y="79" font-size="14"  fill="#5B6B7F" text-anchor="middle">1</text>
+<rect x="50" y="58" width="90" height="32" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="95" y="79" font-size="14" font-weight="bold" fill="#222" text-anchor="middle">코드</text>
+<rect x="140" y="58" width="90" height="32" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="185" y="79" font-size="14" font-weight="bold" fill="#222" text-anchor="middle">품명</text>
+<rect x="230" y="58" width="90" height="32" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="275" y="79" font-size="14" font-weight="bold" fill="#222" text-anchor="middle">단가</text>
+<rect x="20" y="90" width="30" height="32" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/><text x="35" y="111" font-size="14"  fill="#5B6B7F" text-anchor="middle">2</text>
+<rect x="50" y="90" width="90" height="32" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/><text x="95" y="111" font-size="14"  fill="#222" text-anchor="middle">P01</text>
+<rect x="140" y="90" width="90" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/><text x="185" y="111" font-size="14"  fill="#222" text-anchor="middle">Pen</text>
+<rect x="230" y="90" width="90" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/><text x="275" y="111" font-size="14"  fill="#222" text-anchor="middle">1500</text>
+<rect x="20" y="122" width="30" height="32" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/><text x="35" y="143" font-size="14"  fill="#5B6B7F" text-anchor="middle">3</text>
+<rect x="50" y="122" width="90" height="32" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/><text x="95" y="143" font-size="14"  fill="#222" text-anchor="middle">P02</text>
+<rect x="140" y="122" width="90" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/><text x="185" y="143" font-size="14"  fill="#222" text-anchor="middle">Note</text>
+<rect x="230" y="122" width="90" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/><text x="275" y="143" font-size="14"  fill="#222" text-anchor="middle">3000</text>
+<rect x="20" y="154" width="30" height="32" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/><text x="35" y="175" font-size="14"  fill="#5B6B7F" text-anchor="middle">4</text>
+<rect x="50" y="154" width="90" height="32" fill="#FFE3E3" stroke="#9BAABD" stroke-width="1"/><text x="95" y="175" font-size="14" font-weight="bold" fill="#e03131" text-anchor="middle">P03</text>
+<rect x="140" y="154" width="90" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/><text x="185" y="175" font-size="14"  fill="#222" text-anchor="middle">Bag</text>
+<rect x="230" y="154" width="90" height="32" fill="#e03131" stroke="#9BAABD" stroke-width="1"/><text x="275" y="175" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">25000</text>
+<rect x="20" y="186" width="30" height="32" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/><text x="35" y="207" font-size="14"  fill="#5B6B7F" text-anchor="middle">5</text>
+<rect x="50" y="186" width="90" height="32" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/><text x="95" y="207" font-size="14"  fill="#222" text-anchor="middle">P04</text>
+<rect x="140" y="186" width="90" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/><text x="185" y="207" font-size="14"  fill="#222" text-anchor="middle">Cup</text>
+<rect x="230" y="186" width="90" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/><text x="275" y="207" font-size="14"  fill="#222" text-anchor="middle">8000</text>
+<rect x="50" y="90" width="270" height="128" fill="none" stroke="#244F83" stroke-width="2.5" stroke-dasharray="7 4"/>
+<text x="95" y="240" font-size="13" fill="#244F83" text-anchor="middle">1번째 열</text>
+<text x="185" y="240" font-size="13" fill="#244F83" text-anchor="middle">2번째 열</text>
+<text x="275" y="240" font-size="13" fill="#244F83" text-anchor="middle">3번째 열</text>
+<path d="M60,96 V178" stroke="#e03131" stroke-width="2.2" marker-end="url(#r)"/>
+<path d="M102,182 H270" stroke="#e03131" stroke-width="2.2" marker-end="url(#r)"/>
+<text x="345" y="56" font-size="14" fill="#244F83" font-weight="bold">=VLOOKUP("P03", A2:C5, 3, FALSE)</text>
+<text x="345" y="96" font-size="14" fill="#222">① 범위(A2:C5)의 <tspan fill="#e03131" font-weight="bold">첫 열</tspan>에서 P03을 찾음</text>
+<text x="345" y="124" font-size="14" fill="#222">② 같은 <tspan font-weight="bold">행</tspan>에서 범위의 <tspan fill="#e03131" font-weight="bold">3번째 열</tspan>로 이동</text>
+<text x="345" y="152" font-size="14" fill="#222">③ 결과: <tspan fill="#e03131" font-weight="bold">25000</tspan></text>
+<text x="345" y="190" font-size="13" fill="#5B6B7F">FALSE(0) = 정확히 일치하는 값만 찾음</text>
+<text x="345" y="210" font-size="13" fill="#5B6B7F">열 번호는 시트 열(A·B·C)이 아니라 범위 안의 순서</text>
+</svg>

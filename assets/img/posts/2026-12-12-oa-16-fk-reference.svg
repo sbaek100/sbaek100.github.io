@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 260" width="680" height="260" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker><marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker></defs>
+<text x="20" y="32" font-size="15" font-weight="bold" fill="#244F83">학생 (참조되는 릴레이션)</text>
+<rect x="20" y="40" width="120" height="28" fill="#244F83" stroke="#244F83"/><text x="80" y="59" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">학번 (기본키)</text>
+<rect x="20" y="68" width="120" height="28" fill="#ffffff" stroke="#9BAABD"/><text x="80" y="87" font-size="13" fill="#222" text-anchor="middle">1</text>
+<rect x="20" y="96" width="120" height="28" fill="#ffffff" stroke="#9BAABD"/><text x="80" y="115" font-size="13" fill="#222" text-anchor="middle">2</text>
+<rect x="20" y="124" width="120" height="28" fill="#ffffff" stroke="#9BAABD"/><text x="80" y="143" font-size="13" fill="#222" text-anchor="middle">3</text>
+<text x="330" y="32" font-size="15" font-weight="bold" fill="#244F83">수강 (참조하는 릴레이션)</text>
+<rect x="330" y="40" width="110" height="28" fill="#F6E7D7" stroke="#244F83"/><text x="385" y="59" font-size="13" font-weight="bold" fill="#B77A3E" text-anchor="middle">학번 (외래키)</text>
+<rect x="440" y="40" width="110" height="28" fill="#244F83" stroke="#244F83"/><text x="495" y="59" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">과목코드</text>
+<rect x="550" y="40" width="110" height="28" fill="#244F83" stroke="#244F83"/><text x="605" y="59" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">성적</text>
+<rect x="330" y="68" width="330" height="28" fill="#FFF5F5" stroke="#e03131" stroke-dasharray="5 3"/><text x="385" y="87" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">9</text><text x="495" y="87" font-size="13" fill="#e03131" text-anchor="middle">DB01</text><text x="605" y="87" font-size="13" fill="#e03131" text-anchor="middle">A</text>
+<rect x="330" y="110" width="330" height="28" fill="#EAF1FB" stroke="#244F83"/><text x="385" y="129" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">2</text><text x="495" y="129" font-size="13" text-anchor="middle">DB01</text><text x="605" y="129" font-size="13" text-anchor="middle">A</text>
+<path d="M330,124 C260,124 220,124 144,124" stroke="#244F83" stroke-width="2" fill="none" marker-end="url(#b)"/>
+<path d="M330,78 C270,78 230,54 146,54" stroke="#e03131" stroke-width="2" fill="none" stroke-dasharray="5 3"/>
+<text x="245" y="100" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">9는 학생에 없음 ✕</text>
+<text x="330" y="172" font-size="14" fill="#222">(9, DB01, A) 삽입 → <tspan fill="#e03131" font-weight="bold">거부</tspan>  참조할 수 없는 값</text>
+<text x="330" y="196" font-size="14" fill="#222">(2, DB01, A) 삽입 → <tspan fill="#244F83" font-weight="bold">허용</tspan>  학생에 학번 2가 있음</text>
+<text x="20" y="190" font-size="13" fill="#5B6B7F">학생에서 학번 1을 삭제하면 1을 참조하는</text>
+<text x="20" y="208" font-size="13" fill="#5B6B7F">수강 튜플이 없는 학생을 가리키게 된다</text>
+<text x="20" y="244" font-size="14" fill="#244F83" font-weight="bold">참조 무결성: 외래키 값은 참조되는 기본키 값과 같거나 널이어야 한다</text>
+</svg>

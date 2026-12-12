@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 255" width="680" height="255" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">공개키 암호(RSA)의 두 가지 쓰임</text>
+<text x="20" y="60" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold">기밀성(내용 숨기기)</text>
+<rect x="20" y="70" width="66" height="40" rx="6" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="53" y="94.68" font-size="13" fill="#1f2933" text-anchor="middle">송신자</text>
+<line x1="88" y1="90" x2="108" y2="90" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#m-gray)"/>
+<rect x="110" y="70" width="176" height="40" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="198" y="94.68" font-size="13" fill="#1f2933" text-anchor="middle">수신자의 공개키로 암호화</text>
+<line x1="288" y1="90" x2="308" y2="90" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#m-gray)"/>
+<rect x="310" y="70" width="72" height="40" rx="6" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="346" y="94.68" font-size="13" fill="#1f2933" text-anchor="middle">암호문</text>
+<line x1="384" y1="90" x2="404" y2="90" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#m-gray)"/>
+<rect x="406" y="70" width="176" height="40" rx="6" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="494" y="94.68" font-size="13" fill="#1f2933" text-anchor="middle">수신자의 개인키로 복호화</text>
+<line x1="584" y1="90" x2="604" y2="90" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#m-gray)"/>
+<rect x="606" y="70" width="66" height="40" rx="6" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="639" y="94.68" font-size="13" fill="#1f2933" text-anchor="middle">수신자</text>
+<text x="20" y="152" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold">전자 서명(보낸 사람 증명)</text>
+<rect x="20" y="162" width="66" height="40" rx="6" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="53" y="186.68" font-size="13" fill="#1f2933" text-anchor="middle">송신자</text>
+<line x1="88" y1="182" x2="108" y2="182" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#m-gray)"/>
+<rect x="110" y="162" width="176" height="40" rx="6" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="198" y="186.68" font-size="13" fill="#1f2933" text-anchor="middle">송신자의 개인키로 서명</text>
+<line x1="288" y1="182" x2="308" y2="182" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#m-gray)"/>
+<rect x="310" y="162" width="72" height="40" rx="6" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="346" y="186.68" font-size="13" fill="#1f2933" text-anchor="middle">서명 문서</text>
+<line x1="384" y1="182" x2="404" y2="182" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#m-gray)"/>
+<rect x="406" y="162" width="176" height="40" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="494" y="186.68" font-size="13" fill="#1f2933" text-anchor="middle">송신자의 공개키로 확인</text>
+<line x1="584" y1="182" x2="604" y2="182" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#m-gray)"/>
+<rect x="606" y="162" width="66" height="40" rx="6" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="639" y="186.68" font-size="13" fill="#1f2933" text-anchor="middle">누구나</text>
+<rect x="160" y="226" width="16" height="16" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="184" y="238.68" font-size="13" fill="#1f2933" text-anchor="start">공개키: 누구나 앎</text>
+<rect x="360" y="226" width="16" height="16" rx="2" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="384" y="238.68" font-size="13" fill="#1f2933" text-anchor="start">개인키: 본인만 보관</text>
+</svg>

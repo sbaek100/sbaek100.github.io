@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" width="700" height="330" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker></defs>
+<text x="20" y="22" font-size="15" font-weight="bold" fill="#e03131">1:N 관계 → N쪽에 외래 키</text>
+<rect x="20" y="40" width="60" height="30" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/><text x="50" y="60" font-size="13" text-anchor="middle">부서</text>
+<path d="M80,55 H100" stroke="#244F83" stroke-width="1.6"/><text x="90" y="49" font-size="13" font-weight="bold" fill="#e03131" text-anchor="middle">1</text>
+<path d="M132,37 L164,55 L132,73 L100,55 Z" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/><text x="132" y="60" font-size="13" text-anchor="middle">소속</text>
+<path d="M164,55 H184" stroke="#244F83" stroke-width="1.6"/><text x="174" y="49" font-size="13" font-weight="bold" fill="#e03131" text-anchor="middle">N</text>
+<rect x="184" y="40" width="60" height="30" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/><text x="214" y="60" font-size="13" text-anchor="middle">사원</text>
+<path d="M140,82 V108" stroke="#5B6B7F" stroke-width="2" marker-end="url(#a)"/>
+<text x="20" y="132" font-size="14" font-weight="bold" fill="#244F83">Dept</text>
+<rect x="20" y="140" width="70" height="26" fill="#244F83" stroke="#244F83"/><text x="55" y="158" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">DeptNo</text>
+<rect x="20" y="166" width="70" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="55" y="184" font-size="13" fill="#222" text-anchor="middle">D1</text>
+<rect x="20" y="192" width="70" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="55" y="210" font-size="13" fill="#222" text-anchor="middle">D2</text>
+<text x="120" y="132" font-size="14" font-weight="bold" fill="#244F83">Emp</text>
+<rect x="120" y="140" width="70" height="26" fill="#244F83" stroke="#244F83"/><text x="155" y="158" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">EmpNo</text>
+<rect x="190" y="140" width="70" height="26" fill="#F6E7D7" stroke="#244F83"/><text x="225" y="158" font-size="13" font-weight="bold" fill="#B77A3E" text-anchor="middle">DeptNo</text>
+<rect x="120" y="166" width="70" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="155" y="184" font-size="13" fill="#222" text-anchor="middle">E1</text>
+<rect x="190" y="166" width="70" height="26" fill="#FFF8F0" stroke="#9BAABD"/><text x="225" y="184" font-size="13" fill="#222" text-anchor="middle">D1</text>
+<rect x="120" y="192" width="70" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="155" y="210" font-size="13" fill="#222" text-anchor="middle">E2</text>
+<rect x="190" y="192" width="70" height="26" fill="#FFF8F0" stroke="#9BAABD"/><text x="225" y="210" font-size="13" fill="#222" text-anchor="middle">D1</text>
+<rect x="120" y="218" width="70" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="155" y="236" font-size="13" fill="#222" text-anchor="middle">E3</text>
+<rect x="190" y="218" width="70" height="26" fill="#FFF8F0" stroke="#9BAABD"/><text x="225" y="236" font-size="13" fill="#222" text-anchor="middle">D2</text>
+<text x="20" y="270" font-size="13" fill="#5B6B7F">사원 쪽 DeptNo(외래 키)가</text>
+<text x="20" y="288" font-size="13" fill="#5B6B7F">부서 Dept의 DeptNo를 참조</text>
+<path d="M310,14 V310" stroke="#E3E7EC" stroke-width="2"/>
+<text x="330" y="22" font-size="15" font-weight="bold" fill="#e03131">N:M 관계 → 새 테이블</text>
+<rect x="330" y="40" width="60" height="30" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/><text x="360" y="60" font-size="13" text-anchor="middle">학생</text>
+<path d="M390,55 H410" stroke="#244F83" stroke-width="1.6"/><text x="400" y="49" font-size="13" font-weight="bold" fill="#e03131" text-anchor="middle">N</text>
+<path d="M442,37 L474,55 L442,73 L410,55 Z" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/><text x="442" y="60" font-size="13" text-anchor="middle">수강</text>
+<path d="M474,55 H494" stroke="#244F83" stroke-width="1.6"/><text x="484" y="49" font-size="13" font-weight="bold" fill="#e03131" text-anchor="middle">M</text>
+<rect x="494" y="40" width="60" height="30" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/><text x="524" y="60" font-size="13" text-anchor="middle">과목</text>
+<path d="M442,73 V83" stroke="#244F83" stroke-width="1.4"/><ellipse cx="442" cy="93" rx="30" ry="11" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/><text x="442" y="98" font-size="12" text-anchor="middle">성적</text>
+<path d="M442,108 V128" stroke="#5B6B7F" stroke-width="2" marker-end="url(#a)"/>
+<text x="330" y="152" font-size="14" font-weight="bold" fill="#244F83">Enroll</text>
+<rect x="330" y="160" width="80" height="26" fill="#F6E7D7" stroke="#244F83"/><text x="370" y="178" font-size="13" font-weight="bold" fill="#B77A3E" text-anchor="middle">StuNo</text>
+<rect x="410" y="160" width="80" height="26" fill="#F6E7D7" stroke="#244F83"/><text x="450" y="178" font-size="13" font-weight="bold" fill="#B77A3E" text-anchor="middle">Code</text>
+<rect x="490" y="160" width="80" height="26" fill="#244F83" stroke="#244F83"/><text x="530" y="178" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">Grade</text>
+<rect x="330" y="186" width="80" height="26" fill="#FFF8F0" stroke="#9BAABD"/><text x="370" y="204" font-size="13" fill="#222" text-anchor="middle">S1</text>
+<rect x="410" y="186" width="80" height="26" fill="#FFF8F0" stroke="#9BAABD"/><text x="450" y="204" font-size="13" fill="#222" text-anchor="middle">C1</text>
+<rect x="490" y="186" width="80" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="530" y="204" font-size="13" fill="#222" text-anchor="middle"></text>
+<rect x="330" y="212" width="80" height="26" fill="#FFF8F0" stroke="#9BAABD"/><text x="370" y="230" font-size="13" fill="#222" text-anchor="middle">S1</text>
+<rect x="410" y="212" width="80" height="26" fill="#FFF8F0" stroke="#9BAABD"/><text x="450" y="230" font-size="13" fill="#222" text-anchor="middle">C2</text>
+<rect x="490" y="212" width="80" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="530" y="230" font-size="13" fill="#222" text-anchor="middle"></text>
+<rect x="330" y="238" width="80" height="26" fill="#FFF8F0" stroke="#9BAABD"/><text x="370" y="256" font-size="13" fill="#222" text-anchor="middle">S2</text>
+<rect x="410" y="238" width="80" height="26" fill="#FFF8F0" stroke="#9BAABD"/><text x="450" y="256" font-size="13" fill="#222" text-anchor="middle">C1</text>
+<rect x="490" y="238" width="80" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="530" y="256" font-size="13" fill="#222" text-anchor="middle"></text>
+<text x="330" y="288" font-size="13" fill="#5B6B7F">양쪽 기본 키(StuNo, Code)를 모으고</text>
+<text x="330" y="306" font-size="13" fill="#5B6B7F">관계의 속성(Grade)도 함께 넣는다</text>
+</svg>

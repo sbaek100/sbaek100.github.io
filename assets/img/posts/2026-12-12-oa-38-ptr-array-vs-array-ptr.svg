@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+  </defs>
+  <text x="340" y="24" text-anchor="middle" font-size="17" font-weight="bold" fill="#244F83">포인터 배열과 배열 포인터</text>
+  <line x1="340" y1="38" x2="340" y2="290" stroke="#9BAABD" stroke-dasharray="5 4"/>
+
+  <g font-family="Consolas,'Courier New',monospace" font-size="15" font-weight="bold" text-anchor="middle">
+    <text x="170" y="56" fill="#244F83">int *pa[3];</text>
+    <text x="510" y="56" fill="#B77A3E">int (*rp)[3] = m;</text>
+  </g>
+  <g font-size="13" text-anchor="middle">
+    <text x="170" y="76" fill="#244F83">포인터 3개를 모은 <tspan font-weight="bold">배열</tspan></text>
+    <text x="510" y="76" fill="#B77A3E">한 행(int 3개)을 가리키는 <tspan font-weight="bold">포인터 1개</tspan></text>
+  </g>
+
+  <!-- left: pointer array -->
+  <g stroke="#244F83" stroke-width="1.4">
+    <rect x="30" y="96" width="50" height="34" fill="#244F83"/><rect x="80" y="96" width="70" height="34" fill="#FFF6EC"/>
+    <rect x="30" y="130" width="50" height="34" fill="#244F83"/><rect x="80" y="130" width="70" height="34" fill="#FFF6EC"/>
+    <rect x="30" y="164" width="50" height="34" fill="#244F83"/><rect x="80" y="164" width="70" height="34" fill="#FFF6EC"/>
+    <rect x="230" y="96" width="30" height="34" fill="#5B6B7F" stroke="#5B6B7F"/><rect x="260" y="96" width="50" height="34" fill="#EAF1FB"/>
+    <rect x="230" y="138" width="30" height="34" fill="#5B6B7F" stroke="#5B6B7F"/><rect x="260" y="138" width="50" height="34" fill="#EAF1FB"/>
+    <rect x="230" y="180" width="30" height="34" fill="#5B6B7F" stroke="#5B6B7F"/><rect x="260" y="180" width="50" height="34" fill="#EAF1FB"/>
+  </g>
+  <g font-family="Consolas,'Courier New',monospace" font-size="13" text-anchor="middle">
+    <g fill="#ffffff" font-weight="bold"><text x="55" y="118">pa[0]</text><text x="55" y="152">pa[1]</text><text x="55" y="186">pa[2]</text>
+      <text x="245" y="118">x</text><text x="245" y="160">y</text><text x="245" y="202">z</text></g>
+    <g fill="#B77A3E"><text x="115" y="118">0x100</text><text x="115" y="152">0x104</text><text x="115" y="186">0x108</text></g>
+    <g fill="#1f2d3d" font-size="15" font-weight="bold"><text x="285" y="119">1</text><text x="285" y="161">2</text><text x="285" y="203">3</text></g>
+    <g fill="#5B6B7F" font-size="13"><text x="170" y="234">x, y, z의 주소: 0x100, 0x104, 0x108</text></g>
+  </g>
+  <g stroke="#e03131" stroke-width="1.7" fill="none">
+    <line x1="152" y1="113" x2="227" y2="113" marker-end="url(#r)"/>
+    <line x1="152" y1="147" x2="227" y2="155" marker-end="url(#r)"/>
+    <line x1="152" y1="181" x2="227" y2="197" marker-end="url(#r)"/>
+  </g>
+  <g font-size="13" fill="#1f2d3d">
+    <text x="30" y="254"><tspan font-family="Consolas,'Courier New',monospace">*pa[1]</tspan> = y의 값 2</text>
+    <text x="30" y="276">sizeof(pa) = 8 × 3 = <tspan font-weight="bold">24</tspan> (64비트)</text>
+  </g>
+
+  <!-- right: array pointer -->
+  <rect x="360" y="96" width="40" height="34" fill="#B77A3E"/>
+  <rect x="400" y="96" width="60" height="34" fill="#FFF6EC" stroke="#B77A3E" stroke-width="1.4"/>
+  <g font-family="Consolas,'Courier New',monospace" font-size="13" text-anchor="middle">
+    <text x="380" y="118" fill="#ffffff" font-weight="bold">rp</text>
+    <text x="430" y="118" fill="#B77A3E">m</text>
+  </g>
+  <g stroke="#244F83" stroke-width="1.4" fill="#EAF1FB">
+    <rect x="500" y="96" width="50" height="34"/><rect x="550" y="96" width="50" height="34"/><rect x="600" y="96" width="50" height="34"/>
+    <rect x="500" y="160" width="50" height="34"/><rect x="550" y="160" width="50" height="34"/><rect x="600" y="160" width="50" height="34"/>
+  </g>
+  <rect x="496" y="92" width="158" height="42" rx="4" fill="none" stroke="#B77A3E" stroke-width="2"/>
+  <g font-family="Consolas,'Courier New',monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#1f2d3d">
+    <text x="525" y="119">1</text><text x="575" y="119">2</text><text x="625" y="119">3</text>
+    <text x="525" y="183">4</text><text x="575" y="183">5</text><text x="625" y="183">6</text>
+  </g>
+  <g font-family="Consolas,'Courier New',monospace" font-size="13" fill="#5B6B7F">
+    <text x="500" y="148">m[0]</text><text x="500" y="212">m[1]</text>
+  </g>
+  <line x1="462" y1="113" x2="493" y2="113" stroke="#B77A3E" stroke-width="1.8" marker-end="url(#o)"/>
+  <path d="M430,132 V177 H493" fill="none" stroke="#B77A3E" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#o)"/>
+  <text x="372" y="160" font-family="Consolas,'Courier New',monospace" font-size="13" font-weight="bold" fill="#B77A3E">rp + 1</text>
+  <g font-size="13" fill="#1f2d3d">
+    <text x="360" y="254">rp + 1은 한 행(12바이트) 이동 → <tspan font-family="Consolas,'Courier New',monospace">rp[1][2]</tspan> = 6</text>
+    <text x="360" y="276">sizeof(rp) = <tspan font-weight="bold">8</tspan> (포인터 하나)</text>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 240" width="680" height="240" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker><marker id="o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker><marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker></defs>
+<text x="20" y="62" font-size="15" fill="#244F83" font-weight="bold">인덱스 세트</text>
+<text x="20" y="168" font-size="15" fill="#244F83" font-weight="bold">순차 세트</text>
+<text x="20" y="186" font-size="13" fill="#5B6B7F">(단말 노드)</text>
+<rect x="300" y="40" width="50" height="34" fill="#EAF1FB" stroke="#244F83" stroke-width="1"/><text x="325" y="63" font-size="16" font-weight="bold" fill="#222" text-anchor="middle">40</text>
+<rect x="350" y="40" width="50" height="34" fill="#EAF1FB" stroke="#244F83" stroke-width="1"/><text x="375" y="63" font-size="16" font-weight="bold" fill="#222" text-anchor="middle">70</text>
+<text x="415" y="62" font-size="13" fill="#5B6B7F">길 안내용 키만 가짐</text>
+<rect x="130" y="145" width="45" height="34" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1"/><text x="152" y="168" font-size="16"  fill="#222" text-anchor="middle">10</text>
+<rect x="175" y="145" width="45" height="34" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1"/><text x="197" y="168" font-size="16"  fill="#222" text-anchor="middle">25</text>
+<rect x="260" y="145" width="45" height="34" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1"/><text x="282" y="168" font-size="16"  fill="#222" text-anchor="middle">40</text>
+<rect x="305" y="145" width="45" height="34" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1"/><text x="327" y="168" font-size="16"  fill="#222" text-anchor="middle">50</text>
+<rect x="350" y="145" width="45" height="34" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1"/><text x="372" y="168" font-size="16"  fill="#222" text-anchor="middle">60</text>
+<rect x="435" y="145" width="45" height="34" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1"/><text x="457" y="168" font-size="16"  fill="#222" text-anchor="middle">70</text>
+<rect x="480" y="145" width="45" height="34" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1"/><text x="502" y="168" font-size="16"  fill="#222" text-anchor="middle">80</text>
+<rect x="525" y="145" width="45" height="34" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1"/><text x="547" y="168" font-size="16"  fill="#222" text-anchor="middle">95</text>
+<path d="M300,76 L175,141" stroke="#244F83" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M350,76 L327,141" stroke="#244F83" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M400,76 L502,141" stroke="#244F83" stroke-width="1.8" marker-end="url(#a)"/>
+<path d="M220,162 H256" stroke="#e03131" stroke-width="2.2" marker-end="url(#r)"/>
+<path d="M395,162 H431" stroke="#e03131" stroke-width="2.2" marker-end="url(#r)"/>
+<text x="130" y="210" font-size="13" fill="#222">모든 키값이 단말 노드에 있고, 단말 노드끼리 <tspan fill="#e03131">연결 리스트</tspan>로 이어져 순차 처리도 빠르다</text>
+</svg>

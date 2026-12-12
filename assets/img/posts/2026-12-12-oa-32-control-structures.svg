@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" width="640" height="310" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+  </defs>
+  <text x="320" y="24" text-anchor="middle" font-size="17" font-weight="bold" fill="#244F83">구조적 프로그래밍의 기본 구조 세 가지</text>
+  <g font-size="15" font-weight="bold" text-anchor="middle" fill="#244F83">
+    <text x="105" y="52">순차</text><text x="320" y="52">선택</text><text x="510" y="52">반복</text>
+  </g>
+  <g stroke="#E3E8EF"><line x1="212" y1="40" x2="212" y2="270"/><line x1="430" y1="40" x2="430" y2="270"/></g>
+
+  <g transform="translate(0,10)">
+    <g fill="none" stroke="#5B6B7F" stroke-width="1.6">
+      <!-- sequence -->
+      <line x1="105" y1="52" x2="105" y2="73" marker-end="url(#a)"/>
+      <line x1="105" y1="105" x2="105" y2="123" marker-end="url(#a)"/>
+      <line x1="105" y1="155" x2="105" y2="173" marker-end="url(#a)"/>
+      <line x1="105" y1="205" x2="105" y2="236" marker-end="url(#a)"/>
+      <!-- selection -->
+      <line x1="320" y1="52" x2="320" y2="75" marker-end="url(#a)"/>
+      <path d="M275,105 H265 V153" marker-end="url(#a)"/>
+      <path d="M365,105 H375 V153" marker-end="url(#a)"/>
+      <path d="M265,185 V210 H320"/>
+      <path d="M375,185 V210 H320"/>
+      <line x1="320" y1="210" x2="320" y2="236" marker-end="url(#a)"/>
+      <!-- iteration -->
+      <line x1="510" y1="52" x2="510" y2="75" marker-end="url(#a)"/>
+      <line x1="510" y1="133" x2="510" y2="153" marker-end="url(#a)"/>
+      <path d="M510,185 V205 H455 V64 H508" marker-end="url(#a)"/>
+      <path d="M555,105 H600 V236" marker-end="url(#a)"/>
+    </g>
+
+    <g fill="#EAF1FB" stroke="#244F83" stroke-width="1.5">
+      <rect x="65" y="75" width="80" height="30" rx="3"/>
+      <rect x="65" y="125" width="80" height="30" rx="3"/>
+      <rect x="65" y="175" width="80" height="30" rx="3"/>
+      <rect x="232" y="155" width="66" height="30" rx="3"/>
+      <rect x="342" y="155" width="66" height="30" rx="3"/>
+      <rect x="477" y="155" width="66" height="30" rx="3"/>
+    </g>
+    <g fill="#FFF6EC" stroke="#B77A3E" stroke-width="1.5">
+      <path d="M320,77 L365,105 L320,133 L275,105 z"/>
+      <path d="M510,77 L555,105 L510,133 L465,105 z"/>
+    </g>
+    <g font-size="14" text-anchor="middle" fill="#1f2d3d">
+      <text x="105" y="95">A</text><text x="105" y="145">B</text><text x="105" y="195">C</text>
+      <text x="265" y="175">A</text><text x="375" y="175">B</text>
+      <text x="510" y="175">A</text>
+      <text x="320" y="110">조건?</text><text x="510" y="110">조건?</text>
+    </g>
+    <g font-size="13" font-weight="bold">
+      <text x="246" y="98" fill="#244F83">참</text>
+      <text x="380" y="98" fill="#e03131">거짓</text>
+      <text x="516" y="148" fill="#244F83">참</text>
+      <text x="566" y="98" fill="#e03131">거짓</text>
+    </g>
+    <g font-size="13" fill="#9BAABD">
+      <text x="113" y="60">입구</text><text x="113" y="234">출구</text>
+      <text x="328" y="60">입구</text><text x="328" y="234">출구</text>
+      <text x="518" y="60">입구</text><text x="608" y="234">출구</text>
+    </g>
+  </g>
+
+  <g font-size="13" text-anchor="middle" fill="#5B6B7F">
+    <text x="105" y="275">대입문·입출력문</text>
+    <text x="320" y="275">if, if ~ else, switch</text>
+    <text x="530" y="275">while, do ~ while, for</text>
+  </g>
+  <text x="320" y="300" text-anchor="middle" font-size="13" fill="#244F83" font-weight="bold">세 구조 모두 들어가는 곳 하나, 나오는 곳 하나(GOTO 없음)</text>
+</svg>

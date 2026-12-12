@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 300" width="700" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker><marker id="o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker><marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker></defs>
+<rect x="15" y="10" width="210" height="28" rx="14" fill="#244F83"/><text x="120" y="29" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">1NF</text>
+<rect x="245" y="10" width="235" height="28" rx="14" fill="#244F83"/><text x="362" y="29" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">2NF</text>
+<rect x="495" y="10" width="190" height="28" rx="14" fill="#244F83"/><text x="590" y="29" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">3NF</text>
+<rect x="15" y="120" width="210" height="64" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+<text x="25" y="138" font-size="14" font-weight="bold" fill="#244F83">주문정보</text>
+<text x="25" y="156" font-size="12" fill="#222">(<tspan text-decoration="underline" font-weight="bold">주문번호</tspan>, 주문일, 고객번호, 고객명,</text><text x="25" y="174" font-size="12" fill="#222"> <tspan text-decoration="underline" font-weight="bold">상품번호</tspan>, 상품명, 수량)</text>
+<rect x="245" y="60" width="235" height="44" rx="6" fill="#EAF1FB" stroke="#e03131" stroke-width="2"/>
+<text x="255" y="78" font-size="14" font-weight="bold" fill="#244F83">주문</text>
+<text x="255" y="96" font-size="12" fill="#222">(<tspan text-decoration="underline" font-weight="bold">주문번호</tspan>, 주문일, 고객번호, 고객명)</text>
+<rect x="245" y="140" width="235" height="44" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+<text x="255" y="158" font-size="14" font-weight="bold" fill="#244F83">상품</text>
+<text x="255" y="176" font-size="12" fill="#222">(<tspan text-decoration="underline" font-weight="bold">상품번호</tspan>, 상품명)</text>
+<rect x="245" y="220" width="235" height="44" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+<text x="255" y="238" font-size="14" font-weight="bold" fill="#244F83">주문상세</text>
+<text x="255" y="256" font-size="12" fill="#222">(<tspan text-decoration="underline" font-weight="bold">주문번호</tspan>, <tspan text-decoration="underline" font-weight="bold">상품번호</tspan>, 수량)</text>
+<rect x="495" y="50" width="190" height="44" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+<text x="505" y="68" font-size="14" font-weight="bold" fill="#244F83">주문</text>
+<text x="505" y="86" font-size="12" fill="#222">(<tspan text-decoration="underline" font-weight="bold">주문번호</tspan>, 주문일, 고객번호)</text>
+<rect x="495" y="110" width="190" height="44" rx="6" fill="#FFF5F5" stroke="#244F83" stroke-width="1.4"/>
+<text x="505" y="128" font-size="14" font-weight="bold" fill="#244F83">고객</text>
+<text x="505" y="146" font-size="12" fill="#222">(<tspan text-decoration="underline" font-weight="bold">고객번호</tspan>, 고객명)</text>
+<rect x="495" y="170" width="190" height="44" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+<text x="505" y="188" font-size="14" font-weight="bold" fill="#244F83">상품</text>
+<text x="505" y="206" font-size="12" fill="#222">(<tspan text-decoration="underline" font-weight="bold">상품번호</tspan>, 상품명)</text>
+<rect x="495" y="230" width="190" height="44" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+<text x="505" y="248" font-size="14" font-weight="bold" fill="#244F83">주문상세</text>
+<text x="505" y="266" font-size="12" fill="#222">(<tspan text-decoration="underline" font-weight="bold">주문번호</tspan>, <tspan text-decoration="underline" font-weight="bold">상품번호</tspan>, 수량)</text>
+<path d="M227,152 L242,82" stroke="#B77A3E" stroke-width="1.8" marker-end="url(#o)"/>
+<path d="M227,152 L242,162" stroke="#B77A3E" stroke-width="1.8" marker-end="url(#o)"/>
+<path d="M227,152 L242,242" stroke="#B77A3E" stroke-width="1.8" marker-end="url(#o)"/>
+<path d="M482,82 L492,72" stroke="#e03131" stroke-width="1.8" marker-end="url(#r)"/>
+<path d="M482,82 L492,132" stroke="#e03131" stroke-width="1.8" marker-end="url(#r)"/>
+<path d="M482,162 L492,192" stroke="#5B6B7F" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#g)"/>
+<path d="M482,242 L492,252" stroke="#5B6B7F" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#g)"/>
+<text x="15" y="236" font-size="13" fill="#B77A3E" font-weight="bold">부분 함수적 종속 제거</text>
+<text x="15" y="256" font-size="13" fill="#B77A3E">→ 결정자마다 테이블 분리</text>
+<text x="245" y="292" font-size="13" fill="#e03131" font-weight="bold">이행 종속 제거: 주문 → 주문 + 고객</text>
+<text x="15" y="292" font-size="12" fill="#5B6B7F">밑줄 = 기본키</text>
+</svg>

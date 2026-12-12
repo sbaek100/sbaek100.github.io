@@ -85,6 +85,8 @@ FSK    high   low     high   high  low       (frequency changes)
 PSK    0deg   180deg  0deg   0deg  180deg    (phase changes)
 ```
 
+![데이터 1 0 1 1 0을 ASK는 진폭, FSK는 주파수, PSK는 위상을 바꾸어 나타낸 파형](/assets/img/posts/2026-12-12-oa-51-digital-modulation.svg){: width="680" height="340" }
+
 > **"진폭과 위상을 동시에"** 바꾸는 방식을 물으면 **QAM**입니다. "서로 다른 두 개의 **주파수**로 0과 1을 구분"하면 **FSK**입니다.
 {: .prompt-tip }
 
@@ -201,6 +203,8 @@ receiver: analog <- [filtering] <------------------ [decoding] <----+
 
 결과적으로 회선으로 보내는 비트열은 `010110110011` 입니다.
 
+![PCM 예: 표본값 2.3, 5.8, 6.4, 3.1을 레벨 2, 6, 6, 3으로 양자화하고 010 110 110 011로 부호화](/assets/img/posts/2026-12-12-oa-51-pcm-steps.svg){: width="600" height="350" }
+
 **[계산] PCM의 전송 속도** — 1초에 보내는 비트 수는 **표본화 횟수 × 표본당 비트 수**입니다.
 
 | 예 | 표본화 횟수 | 표본당 비트 수 | 전송 속도 |
@@ -254,6 +258,8 @@ receiver: analog <- [filtering] <------------------ [decoding] <----+
 | 단극성 RZ | + 0 | 0 0 | + 0 | + 0 | 0 0 |
 | 양극성(AMI) | + + | 0 0 | − − | + + | 0 0 |
 | 맨체스터 | − + | + − | − + | − + | + − |
+
+![비트열 10110을 단극성 NRZ, 단극성 RZ, 양극성(AMI), 맨체스터로 나타낸 파형](/assets/img/posts/2026-12-12-oa-51-line-coding.svg){: width="640" height="360" }
 
 > NRZ와 RZ는 **"0으로 돌아가느냐(Return to Zero)"** 로 구별합니다. 비트 중간에 0V로 **돌아가면 RZ**, **안 돌아가면 NRZ**입니다. 맨체스터는 **비트 한가운데에서 반드시 전압이 바뀐다**는 점이 특징입니다.
 {: .prompt-tip }

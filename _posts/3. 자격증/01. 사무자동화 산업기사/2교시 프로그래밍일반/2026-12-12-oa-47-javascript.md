@@ -616,6 +616,8 @@ document
 
 자바스크립트는 이 트리에서 요소를 찾아 **내용·스타일·속성을 바꾸고, 요소를 추가·삭제**합니다. 이렇게 DOM을 이용해 웹 페이지의 요소를 제어하고 다양한 **인터랙티브(대화형) 기능**을 구현하는 언어가 자바스크립트입니다.
 
+![HTML 문서의 DOM 트리와 getElementById("exam").innerHTML로 p 요소의 내용을 바꾸는 모습](/assets/img/posts/2026-12-12-oa-47-dom-tree.svg){: width="660" height="330" }
+
 | 요소 찾기 | 결과 |
 |---|---|
 | `document.getElementById("id")` | id가 일치하는 요소 **하나** |

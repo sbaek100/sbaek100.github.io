@@ -137,6 +137,8 @@ mermaid: false
 
 데이터베이스로 통합하면 주소가 **한 곳에만** 저장되므로 한 번 고치면 모든 업무에 반영됩니다.
 
+![파일 시스템에서는 학적과·장학과 파일에 주소가 중복 저장되어 값이 달라질 수 있지만, DBMS로 통합하면 주소가 한 곳에만 저장된다](/assets/img/posts/2026-12-12-oa-14-file-vs-db.svg){: width="700" height="300" }
+
 
 # 4. DBMS
 
@@ -261,6 +263,8 @@ mermaid: false
 | Slicing(지역 = 부산) | 부산 행만: 5, 15, 10 |
 | Dicing(지역 = 서울·부산, 월 = 2~3월) | 서울 20·30, 부산 15·10의 2×2 부분 표 |
 | Pivot | 행을 월, 열을 지역으로 바꾸어 표시 |
+
+![지역·월별 매출 예에 Roll-Up, Slicing, Dicing, Pivot 연산을 적용한 결과](/assets/img/posts/2026-12-12-oa-14-olap.svg){: width="700" height="312" }
 
 > OLAP 연산은 **Roll-Up, Drill-Down, Slicing, Dicing**(+ Pivot)입니다. "Translate", "Compile" 같은 말은 OLAP 연산이 아닙니다.
 {: .prompt-tip }

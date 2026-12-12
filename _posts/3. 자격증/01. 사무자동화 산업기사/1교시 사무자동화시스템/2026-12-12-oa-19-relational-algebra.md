@@ -136,6 +136,8 @@ pi <attribute list> (R)      e.g.  π name, dept (STUDENT)
 SELECT DISTINCT name FROM student WHERE dept = 'EE';
 ```
 
+![학생 릴레이션에서 σ 학과='전자과'는 조건에 맞는 행 2개를 고르고, π 이름, 학과는 열 2개를 뽑는다](/assets/img/posts/2026-12-12-oa-19-select-project.svg){: width="640" height="250" }
+
 ## 2.3 Join
 
 **Join(조인, ⋈)** 은 **공통 속성을 기준으로 두 릴레이션을 합하여** 새로운 릴레이션을 만듭니다. 공통 속성 값이 같은 튜플끼리 이어 붙입니다.
@@ -168,6 +170,8 @@ SELECT DISTINCT name FROM student WHERE dept = 'EE';
 | s104 | 영문과 | **없음** | 결과에서 빠짐 |
 
 `학과` 쪽의 경영과도 짝이 되는 학생이 없어 결과에 나오지 않습니다. 결과의 차수는 4 + 2 − 1(공통 속성 중복 제거) = **5**입니다.
+
+![학생 ⋈ 학과: 학과 값이 같은 튜플끼리 연결되고 짝이 없는 영문과(s104)와 경영과는 빠지며, 공통 속성은 한 번만 남아 차수가 5가 된다](/assets/img/posts/2026-12-12-oa-19-natural-join.svg){: width="700" height="330" }
 
 **예 2 — 동등 조인(Equi Join)** — 같은 조건(학생.학과 = 학과.학과)으로 연결하되 공통 속성을 **양쪽 모두** 남기면 동등 조인입니다. 결과의 차수는 4 + 2 = 6이 되고, 학생.학과와 학과.학과 두 열에 같은 값이 나란히 들어갑니다.
 
@@ -277,6 +281,8 @@ SELECT DISTINCT name FROM student WHERE dept = 'EE';
 | s103 | 박세찬 |
 
 순서를 바꾼 **S − R**은 S에만 있는 s104 최네모 한 튜플입니다. 차집합은 **순서를 바꾸면 결과가 달라집니다.**
+
+![동아리 R{s101, s102, s103}과 S{s102, s104}의 합집합·교집합·차집합(R − S)을 벤 다이어그램으로 나타낸 것](/assets/img/posts/2026-12-12-oa-19-set-ops.svg){: width="660" height="220" }
 
 | 연산 | 결과 카디널리티의 범위(R이 r개, S가 s개일 때) |
 |---|---|

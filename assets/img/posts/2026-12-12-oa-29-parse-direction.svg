@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 350" width="640" height="350" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+  </defs>
+  <text x="320" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#244F83">파스 트리를 만드는 두 방향: id + id * id</text>
+
+  <!-- direction arrows -->
+  <line x1="180" y1="60" x2="180" y2="290" stroke="#244F83" stroke-width="5" marker-end="url(#b)"/>
+  <line x1="505" y1="290" x2="505" y2="60" stroke="#B77A3E" stroke-width="5" marker-end="url(#o)"/>
+  <g font-size="13">
+    <text x="20" y="130" font-size="15" font-weight="bold" fill="#244F83">하향식</text>
+    <text x="20" y="152" fill="#244F83">루트 → 잎</text>
+    <text x="20" y="172" fill="#244F83">좌측 유도</text>
+    <text x="20" y="192" fill="#244F83">LL·재귀 하강·예측</text>
+    <text x="525" y="130" font-size="15" font-weight="bold" fill="#B77A3E">상향식</text>
+    <text x="525" y="152" fill="#B77A3E">잎 → 루트</text>
+    <text x="525" y="172" fill="#B77A3E">이동·축약</text>
+    <text x="525" y="192" fill="#B77A3E">LR·Shift Reduce</text>
+  </g>
+
+  <g stroke="#5B6B7F" stroke-width="1.4">
+    <line x1="320" y1="74" x2="240" y2="101"/><line x1="320" y1="74" x2="320" y2="101"/><line x1="320" y1="74" x2="410" y2="101"/>
+    <line x1="240" y1="129" x2="240" y2="156"/>
+    <line x1="410" y1="129" x2="360" y2="156"/><line x1="410" y1="129" x2="410" y2="156"/><line x1="410" y1="129" x2="460" y2="156"/>
+    <line x1="240" y1="184" x2="240" y2="211"/><line x1="360" y1="184" x2="360" y2="211"/><line x1="460" y1="184" x2="460" y2="211"/>
+    <line x1="240" y1="239" x2="240" y2="266"/><line x1="360" y1="239" x2="360" y2="266"/>
+  </g>
+  <g fill="#EAF1FB" stroke="#244F83" stroke-width="1.4">
+    <rect x="305" y="46" width="30" height="28" rx="4"/>
+    <rect x="225" y="101" width="30" height="28" rx="4"/><rect x="395" y="101" width="30" height="28" rx="4"/>
+    <rect x="225" y="156" width="30" height="28" rx="4"/><rect x="345" y="156" width="30" height="28" rx="4"/><rect x="445" y="156" width="30" height="28" rx="4"/>
+    <rect x="225" y="211" width="30" height="28" rx="4"/><rect x="345" y="211" width="30" height="28" rx="4"/>
+  </g>
+  <g font-family="Consolas,'Courier New',monospace" font-size="15" text-anchor="middle" fill="#244F83">
+    <text x="320" y="65">E</text>
+    <text x="240" y="120">E</text><text x="410" y="120">T</text>
+    <text x="240" y="175">T</text><text x="360" y="175">T</text><text x="460" y="175">F</text>
+    <text x="240" y="230">F</text><text x="360" y="230">F</text>
+  </g>
+  <g fill="#244F83">
+    <circle cx="320" cy="115" r="14"/><circle cx="410" cy="170" r="14"/>
+    <rect x="442" y="211" width="36" height="28" rx="14"/>
+    <rect x="222" y="266" width="36" height="28" rx="14"/><rect x="342" y="266" width="36" height="28" rx="14"/>
+  </g>
+  <g font-family="Consolas,'Courier New',monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#ffffff">
+    <text x="320" y="120">+</text><text x="410" y="176">*</text>
+    <text x="460" y="230">id</text><text x="240" y="285">id</text><text x="360" y="285">id</text>
+  </g>
+  <text x="320" y="330" text-anchor="middle" font-size="13" fill="#5B6B7F">E: 식, T: 항, F: 인수 (사각형 = 비단말, 채운 도형 = 단말 토큰)</text>
+</svg>
