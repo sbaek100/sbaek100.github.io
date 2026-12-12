@@ -34,14 +34,7 @@ mermaid: false
 
 `int a[4] = {10, 20, 30, 40};`이 0x100번지부터 놓였다고 하면 다음과 같습니다.
 
-```text
-address   0x100   0x104   0x108   0x10C
-        +-------+-------+-------+-------+
-   a    |  10   |  20   |  30   |  40   |
-        +-------+-------+-------+-------+
-         a[0]    a[1]    a[2]    a[3]
-         ^a      ^a+1    ^a+2    ^a+3
-```
+![배열 a[4]가 0x100번지부터 놓인 모습과 a, a + 1, a + 2, a + 3이 가리키는 칸](/assets/img/posts/2026-12-12-oa-38-array-name.svg){: width="680" height="330" }
 
 | 식 | 뜻 | 값 |
 |---|---|---|
@@ -139,14 +132,7 @@ int main(void) {
 }
 ```
 
-```text
-address   0x100   0x104   0x108   0x10C   0x110
-        +-------+-------+-------+-------+-------+
-        |  10   |  20   |  30   |  40   |  50   |
-        +-------+-------+-------+-------+-------+
-         p[-1]   p[0]    p[1]    p[2]    p[3]
-                 ^p
-```
+![p = a + 1일 때 p가 a[1]을 가리키고 p[-1]부터 p[3]까지가 각각 a[0]부터 a[4]가 되는 모습](/assets/img/posts/2026-12-12-oa-38-ptr-middle.svg){: width="680" height="330" }
 
 | 식 | 가리키는 칸 | 값 |
 |---|---|---|
@@ -194,6 +180,8 @@ int main(void) {
 | 3 | a[4] (0x110) | 5 | 12 |
 | 4 | a + 6 (0x118) | - | `p < a + 5` 거짓 → 종료 |
 
+![p += 2로 p가 a[0], a[2], a[4]로 옮겨 가며 sum이 3, 7, 12로 바뀌고 a + 6에서 반복이 끝나는 과정](/assets/img/posts/2026-12-12-oa-38-walk-step2.svg){: width="700" height="772" }
+
 ```text
 12
 5 1 4 1 3
@@ -203,14 +191,7 @@ int main(void) {
 
 2차원 배열은 **행 우선(Row-Major)** 으로, 0행 전체 다음에 1행 전체가 이어서 저장됩니다(36번 2절). `int m[2][3] = {{1, 2, 3}, {4, 5, 6}};`이 0x100번지부터 놓이면 다음과 같습니다.
 
-```text
-address   0x100 0x104 0x108 | 0x10C 0x110 0x114
-        +-----+-----+-----+-----+-----+-----+
-        |  1  |  2  |  3  |  4  |  5  |  6  |
-        +-----+-----+-----+-----+-----+-----+
-          row 0 = m[0]      | row 1 = m[1]
-          ^m                  ^m+1  (one row = 3 ints = 12 bytes)
-```
+![2차원 배열 m[2][3]이 행 우선으로 0x100번지부터 저장된 모습과 m, m + 1, m[1] + 2가 가리키는 칸](/assets/img/posts/2026-12-12-oa-38-2d-array-memory.svg){: width="700" height="500" }
 
 2차원 배열에서 `m`은 **0행 전체**를 가리키므로 `m + 1`은 4바이트가 아니라 **한 행(3 × 4 = 12바이트)** 뒤인 1행의 시작으로 갑니다. `m[i]`는 i행의 첫 요소 주소이고, 여기에 j를 더하면 m[i][j]의 주소가 됩니다.
 
@@ -262,6 +243,8 @@ int main(void) {
 9
 ```
 
+![배열 a를 add_one에 넘기면 주소 0x100만 복사되어 arr가 a를 가리키고 arr[i]++가 원래 배열을 바꾸는 모습(주소는 예시)](/assets/img/posts/2026-12-12-oa-38-array-to-function.svg){: width="680" height="400" }
+
 > 함수는 주소만 받기 때문에 배열의 **길이를 알 수 없습니다.** 그래서 길이 n을 따로 넘깁니다. 함수 안에서 `sizeof(arr)`를 하면 배열 크기가 아니라 포인터 크기가 나옵니다.
 {: .prompt-info }
 
@@ -287,12 +270,7 @@ int main(void) {
 }
 ```
 
-```text
- pa[0] [0x200] = 0x100 ---> x [0x100] = 1
- pa[1] [0x208] = 0x104 ---> y [0x104] = 2
- pa[2] [0x210] = 0x108 ---> z [0x108] = 3
- (each pointer is 8 bytes on a 64-bit system)
-```
+![포인터 배열 pa의 세 칸이 x, y, z의 주소를 담고 각 변수를 가리키는 모습](/assets/img/posts/2026-12-12-oa-38-pointer-array-memory.svg){: width="660" height="440" }
 
 ```text
 2
@@ -353,12 +331,7 @@ char s[] = "SEOUL";    /* array: 6 bytes are copied into s        */
 char *p = "SEOUL";     /* pointer: p holds the address of a literal */
 ```
 
-```text
-s [0x100]: | S | E | O | U | L | \0 |      (s owns these 6 bytes)
-
-p [0x200] = 0x300 ---> [0x300]: | S | E | O | U | L | \0 |
-                                (string literal, read-only area)
-```
+![문자 배열 s는 글자 6개를 직접 갖고 문자열 포인터 p는 읽기 전용 문자열 상수의 주소만 갖는 모습](/assets/img/posts/2026-12-12-oa-38-char-array-vs-literal.svg){: width="700" height="440" }
 
 | 구분 | 문자 배열 `char s[] = "SEOUL";` | 문자열 포인터 `char *p = "SEOUL";` |
 |---|---|---|
@@ -402,14 +375,7 @@ int main(void) {
 }
 ```
 
-```text
-index     0     1     2     3     4     5
-address 0x300 0x301 0x302 0x303 0x304 0x305
-        +-----+-----+-----+-----+-----+-----+
-        |  K  |  O  |  R  |  E  |  A  | \0  |
-        +-----+-----+-----+-----+-----+-----+
-         ^p          ^p+2
-```
+![문자열 KOREA가 0x300번지부터 놓인 모습과 p, p + 2가 가리키는 칸, %s와 %c의 출력](/assets/img/posts/2026-12-12-oa-38-korea-string.svg){: width="680" height="410" }
 
 | 식 | 해석 | 출력 |
 |---|---|---|
@@ -555,11 +521,7 @@ int main(void) {
 }
 ```
 
-```text
-names[0] = 0x300 ---> | K | I | M | \0 |
-names[1] = 0x304 ---> | L | E | E | \0 |
-names[2] = 0x308 ---> | P | A | R | K | \0 |
-```
+![names 배열의 세 칸이 문자열 KIM, LEE, PARK의 시작 주소를 담고 각 문자열을 가리키는 모습](/assets/img/posts/2026-12-12-oa-38-names-array.svg){: width="700" height="440" }
 
 | 식 | 해석 | 출력 |
 |---|---|---|
@@ -649,6 +611,8 @@ int main(void) {
 
 a[0]은 건드리지 않으므로 1 그대로입니다. 합은 1 + 4 + 7 + 10 = 22입니다.
 
+![f(a + 1, 3)에서 p가 a[1]을 가리키고 i = 0, 1, 2마다 a[1], a[2], a[3]이 4, 7, 10으로 바뀌는 과정(주소는 예시)](/assets/img/posts/2026-12-12-oa-38-trace-func.svg){: width="700" height="648" }
+
 ```text
 1 4 7 10 
 22
@@ -680,6 +644,8 @@ int main(void) {
 | 4 | 'L' | 참 | s + 4 | 4 |
 | 5 | 'O' | 참 | s + 5 | 5 |
 | 6 | `'\0'` | 거짓 → 종료 | **s + 6** | 5 |
+
+![HELLO를 검사하는 동안 cnt는 5가 되고 반복이 끝난 뒤 p는 널 문자 다음 칸 s + 6을 가리키는 모습(주소는 예시)](/assets/img/posts/2026-12-12-oa-38-trace-while.svg){: width="680" height="380" }
 
 ```text
 5

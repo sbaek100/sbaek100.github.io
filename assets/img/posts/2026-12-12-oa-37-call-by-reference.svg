@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 692" width="700" height="692" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+  </defs>
+  <text xml:space="preserve" x="350" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">참조(주소)에 의한 전달: swap_r(&amp;a, &amp;b)는 main의 a, b를 바꾼다</text>
+  <rect x="6" y="46" width="342" height="278" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <circle cx="28" cy="69" r="12" fill="#244F83"/>
+  <text xml:space="preserve" x="28" y="74" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
+  <text xml:space="preserve" x="48" y="74" font-size="15" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">swap_r(&amp;a, &amp;b);</text>
+  <text xml:space="preserve" x="48" y="97" font-size="14" fill="#5B6B7F" text-anchor="start">a, b의 주소를 x, y에 복사</text>
+  <rect x="14" y="108" width="326" height="90" rx="6" fill="#FBFCFD" stroke="#9BAABD" stroke-width="1.2"/>
+  <path d="M14,128 V114 Q14,108 20,108 H60.8 V128 Z" fill="#244F83"/>
+  <text xml:space="preserve" x="37.4" y="123" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">main</text>
+  <rect x="14" y="226" width="326" height="90" rx="6" fill="#FBFCFD" stroke="#9BAABD" stroke-width="1.2"/>
+  <path d="M14,246 V232 Q14,226 20,226 H76.2 V246 Z" fill="#244F83"/>
+  <text xml:space="preserve" x="45.1" y="241" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">swap_r</text>
+  <rect x="116" y="136" width="84" height="38" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="158" y="161.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">3</text>
+  <text xml:space="preserve" x="158" y="129" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x100</text>
+  <text xml:space="preserve" x="158" y="193" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int a</text>
+  <rect x="228" y="136" width="84" height="38" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="270" y="161.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">5</text>
+  <text xml:space="preserve" x="270" y="129" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x104</text>
+  <text xml:space="preserve" x="270" y="193" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int b</text>
+  <rect x="92" y="254" width="76" height="38" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="130" y="278.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0x100</text>
+  <text xml:space="preserve" x="130" y="247" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x300</text>
+  <text xml:space="preserve" x="130" y="311" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int *x</text>
+  <rect x="182" y="254" width="76" height="38" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="220" y="278.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0x104</text>
+  <text xml:space="preserve" x="220" y="247" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x304</text>
+  <text xml:space="preserve" x="220" y="311" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int *y</text>
+  <path d="M160,252 C160,216 128,212 128,182" fill="none" stroke="#B77A3E" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/>
+  <path d="M250,252 C250,216 240,212 240,182" fill="none" stroke="#B77A3E" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/>
+  <text xml:space="preserve" x="22" y="220" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">*x는 a</text>
+  <text xml:space="preserve" x="336" y="220" font-size="14" fill="#e03131" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">*y는 b</text>
+  <rect x="352" y="46" width="342" height="278" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <circle cx="374" cy="69" r="12" fill="#244F83"/>
+  <text xml:space="preserve" x="374" y="74" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+  <text xml:space="preserve" x="394" y="74" font-size="15" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int t = *x;</text>
+  <text xml:space="preserve" x="394" y="97" font-size="14" fill="#5B6B7F" text-anchor="start">*x(= a)의 값 3을 t에</text>
+  <rect x="360" y="108" width="326" height="90" rx="6" fill="#FBFCFD" stroke="#9BAABD" stroke-width="1.2"/>
+  <path d="M360,128 V114 Q360,108 366,108 H406.8 V128 Z" fill="#244F83"/>
+  <text xml:space="preserve" x="383.4" y="123" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">main</text>
+  <rect x="360" y="226" width="326" height="90" rx="6" fill="#FBFCFD" stroke="#9BAABD" stroke-width="1.2"/>
+  <path d="M360,246 V232 Q360,226 366,226 H422.2 V246 Z" fill="#244F83"/>
+  <text xml:space="preserve" x="391.1" y="241" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">swap_r</text>
+  <rect x="462" y="136" width="84" height="38" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="504" y="161.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">3</text>
+  <text xml:space="preserve" x="504" y="129" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x100</text>
+  <text xml:space="preserve" x="504" y="193" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int a</text>
+  <rect x="459" y="133" width="90" height="44" rx="0" fill="none" stroke="#e03131" stroke-width="3"/>
+  <rect x="574" y="136" width="84" height="38" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="616" y="161.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">5</text>
+  <text xml:space="preserve" x="616" y="129" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x104</text>
+  <text xml:space="preserve" x="616" y="193" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int b</text>
+  <rect x="438" y="254" width="76" height="38" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="476" y="278.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0x100</text>
+  <text xml:space="preserve" x="476" y="247" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x300</text>
+  <text xml:space="preserve" x="476" y="311" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int *x</text>
+  <rect x="528" y="254" width="76" height="38" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="566" y="278.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0x104</text>
+  <text xml:space="preserve" x="566" y="247" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x304</text>
+  <text xml:space="preserve" x="566" y="311" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int *y</text>
+  <path d="M506,252 C506,216 474,212 474,182" fill="none" stroke="#B77A3E" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/>
+  <path d="M596,252 C596,216 586,212 586,182" fill="none" stroke="#B77A3E" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/>
+  <text xml:space="preserve" x="368" y="220" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">*x는 a</text>
+  <text xml:space="preserve" x="682" y="220" font-size="14" fill="#e03131" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">*y는 b</text>
+  <rect x="614" y="254" width="62" height="38" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="645" y="279.12" font-size="17" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">3</text>
+  <text xml:space="preserve" x="645" y="247" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x308</text>
+  <text xml:space="preserve" x="645" y="311" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int t</text>
+  <rect x="6" y="332" width="342" height="278" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <circle cx="28" cy="355" r="12" fill="#244F83"/>
+  <text xml:space="preserve" x="28" y="360" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <text xml:space="preserve" x="48" y="360" font-size="15" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">*x = *y;</text>
+  <text xml:space="preserve" x="48" y="383" font-size="14" fill="#5B6B7F" text-anchor="start">a = b의 값 5</text>
+  <rect x="14" y="394" width="326" height="90" rx="6" fill="#FBFCFD" stroke="#9BAABD" stroke-width="1.2"/>
+  <path d="M14,414 V400 Q14,394 20,394 H60.8 V414 Z" fill="#244F83"/>
+  <text xml:space="preserve" x="37.4" y="409" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">main</text>
+  <rect x="14" y="512" width="326" height="90" rx="6" fill="#FBFCFD" stroke="#9BAABD" stroke-width="1.2"/>
+  <path d="M14,532 V518 Q14,512 20,512 H76.2 V532 Z" fill="#244F83"/>
+  <text xml:space="preserve" x="45.1" y="527" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">swap_r</text>
+  <rect x="116" y="422" width="84" height="38" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="137" y="447.12" font-size="14" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">3</text>
+  <line x1="131.15" y1="442.64" x2="142.85" y2="442.64" stroke="#8A96A6" stroke-width="1.6"/>
+  <text xml:space="preserve" x="174.8" y="447.12" font-size="17" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">5</text>
+  <text xml:space="preserve" x="158" y="415" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x100</text>
+  <text xml:space="preserve" x="158" y="479" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int a</text>
+  <rect x="113" y="419" width="90" height="44" rx="0" fill="none" stroke="#e03131" stroke-width="3"/>
+  <rect x="228" y="422" width="84" height="38" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="270" y="447.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">5</text>
+  <text xml:space="preserve" x="270" y="415" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x104</text>
+  <text xml:space="preserve" x="270" y="479" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int b</text>
+  <rect x="92" y="540" width="76" height="38" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="130" y="564.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0x100</text>
+  <text xml:space="preserve" x="130" y="533" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x300</text>
+  <text xml:space="preserve" x="130" y="597" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int *x</text>
+  <rect x="182" y="540" width="76" height="38" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="220" y="564.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0x104</text>
+  <text xml:space="preserve" x="220" y="533" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x304</text>
+  <text xml:space="preserve" x="220" y="597" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int *y</text>
+  <path d="M160,538 C160,502 128,498 128,468" fill="none" stroke="#B77A3E" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/>
+  <path d="M250,538 C250,502 240,498 240,468" fill="none" stroke="#B77A3E" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/>
+  <text xml:space="preserve" x="22" y="506" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">*x는 a</text>
+  <text xml:space="preserve" x="336" y="506" font-size="14" fill="#e03131" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">*y는 b</text>
+  <rect x="268" y="540" width="62" height="38" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="299" y="565.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">3</text>
+  <text xml:space="preserve" x="299" y="533" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x308</text>
+  <text xml:space="preserve" x="299" y="597" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int t</text>
+  <rect x="352" y="332" width="342" height="278" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <circle cx="374" cy="355" r="12" fill="#244F83"/>
+  <text xml:space="preserve" x="374" y="360" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">4</text>
+  <text xml:space="preserve" x="394" y="360" font-size="15" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">*y = t;</text>
+  <text xml:space="preserve" x="394" y="383" font-size="14" fill="#5B6B7F" text-anchor="start">b = t의 값 3</text>
+  <rect x="360" y="394" width="326" height="90" rx="6" fill="#FBFCFD" stroke="#9BAABD" stroke-width="1.2"/>
+  <path d="M360,414 V400 Q360,394 366,394 H406.8 V414 Z" fill="#244F83"/>
+  <text xml:space="preserve" x="383.4" y="409" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">main</text>
+  <rect x="360" y="512" width="326" height="90" rx="6" fill="#FBFCFD" stroke="#9BAABD" stroke-width="1.2"/>
+  <path d="M360,532 V518 Q360,512 366,512 H422.2 V532 Z" fill="#244F83"/>
+  <text xml:space="preserve" x="391.1" y="527" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">swap_r</text>
+  <rect x="462" y="422" width="84" height="38" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="504" y="447.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">5</text>
+  <text xml:space="preserve" x="504" y="415" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x100</text>
+  <text xml:space="preserve" x="504" y="479" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int a</text>
+  <rect x="574" y="422" width="84" height="38" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="595" y="447.12" font-size="14" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">5</text>
+  <line x1="589.15" y1="442.64" x2="600.85" y2="442.64" stroke="#8A96A6" stroke-width="1.6"/>
+  <text xml:space="preserve" x="632.8" y="447.12" font-size="17" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">3</text>
+  <text xml:space="preserve" x="616" y="415" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x104</text>
+  <text xml:space="preserve" x="616" y="479" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int b</text>
+  <rect x="571" y="419" width="90" height="44" rx="0" fill="none" stroke="#e03131" stroke-width="3"/>
+  <rect x="438" y="540" width="76" height="38" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="476" y="564.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0x100</text>
+  <text xml:space="preserve" x="476" y="533" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x300</text>
+  <text xml:space="preserve" x="476" y="597" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int *x</text>
+  <rect x="528" y="540" width="76" height="38" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="566" y="564.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0x104</text>
+  <text xml:space="preserve" x="566" y="533" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x304</text>
+  <text xml:space="preserve" x="566" y="597" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int *y</text>
+  <path d="M506,538 C506,502 474,498 474,468" fill="none" stroke="#B77A3E" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/>
+  <path d="M596,538 C596,502 586,498 586,468" fill="none" stroke="#B77A3E" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/>
+  <text xml:space="preserve" x="368" y="506" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">*x는 a</text>
+  <text xml:space="preserve" x="682" y="506" font-size="14" fill="#e03131" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">*y는 b</text>
+  <rect x="614" y="540" width="62" height="38" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="645" y="565.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">3</text>
+  <text xml:space="preserve" x="645" y="533" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x308</text>
+  <text xml:space="preserve" x="645" y="597" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int t</text>
+  <text xml:space="preserve" x="350" y="632" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold">함수가 끝나 x, y, t가 사라져도 main의 a = 5, b = 3이 남는다  →  출력: 5 3</text>
+  <text xml:space="preserve" x="350" y="658" font-size="14" fill="#5B6B7F" text-anchor="middle">주황 화살표 = 가리킴(포인터에 든 주소의 칸).  *x, *y로 쓴 값은 main의 a, b에 들어간다</text>
+</svg>

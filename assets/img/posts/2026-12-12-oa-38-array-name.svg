@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" width="680" height="330" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+</defs>
+<text x="340.0" y="26" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">배열 이름 a = 첫 번째 요소의 주소(&amp;a[0])</text>
+<text x="30" y="74" font-size="14" fill="#5B6B7F">요소 이름</text>
+<text x="30" y="94" font-size="14" fill="#5B6B7F">주소</text>
+<text x="30" y="136" font-size="16" fill="#1f2d3d" font-weight="bold" font-family="Consolas,'D2Coding',monospace">int a[4]</text>
+<rect x="180" y="104" width="110" height="50" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+<text x="235.0" y="135.48" font-size="18" fill="#1f2d3d" text-anchor="middle" font-weight="bold" font-family="Consolas,'D2Coding',monospace">10</text>
+<text x="235.0" y="74" font-size="14" fill="#1f2d3d" text-anchor="middle" font-family="Consolas,'D2Coding',monospace">a[0]</text>
+<text x="235.0" y="94" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="Consolas,'D2Coding',monospace">0x100</text>
+<rect x="290" y="104" width="110" height="50" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+<text x="345.0" y="135.48" font-size="18" fill="#1f2d3d" text-anchor="middle" font-weight="bold" font-family="Consolas,'D2Coding',monospace">20</text>
+<text x="345.0" y="74" font-size="14" fill="#1f2d3d" text-anchor="middle" font-family="Consolas,'D2Coding',monospace">a[1]</text>
+<text x="345.0" y="94" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="Consolas,'D2Coding',monospace">0x104</text>
+<rect x="400" y="104" width="110" height="50" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+<text x="455.0" y="135.48" font-size="18" fill="#1f2d3d" text-anchor="middle" font-weight="bold" font-family="Consolas,'D2Coding',monospace">30</text>
+<text x="455.0" y="74" font-size="14" fill="#1f2d3d" text-anchor="middle" font-family="Consolas,'D2Coding',monospace">a[2]</text>
+<text x="455.0" y="94" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="Consolas,'D2Coding',monospace">0x108</text>
+<rect x="510" y="104" width="110" height="50" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+<text x="565.0" y="135.48" font-size="18" fill="#1f2d3d" text-anchor="middle" font-weight="bold" font-family="Consolas,'D2Coding',monospace">40</text>
+<text x="565.0" y="74" font-size="14" fill="#1f2d3d" text-anchor="middle" font-family="Consolas,'D2Coding',monospace">a[3]</text>
+<text x="565.0" y="94" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="Consolas,'D2Coding',monospace">0x10C</text>
+<text x="30" y="214" font-size="14" fill="#5B6B7F">주소를 나타내는 식</text>
+<line x1="235.0" y1="194" x2="235.0" y2="158" stroke="#B77A3E" stroke-width="2.4" marker-end="url(#ao)"/>
+<text x="235.0" y="214" font-size="16" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="Consolas,'D2Coding',monospace">a</text>
+<text x="235.0" y="236" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="Consolas,'D2Coding',monospace">= &amp;a[0]</text>
+<line x1="345.0" y1="194" x2="345.0" y2="158" stroke="#B77A3E" stroke-width="2.4" marker-end="url(#ao)"/>
+<text x="345.0" y="214" font-size="16" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="Consolas,'D2Coding',monospace">a + 1</text>
+<text x="345.0" y="236" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="Consolas,'D2Coding',monospace">= &amp;a[1]</text>
+<line x1="455.0" y1="194" x2="455.0" y2="158" stroke="#B77A3E" stroke-width="2.4" marker-end="url(#ao)"/>
+<text x="455.0" y="214" font-size="16" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="Consolas,'D2Coding',monospace">a + 2</text>
+<text x="455.0" y="236" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="Consolas,'D2Coding',monospace">= &amp;a[2]</text>
+<line x1="565.0" y1="194" x2="565.0" y2="158" stroke="#B77A3E" stroke-width="2.4" marker-end="url(#ao)"/>
+<text x="565.0" y="214" font-size="16" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="Consolas,'D2Coding',monospace">a + 3</text>
+<text x="565.0" y="236" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="Consolas,'D2Coding',monospace">= &amp;a[3]</text>
+<rect x="20" y="256" width="640" height="62" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1" rx="6"/>
+<text x="36" y="280" font-size="14" fill="#1f2d3d"><tspan font-family="Consolas,'D2Coding',monospace" font-weight="bold" fill="#B77A3E">a + 1</tspan>은 1바이트가 아니라 int 한 칸(4바이트) 뒤: 0x100 → 0x104</text>
+<text x="36" y="304" font-size="14" fill="#1f2d3d"><tspan font-family="Consolas,'D2Coding',monospace">*a</tspan> = a[0] = 10,   <tspan font-family="Consolas,'D2Coding',monospace">*(a + 1)</tspan> = a[1] = 20,   <tspan font-family="Consolas,'D2Coding',monospace">*a + 1</tspan> = 10 + 1 = 11</text>
+</svg>

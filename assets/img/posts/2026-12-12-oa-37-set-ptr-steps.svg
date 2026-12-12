@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 740" width="680" height="740" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">포인터가 가리키는 곳을 함수에서 바꾸려면 &amp;p(이중 포인터)를 넘긴다</text>
+  <circle cx="38" cy="65" r="12" fill="#244F83"/>
+  <text xml:space="preserve" x="38" y="70" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
+  <text xml:space="preserve" x="58" y="70" font-size="15" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int *p = &amp;x;</text>
+  <text xml:space="preserve" x="200" y="70" font-size="14" fill="#5B6B7F" text-anchor="start">p에 x의 주소 0x100이 들어가 p는 x를 가리킨다</text>
+  <rect x="20" y="94" width="640" height="92" rx="6" fill="#FBFCFD" stroke="#9BAABD" stroke-width="1.2"/>
+  <path d="M20,114 V100 Q20,94 26,94 H66.8 V114 Z" fill="#244F83"/>
+  <text xml:space="preserve" x="43.4" y="109" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">main</text>
+  <rect x="62" y="124" width="120" height="40" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="122" y="149.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0x100</text>
+  <text xml:space="preserve" x="122" y="117" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x200</text>
+  <text xml:space="preserve" x="122" y="183" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int *p</text>
+  <rect x="290" y="124" width="120" height="40" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="350" y="150.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">1</text>
+  <text xml:space="preserve" x="350" y="117" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x100</text>
+  <text xml:space="preserve" x="350" y="183" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int x</text>
+  <rect x="510" y="124" width="120" height="40" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="570" y="150.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">2</text>
+  <text xml:space="preserve" x="570" y="117" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x104</text>
+  <text xml:space="preserve" x="570" y="183" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int y</text>
+  <path d="M184,144 C232,144 240,144 284,144" fill="none" stroke="#B77A3E" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/>
+  <text xml:space="preserve" x="236" y="134" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">가리킴</text>
+  <circle cx="38" cy="231" r="12" fill="#244F83"/>
+  <text xml:space="preserve" x="38" y="236" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+  <text xml:space="preserve" x="58" y="236" font-size="15" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">set_ptr(&amp;p, &amp;y);</text>
+  <text xml:space="preserve" x="230" y="236" font-size="14" fill="#5B6B7F" text-anchor="start">함수 안에서  *pp = target;  실행</text>
+  <rect x="20" y="284" width="640" height="92" rx="6" fill="#FBFCFD" stroke="#9BAABD" stroke-width="1.2"/>
+  <path d="M20,304 V290 Q20,284 26,284 H66.8 V304 Z" fill="#244F83"/>
+  <text xml:space="preserve" x="43.4" y="299" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">main</text>
+  <rect x="62" y="314" width="120" height="40" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="92" y="339.4" font-size="14" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x100</text>
+  <line x1="70.75" y1="334.92" x2="113.25" y2="334.92" stroke="#8A96A6" stroke-width="1.6"/>
+  <text xml:space="preserve" x="146" y="339.4" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0x104</text>
+  <text xml:space="preserve" x="122" y="307" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x200</text>
+  <text xml:space="preserve" x="122" y="373" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int *p</text>
+  <rect x="290" y="314" width="120" height="40" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="350" y="340.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">1</text>
+  <text xml:space="preserve" x="350" y="307" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x100</text>
+  <text xml:space="preserve" x="350" y="373" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int x</text>
+  <rect x="510" y="314" width="120" height="40" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="570" y="340.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">2</text>
+  <text xml:space="preserve" x="570" y="307" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x104</text>
+  <text xml:space="preserve" x="570" y="373" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int y</text>
+  <path d="M184,334 C232,334 240,334 284,334" fill="none" stroke="#9BAABD" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 4" marker-end="url(#ahg)"/>
+  <path d="M162,312 C192,250 500,250 524,308" fill="none" stroke="#B77A3E" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/>
+  <text xml:space="preserve" x="380" y="262" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">새로 가리킴</text>
+  <text xml:space="preserve" x="236" y="324" font-size="14" fill="#8A96A6" text-anchor="middle">예전</text>
+  <rect x="20" y="414" width="640" height="92" rx="6" fill="#FBFCFD" stroke="#9BAABD" stroke-width="1.2"/>
+  <path d="M20,434 V420 Q20,414 26,414 H89.9 V434 Z" fill="#244F83"/>
+  <text xml:space="preserve" x="54.95" y="429" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">set_ptr</text>
+  <rect x="62" y="444" width="120" height="40" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="122" y="469.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0x200</text>
+  <text xml:space="preserve" x="122" y="437" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x300</text>
+  <text xml:space="preserve" x="122" y="503" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int **pp</text>
+  <rect x="510" y="444" width="120" height="40" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="570" y="469.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0x104</text>
+  <text xml:space="preserve" x="570" y="437" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x304</text>
+  <text xml:space="preserve" x="570" y="503" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int *target</text>
+  <path d="M170,442 C176,408 176,388 170,360" fill="none" stroke="#B77A3E" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/>
+  <path d="M618,442 C624,408 624,388 618,360" fill="none" stroke="#B77A3E" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/>
+  <text xml:space="preserve" x="188" y="396" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">*pp는 p</text>
+  <text xml:space="preserve" x="606" y="396" font-size="14" fill="#5B6B7F" text-anchor="end">target은 y의 주소</text>
+  <text xml:space="preserve" x="222" y="476" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold">*pp = target → p의 값이 0x104로</text>
+  <circle cx="38" cy="547" r="12" fill="#244F83"/>
+  <text xml:space="preserve" x="38" y="552" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <text xml:space="preserve" x="58" y="552" font-size="15" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">*p = 100;</text>
+  <text xml:space="preserve" x="170" y="552" font-size="14" fill="#5B6B7F" text-anchor="start">함수가 끝난 뒤, p가 가리키는 y가 100이 된다</text>
+  <rect x="20" y="600" width="640" height="92" rx="6" fill="#FBFCFD" stroke="#9BAABD" stroke-width="1.2"/>
+  <path d="M20,620 V606 Q20,600 26,600 H66.8 V620 Z" fill="#244F83"/>
+  <text xml:space="preserve" x="43.4" y="615" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">main</text>
+  <rect x="62" y="630" width="120" height="40" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="122" y="655.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0x104</text>
+  <text xml:space="preserve" x="122" y="623" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x200</text>
+  <text xml:space="preserve" x="122" y="689" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int *p</text>
+  <rect x="290" y="630" width="120" height="40" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="350" y="656.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">1</text>
+  <text xml:space="preserve" x="350" y="623" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x100</text>
+  <text xml:space="preserve" x="350" y="689" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int x</text>
+  <rect x="510" y="630" width="120" height="40" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="540" y="656.12" font-size="14" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">2</text>
+  <line x1="534.15" y1="651.64" x2="545.85" y2="651.64" stroke="#8A96A6" stroke-width="1.6"/>
+  <text xml:space="preserve" x="594" y="656.12" font-size="17" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">100</text>
+  <text xml:space="preserve" x="570" y="623" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x104</text>
+  <text xml:space="preserve" x="570" y="689" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int y</text>
+  <rect x="507" y="627" width="126" height="46" rx="0" fill="none" stroke="#e03131" stroke-width="3"/>
+  <path d="M162,628 C192,566 500,566 524,624" fill="none" stroke="#B77A3E" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/>
+  <text xml:space="preserve" x="380" y="578" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">가리킴 (*p는 y)</text>
+  <text xml:space="preserve" x="340" y="726" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">출력: 1 100   (x는 그대로, y만 100)</text>
+</svg>
