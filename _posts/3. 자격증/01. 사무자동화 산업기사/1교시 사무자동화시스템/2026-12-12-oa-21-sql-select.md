@@ -710,169 +710,173 @@ SELECT sno FROM ENROLL WHERE cno = 'C20';
 
 > **1.** CLUB 테이블에 CS 학과 학생 30명, EE 학과 학생 20명, ME 학과 학생 30명의 정보가 있다(dept 열은 학과명). 다음 두 SQL 문의 실행 결과 행 수는? (단답형)
 >
->    ⓐ `SELECT dept FROM CLUB;`
+>    ⓐ `SELECT dept FROM CLUB;`  
 >    ⓑ `SELECT DISTINCT dept FROM CLUB;`
 {: .prompt-tip }
 
-**정답:** **ⓐ 80, ⓑ 3** ⓐ는 중복을 포함해 모든 행(30 + 20 + 30)을 보여 주고, ⓑ는 중복을 제거해 서로 다른 학과 3개만 보여 준다(1절).
-
 > **2.** player 테이블에 name, team_id, height 열이 있다. 다음 SQL 문에서 문법 오류가 있는 줄은?
 >
->    (1) `SELECT name, height`
->    (2) `FROM player`
->    (3) `WHERE team_id = 'Korea'`
+>    (1) `SELECT name, height`  
+>    (2) `FROM player`  
+>    (3) `WHERE team_id = 'Korea'`  
 >    (4) `AND height BETWEEN 175 OR 185;`
 >
->    ① (1)
->    ② (2)
->    ③ (3)
+>    ① (1)  
+>    ② (2)  
+>    ③ (3)  
 >    ④ (4)
 {: .prompt-tip }
 
-**정답:** **④** BETWEEN은 `BETWEEN 175 AND 185` 처럼 반드시 AND와 함께 쓴다(2.2절).
-
-> **3.** 이름(name)의 **두 번째 글자가 o**인 행을 찾는 조건으로 옳은 것은?
->    ① `name LIKE 'o%'`
->    ② `name LIKE '%o'`
->    ③ `name LIKE '_o%'`
+> **3.** 이름(name)의 **두 번째 글자가 o**인 행을 찾는 조건으로 옳은 것은?  
+>    ① `name LIKE 'o%'`  
+>    ② `name LIKE '%o'`  
+>    ③ `name LIKE '_o%'`  
 >    ④ `name LIKE '%o%'`
 {: .prompt-tip }
 
-**정답:** **③** `_` 는 정확히 한 글자, `%` 는 0개 이상의 글자이다. ①은 o로 시작, ②는 o로 끝남, ④는 o를 포함하는 조건이다(2.2절).
-
-> **4.** `score BETWEEN 70 AND 80` 과 같은 조건은?
->    ① `score > 70 AND score < 80`
->    ② `score >= 70 AND score <= 80`
->    ③ `score >= 70 OR score <= 80`
+> **4.** `score BETWEEN 70 AND 80` 과 같은 조건은?  
+>    ① `score > 70 AND score < 80`  
+>    ② `score >= 70 AND score <= 80`  
+>    ③ `score >= 70 OR score <= 80`  
 >    ④ `score > 70 OR score < 80`
 {: .prompt-tip }
 
-**정답:** **②** BETWEEN은 양 끝값을 포함하는 "이상·이하" 조건이며 AND로 연결된다(2.2절).
-
-> **5.** 전화번호(phone)가 입력되지 않은 회원을 찾는 WHERE 절로 옳은 것은?
->    ① `WHERE phone = NULL`
->    ② `WHERE phone IS NULL`
->    ③ `WHERE phone = ''`
+> **5.** 전화번호(phone)가 입력되지 않은 회원을 찾는 WHERE 절로 옳은 것은?  
+>    ① `WHERE phone = NULL`  
+>    ② `WHERE phone IS NULL`  
+>    ③ `WHERE phone = ''`  
 >    ④ `WHERE phone LIKE NULL`
 {: .prompt-tip }
 
-**정답:** **②** NULL은 `=` 로 비교할 수 없고 IS NULL로 검사한다. ①은 어떤 행도 돌려주지 않는다(2.2절).
-
-> **6.** ORDER BY 절에서 정렬 방식을 생략했을 때 적용되는 정렬은?
->    ① 내림차순(DESC)
->    ② 오름차순(ASC)
->    ③ 입력 순서
+> **6.** ORDER BY 절에서 정렬 방식을 생략했을 때 적용되는 정렬은?  
+>    ① 내림차순(DESC)  
+>    ② 오름차순(ASC)  
+>    ③ 입력 순서  
 >    ④ 무작위
 {: .prompt-tip }
 
-**정답:** **②** 정렬 방식을 생략하면 기본값인 ASC(오름차순)로 정렬된다(3절).
-
-> **7.** 다음 중 SQL의 집계 함수가 **아닌** 것은?
->    ① SUM
->    ② MAX
->    ③ DROP
+> **7.** 다음 중 SQL의 집계 함수가 **아닌** 것은?  
+>    ① SUM  
+>    ② MAX  
+>    ③ DROP  
 >    ④ COUNT
 {: .prompt-tip }
 
-**정답:** **③** DROP은 구조를 삭제하는 DDL 명령이다. 집계 함수는 COUNT·SUM·AVG·MAX·MIN이다(4.1절).
-
-> **8.** GROUP BY 절로 묶은 **그룹에 대한 조건**을 지정하며 집계 함수와 함께 쓰는 절은?
->    ① WHERE
->    ② HAVING
->    ③ ORDER BY
+> **8.** GROUP BY 절로 묶은 **그룹에 대한 조건**을 지정하며 집계 함수와 함께 쓰는 절은?  
+>    ① WHERE  
+>    ② HAVING  
+>    ③ ORDER BY  
 >    ④ DISTINCT
 {: .prompt-tip }
-
-**정답:** **②** WHERE는 행에 대한 조건이고 집계 함수를 쓸 수 없다. 그룹의 조건은 HAVING에 쓴다(4.2절).
 
 > **9.** 테이블 EMP(dept, score)에 다음 7개 행이 있다. `SELECT dept, AVG(score) FROM EMP GROUP BY dept HAVING AVG(score) >= 80;` 의 결과로 나오는 dept는?
 >
 >    (Sales, 70), (Sales, 90), (HR, 60), (HR, 80), (IT, 85), (IT, 95), (IT, 75)
 >
->    ① Sales, IT
->    ② IT
->    ③ HR
+>    ① Sales, IT  
+>    ② IT  
+>    ③ HR  
 >    ④ Sales, HR, IT
 {: .prompt-tip }
-
-**정답:** **①** 그룹별 평균은 Sales (70 + 90) ÷ 2 = 80, HR (60 + 80) ÷ 2 = 70, IT (85 + 95 + 75) ÷ 3 = 85이다. 80 이상(80 포함)은 Sales와 IT이다(4.2절).
 
 > **10.** 이 글의 예제 데이터에서 다음 SQL 문의 실행 결과는?
 >
 >    `SELECT name FROM STUDENT WHERE sno IN (SELECT sno FROM ENROLL WHERE cno = 'C30');`
 >
->    ① Kim, Park
->    ② Choi, Jung
->    ③ Lee, Park, Choi
+>    ① Kim, Park  
+>    ② Choi, Jung  
+>    ③ Lee, Park, Choi  
 >    ④ Han
 {: .prompt-tip }
 
-**정답:** **②** 안쪽 질의가 C30 수강생의 학번 104, 105를 돌려주고, 바깥 질의가 그 학번의 이름 Choi, Jung을 검색한다(5절).
-
-> **11.** 4행인 테이블 A와 5행인 테이블 B에 대해 조인 조건 없이 `SELECT * FROM A, B;` 를 실행하면 결과는 몇 행인가?
->    ① 4
->    ② 5
->    ③ 9
+> **11.** 4행인 테이블 A와 5행인 테이블 B에 대해 조인 조건 없이 `SELECT * FROM A, B;` 를 실행하면 결과는 몇 행인가?  
+>    ① 4  
+>    ② 5  
+>    ③ 9  
 >    ④ 20
 {: .prompt-tip }
 
-**정답:** **④** 조인 조건이 없으면 모든 행끼리 짝짓는 카티션 곱이 되어 4 × 5 = 20행이다(6절 참고).
-
-> **12.** MEMBER 테이블에 5개 행이 있고, 그중 2개 행의 phone 값이 NULL이다. `SELECT COUNT(*), COUNT(phone) FROM MEMBER;` 의 결과는?
->    ① 5, 5
->    ② 5, 3
->    ③ 3, 3
+> **12.** MEMBER 테이블에 5개 행이 있고, 그중 2개 행의 phone 값이 NULL이다. `SELECT COUNT(*), COUNT(phone) FROM MEMBER;` 의 결과는?  
+>    ① 5, 5  
+>    ② 5, 3  
+>    ③ 3, 3  
 >    ④ 3, 5
 {: .prompt-tip }
 
-**정답:** **②** COUNT(\*)는 NULL과 상관없이 행 수 5를 세고, COUNT(phone)는 NULL을 빼고 3을 센다(4.1절).
-
 **▶ 2026년 1·2회 기출 변형 문제**
 
-> **13.** (2026-1회 기출 변형) WHERE 절의 `price BETWEEN 100 AND 200` 과 같은 의미의 조건은?
->    ① `price > 100 AND price < 200`
->    ② `price >= 100 OR price <= 200`
->    ③ `price >= 100 AND price <= 200`
+> **13.** (2026-1회 기출 변형) WHERE 절의 `price BETWEEN 100 AND 200` 과 같은 의미의 조건은?  
+>    ① `price > 100 AND price < 200`  
+>    ② `price >= 100 OR price <= 200`  
+>    ③ `price >= 100 AND price <= 200`  
 >    ④ `price > 100 AND price <= 200`
 {: .prompt-tip }
 
-**정답:** **③** BETWEEN은 양 끝값을 포함하는 이상·이하 조건을 AND로 묶은 것이다(2.2절).
-
-> **14.** (2026-1회 기출 변형) SQL의 집계 함수가 **아닌** 것은?
->    ① ALTER
->    ② MIN
->    ③ MAX
+> **14.** (2026-1회 기출 변형) SQL의 집계 함수가 **아닌** 것은?  
+>    ① ALTER  
+>    ② MIN  
+>    ③ MAX  
 >    ④ SUM
 {: .prompt-tip }
-
-**정답:** **①** ALTER는 테이블 구조를 바꾸는 DDL 명령이다. 집계 함수는 COUNT·SUM·AVG·MAX·MIN이다(4.1절).
 
 > **15.** (2026-2회 기출 변형) 다음 SELECT 문의 빈칸 ㉠~㉣에 들어갈 내용으로 옳게 짝지은 것은?
 >
 >    `SELECT (㉠) FROM (㉡) WHERE (㉢) GROUP BY (㉣);`
 >
->    ① ㉠ 테이블, ㉡ 열 이름, ㉢ 조건, ㉣ 그룹 기준 열
->    ② ㉠ 열 이름, ㉡ 조건, ㉢ 테이블, ㉣ 정렬 기준 열
->    ③ ㉠ 조건, ㉡ 테이블, ㉢ 열 이름, ㉣ 그룹 기준 열
+>    ① ㉠ 테이블, ㉡ 열 이름, ㉢ 조건, ㉣ 그룹 기준 열  
+>    ② ㉠ 열 이름, ㉡ 조건, ㉢ 테이블, ㉣ 정렬 기준 열  
+>    ③ ㉠ 조건, ㉡ 테이블, ㉢ 열 이름, ㉣ 그룹 기준 열  
 >    ④ ㉠ 열 이름, ㉡ 테이블, ㉢ 조건, ㉣ 그룹 기준 열
 {: .prompt-tip }
 
-**정답:** **④** SELECT 뒤에는 출력할 열, FROM 뒤에는 테이블, WHERE 뒤에는 조건, GROUP BY 뒤에는 그룹으로 묶을 열이 온다(1절).
-
-> **16.** (2026-2회 기출 변형) EMP 테이블에서 부서(dept)가 'Sales'인 사원만 골라 이름(name)과 급여(salary)를 급여가 **높은 순**으로 출력하는 SQL 문으로 옳은 것은?
->    ① `SELECT name, salary FROM EMP WHERE dept = 'Sales' ORDER BY salary ASC;`
->    ② `SELECT name, salary FROM EMP WHERE dept = 'Sales' ORDER BY salary DESC;`
->    ③ `SELECT name, salary FROM EMP ORDER BY salary DESC;`
+> **16.** (2026-2회 기출 변형) EMP 테이블에서 부서(dept)가 'Sales'인 사원만 골라 이름(name)과 급여(salary)를 급여가 **높은 순**으로 출력하는 SQL 문으로 옳은 것은?  
+>    ① `SELECT name, salary FROM EMP WHERE dept = 'Sales' ORDER BY salary ASC;`  
+>    ② `SELECT name, salary FROM EMP WHERE dept = 'Sales' ORDER BY salary DESC;`  
+>    ③ `SELECT name, salary FROM EMP ORDER BY salary DESC;`  
 >    ④ `SELECT * FROM EMP WHERE dept = 'Sales' ORDER BY salary DESC;`
 {: .prompt-tip }
 
-**정답:** **②** 높은 순은 DESC(내림차순)이다. ①은 오름차순, ③은 부서 조건이 없고, ④는 모든 열을 출력한다(3절).
-
-> **17.** (2026-2회 기출 변형) SQL 집합 연산자에 대한 설명으로 옳지 **않은** 것은?
->    ① UNION ALL은 두 SELECT 결과를 중복 행까지 모두 출력한다.
->    ② INTERSECT는 두 SELECT 결과에 공통으로 있는 행만 출력한다.
->    ③ EXCEPT는 첫 번째 결과에서 두 번째 결과에 있는 행을 빼므로 첫 번째 결과보다 행이 많아질 수 없다.
+> **17.** (2026-2회 기출 변형) SQL 집합 연산자에 대한 설명으로 옳지 **않은** 것은?  
+>    ① UNION ALL은 두 SELECT 결과를 중복 행까지 모두 출력한다.  
+>    ② INTERSECT는 두 SELECT 결과에 공통으로 있는 행만 출력한다.  
+>    ③ EXCEPT는 첫 번째 결과에서 두 번째 결과에 있는 행을 빼므로 첫 번째 결과보다 행이 많아질 수 없다.  
 >    ④ UNION은 두 결과의 모든 행을 서로 짝지은 교차곱을 만들므로 공통 행 수와 관계없다.
 {: .prompt-tip }
 
-**정답:** **④** UNION은 합집합이며 중복 행을 한 번만 출력한다. 교차곱은 카티션 곱(교차 조인)이다(6절 [참고]).
+## 정답과 해설
+
+**1.** **ⓐ 80, ⓑ 3** ⓐ는 중복을 포함해 모든 행(30 + 20 + 30)을 보여 주고, ⓑ는 중복을 제거해 서로 다른 학과 3개만 보여 준다(1절).
+
+**2.** **④** BETWEEN은 `BETWEEN 175 AND 185` 처럼 반드시 AND와 함께 쓴다(2.2절).
+
+**3.** **③** `_` 는 정확히 한 글자, `%` 는 0개 이상의 글자이다. ①은 o로 시작, ②는 o로 끝남, ④는 o를 포함하는 조건이다(2.2절).
+
+**4.** **②** BETWEEN은 양 끝값을 포함하는 "이상·이하" 조건이며 AND로 연결된다(2.2절).
+
+**5.** **②** NULL은 `=` 로 비교할 수 없고 IS NULL로 검사한다. ①은 어떤 행도 돌려주지 않는다(2.2절).
+
+**6.** **②** 정렬 방식을 생략하면 기본값인 ASC(오름차순)로 정렬된다(3절).
+
+**7.** **③** DROP은 구조를 삭제하는 DDL 명령이다. 집계 함수는 COUNT·SUM·AVG·MAX·MIN이다(4.1절).
+
+**8.** **②** WHERE는 행에 대한 조건이고 집계 함수를 쓸 수 없다. 그룹의 조건은 HAVING에 쓴다(4.2절).
+
+**9.** **①** 그룹별 평균은 Sales (70 + 90) ÷ 2 = 80, HR (60 + 80) ÷ 2 = 70, IT (85 + 95 + 75) ÷ 3 = 85이다. 80 이상(80 포함)은 Sales와 IT이다(4.2절).
+
+**10.** **②** 안쪽 질의가 C30 수강생의 학번 104, 105를 돌려주고, 바깥 질의가 그 학번의 이름 Choi, Jung을 검색한다(5절).
+
+**11.** **④** 조인 조건이 없으면 모든 행끼리 짝짓는 카티션 곱이 되어 4 × 5 = 20행이다(6절 참고).
+
+**12.** **②** COUNT(\*)는 NULL과 상관없이 행 수 5를 세고, COUNT(phone)는 NULL을 빼고 3을 센다(4.1절).
+
+**▶ 2026년 1·2회 기출 변형 문제**
+
+**13.** **③** BETWEEN은 양 끝값을 포함하는 이상·이하 조건을 AND로 묶은 것이다(2.2절).
+
+**14.** **①** ALTER는 테이블 구조를 바꾸는 DDL 명령이다. 집계 함수는 COUNT·SUM·AVG·MAX·MIN이다(4.1절).
+
+**15.** **④** SELECT 뒤에는 출력할 열, FROM 뒤에는 테이블, WHERE 뒤에는 조건, GROUP BY 뒤에는 그룹으로 묶을 열이 온다(1절).
+
+**16.** **②** 높은 순은 DESC(내림차순)이다. ①은 오름차순, ③은 부서 조건이 없고, ④는 모든 열을 출력한다(3절).
+
+**17.** **④** UNION은 합집합이며 중복 행을 한 번만 출력한다. 교차곱은 카티션 곱(교차 조인)이다(6절 [참고]).
