@@ -38,19 +38,7 @@ mermaid: false
 | <b style="color:#e03131">개념 스키마</b> | **조직 전체**(범기관적) | 데이터베이스 **전체**의 논리적 구조 | **하나** |
 | <b style="color:#e03131">내부 스키마</b> | <b style="color:#e03131">물리적 저장 장치</b> | 데이터의 **실제 저장 방법** | 하나 |
 
-```text
-   [User A]        [User B]        [Program C]
-       |               |                |
-  External         External         External       <- many (user views)
-  Schema 1         Schema 2         Schema 3
-       \_______________|________________/
-                       |    <- logical data independence
-               Conceptual Schema                   <- only one
-                       |    <- physical data independence
-                Internal Schema
-                       |
-                [Disk / Storage]
-```
+![사용자 A·B와 프로그램 C마다 외부 스키마가 하나씩(여러 개) 있고, 이들은 하나뿐인 개념 스키마로 모이며 개념 스키마는 내부 스키마를 거쳐 저장 장치에 대응한다. 외부-개념 사이가 논리적 데이터 독립성, 개념-내부 사이가 물리적 데이터 독립성이다](/assets/img/posts/2026-12-12-oa-15-three-schema.svg){: width="700" height="450" }
 
 세 스키마 사이의 대응 관계를 **사상(Mapping)** 이라고 하며, 이 사상 덕분에 14번에서 다룬 **데이터 독립성**이 생깁니다. 개념 스키마가 바뀌어도 외부 스키마는 그대로인 것이 **논리적 독립성**, 내부 스키마가 바뀌어도 개념 스키마는 그대로인 것이 **물리적 독립성**입니다.
 
@@ -142,11 +130,7 @@ GRANT SELECT ON Student TO user01;
 
 **데이터 모델(Data Model)** 은 **현실 세계를 데이터베이스에 표현하는 중간 과정**, 즉 데이터베이스 설계 과정에서 **데이터의 구조를 표현하기 위해 쓰는 도구**입니다. 복잡한 현실 세계를 단순화하여 컴퓨터가 다룰 수 있는 형태로 옮깁니다.
 
-```text
- Real World  --(conceptual modeling)-->  Conceptual Model (E-R diagram)
-             --(logical modeling)---->   Logical Model (relational, hierarchical, network)
-             --(physical modeling)--->   Physical storage structure
-```
+![현실 세계가 개념적 모델링으로 개념적 모델(E-R 다이어그램), 논리적 모델링으로 논리적 모델(관계형·계층형·네트워크형), 물리적 모델링으로 물리적 저장 구조가 된다](/assets/img/posts/2026-12-12-oa-15-modeling-steps.svg){: width="620" height="380" }
 
 ## 4.1 데이터 모델의 구성 요소
 
@@ -237,17 +221,7 @@ GRANT SELECT ON Student TO user01;
 | ④ 대응 형태 | 학생 여러 명 ↔ 과목 여러 개 | 선 옆에 N, M |
 | ⑤ 관계의 속성 | 성적은 학생이나 과목 혼자의 성질이 아니라 "수강"의 성질 | 마름모에 타원(성적) 연결 |
 
-```text
-  (StuNo) (Name) ((Phone))            (Code) (Title)
-       \    |    /                       \    /
-      +-----------+        /\          +--------+
-      |  Student  |--N--< Takes >--M---| Course |
-      +-----------+        \/          +--------+
-                            |
-                         (Grade)
-
-  [box] = entity   <diamond> = relationship   (oval) = attribute   ((double oval)) = multi-valued
-```
+![예 1의 E-R 다이어그램: 학생(학번·이름·전화번호)과 과목(과목코드·과목명)이 수강 관계로 N:M 연결되고, 성적은 수강 관계의 속성이며 전화번호는 이중 타원(다중값 속성)이다](/assets/img/posts/2026-12-12-oa-15-er-example.svg){: width="700" height="380" }
 
 예 2 — "한 부서에는 여러 사원이 소속되고, 사원은 한 부서에만 소속된다." → 개체는 **부서·사원**(사각형), 관계는 **소속**(마름모), 대응 형태는 부서 **1** : 사원 **N**입니다.
 
@@ -267,13 +241,7 @@ GRANT SELECT ON Student TO user01;
 
 **계층형 데이터 모델(Hierarchical Data Model)** 은 데이터베이스를 **트리(Tree) 구조**로 표현합니다. 맨 위의 루트에서 아래로 **부모-자식 관계(1:N)** 가 이어지며, 개체 사이의 관계는 **링크(Link)** 로 연결합니다.
 
-```text
-            [Company]                 <- root
-           /         \
-     [Dept A]       [Dept B]          <- parent
-     /      \           |
- [Emp 1]  [Emp 2]    [Emp 3]          <- child
-```
+![계층형 모델의 트리 구조: 루트 Company 아래 부모 Dept A·Dept B가 있고, Dept A의 자식은 Emp 1·Emp 2, Dept B의 자식은 Emp 3이다](/assets/img/posts/2026-12-12-oa-15-hierarchical.svg){: width="600" height="250" }
 
 | 특징 | 설명 |
 |---|---|
@@ -284,14 +252,7 @@ GRANT SELECT ON Student TO user01;
 
 **네트워크형(망형) 데이터 모델(Network Data Model)** 은 데이터베이스를 **그래프(Graph) 구조**로 표현합니다. 레코드 사이의 관계를 **오너(Owner)-멤버(Member) 관계**로 나타내며, 한 멤버가 여러 오너를 가질 수 있어 계층형보다 복잡한 관계를 표현할 수 있습니다. 표준을 만든 단체의 이름을 따서 **CODASYL DBTG 모델**이라고도 합니다.
 
-```text
-   [Student A]     [Student B]        <- owners
-        |  \         /   |
-        |   \       /    |
-   [Enroll 1] [Enroll 2] [Enroll 3]   <- members (one member, many owners)
-        \        |        /
-          [Course X]                  <- owner
-```
+![네트워크형 모델의 그래프 구조: 오너 Student A·B와 Course X가 멤버 Enroll 1~3을 가리키며, 한 멤버(예: Enroll 2)가 여러 오너를 가진다](/assets/img/posts/2026-12-12-oa-15-network.svg){: width="680" height="290" }
 
 | 특징 | 설명 |
 |---|---|

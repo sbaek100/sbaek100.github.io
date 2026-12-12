@@ -75,27 +75,7 @@ mermaid: false
 
 트랜잭션은 시작부터 끝까지 다음 다섯 가지 상태를 거칩니다.
 
-```text
-              (start)
-                 |
-                 v
-           +-----------+
-           |  Active   |
-           +-----------+
-            |         |
-  last op   |         |  error
-  executed  v         v
- +-------------+    +----------+
- |  Partially  |--->|  Failed  |
- |  Committed  |    +----------+
- +-------------+         |
-        |                | rollback
-        | commit         v
-        v           +----------+
- +-------------+    |  Aborted |
- |  Committed  |    +----------+
- +-------------+
-```
+![트랜잭션 상태 전이: 활동에서 마지막 연산을 실행하면 부분 완료, Commit하면 완료가 되고, 활동이나 부분 완료에서 오류가 나면 실패, Rollback하면 철회가 된다](/assets/img/posts/2026-12-12-oa-22-tx-states.svg){: width="600" height="370" }
 
 | 상태 | 뜻 |
 |---|---|
@@ -185,15 +165,7 @@ mermaid: false
 
 **예제** — 시각 10에 검사점을 기록했고, 시각 20에 장애가 났습니다. 그 사이 트랜잭션 T1~T5가 다음과 같이 실행되었습니다.
 
-```text
-time   0         10(checkpoint)      20(crash)
-       |-----------|-------------------|
-T1       2 ---- 8                           commit at 8
-T2          5 ----------- 15                commit at 15
-T3                   12 ----- 18            commit at 18
-T4                     14 ----------->      no commit
-T5         3 ------------------------->     no commit
-```
+![검사점(시각 10)과 장애(시각 20) 사이의 T1~T5 실행 구간: T1은 8, T2는 15, T3는 18에 commit했고, T4(14부터)와 T5(3부터)는 commit하지 못했다](/assets/img/posts/2026-12-12-oa-22-checkpoint.svg){: width="700" height="300" }
 
 | 트랜잭션 | 시작 → commit | 상황 | 회복 동작 |
 |---|---|---|---|

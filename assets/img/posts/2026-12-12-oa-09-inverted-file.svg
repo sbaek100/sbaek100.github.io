@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 230" width="660" height="230" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker></defs>
+<text x="130" y="24" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">인덱스 파일(부서)</text>
+<text x="500" y="24" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">데이터 파일</text>
+<rect x="30" y="40" width="80" height="36" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+<text x="70" y="63" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">Sales</text>
+<rect x="110" y="40" width="120" height="36" fill="#fff" stroke="#244F83" stroke-width="1.4"/>
+<text x="170" y="63" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">rec 1, rec 4</text>
+<rect x="30" y="80" width="80" height="36" fill="#EAF1FB" stroke="#B77A3E" stroke-width="1.4"/>
+<text x="70" y="103" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">HR</text>
+<rect x="110" y="80" width="120" height="36" fill="#fff" stroke="#B77A3E" stroke-width="1.4"/>
+<text x="170" y="103" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">rec 2</text>
+<rect x="30" y="120" width="80" height="36" fill="#EAF1FB" stroke="#4F7F52" stroke-width="1.4"/>
+<text x="70" y="143" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">IT</text>
+<rect x="110" y="120" width="120" height="36" fill="#fff" stroke="#4F7F52" stroke-width="1.4"/>
+<text x="170" y="143" font-size="14" fill="#4F7F52" text-anchor="middle" font-weight="bold">rec 3</text>
+<rect x="380" y="40" width="70" height="36" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="415" y="63" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">rec 1</text>
+<rect x="450" y="40" width="180" height="36" fill="#fff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="462" y="63" font-size="14" fill="#222" text-anchor="start" font-family="Consolas,'Courier New',monospace" xml:space="preserve">Kim,  Sales, Seoul</text>
+<rect x="380" y="80" width="70" height="36" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="415" y="103" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">rec 2</text>
+<rect x="450" y="80" width="180" height="36" fill="#fff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="462" y="103" font-size="14" fill="#222" text-anchor="start" font-family="Consolas,'Courier New',monospace" xml:space="preserve">Lee,  HR,    Busan</text>
+<rect x="380" y="120" width="70" height="36" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="415" y="143" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">rec 3</text>
+<rect x="450" y="120" width="180" height="36" fill="#fff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="462" y="143" font-size="14" fill="#222" text-anchor="start" font-family="Consolas,'Courier New',monospace" xml:space="preserve">Park, IT,    Seoul</text>
+<rect x="380" y="160" width="70" height="36" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="415" y="183" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">rec 4</text>
+<rect x="450" y="160" width="180" height="36" fill="#fff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="462" y="183" font-size="14" fill="#222" text-anchor="start" font-family="Consolas,'Courier New',monospace" xml:space="preserve">Choi, Sales, Daegu</text>
+<marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#4F7F52"/></marker>
+<line x1="232" y1="58" x2="377" y2="58" stroke="#244F83" stroke-width="1.6" marker-end="url(#ahb)"/>
+<line x1="232" y1="58" x2="377" y2="178" stroke="#244F83" stroke-width="1.6" marker-end="url(#ahb)"/>
+<line x1="232" y1="98" x2="377" y2="98" stroke="#B77A3E" stroke-width="1.6" marker-end="url(#aho)"/>
+<line x1="232" y1="138" x2="377" y2="138" stroke="#4F7F52" stroke-width="1.6" marker-end="url(#ahg)"/>
+<text x="330" y="214" font-size="13" fill="#5B6B7F" text-anchor="middle">인덱스의 키값마다 그 값을 가진 레코드 포인터를 저장</text>
+</svg>

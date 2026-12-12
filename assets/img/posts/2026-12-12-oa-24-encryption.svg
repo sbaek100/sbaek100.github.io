@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 220" width="680" height="220" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<g text-anchor="middle">
+<rect x="20" y="40" width="130" height="50" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+<text x="85" y="62" font-size="15" font-weight="bold" fill="#222">평문</text>
+<text x="85" y="81" font-size="13" fill="#5B6B7F">plaintext</text>
+<rect x="275" y="40" width="130" height="50" rx="6" fill="#244F83"/>
+<text x="340" y="62" font-size="15" font-weight="bold" fill="#ffffff">암호문</text>
+<text x="340" y="81" font-size="13" fill="#ffffff">ciphertext</text>
+<rect x="530" y="40" width="130" height="50" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+<text x="595" y="62" font-size="15" font-weight="bold" fill="#222">평문</text>
+<text x="595" y="81" font-size="13" fill="#5B6B7F">plaintext</text>
+<!-- arrow labels -->
+<text x="212" y="38" font-size="14" font-weight="bold" fill="#244F83">암호화</text>
+<text x="212" y="56" font-size="13" fill="#244F83">encryption</text>
+<text x="467" y="38" font-size="14" font-weight="bold" fill="#244F83">복호화</text>
+<text x="467" y="56" font-size="13" fill="#244F83">decryption</text>
+<!-- keys -->
+<rect x="140" y="150" width="144" height="50" rx="6" fill="#F4F6F8" stroke="#B77A3E" stroke-width="1.6"/>
+<text x="212" y="172" font-size="14" font-weight="bold" fill="#B77A3E">암호화 키</text>
+<text x="212" y="190" font-size="13" fill="#B77A3E">encryption key</text>
+<rect x="395" y="150" width="144" height="50" rx="6" fill="#F4F6F8" stroke="#B77A3E" stroke-width="1.6"/>
+<text x="467" y="172" font-size="14" font-weight="bold" fill="#B77A3E">복호화 키</text>
+<text x="467" y="190" font-size="13" fill="#B77A3E">decryption key</text>
+</g>
+<g stroke-width="2">
+<line x1="150" y1="65" x2="273" y2="65" stroke="#244F83" marker-end="url(#b)"/>
+<line x1="405" y1="65" x2="528" y2="65" stroke="#244F83" marker-end="url(#b)"/>
+<line x1="212" y1="150" x2="212" y2="70" stroke="#B77A3E" marker-end="url(#o)"/>
+<line x1="467" y1="150" x2="467" y2="70" stroke="#B77A3E" marker-end="url(#o)"/>
+</g>
+</svg>

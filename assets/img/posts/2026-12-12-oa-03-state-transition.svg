@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 290" width="680" height="290" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker></defs>
+<rect x="20" y="70" width="100" height="40" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.2" rx="4"/>
+<text x="70.0" y="94.9" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">생성(New)</text>
+<rect x="170" y="70" width="120" height="40" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2" rx="4"/>
+<text x="230.0" y="94.9" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">준비(Ready)</text>
+<rect x="400" y="70" width="124" height="40" fill="#244F83" stroke="#244F83" stroke-width="1.2" rx="4"/>
+<text x="462.0" y="94.9" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">실행(Running)</text>
+<rect x="570" y="70" width="96" height="40" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.2" rx="4"/>
+<text x="618.0" y="94.9" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">종료(Exit)</text>
+<rect x="400" y="200" width="124" height="40" fill="#FDF3E8" stroke="#B77A3E" stroke-width="1.2" rx="4"/>
+<text x="462.0" y="224.9" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">대기(Blocked)</text>
+<line x1="120" y1="90" x2="168" y2="90" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ah)"/>
+<line x1="524" y1="90" x2="568" y2="90" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ah)"/>
+<line x1="290" y1="80" x2="398" y2="80" stroke="#244F83" stroke-width="1.8" marker-end="url(#ahb)"/>
+<text x="345" y="56" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">디스패치(Dispatch)</text>
+<line x1="400" y1="100" x2="292" y2="100" stroke="#B77A3E" stroke-width="1.8" marker-end="url(#aho)"/>
+<text x="345" y="124" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">할당 시간 종료</text>
+<text x="345" y="141" font-size="13" fill="#B77A3E" text-anchor="middle">(Time Run Out)</text>
+<line x1="462" y1="110" x2="462" y2="198" stroke="#e03131" stroke-width="1.8" marker-end="url(#ahr)"/>
+<text x="474" y="148" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold">블록(Block)</text>
+<text x="474" y="166" font-size="13" fill="#e03131" text-anchor="start">입출력 요청(I/O request)</text>
+<path d="M400,220 H230 V112" fill="none" stroke="#4F7F52" stroke-width="1.8"/>
+<line x1="230" y1="130" x2="230" y2="112" stroke="#4F7F52" stroke-width="1.8"/>
+<path d="M230,111 l-5,10 l10,0 z" fill="#4F7F52"/>
+<text x="315" y="246" font-size="14" fill="#4F7F52" text-anchor="middle" font-weight="bold">웨이크 업(Wake Up)</text>
+<text x="315" y="264" font-size="13" fill="#4F7F52" text-anchor="middle">입출력 완료(I/O complete)</text>
+</svg>

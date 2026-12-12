@@ -74,13 +74,7 @@ mermaid: false
 
 **암호화(Encryption)** 는 네트워크로 자료를 보내거나 컴퓨터 안에 저장할 때, **권한을 가진 사람 외에는 데이터를 알아보지 못하도록** 하는 것입니다. 일반 **평문(Plaintext)** 을 암호화 기법으로 가공하여 **암호문(Ciphertext)** 으로 저장하거나 전송하고, 권한이 있는 사용자가 **복호화(Decryption)** 하여 다시 평문으로 되돌려 사용합니다.
 
-```text
-            encryption                 decryption
-plaintext ------------> ciphertext ------------> plaintext
-              ^                          ^
-              |                          |
-        encryption key             decryption key
-```
+![평문을 암호화 키로 암호화하면 암호문이 되고, 암호문을 복호화 키로 복호화하면 다시 평문이 된다](/assets/img/posts/2026-12-12-oa-24-encryption.svg){: width="680" height="220" }
 
 **예제 1 — 글자 밀기 암호.** 알파벳을 3글자씩 뒤로 미는 규칙(키 = 3)으로 암호화합니다.
 

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 230" width="560" height="230" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker></defs>
+<line x1="262.7" y1="46.1" x2="187.3" y2="89.9" stroke="#5B6B7F" stroke-width="1.5"/>
+<line x1="297.3" y1="46.1" x2="372.7" y2="89.9" stroke="#e03131" stroke-width="2.2"/>
+<line x1="156.8" y1="115.0" x2="123.2" y2="153.0" stroke="#5B6B7F" stroke-width="1.5"/>
+<line x1="183.2" y1="115.0" x2="216.8" y2="153.0" stroke="#5B6B7F" stroke-width="1.5"/>
+<line x1="376.8" y1="115.0" x2="343.2" y2="153.0" stroke="#e03131" stroke-width="2.2"/>
+<line x1="403.2" y1="115.0" x2="436.8" y2="153.0" stroke="#5B6B7F" stroke-width="1.5"/>
+<circle cx="280" cy="36" r="20" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+<text x="280" y="41.4" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">50</text>
+<circle cx="170" cy="100" r="20" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+<text x="170" y="105.4" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">30</text>
+<circle cx="390" cy="100" r="20" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+<text x="390" y="105.4" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">70</text>
+<circle cx="110" cy="168" r="20" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+<text x="110" y="173.4" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">20</text>
+<circle cx="230" cy="168" r="20" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+<text x="230" y="173.4" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">40</text>
+<circle cx="330" cy="168" r="20" fill="#FDECEC" stroke="#e03131" stroke-width="1.5"/>
+<text x="330" y="173.4" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">60</text>
+<circle cx="450" cy="168" r="20" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+<text x="450" y="173.4" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">80</text>
+<text x="280" y="220" font-size="13" fill="#e03131" text-anchor="middle">60 찾기: 50 → 70 → 60 (빨간 길, 3번 비교)</text>
+</svg>

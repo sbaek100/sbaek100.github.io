@@ -95,20 +95,7 @@ mermaid: false
 
 Excel 화면의 주요 부분은 다음과 같습니다.
 
-```text
-+--------------------------------------------------------------------+
-| [Quick Access Toolbar]   Book1.xlsx - Excel                        |
-| File  Home  Insert  Page Layout  Formulas  Data  Review  View      |  <- Ribbon tabs
-| [ribbon commands ...........................................]      |
-| [Name Box: C5] [fx] [Formula Bar: =SUM(C2:C4)              ]       |
-|      A       B       C       D                                     |  <- column headers
-|  1                                                                 |
-|  2                                                                 |  <- row headers
-|  ...                    (cells)                                    |
-| [Sheet1] [Sheet2] [+]                                              |  <- sheet tabs
-| Ready                     Average  Count  Sum      [zoom]          |  <- status bar
-+--------------------------------------------------------------------+
-```
+![Excel 화면 구성: 빠른 실행 도구 모음, 제목 표시줄, 리본 메뉴, 이름 상자, 수식 입력줄, 행·열 머리글, 셀, 시트 탭, 상태 표시줄](/assets/img/posts/2026-12-12-oa-10-excel-screen.svg){: width="700" height="400" }
 
 | 구성 요소 | 하는 일 |
 |---|---|

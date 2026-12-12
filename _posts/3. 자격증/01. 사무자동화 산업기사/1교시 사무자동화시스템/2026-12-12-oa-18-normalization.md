@@ -26,21 +26,7 @@ mermaid: false
 
 정규화는 한 번에 끝나지 않고 **단계적으로** 진행합니다. 각 단계에서 한 가지 문제(종속)를 없애면 다음 정규형이 됩니다. 아래 단계의 정규형은 위 단계의 조건을 모두 만족합니다.
 
-```text
-Unnormalized relation
-   |  make every domain atomic
-  1NF
-   |  remove partial functional dependency
-  2NF
-   |  remove transitive functional dependency
-  3NF
-   |  remove FD whose determinant is not a candidate key
-  BCNF
-   |  remove multi-valued dependency
-  4NF
-   |  remove join dependency (not implied by candidate keys)
-  5NF
-```
+![정규화 단계: 비정규 릴레이션 → 1NF(도메인 원자값) → 2NF(부분 함수적 종속 제거) → 3NF(이행 함수적 종속 제거) → BCNF(결정자이면서 후보키가 아닌 것 제거) → 4NF(다치 종속 제거) → 5NF(조인 종속 제거)](/assets/img/posts/2026-12-12-oa-18-norm-steps.svg){: width="600" height="584" }
 
 | 단계 | 정규형이 되는 조건(제거하는 것) |
 |---|---|
@@ -120,11 +106,7 @@ Unnormalized relation
 
 함수적 종속 관계
 
-```text
-(customer_id, event_no) --> win_no      full FD
- customer_id            --> grade       partial FD
- grade                  --> discount
-```
+![이벤트참여 릴레이션의 함수적 종속: 기본키 {고객아이디, 이벤트번호} → 당첨번호는 완전 함수적 종속, 고객아이디 → 등급은 부분 함수적 종속, 등급 → 할인율](/assets/img/posts/2026-12-12-oa-18-event-fd.svg){: width="660" height="240" }
 
 - 당첨번호는 고객아이디와 이벤트번호가 **둘 다** 있어야 정해지므로 **완전 함수적 종속**입니다.
 - 등급은 기본키의 일부인 **고객아이디만으로** 정해지므로 **부분 함수적 종속**입니다. 할인율도 등급을 거쳐 고객아이디만으로 정해집니다.
@@ -153,9 +135,7 @@ Unnormalized relation
 
 **예** — 1.2절에서 만든 `고객등급(고객아이디, 등급, 할인율)`은 2NF이지만 아직 이행 함수적 종속이 남아 있습니다.
 
-```text
-customer_id --> grade --> discount
-```
+![고객등급 릴레이션에 남은 이행 함수적 종속: 고객아이디 → 등급 → 할인율](/assets/img/posts/2026-12-12-oa-18-transitive.svg){: width="620" height="170" }
 
 고객아이디가 등급을 결정하고, 등급이 할인율을 결정합니다. 그래서 Gold의 할인율 10%가 kim01과 park03에 반복 저장되고, Gold 할인율을 바꾸려면 여러 행을 고쳐야 합니다. 이행 종속의 중간 다리(등급)를 기준으로 테이블을 둘로 나눕니다.
 

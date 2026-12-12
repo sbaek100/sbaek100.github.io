@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 170" width="560" height="170" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker></defs>
+<text x="40" y="28" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold">선형 리스트(배열)</text>
+<rect x="40" y="42" width="110" height="44" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+<text x="95" y="70" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">potato</text>
+<text x="95" y="106" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="Consolas,'Courier New',monospace">[1]</text>
+<rect x="150" y="42" width="110" height="44" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+<text x="205" y="70" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">pear</text>
+<text x="205" y="106" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="Consolas,'Courier New',monospace">[2]</text>
+<rect x="260" y="42" width="110" height="44" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+<text x="315" y="70" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">corn</text>
+<text x="315" y="106" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="Consolas,'Courier New',monospace">[3]</text>
+<rect x="370" y="42" width="110" height="44" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+<text x="425" y="70" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">yam</text>
+<text x="425" y="106" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="Consolas,'Courier New',monospace">[4]</text>
+<path d="M44,120 v8 H476 v-8" fill="none" stroke="#e03131" stroke-width="1.6"/>
+<text x="260" y="150" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">연속된 기억 장소에 차례로 저장</text>
+</svg>

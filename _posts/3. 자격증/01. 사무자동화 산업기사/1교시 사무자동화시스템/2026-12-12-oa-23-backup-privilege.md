@@ -216,9 +216,7 @@ GRANT SELECT ON STUDENT TO U2 WITH GRANT OPTION;
 GRANT SELECT ON STUDENT TO U3;
 ```
 
-```text
-DBA --(SELECT, grant option)--> U1 --(SELECT, grant option)--> U2 --(SELECT)--> U3
-```
+![DBA가 U1에게, U1이 U2에게 SELECT를 WITH GRANT OPTION으로 주고, U2는 U3에게 SELECT만 준 권한 부여 사슬](/assets/img/posts/2026-12-12-oa-23-grant-chain.svg){: width="700" height="130" }
 
 이 상태에서 DBA가 실행하는 REVOKE 문에 따라 결과가 달라집니다.
 

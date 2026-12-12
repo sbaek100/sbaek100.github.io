@@ -137,13 +137,7 @@ Fibonacci: 1, 1, 2, 3, 5, 8, 13, 21, 34, ...
 
 **예시** — 50, 30, 70, 20, 40, 60, 80 순서로 입력하여 만든 이진 검색 트리
 
-```text
-            50
-          /    \
-        30      70
-       /  \    /  \
-     20   40  60   80
-```
+![50, 30, 70, 20, 40, 60, 80 순서로 만든 이진 검색 트리와 60을 찾는 경로(50 → 70 → 60)](/assets/img/posts/2026-12-12-oa-09-bst.svg){: width="560" height="230" }
 
 60을 찾을 때: 50과 비교(60이 큼 → 오른쪽) → 70과 비교(60이 작음 → 왼쪽) → 60 발견. **3번** 비교로 찾습니다.
 
@@ -152,9 +146,7 @@ Fibonacci: 1, 1, 2, 3, 5, 8, 13, 21, 34, ...
 
 **해싱(Hashing)** 은 **해시 함수(Hashing Function)** 로 레코드 키에 대한 **해시 테이블(Hash Table) 안의 홈 주소(Home Address)** 를 계산하여, 그 레코드에 바로 접근하는 방식입니다. 비교를 거듭하지 않고 계산 한 번으로 위치를 알아내므로 **검색 속도가 가장 빠릅니다**.
 
-```text
- key 38 --> [ hash function: 38 mod 7 ] --> home address 3 --> hash table[3]
-```
+![키 38을 해시 함수 38 mod 7로 계산한 홈 주소 3, 곧 해시 테이블의 3번 칸에 저장한다](/assets/img/posts/2026-12-12-oa-09-hash-flow.svg){: width="680" height="250" }
 
 | 특징 | 내용 |
 |---|---|
@@ -276,11 +268,7 @@ Fibonacci: 1, 1, 2, 3, 5, 8, 13, 21, 34, ...
 
 **체이닝 예시** — 같은 키를 체이닝으로 저장하면 주소 5에 연결 리스트가 생깁니다.
 
-```text
-address 3 : 38
-address 4 : 25
-address 5 : 47 -> 54 -> 61
-```
+![체이닝: 주소 3에 38, 주소 4에 25가 있고 주소 5에는 47 → 54 → 61이 연결 리스트로 이어진다](/assets/img/posts/2026-12-12-oa-09-chaining.svg){: width="560" height="260" }
 
 **[참고] 개방 주소법의 다른 방식** — 선형 조사는 1칸씩 다음 자리를 보지만, **이차 조사(Quadratic Probing)** 는 1², 2², 3², … 칸씩 건너뛰며 빈자리를 찾고(위 예에서 61은 5 → 5+1 = 6 → 5+4 = 9, 9 mod 7 = 2번 자리), **이중 해싱(Double Hashing)** 은 두 번째 해시 함수로 건너뛸 간격을 정합니다. 둘 다 선형 조사의 군집 현상을 줄이기 위한 방법입니다.
 
@@ -313,11 +301,7 @@ address 5 : 47 -> 54 -> 61
 
 **예시** — 3차 B 트리(노드마다 키 최대 2개, 서브 트리 최대 3개)
 
-```text
-                 [ 40 | 70 ]
-               /      |      \
-        [10 | 25]  [50 | 60]  [80 | 95]
-```
+![3차 B 트리 예: 근노드(40, 70) 아래에 (10, 25), (50, 60), (80, 95) 세 노드가 있다](/assets/img/posts/2026-12-12-oa-09-btree.svg){: width="560" height="200" }
 
 55를 찾을 때: 근노드에서 40 < 55 < 70이므로 가운데 서브 트리로 내려가 50과 60이 든 노드에서 찾습니다.
 
@@ -340,16 +324,7 @@ B 트리에서 추가·삭제할 때 일어나는 **노드의 분열과 합병 �
 | 삽입·삭제 | **노드의 분열·합병이 일어나지 않음** |
 | 차수 | **문자의 종류(개수)** 로 트라이의 차수가 정해짐(숫자 키면 10, 영문 소문자 키면 26) |
 
-```text
-Trie for keys: CAT, CAR, DOG
-        (root)
-        /    \
-       C      D
-       |      |
-       A      O
-      / \     |
-     T   R    G
-```
+![키 CAT, CAR, DOG의 트라이: 루트에서 C → A → T와 R, D → O → G로 한 글자씩 내려간다](/assets/img/posts/2026-12-12-oa-09-trie.svg){: width="520" height="300" }
 
 ## 3.3 정적 인덱싱과 동적 인덱싱
 
@@ -405,10 +380,7 @@ Trie for keys: CAT, CAR, DOG
 
 ISAM의 색인은 디스크의 물리적 특성에 따라 만들어집니다. 레코드를 찾을 때는 큰 단위에서 작은 단위로 내려갑니다.
 
-```text
-Master index  -->  Cylinder index  -->  Track index  -->  Prime area (record)
-(which cylinder group)  (which cylinder)   (which track)
-```
+![ISAM은 마스터 색인(실린더 그룹) → 실린더 색인(실린더) → 트랙 색인(트랙) → 기본 영역(레코드) 순으로 찾아 내려간다](/assets/img/posts/2026-12-12-oa-09-isam-index.svg){: width="700" height="150" }
 
 | 특징 | 내용 |
 |---|---|
@@ -442,13 +414,7 @@ Master index  -->  Cylinder index  -->  Track index  -->  Prime area (record)
 
 **역 파일**은 특정 파일을 **여러 개의 색인**으로 만들어, 항목(필드)별 특성에 맞게 작업할 수 있도록 구성한 구조입니다. 데이터 파일과 별도로 인덱스 파일을 두고, 인덱스 파일에는 **키 필드의 값**과 **그 키값을 가지는 레코드들의 포인터**를 저장합니다.
 
-```text
-Index file (dept)          Data file
-Sales -> rec 1, rec 4      rec 1 : Kim,  Sales, Seoul
-HR    -> rec 2             rec 2 : Lee,  HR,    Busan
-IT    -> rec 3             rec 3 : Park, IT,    Seoul
-                           rec 4 : Choi, Sales, Daegu
-```
+![부서 역 파일: 인덱스의 Sales는 rec 1과 rec 4, HR은 rec 2, IT는 rec 3을 가리킨다](/assets/img/posts/2026-12-12-oa-09-inverted-file.svg){: width="660" height="230" }
 
 | 특징 | 내용 |
 |---|---|

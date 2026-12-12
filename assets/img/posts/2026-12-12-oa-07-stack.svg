@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 270" width="520" height="270" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker></defs>
+<path d="M190,70 V240 H330 V70" fill="none" stroke="#244F83" stroke-width="2.2"/>
+<rect x="196" y="104" width="128" height="40" fill="#C9DAF0" stroke="#244F83" stroke-width="1.2"/>
+<text x="260" y="130" font-size="17" fill="#222" text-anchor="middle" font-weight="bold">C</text>
+<text x="344" y="130" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold">← Top(맨 위)</text>
+<rect x="196" y="148" width="128" height="40" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="260" y="174" font-size="17" fill="#222" text-anchor="middle" font-weight="bold">B</text>
+<rect x="196" y="192" width="128" height="40" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="260" y="218" font-size="17" fill="#222" text-anchor="middle" font-weight="bold">A</text>
+<text x="344" y="218" font-size="14" fill="#5B6B7F" text-anchor="start">← Bottom(맨 아래)</text>
+<line x1="230" y1="22" x2="230" y2="98" stroke="#244F83" stroke-width="2" marker-end="url(#ahb)"/>
+<text x="222" y="36" font-size="14" fill="#244F83" text-anchor="end" font-weight="bold">Push(삽입)</text>
+<line x1="290" y1="98" x2="290" y2="22" stroke="#B77A3E" stroke-width="2" marker-end="url(#aho)"/>
+<text x="300" y="36" font-size="14" fill="#B77A3E" text-anchor="start" font-weight="bold">Pop(삭제)</text>
+<text x="260" y="262" font-size="13" fill="#5B6B7F" text-anchor="middle">삽입·삭제가 모두 Top 한쪽에서만 일어남</text>
+</svg>

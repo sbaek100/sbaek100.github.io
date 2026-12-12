@@ -31,16 +31,7 @@ mermaid: false
 
 컴퓨터 하드웨어는 기능에 따라 다섯 가지 장치로 나눕니다. 이 가운데 **제어장치와 연산장치**를 묶어 **중앙처리장치(CPU)** 라고 합니다.
 
-```text
-          +---------------- CPU ----------------+
-          |  Control Unit  <---->  ALU          |
-          |        ^      Registers             |
-          +--------|----------------------------+
-                   v
- Input --->  Main Memory  <---> Secondary Storage
-                   |
-                   +---> Output
-```
+![CPU(제어장치, 연산장치, 레지스터)와 주기억장치, 입력장치, 출력장치, 보조기억장치의 연결](/assets/img/posts/2026-12-12-oa-04-computer-units.svg){: width="660" height="350" }
 
 | 장치 | 하는 일 | 예 |
 |---|---|---|
@@ -327,20 +318,7 @@ CPU는 매우 빠르고 입출력장치는 매우 느립니다. 이 속도 차�
 
 ## 4.2 인터럽트 처리 과정
 
-```text
- Main program running
-        |
-        |  (1) interrupt request
-        v
- (2) finish current instruction
- (3) save state (PC, registers)  ----> stack / PCB
- (4) identify interrupt source
- (5) run Interrupt Service Routine (ISR)
- (6) restore saved state         <---- stack / PCB
-        |
-        v
- (7) resume main program
-```
+![인터럽트 요청부터 상태 저장(스택 또는 PCB), 원인 판별, ISR 실행, 상태 복구, 주 프로그램 재개까지 7단계 처리 과정](/assets/img/posts/2026-12-12-oa-04-interrupt-steps.svg){: width="640" height="440" }
 
 | 단계 | 하는 일 |
 |---|---|
@@ -401,18 +379,7 @@ CPU는 매우 빠르고 입출력장치는 매우 느립니다. 이 속도 차�
 
 데이터를 **한 번에 몇 비트씩** 보내느냐에 따라 직렬과 병렬로 나뉩니다.
 
-```text
-Serial   : 1 line   --> 0 1 1 0 1 0 0 1   (one bit at a time)
-
-Parallel : 8 lines  --> 0
-                    --> 1
-                    --> 1
-                    --> 0   (8 bits at the same time)
-                    --> 1
-                    --> 0
-                    --> 0
-                    --> 1
-```
+![직렬은 선 1개로 0 1 1 0 1 0 0 1을 1비트씩 차례로, 병렬은 선 8개로 8비트를 동시에 보낸다](/assets/img/posts/2026-12-12-oa-04-serial-parallel.svg){: width="640" height="360" }
 
 | 구분 | 직렬(Serial) 인터페이스 | 병렬(Parallel) 인터페이스 |
 |---|---|---|

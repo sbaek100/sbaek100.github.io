@@ -188,12 +188,7 @@ mermaid: false
 
 키들의 관계를 포함 관계로 정리하면 다음과 같습니다.
 
-```text
-Super Key  (uniqueness only)
-  └─ Candidate Key  (uniqueness + minimality)
-        ├─ Primary Key    (the one chosen)
-        └─ Alternate Key  (the rest)
-```
+![키의 포함 관계: 슈퍼키(유일성만) 안에 후보키(유일성+최소성)가 있고, 후보키는 선택된 하나인 기본키와 나머지인 대체키로 나뉜다](/assets/img/posts/2026-12-12-oa-16-key-hierarchy.svg){: width="600" height="300" }
 
 > **"유일성은 만족하지만 최소성은 만족하지 못하는 키"** 는 **슈퍼키**, **"유일성과 최소성을 모두 만족하는 키"** 는 **후보키**입니다. 이 두 문장은 거의 매번 출제되는 짝입니다.
 {: .prompt-tip }

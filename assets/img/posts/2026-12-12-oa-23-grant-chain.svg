@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 130" width="700" height="130" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+</defs>
+<g text-anchor="middle" font-size="16" font-weight="bold">
+<rect x="15" y="44" width="72" height="44" rx="6" fill="#244F83"/>
+<text x="51" y="72" fill="#ffffff">DBA</text>
+<rect x="225" y="44" width="60" height="44" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+<text x="255" y="72" fill="#222">U1</text>
+<rect x="435" y="44" width="60" height="44" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+<text x="465" y="72" fill="#222">U2</text>
+<rect x="625" y="44" width="60" height="44" rx="6" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.6"/>
+<text x="655" y="72" fill="#222">U3</text>
+</g>
+<g stroke="#244F83" stroke-width="2">
+<line x1="87" y1="66" x2="223" y2="66" marker-end="url(#b)"/>
+<line x1="285" y1="66" x2="433" y2="66" marker-end="url(#b)"/>
+<line x1="495" y1="66" x2="623" y2="66" marker-end="url(#b)"/>
+</g>
+<g text-anchor="middle">
+<text x="155" y="38" font-size="14" font-weight="bold" fill="#222">SELECT</text>
+<text x="155" y="56" font-size="13" font-weight="bold" fill="#B77A3E">+ grant option</text>
+<text x="155" y="86" font-size="13" fill="#B77A3E">다시 부여 가능</text>
+<text x="359" y="38" font-size="14" font-weight="bold" fill="#222">SELECT</text>
+<text x="359" y="56" font-size="13" font-weight="bold" fill="#B77A3E">+ grant option</text>
+<text x="359" y="86" font-size="13" fill="#B77A3E">다시 부여 가능</text>
+<text x="559" y="56" font-size="14" font-weight="bold" fill="#222">SELECT</text>
+<text x="559" y="86" font-size="13" fill="#5B6B7F">다시 부여 불가</text>
+</g>
+<text x="350" y="118" font-size="13" fill="#5B6B7F" text-anchor="middle">grant option = WITH GRANT OPTION으로 받은 권한(받은 권한을 남에게 다시 줄 수 있음)</text>
+</svg>
