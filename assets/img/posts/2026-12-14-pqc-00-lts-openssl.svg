@@ -31,7 +31,7 @@
   <text x="706.4" y="217.6" text-anchor="middle" font-size="15" font-weight="700" fill="#064e3b">Ubuntu 26.04 LTS</text>
   <text x="706.4" y="239.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#064e3b" font-family="Consolas,'D2Coding',monospace">OpenSSL 3.5.5</text>
   <line x1="706.4" y1="157" x2="706.4" y2="195" stroke="#059669" stroke-width="1.5"/>
-  <text x="430" y="40" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">Ubuntu LTS는 수명 동안 OpenSSL 주 버전을 올리지 않는다</text>
+  <text x="430" y="40" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">Ubuntu LTS는 지원 기간 동안 OpenSSL을 새 기능 릴리스로 올리지 않는다</text>
   <text x="430" y="62" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#7f1d1d">24.04에서 apt upgrade를 해도 3.0에 머문다 → PQC를 쓰려면 운영체제(또는 라이브러리) 교체</text>
   <text x="430" y="276" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#334155">패키지 갱신으로는 보안 패치만 들어오고, 새 알고리즘은 들어오지 않는다</text>
 </svg>
