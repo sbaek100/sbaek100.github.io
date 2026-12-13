@@ -9,7 +9,7 @@
   <text x="710" y="50" text-anchor="middle" font-size="16" font-weight="700" fill="#064e3b">양자내성암호 (대체)</text>
   <text x="150" y="72" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#dc2626">다항 시간에 해독</text>
   <text x="430" y="72" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#ca8a04">탐색 속도가 제곱근으로 빨라짐</text>
-  <text x="710" y="72" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#059669">알려진 양자 공격 없음</text>
+  <text x="710" y="72" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#059669">효율적인 양자 공격이 알려져 있지 않음</text>
   <rect x="40" y="95" width="220" height="64" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
   <text x="150.0" y="122.9" text-anchor="middle" font-size="15" font-weight="700" fill="#7f1d1d">RSA</text>
   <text x="150.0" y="144.6" text-anchor="middle" font-size="12" font-weight="normal" fill="#7f1d1d">암호화·서명·키 전송</text>
@@ -27,7 +27,7 @@
   <text x="430.0" y="226.6" text-anchor="middle" font-size="12" font-weight="normal" fill="#713f12">해시 함수</text>
   <rect x="600" y="177" width="220" height="64" rx="8" fill="#ffffff" stroke="#059669" stroke-width="2"/>
   <text x="710.0" y="204.9" text-anchor="middle" font-size="15" font-weight="700" fill="#064e3b">ML-DSA · FN-DSA</text>
-  <text x="710.0" y="226.6" text-anchor="middle" font-size="12" font-weight="normal" fill="#064e3b">전자서명 (FIPS 204·206)</text>
+  <text x="710.0" y="226.6" text-anchor="middle" font-size="12" font-weight="normal" fill="#064e3b">전자서명 (FIPS 204, 206 예정)</text>
   <rect x="40" y="259" width="220" height="64" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
   <text x="150.0" y="286.9" text-anchor="middle" font-size="15" font-weight="700" fill="#7f1d1d">ECDSA · EdDSA</text>
   <text x="150.0" y="308.6" text-anchor="middle" font-size="12" font-weight="normal" fill="#7f1d1d">전자서명</text>
