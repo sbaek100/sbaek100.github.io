@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 272" width="680" height="272" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">혼잡 제어 방법 예: 초크 패킷과 리키 버킷</text>
+<rect x="10" y="44" width="330" height="218" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="175" y="66" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">초크 패킷 (Choke Packet)</text>
+<g transform="translate(50,140) scale(0.8)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="50" y="174" font-size="12" fill="#1f2933" text-anchor="middle">송신 측</text>
+<g transform="translate(190,140) scale(0.8)"><circle cx="0" cy="0" r="22" fill="#244F83"/><line x1="-3" y1="-3" x2="-9.26" y2="-9.26" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M-13.5,-13.5 L-6.63,-11.89 L-11.89,-6.63 Z" fill="#ffffff"/><line x1="3" y1="3" x2="9.26" y2="9.26" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M13.5,13.5 L6.63,11.89 L11.89,6.63 Z" fill="#ffffff"/><line x1="-13.5" y1="13.5" x2="-7.74" y2="7.74" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M-3.5,3.5 L-5.11,10.37 L-10.37,5.11 Z" fill="#ffffff"/><line x1="13.5" y1="-13.5" x2="7.74" y2="-7.74" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M3.5,-3.5 L5.11,-10.37 L10.37,-5.11 Z" fill="#ffffff"/></g>
+<text x="190" y="178" font-size="12" fill="#B77A3E" text-anchor="middle" font-weight="bold">혼잡한 노드</text>
+<g transform="translate(300,140) scale(0.7)"><rect x="-16" y="-24" width="32" height="48" rx="3" fill="#244F83"/><rect x="-11" y="-17" width="22" height="6" rx="1" fill="#ffffff" opacity="0.9"/><circle cx="7" cy="-14" r="1.6" fill="#B77A3E"/><rect x="-11" y="-7" width="22" height="6" rx="1" fill="#ffffff" opacity="0.9"/><circle cx="7" cy="-4" r="1.6" fill="#B77A3E"/><rect x="-11" y="3" width="22" height="6" rx="1" fill="#ffffff" opacity="0.9"/><circle cx="7" cy="6" r="1.6" fill="#B77A3E"/><circle cx="0" cy="16" r="2.4" fill="#EAF1FB"/></g>
+<rect x="174" y="104" width="6" height="12" rx="1" fill="#B77A3E" stroke="#B77A3E" stroke-width="1.2"/>
+<rect x="181" y="104" width="6" height="12" rx="1" fill="#B77A3E" stroke="#B77A3E" stroke-width="1.2"/>
+<rect x="188" y="104" width="6" height="12" rx="1" fill="#B77A3E" stroke="#B77A3E" stroke-width="1.2"/>
+<rect x="195" y="104" width="6" height="12" rx="1" fill="#B77A3E" stroke="#B77A3E" stroke-width="1.2"/>
+<rect x="202" y="104" width="6" height="12" rx="1" fill="#B77A3E" stroke="#B77A3E" stroke-width="1.2"/>
+<line x1="76" y1="132" x2="168" y2="132" stroke="#5B6B7F" stroke-width="2" marker-end="url(#m-gray)"/>
+<line x1="208" y1="140" x2="284" y2="140" stroke="#9BAABD" stroke-width="2"/>
+<line x1="168" y1="150" x2="76" y2="150" stroke="#e03131" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#m-red)"/>
+<text x="120" y="210" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">"속도를 줄이세요"</text>
+<line x1="120" y1="198" x2="120" y2="156" stroke="#e03131" stroke-width="1" stroke-dasharray="2,2"/>
+<text x="175" y="244" font-size="12" fill="#1f2933" text-anchor="middle">혼잡한 노드가 송신 측에 제어 패킷을 보냄</text>
+<rect x="350" y="44" width="320" height="218" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="510" y="66" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">리키 버킷 (트래픽 셰이핑)</text>
+<rect x="366" y="96" width="11" height="16" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<rect x="380" y="96" width="11" height="16" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<rect x="394" y="96" width="11" height="16" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<rect x="408" y="96" width="11" height="16" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="392" y="90" font-size="11" fill="#244F83" text-anchor="middle">몰려 들어옴</text>
+<line x1="424" y1="104" x2="470" y2="112" stroke="#244F83" stroke-width="1.6" marker-end="url(#m-blue)"/>
+<path d="M474,92 L554,92 L540,182 L488,182 Z" fill="#EAF1FB" stroke="#244F83" stroke-width="2" stroke-linejoin="round"/>
+<rect x="496" y="150" width="13" height="16" rx="2" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<rect x="512" y="150" width="13" height="16" rx="2" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<rect x="528" y="150" width="13" height="16" rx="2" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<text x="514" y="122" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">버킷(버퍼)</text>
+<line x1="514" y1="182" x2="514" y2="198" stroke="#244F83" stroke-width="3"/>
+<rect x="540" y="198" width="13" height="16" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<rect x="580" y="198" width="13" height="16" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<rect x="620" y="198" width="13" height="16" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<path d="M514,198 L514,206 L534,206" fill="none" stroke="#244F83" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#m-blue)"/>
+<text x="590" y="238" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">일정한 속도로만 내보냄</text>
+<text x="590" y="255" font-size="11" fill="#5B6B7F" text-anchor="middle">(넘치면 버림)</text>
+</svg>

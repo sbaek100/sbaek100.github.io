@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 262" width="680" height="262" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">첫 칸(첫 옥텟) 값으로 클래스를 판별한다</text>
+<rect x="40" y="118" width="300" height="40" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="190" y="143.76" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">A</text>
+<rect x="340" y="118" width="150" height="40" rx="0" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="415" y="143.76" font-size="16" fill="#B77A3E" text-anchor="middle" font-weight="bold">B</text>
+<rect x="490" y="118" width="75" height="40" rx="0" fill="#e6f2ea" stroke="#2f7d4f" stroke-width="1.2"/>
+<text x="527.5" y="143.76" font-size="16" fill="#2f7d4f" text-anchor="middle" font-weight="bold">C</text>
+<rect x="565" y="118" width="37.5" height="40" rx="0" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="583.75" y="143.76" font-size="16" fill="#e03131" text-anchor="middle" font-weight="bold">D</text>
+<rect x="602.5" y="118" width="37.5" height="40" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="621.25" y="143.76" font-size="16" fill="#5B6B7F" text-anchor="middle" font-weight="bold">E</text>
+<line x1="40" y1="158" x2="40" y2="166" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="40" y="180" font-size="12" fill="#5B6B7F" text-anchor="middle">0</text>
+<line x1="340" y1="158" x2="340" y2="166" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="340" y="180" font-size="12" fill="#5B6B7F" text-anchor="middle">128</text>
+<line x1="490" y1="158" x2="490" y2="166" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="490" y="180" font-size="12" fill="#5B6B7F" text-anchor="middle">192</text>
+<line x1="565" y1="158" x2="565" y2="166" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="565" y="180" font-size="12" fill="#5B6B7F" text-anchor="middle">224</text>
+<line x1="602.5" y1="158" x2="602.5" y2="166" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="602.5" y="180" font-size="12" fill="#5B6B7F" text-anchor="middle">240</text>
+<line x1="640" y1="158" x2="640" y2="166" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="640" y="180" font-size="12" fill="#5B6B7F" text-anchor="middle">255</text>
+<text x="190" y="202" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">0 ~ 127</text>
+<text x="190" y="218" font-size="12" fill="#244F83" text-anchor="middle">첫 비트 0 · 대형</text>
+<text x="415" y="202" font-size="12" fill="#B77A3E" text-anchor="middle" font-weight="bold">128 ~ 191</text>
+<text x="415" y="218" font-size="12" fill="#B77A3E" text-anchor="middle">첫 비트 10 · 중대형</text>
+<text x="527.5" y="202" font-size="12" fill="#2f7d4f" text-anchor="middle" font-weight="bold">192 ~ 223</text>
+<text x="527.5" y="218" font-size="12" fill="#2f7d4f" text-anchor="middle">110 · 소규모</text>
+<text x="640" y="240" font-size="12" fill="#e03131" text-anchor="end">D 224 ~ 239 · 1110 · 멀티캐스트   |   E 240 ~ 255 · 1111 · 실험용</text>
+<line x1="64.61" y1="100" x2="64.61" y2="116" stroke="#1f2933" stroke-width="1"/>
+<path d="M60.61,111 L68.61,111 L64.61,117 Z" fill="#1f2933" stroke="#1f2933" stroke-width="0.8" stroke-linejoin="round"/>
+<text x="64.61" y="96" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">10 → A</text>
+<line x1="345.86" y1="100" x2="345.86" y2="116" stroke="#1f2933" stroke-width="1"/>
+<path d="M341.86,111 L349.86,111 L345.86,117 Z" fill="#1f2933" stroke="#1f2933" stroke-width="0.8" stroke-linejoin="round"/>
+<text x="345.86" y="96" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">130 → B</text>
+<line x1="488.83" y1="76" x2="488.83" y2="116" stroke="#1f2933" stroke-width="1"/>
+<path d="M484.83,111 L492.83,111 L488.83,117 Z" fill="#1f2933" stroke="#1f2933" stroke-width="0.8" stroke-linejoin="round"/>
+<text x="485.83" y="72" font-size="12" fill="#1f2933" text-anchor="end" font-weight="bold">191 → B</text>
+<line x1="491.17" y1="100" x2="491.17" y2="116" stroke="#1f2933" stroke-width="1"/>
+<path d="M487.17,111 L495.17,111 L491.17,117 Z" fill="#1f2933" stroke="#1f2933" stroke-width="0.8" stroke-linejoin="round"/>
+<text x="494.17" y="96" font-size="12" fill="#1f2933" text-anchor="start" font-weight="bold">192 → C</text>
+<line x1="563.83" y1="76" x2="563.83" y2="116" stroke="#1f2933" stroke-width="1"/>
+<path d="M559.83,111 L567.83,111 L563.83,117 Z" fill="#1f2933" stroke="#1f2933" stroke-width="0.8" stroke-linejoin="round"/>
+<text x="560.83" y="72" font-size="12" fill="#1f2933" text-anchor="end" font-weight="bold">223 → C</text>
+<line x1="566.17" y1="100" x2="566.17" y2="116" stroke="#1f2933" stroke-width="1"/>
+<path d="M562.17,111 L570.17,111 L566.17,117 Z" fill="#1f2933" stroke="#1f2933" stroke-width="0.8" stroke-linejoin="round"/>
+<text x="569.17" y="96" font-size="12" fill="#1f2933" text-anchor="start" font-weight="bold">224 → D</text>
+<text x="340" y="52" font-size="12" fill="#5B6B7F" text-anchor="middle">예: 10.1.2.3, 130.50.1.1, 191.255.0.1, 192.168.0.10, 223.1.1.1, 224.0.0.5</text>
+</svg>

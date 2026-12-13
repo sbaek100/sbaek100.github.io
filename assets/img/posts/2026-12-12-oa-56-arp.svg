@@ -7,27 +7,27 @@
 <marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
 </defs>
 <text x="330" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">ARP 동작: IP 주소로 MAC 주소 알아내기</text>
-<rect x="30" y="46" width="160" height="46" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
-<text x="110" y="64.68" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">PC A</text>
-<text x="110" y="82.68" font-size="13" fill="#1f2933" text-anchor="middle">192.168.0.10</text>
-<line x1="110" y1="92" x2="110" y2="288" stroke="#9BAABD" stroke-width="1.2" stroke-dasharray="4,4"/>
-<rect x="250" y="46" width="160" height="46" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
-<text x="330" y="64.68" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">PC B</text>
-<text x="330" y="82.68" font-size="13" fill="#1f2933" text-anchor="middle">192.168.0.20</text>
-<line x1="330" y1="92" x2="330" y2="288" stroke="#9BAABD" stroke-width="1.2" stroke-dasharray="4,4"/>
-<rect x="470" y="46" width="160" height="46" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
-<text x="550" y="64.68" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">PC C</text>
-<text x="550" y="82.68" font-size="13" fill="#1f2933" text-anchor="middle">같은 LAN의 다른 PC</text>
-<line x1="550" y1="92" x2="550" y2="288" stroke="#9BAABD" stroke-width="1.2" stroke-dasharray="4,4"/>
-<rect x="90" y="106" width="480" height="22" rx="0" fill="#ffffff"/>
-<rect x="50" y="166" width="342" height="22" rx="0" fill="#ffffff"/>
-<text x="330" y="122" font-size="13" fill="#244F83" text-anchor="middle">① ARP 요청(브로드캐스트): “192.168.0.20 쓰는 분, MAC 주소 알려 주세요”</text>
-<line x1="112" y1="134" x2="546" y2="134" stroke="#244F83" stroke-width="2" marker-end="url(#m-blue)"/>
-<line x1="112" y1="134" x2="326" y2="134" stroke="#244F83" stroke-width="2" marker-end="url(#m-blue)"/>
-<text x="558" y="156" font-size="13" fill="#5B6B7F" text-anchor="start">(응답하지 않음)</text>
-<text x="221" y="182" font-size="13" fill="#e03131" text-anchor="middle">② ARP 응답(일대일): “제 MAC 주소는 AA-BB-CC-11-22-33”</text>
-<line x1="328" y1="194" x2="114" y2="194" stroke="#e03131" stroke-width="2" marker-end="url(#m-red)"/>
-<rect x="30" y="222" width="380" height="34" rx="4" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
-<text x="220" y="243.68" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">③ ARP 캐시: 192.168.0.20 → AA-BB-CC-11-22-33</text>
-<text x="220" y="280" font-size="13" fill="#5B6B7F" text-anchor="middle">이후 그 MAC 주소로 프레임을 보냄</text>
+<line x1="110" y1="108" x2="110" y2="296" stroke="#9BAABD" stroke-width="1.2" stroke-dasharray="4,4"/>
+<g transform="translate(110,57) scale(0.56)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="110" y="86" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">PC A</text>
+<text x="110" y="101" font-size="13" fill="#5B6B7F" text-anchor="middle">192.168.0.10</text>
+<line x1="330" y1="108" x2="330" y2="296" stroke="#9BAABD" stroke-width="1.2" stroke-dasharray="4,4"/>
+<g transform="translate(330,57) scale(0.56)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="330" y="86" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">PC B</text>
+<text x="330" y="101" font-size="13" fill="#5B6B7F" text-anchor="middle">192.168.0.20</text>
+<line x1="550" y1="108" x2="550" y2="296" stroke="#9BAABD" stroke-width="1.2" stroke-dasharray="4,4"/>
+<g transform="translate(550,57) scale(0.56)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="550" y="86" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">PC C</text>
+<text x="550" y="101" font-size="13" fill="#5B6B7F" text-anchor="middle">같은 LAN의 다른 PC</text>
+<rect x="90" y="122" width="480" height="22" rx="0" fill="#ffffff"/>
+<rect x="50" y="182" width="342" height="22" rx="0" fill="#ffffff"/>
+<text x="330" y="138" font-size="13" fill="#244F83" text-anchor="middle">① ARP 요청(브로드캐스트): “192.168.0.20 쓰는 분, MAC 주소 알려 주세요”</text>
+<line x1="112" y1="150" x2="546" y2="150" stroke="#244F83" stroke-width="2" marker-end="url(#m-blue)"/>
+<line x1="112" y1="150" x2="326" y2="150" stroke="#244F83" stroke-width="2" marker-end="url(#m-blue)"/>
+<text x="558" y="172" font-size="13" fill="#5B6B7F" text-anchor="start">(응답하지 않음)</text>
+<text x="221" y="198" font-size="13" fill="#e03131" text-anchor="middle">② ARP 응답(일대일): “제 MAC 주소는 AA-BB-CC-11-22-33”</text>
+<line x1="328" y1="210" x2="114" y2="210" stroke="#e03131" stroke-width="2" marker-end="url(#m-red)"/>
+<rect x="30" y="236" width="380" height="32" rx="4" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="220" y="256.68" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">③ ARP 캐시: 192.168.0.20 → AA-BB-CC-11-22-33</text>
+<text x="220" y="291" font-size="13" fill="#5B6B7F" text-anchor="middle">이후 그 MAC 주소로 프레임을 보냄</text>
 </svg>

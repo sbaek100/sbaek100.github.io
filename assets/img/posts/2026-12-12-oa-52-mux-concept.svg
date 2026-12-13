@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 262" width="680" height="262" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">다중화 — 여러 채널을 회선 하나로 합쳤다가 다시 나눈다</text>
+<g transform="translate(40,78) scale(0.75)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="40" y="108" font-size="12" fill="#1f2933" text-anchor="middle">단말 A</text>
+<path d="M70,76 C110,76 110,140 150,140" fill="none" stroke="#244F83" stroke-width="2.4" stroke-linejoin="round"/>
+<g transform="translate(640,78) scale(0.75)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="640" y="108" font-size="12" fill="#1f2933" text-anchor="middle">단말 A'</text>
+<path d="M530,140 C570,140 570,76 610,76" fill="none" stroke="#244F83" stroke-width="2.4" stroke-linejoin="round"/>
+<g transform="translate(40,136) scale(0.75)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="40" y="166" font-size="12" fill="#1f2933" text-anchor="middle">단말 B</text>
+<path d="M70,134 C110,134 110,140 150,140" fill="none" stroke="#B77A3E" stroke-width="2.4" stroke-linejoin="round"/>
+<g transform="translate(640,136) scale(0.75)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="640" y="166" font-size="12" fill="#1f2933" text-anchor="middle">단말 B'</text>
+<path d="M530,140 C570,140 570,134 610,134" fill="none" stroke="#B77A3E" stroke-width="2.4" stroke-linejoin="round"/>
+<g transform="translate(40,194) scale(0.75)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="40" y="224" font-size="12" fill="#1f2933" text-anchor="middle">단말 C</text>
+<path d="M70,192 C110,192 110,140 150,140" fill="none" stroke="#e03131" stroke-width="2.4" stroke-linejoin="round"/>
+<g transform="translate(640,194) scale(0.75)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="640" y="224" font-size="12" fill="#1f2933" text-anchor="middle">단말 C'</text>
+<path d="M530,140 C570,140 570,192 610,192" fill="none" stroke="#e03131" stroke-width="2.4" stroke-linejoin="round"/>
+<g transform="translate(178,140) scale(1.2)"><polygon points="-22,-22 22,-11 22,11 -22,22" fill="#244F83" stroke-linejoin="round"/><line x1="-17" y1="-12" x2="10" y2="0" stroke="#ffffff" stroke-width="1.6"/><line x1="-17" y1="-4" x2="10" y2="0" stroke="#ffffff" stroke-width="1.6"/><line x1="-17" y1="4" x2="10" y2="0" stroke="#ffffff" stroke-width="1.6"/><line x1="-17" y1="12" x2="10" y2="0" stroke="#ffffff" stroke-width="1.6"/><line x1="10" y1="0" x2="18" y2="0" stroke="#ffffff" stroke-width="2.4"/></g>
+<text x="178" y="190" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">다중화기(MUX)</text>
+<g transform="translate(502,140) scale(1.2)"><g transform="scale(-1,1)"><polygon points="-22,-22 22,-11 22,11 -22,22" fill="#244F83" stroke-linejoin="round"/><line x1="-17" y1="-12" x2="10" y2="0" stroke="#ffffff" stroke-width="1.6"/><line x1="-17" y1="-4" x2="10" y2="0" stroke="#ffffff" stroke-width="1.6"/><line x1="-17" y1="4" x2="10" y2="0" stroke="#ffffff" stroke-width="1.6"/><line x1="-17" y1="12" x2="10" y2="0" stroke="#ffffff" stroke-width="1.6"/><line x1="10" y1="0" x2="18" y2="0" stroke="#ffffff" stroke-width="2.4"/></g></g>
+<text x="502" y="190" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">역다중화</text>
+<text x="502" y="206" font-size="12" fill="#5B6B7F" text-anchor="middle">(DEMUX)</text>
+<rect x="210" y="128" width="260" height="24" rx="4" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.2"/>
+<rect x="214" y="132" width="24" height="16" rx="2" fill="#244F83"/>
+<text x="226" y="143.96" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">A</text>
+<rect x="242" y="132" width="24" height="16" rx="2" fill="#B77A3E"/>
+<text x="254" y="143.96" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">B</text>
+<rect x="270" y="132" width="24" height="16" rx="2" fill="#e03131"/>
+<text x="282" y="143.96" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">C</text>
+<rect x="298" y="132" width="24" height="16" rx="2" fill="#244F83"/>
+<text x="310" y="143.96" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">A</text>
+<rect x="326" y="132" width="24" height="16" rx="2" fill="#B77A3E"/>
+<text x="338" y="143.96" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">B</text>
+<rect x="354" y="132" width="24" height="16" rx="2" fill="#e03131"/>
+<text x="366" y="143.96" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">C</text>
+<rect x="382" y="132" width="24" height="16" rx="2" fill="#244F83"/>
+<text x="394" y="143.96" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">A</text>
+<rect x="410" y="132" width="24" height="16" rx="2" fill="#B77A3E"/>
+<text x="422" y="143.96" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">B</text>
+<rect x="438" y="132" width="24" height="16" rx="2" fill="#e03131"/>
+<text x="450" y="143.96" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">C</text>
+<text x="340" y="118" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">통신 회선 1개 (공동 이용)</text>
+<text x="340" y="176" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">회선 비용 ↓  전송 효율 ↑</text>
+<text x="340" y="246" font-size="13" fill="#5B6B7F" text-anchor="middle">받는 쪽에서 원래의 여러 채널 신호로 분리·복원</text>
+</svg>

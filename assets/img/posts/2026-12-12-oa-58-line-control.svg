@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">회선 제어 방식: 경쟁 · 폴링 · 셀렉션</text>
+<rect x="10" y="44" width="212" height="246" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="116" y="66" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">경쟁 (ALOHA)</text>
+<line x1="30" y1="120" x2="202" y2="120" stroke="#244F83" stroke-width="4"/>
+<text x="116" y="108" font-size="12" fill="#244F83" text-anchor="middle">공유 회선</text>
+<line x1="56" y1="120" x2="56" y2="176" stroke="#9BAABD" stroke-width="2"/>
+<g transform="translate(56,196) scale(0.65)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<line x1="116" y1="120" x2="116" y2="176" stroke="#9BAABD" stroke-width="2"/>
+<g transform="translate(116,196) scale(0.65)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<line x1="176" y1="120" x2="176" y2="176" stroke="#9BAABD" stroke-width="2"/>
+<g transform="translate(176,196) scale(0.65)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<line x1="56" y1="172" x2="56" y2="128" stroke="#B77A3E" stroke-width="2" marker-end="url(#m-org)"/>
+<line x1="176" y1="172" x2="176" y2="128" stroke="#B77A3E" stroke-width="2" marker-end="url(#m-org)"/>
+<text x="116" y="246" font-size="12" fill="#1f2933" text-anchor="middle">단말기끼리 서로 경쟁,</text>
+<text x="116" y="264" font-size="12" fill="#B77A3E" text-anchor="middle" font-weight="bold">먼저 요구한 쪽이 송신권</text>
+<rect x="232" y="44" width="214" height="246" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="339" y="66" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">폴링 (Polling)</text>
+<g transform="translate(339,106) scale(0.6)"><rect x="-32" y="-24" width="30" height="48" rx="3" fill="#244F83"/><rect x="2" y="-24" width="30" height="48" rx="3" fill="#244F83"/><circle cx="-17" cy="-11" r="8" fill="#ffffff"/><circle cx="-17" cy="-11" r="2.6" fill="#244F83"/><circle cx="-17" cy="9" r="8" fill="#ffffff"/><circle cx="-17" cy="9" r="2.6" fill="#244F83"/><rect x="7" y="-18" width="20" height="10" rx="1.5" fill="#EAF1FB"/><circle cx="11" cy="-1" r="1.7" fill="#B77A3E"/><circle cx="11" cy="5" r="1.7" fill="#ffffff"/><circle cx="17" cy="-1" r="1.7" fill="#ffffff"/><circle cx="17" cy="5" r="1.7" fill="#B77A3E"/><circle cx="23" cy="-1" r="1.7" fill="#B77A3E"/><circle cx="23" cy="5" r="1.7" fill="#ffffff"/><line x1="7" y1="13" x2="27" y2="13" stroke="#ffffff" stroke-width="1.6" opacity="0.8"/><line x1="7" y1="17" x2="27" y2="17" stroke="#ffffff" stroke-width="1.6" opacity="0.8"/></g>
+<text x="375" y="96" font-size="12" fill="#5B6B7F" text-anchor="start">주국</text>
+<g transform="translate(272,210) scale(0.62)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<g transform="translate(339,210) scale(0.62)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<g transform="translate(406,210) scale(0.62)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<line x1="351" y1="124" x2="400" y2="190" stroke="#244F83" stroke-width="1.6" stroke-dasharray="5,3" marker-end="url(#m-blue)"/>
+<text x="332" y="236" font-size="1" fill="#1f2933" text-anchor="middle"></text>
+<line x1="414" y1="190" x2="367" y2="122" stroke="#5B6B7F" stroke-width="2.6" marker-end="url(#m-gray)"/>
+<text x="302" y="150" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">보낼 데이터 있나요?</text>
+<text x="416" y="140" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">데이터</text>
+<text x="339" y="264" font-size="12" fill="#1f2933" text-anchor="middle">단말 → 중앙 (단말기가 보낼 때)</text>
+<rect x="456" y="44" width="214" height="246" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="563" y="66" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">셀렉션 (Selection)</text>
+<g transform="translate(563,106) scale(0.6)"><rect x="-32" y="-24" width="30" height="48" rx="3" fill="#244F83"/><rect x="2" y="-24" width="30" height="48" rx="3" fill="#244F83"/><circle cx="-17" cy="-11" r="8" fill="#ffffff"/><circle cx="-17" cy="-11" r="2.6" fill="#244F83"/><circle cx="-17" cy="9" r="8" fill="#ffffff"/><circle cx="-17" cy="9" r="2.6" fill="#244F83"/><rect x="7" y="-18" width="20" height="10" rx="1.5" fill="#EAF1FB"/><circle cx="11" cy="-1" r="1.7" fill="#B77A3E"/><circle cx="11" cy="5" r="1.7" fill="#ffffff"/><circle cx="17" cy="-1" r="1.7" fill="#ffffff"/><circle cx="17" cy="5" r="1.7" fill="#B77A3E"/><circle cx="23" cy="-1" r="1.7" fill="#B77A3E"/><circle cx="23" cy="5" r="1.7" fill="#ffffff"/><line x1="7" y1="13" x2="27" y2="13" stroke="#ffffff" stroke-width="1.6" opacity="0.8"/><line x1="7" y1="17" x2="27" y2="17" stroke="#ffffff" stroke-width="1.6" opacity="0.8"/></g>
+<text x="599" y="96" font-size="12" fill="#5B6B7F" text-anchor="start">주국</text>
+<g transform="translate(496,210) scale(0.62)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<g transform="translate(563,210) scale(0.62)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<g transform="translate(630,210) scale(0.62)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<line x1="575" y1="124" x2="624" y2="190" stroke="#e03131" stroke-width="1.6" stroke-dasharray="5,3" marker-end="url(#m-red)"/>
+<text x="556" y="236" font-size="1" fill="#1f2933" text-anchor="middle"></text>
+<line x1="591" y1="122" x2="638" y2="190" stroke="#5B6B7F" stroke-width="2.6" marker-end="url(#m-gray)"/>
+<text x="526" y="150" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">받을 준비 됐나요?</text>
+<text x="640" y="140" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">데이터</text>
+<text x="563" y="264" font-size="12" fill="#1f2933" text-anchor="middle">중앙 → 단말 (중앙이 보낼 때)</text>
+</svg>

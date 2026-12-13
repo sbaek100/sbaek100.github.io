@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 384" width="680" height="384" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">BSC 전송 제어 문자가 쓰이는 순서 (예시)</text>
+<g transform="translate(170,64) scale(0.8)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="130" y="68" font-size="13" fill="#1f2933" text-anchor="end" font-weight="bold">송신국</text>
+<g transform="translate(510,64) scale(0.75)"><rect x="-16" y="-24" width="32" height="48" rx="3" fill="#244F83"/><rect x="-11" y="-17" width="22" height="6" rx="1" fill="#ffffff" opacity="0.9"/><circle cx="7" cy="-14" r="1.6" fill="#B77A3E"/><rect x="-11" y="-7" width="22" height="6" rx="1" fill="#ffffff" opacity="0.9"/><circle cx="7" cy="-4" r="1.6" fill="#B77A3E"/><rect x="-11" y="3" width="22" height="6" rx="1" fill="#ffffff" opacity="0.9"/><circle cx="7" cy="6" r="1.6" fill="#B77A3E"/><circle cx="0" cy="16" r="2.4" fill="#EAF1FB"/></g>
+<text x="536" y="68" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold">수신국</text>
+<line x1="170" y1="88" x2="170" y2="374" stroke="#5B6B7F" stroke-width="1.4" stroke-dasharray="4,3"/>
+<line x1="510" y1="88" x2="510" y2="374" stroke="#5B6B7F" stroke-width="1.4" stroke-dasharray="4,3"/>
+<line x1="170" y1="104" x2="510" y2="118" stroke="#244F83" stroke-width="1.8" marker-end="url(#m-blue)"/>
+<text x="340" y="100" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">ENQ — 링크 설정과 응답 요구</text>
+<line x1="510" y1="136" x2="170" y2="150" stroke="#244F83" stroke-width="1.8" marker-end="url(#m-blue)"/>
+<text x="340" y="132" font-size="13" fill="#244F83" text-anchor="middle">ACK — 긍정 응답</text>
+<rect x="184" y="170" width="44" height="22" rx="0" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="206" y="184.96" font-size="11" fill="#B77A3E" text-anchor="middle">SYN</text>
+<rect x="228" y="170" width="44" height="22" rx="0" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="250" y="184.96" font-size="11" fill="#B77A3E" text-anchor="middle">SOH</text>
+<rect x="272" y="170" width="44" height="22" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="294" y="184.96" font-size="11" fill="#1f2933" text-anchor="middle">헤딩</text>
+<rect x="316" y="170" width="44" height="22" rx="0" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="338" y="184.96" font-size="11" fill="#B77A3E" text-anchor="middle">STX</text>
+<rect x="360" y="170" width="44" height="22" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="382" y="184.96" font-size="11" fill="#1f2933" text-anchor="middle">본문</text>
+<rect x="404" y="170" width="44" height="22" rx="0" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="426" y="184.96" font-size="11" fill="#B77A3E" text-anchor="middle">ETX</text>
+<rect x="448" y="170" width="44" height="22" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="470" y="184.96" font-size="11" fill="#1f2933" text-anchor="middle">BCC</text>
+<line x1="170" y1="196" x2="510" y2="210" stroke="#5B6B7F" stroke-width="2" marker-end="url(#m-gray)"/>
+<line x1="510" y1="232" x2="170" y2="246" stroke="#e03131" stroke-width="1.8" marker-end="url(#m-red)"/>
+<text x="340" y="228" font-size="13" fill="#e03131" text-anchor="middle">NAK — 오류, 다시 보내 달라</text>
+<line x1="170" y1="266" x2="510" y2="280" stroke="#5B6B7F" stroke-width="2" marker-end="url(#m-gray)"/>
+<text x="340" y="264" font-size="12" fill="#5B6B7F" text-anchor="middle">같은 블록 재전송</text>
+<line x1="510" y1="302" x2="170" y2="316" stroke="#244F83" stroke-width="1.8" marker-end="url(#m-blue)"/>
+<text x="340" y="298" font-size="13" fill="#244F83" text-anchor="middle">ACK — 잘 받았음</text>
+<line x1="170" y1="340" x2="510" y2="354" stroke="#244F83" stroke-width="1.8" marker-end="url(#m-blue)"/>
+<text x="340" y="336" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">EOT — 전송 끝, 데이터 링크 해제</text>
+<path d="M610,100 L618,100 L618,152 L610,152" fill="none" stroke="#244F83" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="624" y="132" font-size="12" fill="#244F83" text-anchor="start">링크</text>
+<text x="624" y="146" font-size="12" fill="#244F83" text-anchor="start">설정</text>
+<path d="M610,164 L618,164 L618,320 L610,320" fill="none" stroke="#5B6B7F" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="624" y="240" font-size="12" fill="#5B6B7F" text-anchor="start">데이터</text>
+<text x="624" y="254" font-size="12" fill="#5B6B7F" text-anchor="start">전송</text>
+<path d="M610,332 L618,332 L618,358 L610,358" fill="none" stroke="#244F83" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="624" y="350" font-size="12" fill="#244F83" text-anchor="start">해제</text>
+</svg>

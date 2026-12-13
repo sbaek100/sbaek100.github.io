@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 270" width="680" height="270" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">샤논의 정리 C = W × log₂(1 + S/N) (잡음 있는 채널)</text>
+<rect x="40" y="52" width="600" height="44" rx="6" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="340" y="79.04" font-size="14" fill="#1f2933" text-anchor="middle"></text>
+<text x="196" y="81" font-size="20" fill="#1f2933" text-anchor="middle" font-weight="bold">C</text>
+<text x="224" y="81" font-size="20" fill="#1f2933" text-anchor="middle">=</text>
+<rect x="244" y="58" width="60" height="32" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="274" y="80.48" font-size="18" fill="#244F83" text-anchor="middle">W</text>
+<text x="320" y="81" font-size="20" fill="#1f2933" text-anchor="middle">×</text>
+<rect x="340" y="58" width="180" height="32" rx="6" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="430" y="80.48" font-size="18" fill="#B77A3E" text-anchor="middle">log₂(1 + S/N)</text>
+<text x="274" y="118" font-size="12" fill="#244F83" text-anchor="middle">대역폭(Hz)</text>
+<text x="430" y="118" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">밑은 2, 괄호 안은 1 + S/N</text>
+<text x="430" y="134" font-size="12" fill="#B77A3E" text-anchor="middle">(S 신호 전력, N 잡음 전력)</text>
+<text x="20" y="168" font-size="14" fill="#1f2933" text-anchor="start" font-weight="bold">예 1: W = 3,000Hz, S/N = 7</text>
+<rect x="40" y="182" width="150" height="40" rx="6" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="115" y="207.4" font-size="15" fill="#1f2933" text-anchor="middle">1 + 7 = 8</text>
+<line x1="194" y1="202" x2="218" y2="202" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#m-gray)"/>
+<rect x="222" y="182" width="150" height="40" rx="6" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="297" y="207.4" font-size="15" fill="#1f2933" text-anchor="middle">log₂8 = 3</text>
+<line x1="376" y1="202" x2="400" y2="202" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#m-gray)"/>
+<rect x="404" y="182" width="250" height="40" rx="6" fill="#244F83"/>
+<text x="529" y="207.4" font-size="15" fill="#ffffff" text-anchor="middle">3,000 × 3 = 9,000 bps</text>
+<text x="340" y="252" font-size="13" fill="#5B6B7F" text-anchor="middle">S/N = 3 → log₂4 = 2,  S/N = 15 → log₂16 = 4,  S/N = 31 → log₂32 = 5</text>
+</svg>

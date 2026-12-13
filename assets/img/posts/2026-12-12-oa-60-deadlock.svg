@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 250" width="680" height="250" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">교착 상태: 서로의 버퍼가 비기를 기다리며 멈춘다</text>
+<g transform="translate(200,130) scale(0.9)"><rect x="-24" y="-21" width="48" height="42" rx="5" fill="#5B6B7F"/><line x1="-17" y1="-10" x2="17" y2="-10" stroke="#ffffff" stroke-width="1.5"/><line x1="-10" y1="-15" x2="-10" y2="15" stroke="#ffffff" stroke-width="1.5"/><line x1="-17" y1="0" x2="17" y2="0" stroke="#ffffff" stroke-width="1.5"/><line x1="0" y1="-15" x2="0" y2="15" stroke="#ffffff" stroke-width="1.5"/><line x1="-17" y1="10" x2="17" y2="10" stroke="#ffffff" stroke-width="1.5"/><line x1="10" y1="-15" x2="10" y2="15" stroke="#ffffff" stroke-width="1.5"/><circle cx="-10" cy="-10" r="3.4" fill="#B77A3E" stroke="#ffffff" stroke-width="1"/><circle cx="0" cy="10" r="3.4" fill="#B77A3E" stroke="#ffffff" stroke-width="1"/><circle cx="10" cy="0" r="3.4" fill="#B77A3E" stroke="#ffffff" stroke-width="1"/></g>
+<text x="200" y="174" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">노드 A</text>
+<rect x="60" y="120" width="12" height="22" rx="2" fill="#e03131" stroke="#e03131" stroke-width="1.2"/>
+<rect x="74" y="120" width="12" height="22" rx="2" fill="#e03131" stroke="#e03131" stroke-width="1.2"/>
+<rect x="88" y="120" width="12" height="22" rx="2" fill="#e03131" stroke="#e03131" stroke-width="1.2"/>
+<rect x="102" y="120" width="12" height="22" rx="2" fill="#e03131" stroke="#e03131" stroke-width="1.2"/>
+<rect x="116" y="120" width="12" height="22" rx="2" fill="#e03131" stroke="#e03131" stroke-width="1.2"/>
+<rect x="130" y="120" width="12" height="22" rx="2" fill="#e03131" stroke="#e03131" stroke-width="1.2"/>
+<text x="102" y="162" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">버퍼 꽉 참</text>
+<g transform="translate(480,130) scale(0.9)"><rect x="-24" y="-21" width="48" height="42" rx="5" fill="#5B6B7F"/><line x1="-17" y1="-10" x2="17" y2="-10" stroke="#ffffff" stroke-width="1.5"/><line x1="-10" y1="-15" x2="-10" y2="15" stroke="#ffffff" stroke-width="1.5"/><line x1="-17" y1="0" x2="17" y2="0" stroke="#ffffff" stroke-width="1.5"/><line x1="0" y1="-15" x2="0" y2="15" stroke="#ffffff" stroke-width="1.5"/><line x1="-17" y1="10" x2="17" y2="10" stroke="#ffffff" stroke-width="1.5"/><line x1="10" y1="-15" x2="10" y2="15" stroke="#ffffff" stroke-width="1.5"/><circle cx="-10" cy="-10" r="3.4" fill="#B77A3E" stroke="#ffffff" stroke-width="1"/><circle cx="0" cy="10" r="3.4" fill="#B77A3E" stroke="#ffffff" stroke-width="1"/><circle cx="10" cy="0" r="3.4" fill="#B77A3E" stroke="#ffffff" stroke-width="1"/></g>
+<text x="480" y="174" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">노드 B</text>
+<rect x="536" y="120" width="12" height="22" rx="2" fill="#e03131" stroke="#e03131" stroke-width="1.2"/>
+<rect x="550" y="120" width="12" height="22" rx="2" fill="#e03131" stroke="#e03131" stroke-width="1.2"/>
+<rect x="564" y="120" width="12" height="22" rx="2" fill="#e03131" stroke="#e03131" stroke-width="1.2"/>
+<rect x="578" y="120" width="12" height="22" rx="2" fill="#e03131" stroke="#e03131" stroke-width="1.2"/>
+<rect x="592" y="120" width="12" height="22" rx="2" fill="#e03131" stroke="#e03131" stroke-width="1.2"/>
+<rect x="606" y="120" width="12" height="22" rx="2" fill="#e03131" stroke="#e03131" stroke-width="1.2"/>
+<text x="578" y="162" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">버퍼 꽉 참</text>
+<path d="M226,114 C300,74 380,74 454,114" fill="none" stroke="#B77A3E" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#m-org)"/>
+<text x="340" y="68" font-size="12" fill="#B77A3E" text-anchor="middle">A → B로 보내고 싶음 (B 버퍼가 비기를 기다림)</text>
+<path d="M454,146 C380,186 300,186 226,146" fill="none" stroke="#B77A3E" stroke-width="2.2" stroke-linejoin="round" marker-end="url(#m-org)"/>
+<text x="340" y="204" font-size="12" fill="#B77A3E" text-anchor="middle">B → A로 보내고 싶음 (A 버퍼가 비기를 기다림)</text>
+<text x="340" y="238" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">방지: 버퍼 예약 · 버퍼 일부 남기기 · 패킷 폐기</text>
+</svg>

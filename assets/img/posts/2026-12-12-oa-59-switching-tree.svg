@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 250" width="680" height="250" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">교환 방식의 분류</text>
+<rect x="275" y="44" width="130" height="30" rx="6" fill="#244F83"/>
+<text x="340" y="63.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">교환 방식</text>
+<path d="M340,74 L340,86 L150,86 L150,98" fill="none" stroke="#5B6B7F" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M340,86 L490,86 L490,98" fill="none" stroke="#5B6B7F" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="40" y="98" width="220" height="30" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="150" y="117.32" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">회선 교환 (먼저 길을 연결·독점)</text>
+<rect x="370" y="98" width="240" height="30" rx="6" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="490" y="117.32" font-size="12" fill="#B77A3E" text-anchor="middle" font-weight="bold">축적 교환 (저장했다가 전달)</text>
+<path d="M150,128 L150,140 L90,140 L90,152" fill="none" stroke="#5B6B7F" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M150,140 L210,140 L210,152" fill="none" stroke="#5B6B7F" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="35" y="152" width="110" height="30" rx="6" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="90" y="171.68" font-size="13" fill="#1f2933" text-anchor="middle">공간 분할</text>
+<rect x="155" y="152" width="110" height="30" rx="6" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="210" y="171.68" font-size="13" fill="#1f2933" text-anchor="middle">시분할</text>
+<path d="M490,128 L490,140 L410,140 L410,152" fill="none" stroke="#5B6B7F" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M490,140 L580,140 L580,152" fill="none" stroke="#5B6B7F" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="350" y="152" width="120" height="30" rx="6" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="410" y="171.68" font-size="13" fill="#1f2933" text-anchor="middle">메시지 교환</text>
+<rect x="520" y="152" width="120" height="30" rx="6" fill="#ffffff" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="580" y="171.68" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">패킷 교환</text>
+<path d="M580,182 L580,194 L522,194 L522,206" fill="none" stroke="#5B6B7F" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M580,194 L630,194 L630,206" fill="none" stroke="#5B6B7F" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="472" y="206" width="100" height="30" rx="6" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="522" y="225.32" font-size="12" fill="#1f2933" text-anchor="middle">가상 회선</text>
+<rect x="588" y="206" width="84" height="30" rx="6" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="630" y="225.32" font-size="12" fill="#1f2933" text-anchor="middle">데이터그램</text>
+</svg>

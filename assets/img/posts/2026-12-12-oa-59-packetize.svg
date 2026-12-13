@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 236" width="680" height="236" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">메시지를 패킷으로 나누기 (데이터 최대 200바이트, 헤더 20바이트)</text>
+<text x="14" y="62" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold">예 1) 1,000바이트</text>
+<rect x="14" y="70" width="15.84" height="34" rx="2" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="21.92" y="91.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">H</text>
+<rect x="29.84" y="70" width="72" height="34" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="65.84" y="91.32" font-size="12" fill="#244F83" text-anchor="middle">200</text>
+<rect x="105.84" y="70" width="15.84" height="34" rx="2" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="113.76" y="91.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">H</text>
+<rect x="121.68" y="70" width="72" height="34" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="157.68" y="91.32" font-size="12" fill="#244F83" text-anchor="middle">200</text>
+<rect x="197.68" y="70" width="15.84" height="34" rx="2" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="205.6" y="91.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">H</text>
+<rect x="213.52" y="70" width="72" height="34" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="249.52" y="91.32" font-size="12" fill="#244F83" text-anchor="middle">200</text>
+<rect x="289.52" y="70" width="15.84" height="34" rx="2" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="297.44" y="91.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">H</text>
+<rect x="305.36" y="70" width="72" height="34" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="341.36" y="91.32" font-size="12" fill="#244F83" text-anchor="middle">200</text>
+<rect x="381.36" y="70" width="15.84" height="34" rx="2" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="389.28" y="91.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">H</text>
+<rect x="397.2" y="70" width="72" height="34" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="433.2" y="91.32" font-size="12" fill="#244F83" text-anchor="middle">200</text>
+<text x="14" y="124" font-size="12" fill="#244F83" text-anchor="start" font-weight="bold">패킷 5개 × 20 = 100 → 1,100바이트</text>
+<text x="14" y="142" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold">예 2) 1,050바이트</text>
+<rect x="14" y="150" width="15.84" height="34" rx="2" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="21.92" y="171.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">H</text>
+<rect x="29.84" y="150" width="72" height="34" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="65.84" y="171.32" font-size="12" fill="#244F83" text-anchor="middle">200</text>
+<rect x="105.84" y="150" width="15.84" height="34" rx="2" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="113.76" y="171.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">H</text>
+<rect x="121.68" y="150" width="72" height="34" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="157.68" y="171.32" font-size="12" fill="#244F83" text-anchor="middle">200</text>
+<rect x="197.68" y="150" width="15.84" height="34" rx="2" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="205.6" y="171.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">H</text>
+<rect x="213.52" y="150" width="72" height="34" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="249.52" y="171.32" font-size="12" fill="#244F83" text-anchor="middle">200</text>
+<rect x="289.52" y="150" width="15.84" height="34" rx="2" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="297.44" y="171.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">H</text>
+<rect x="305.36" y="150" width="72" height="34" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="341.36" y="171.32" font-size="12" fill="#244F83" text-anchor="middle">200</text>
+<rect x="381.36" y="150" width="15.84" height="34" rx="2" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="389.28" y="171.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">H</text>
+<rect x="397.2" y="150" width="72" height="34" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="433.2" y="171.32" font-size="12" fill="#244F83" text-anchor="middle">200</text>
+<rect x="473.2" y="150" width="15.84" height="34" rx="2" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="481.12" y="171.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">H</text>
+<rect x="489.04" y="150" width="18" height="34" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="498.04" y="171.32" font-size="12" fill="#244F83" text-anchor="middle">50</text>
+<rect x="471.2" y="146" width="37.84" height="42" rx="4" fill="none" stroke="#B77A3E" stroke-width="1.6" stroke-dasharray="4,3"/>
+<text x="515.04" y="172" font-size="12" fill="#B77A3E" text-anchor="start" font-weight="bold">← 50바이트에도 헤더</text>
+<text x="14" y="204" font-size="12" fill="#e03131" text-anchor="start" font-weight="bold">패킷 6개 × 20 = 120 → 1,170바이트</text>
+<text x="400" y="62" font-size="12" fill="#e03131" text-anchor="start">H = 헤더 20바이트</text>
+</svg>

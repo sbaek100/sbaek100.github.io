@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 252" width="680" height="252" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">같은 1,000문자(8,000비트)를 보낼 때 실제로 보내는 비트 수</text>
+<text x="20" y="87.4" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold">비동기식</text>
+<rect x="120" y="64" width="376" height="36" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="308" y="86.68" font-size="13" fill="#244F83" text-anchor="middle">데이터 8,000비트</text>
+<rect x="496" y="64" width="94" height="36" rx="0" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="543" y="86.32" font-size="12" fill="#B77A3E" text-anchor="middle">2,000</text>
+<text x="598" y="80" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold">10,000비트</text>
+<text x="598" y="97" font-size="13" fill="#e03131" text-anchor="start" font-weight="bold">효율 80%</text>
+<text x="120" y="120" font-size="13" fill="#B77A3E" text-anchor="start">문자마다 시작·정지 2비트 × 1,000</text>
+<text x="20" y="171.4" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold">동기식</text>
+<rect x="120" y="148" width="376" height="36" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="308" y="170.68" font-size="13" fill="#244F83" text-anchor="middle">데이터 8,000비트</text>
+<rect x="496" y="148" width="4" height="36" rx="0" fill="#B77A3E" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="508" y="164" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold">8,048비트</text>
+<text x="508" y="181" font-size="13" fill="#e03131" text-anchor="start" font-weight="bold">효율 약 99.4%</text>
+<text x="120" y="204" font-size="13" fill="#B77A3E" text-anchor="start">동기 문자 2 + 헤더 2 + 트레일러 2 = 6바이트(48비트)</text>
+<text x="340" y="238" font-size="13" fill="#5B6B7F" text-anchor="middle">데이터가 길수록 동기식의 덧붙는 비트 비율이 작아진다</text>
+</svg>

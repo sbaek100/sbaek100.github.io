@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 312" width="680" height="312" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">포트 번호로 한 컴퓨터 안의 프로그램을 구별(다중화·역다중화)</text>
+<rect x="300" y="44" width="370" height="256" rx="10" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="485" y="64" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">서버 한 대 (IP 192.168.0.10)</text>
+<rect x="316" y="78" width="104" height="50" rx="6" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<text x="368" y="100.68" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">웹 서버</text>
+<text x="368" y="119.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">포트 80</text>
+<line x1="368" y1="176" x2="368" y2="132" stroke="#244F83" stroke-width="1.6" marker-end="url(#m-blue)"/>
+<rect x="434" y="78" width="104" height="50" rx="6" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<text x="486" y="100.68" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">메일 서버</text>
+<text x="486" y="119.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">포트 25</text>
+<line x1="486" y1="176" x2="486" y2="132" stroke="#244F83" stroke-width="1.6" marker-end="url(#m-blue)"/>
+<rect x="552" y="78" width="104" height="50" rx="6" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<text x="604" y="100.68" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">파일 서버</text>
+<text x="604" y="119.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">포트 21</text>
+<line x1="604" y1="176" x2="604" y2="132" stroke="#244F83" stroke-width="1.6" marker-end="url(#m-blue)"/>
+<rect x="316" y="176" width="340" height="40" rx="6" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="486" y="200.68" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">TCP: 포트 번호를 보고 해당 프로그램에 넘김</text>
+<rect x="316" y="238" width="340" height="40" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="486" y="262.68" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">IP: 주소 192.168.0.10으로 이 컴퓨터까지 배달</text>
+<line x1="486" y1="238" x2="486" y2="218" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#m-gray)"/>
+<rect x="14" y="104" width="64" height="34" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="46" y="125.32" font-size="12" fill="#244F83" text-anchor="middle">…0.10</text>
+<rect x="78" y="104" width="74" height="34" rx="3" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="115" y="125.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">포트 80</text>
+<rect x="152" y="104" width="100" height="34" rx="3" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="202" y="125.32" font-size="12" fill="#1f2933" text-anchor="middle">GET /index</text>
+<path d="M252,121 C280,121 280,258 314,258" fill="none" stroke="#9BAABD" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#m-gray)"/>
+<rect x="14" y="166" width="64" height="34" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="46" y="187.32" font-size="12" fill="#244F83" text-anchor="middle">…0.10</text>
+<rect x="78" y="166" width="74" height="34" rx="3" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="115" y="187.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">포트 25</text>
+<rect x="152" y="166" width="100" height="34" rx="3" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="202" y="187.32" font-size="12" fill="#1f2933" text-anchor="middle">메일 본문</text>
+<path d="M252,183 C280,183 280,258 314,258" fill="none" stroke="#9BAABD" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#m-gray)"/>
+<rect x="14" y="228" width="64" height="34" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="46" y="249.32" font-size="12" fill="#244F83" text-anchor="middle">…0.10</text>
+<rect x="78" y="228" width="74" height="34" rx="3" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="115" y="249.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">포트 21</text>
+<rect x="152" y="228" width="100" height="34" rx="3" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="202" y="249.32" font-size="12" fill="#1f2933" text-anchor="middle">LIST</text>
+<path d="M252,245 C280,245 280,258 314,258" fill="none" stroke="#9BAABD" stroke-width="1.4" stroke-linejoin="round" marker-end="url(#m-gray)"/>
+<text x="133" y="72" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">도착한 세그먼트들</text>
+<text x="46" y="96" font-size="11" fill="#5B6B7F" text-anchor="middle">목적지 IP</text>
+<text x="115" y="96" font-size="11" fill="#5B6B7F" text-anchor="middle">목적지 포트</text>
+<text x="202" y="96" font-size="11" fill="#5B6B7F" text-anchor="middle">데이터</text>
+<text x="133" y="296" font-size="12" fill="#1f2933" text-anchor="middle">IP 주소 = 건물, 포트 번호 = 호실</text>
+</svg>

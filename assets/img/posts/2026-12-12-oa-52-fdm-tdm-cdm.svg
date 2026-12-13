@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 290" width="680" height="290" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">회선을 나누는 기준 — 주파수 · 시간 · 코드</text>
+<text x="115" y="56" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">FDM</text>
+<rect x="40" y="64" width="150" height="42" rx="0" fill="#e03131" opacity="0.85"/>
+<text x="115" y="89.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">채널 3</text>
+<rect x="40" y="114" width="150" height="42" rx="0" fill="#B77A3E" opacity="0.85"/>
+<text x="115" y="139.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">채널 2</text>
+<rect x="40" y="164" width="150" height="42" rx="0" fill="#244F83" opacity="0.85"/>
+<text x="115" y="189.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">채널 1</text>
+<rect x="40" y="106" width="150" height="8" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="0.8" stroke-dasharray="3,2"/>
+<rect x="40" y="156" width="150" height="8" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="0.8" stroke-dasharray="3,2"/>
+<line x1="34" y1="214" x2="202" y2="214" stroke="#5B6B7F" stroke-width="1.3" marker-end="url(#m-gray)"/>
+<line x1="34" y1="214" x2="34" y2="52" stroke="#5B6B7F" stroke-width="1.3" marker-end="url(#m-gray)"/>
+<text x="194" y="232" font-size="12" fill="#5B6B7F" text-anchor="middle">시간</text>
+<text x="20" y="135.0" font-size="12" fill="#5B6B7F" text-anchor="middle" transform="rotate(-90 20 135.0)">주파수</text>
+<text x="115" y="254" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">주파수로 나눔 · 동시</text>
+<text x="335" y="56" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">TDM</text>
+<rect x="261" y="64" width="23" height="142" rx="0" fill="#244F83" opacity="0.85"/>
+<text x="272.5" y="139.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+<rect x="286" y="64" width="23" height="142" rx="0" fill="#B77A3E" opacity="0.85"/>
+<text x="297.5" y="139.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">2</text>
+<rect x="311" y="64" width="23" height="142" rx="0" fill="#e03131" opacity="0.85"/>
+<text x="322.5" y="139.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">3</text>
+<rect x="336" y="64" width="23" height="142" rx="0" fill="#244F83" opacity="0.85"/>
+<text x="347.5" y="139.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+<rect x="361" y="64" width="23" height="142" rx="0" fill="#B77A3E" opacity="0.85"/>
+<text x="372.5" y="139.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">2</text>
+<rect x="386" y="64" width="23" height="142" rx="0" fill="#e03131" opacity="0.85"/>
+<text x="397.5" y="139.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">3</text>
+<line x1="254" y1="214" x2="422" y2="214" stroke="#5B6B7F" stroke-width="1.3" marker-end="url(#m-gray)"/>
+<line x1="254" y1="214" x2="254" y2="52" stroke="#5B6B7F" stroke-width="1.3" marker-end="url(#m-gray)"/>
+<text x="414" y="232" font-size="12" fill="#5B6B7F" text-anchor="middle">시간</text>
+<text x="240" y="135.0" font-size="12" fill="#5B6B7F" text-anchor="middle" transform="rotate(-90 240 135.0)">주파수</text>
+<text x="335" y="254" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">시간으로 나눔 · 번갈아</text>
+<text x="555" y="56" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">CDM</text>
+<rect x="500" y="84" width="130" height="122" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1.5" opacity="0.85"/>
+<rect x="490" y="74" width="130" height="122" rx="0" fill="#B77A3E" stroke="#ffffff" stroke-width="1.5" opacity="0.85"/>
+<rect x="480" y="64" width="130" height="122" rx="0" fill="#e03131" stroke="#ffffff" stroke-width="1.5" opacity="0.85"/>
+<text x="565" y="149.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">코드 A·B·C</text>
+<line x1="474" y1="214" x2="642" y2="214" stroke="#5B6B7F" stroke-width="1.3" marker-end="url(#m-gray)"/>
+<line x1="474" y1="214" x2="474" y2="52" stroke="#5B6B7F" stroke-width="1.3" marker-end="url(#m-gray)"/>
+<text x="634" y="232" font-size="12" fill="#5B6B7F" text-anchor="middle">시간</text>
+<text x="460" y="135.0" font-size="12" fill="#5B6B7F" text-anchor="middle" transform="rotate(-90 460 135.0)">주파수</text>
+<text x="555" y="254" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">코드로 구별 · 동시 · 같은 대역</text>
+</svg>

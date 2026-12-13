@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 286" width="680" height="286" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">CRC: 나머지(FCS)를 붙여 보내고, 받는 쪽은 나머지가 0인지 본다</text>
+<text x="170" y="60" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">송신 측</text>
+<text x="510" y="60" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">수신 측</text>
+<rect x="20" y="74" width="300" height="32" rx="5" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="170" y="94.68" font-size="13" fill="#1f2933" text-anchor="middle">데이터 100100 + 000 (차수 3만큼 0)</text>
+<line x1="170" y1="108" x2="170" y2="124" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#m-gray)"/>
+<rect x="20" y="126" width="300" height="32" rx="5" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="170" y="146.68" font-size="13" fill="#244F83" text-anchor="middle">÷ 1101 (x³ + x² + 1), XOR 나눗셈</text>
+<line x1="170" y1="160" x2="170" y2="176" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#m-gray)"/>
+<rect x="20" y="178" width="300" height="32" rx="5" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="170" y="198.68" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">나머지 = 001 → 이것이 FCS</text>
+<line x1="170" y1="212" x2="170" y2="228" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#m-gray)"/>
+<rect x="20" y="230" width="300" height="34" rx="5" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<text x="140" y="252.4" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold">100100</text>
+<text x="220" y="252.4" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold">001</text>
+<text x="276" y="251.32" font-size="12" fill="#5B6B7F" text-anchor="middle">전송</text>
+<line x1="322" y1="247" x2="356" y2="247" stroke="#244F83" stroke-width="2.2" marker-end="url(#m-blue)"/>
+<path d="M322,247 L340,247 L340,90 L358,90" fill="none" stroke="#244F83" stroke-width="2" stroke-linejoin="round" marker-end="url(#m-blue)"/>
+<rect x="360" y="74" width="310" height="82" rx="6" fill="#e6f2ea" stroke="#2f7d4f" stroke-width="1.2"/>
+<text x="372" y="96" font-size="12" fill="#5B6B7F" text-anchor="start">받음</text>
+<rect x="412" y="80" width="20" height="24" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="422" y="96.68" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">1</text>
+<rect x="432" y="80" width="20" height="24" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="442" y="96.68" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">0</text>
+<rect x="452" y="80" width="20" height="24" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="462" y="96.68" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">0</text>
+<rect x="472" y="80" width="20" height="24" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="482" y="96.68" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">1</text>
+<rect x="492" y="80" width="20" height="24" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="502" y="96.68" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">0</text>
+<rect x="512" y="80" width="20" height="24" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="522" y="96.68" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">0</text>
+<rect x="532" y="80" width="20" height="24" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="542" y="96.68" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">0</text>
+<rect x="552" y="80" width="20" height="24" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="562" y="96.68" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">0</text>
+<rect x="572" y="80" width="20" height="24" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="582" y="96.68" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">1</text>
+<text x="372" y="126" font-size="13" fill="#1f2933" text-anchor="start">÷ 1101 → 나머지 000</text>
+<rect x="560" y="112" width="100" height="26" rx="13" fill="#ffffff" stroke="#2f7d4f" stroke-width="1.2"/>
+<text x="610" y="129.68" font-size="13" fill="#2f7d4f" text-anchor="middle" font-weight="bold">오류 없음</text>
+<rect x="360" y="168" width="310" height="82" rx="6" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="372" y="190" font-size="12" fill="#5B6B7F" text-anchor="start">받음</text>
+<rect x="412" y="174" width="20" height="24" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="422" y="190.68" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">1</text>
+<rect x="432" y="174" width="20" height="24" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="442" y="190.68" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">0</text>
+<rect x="452" y="174" width="20" height="24" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="462" y="190.68" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">0</text>
+<rect x="472" y="174" width="20" height="24" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="482" y="190.68" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">1</text>
+<rect x="492" y="174" width="20" height="24" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="502" y="190.68" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">1</text>
+<rect x="512" y="174" width="20" height="24" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="522" y="190.68" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">0</text>
+<rect x="532" y="174" width="20" height="24" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="542" y="190.68" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">0</text>
+<rect x="552" y="174" width="20" height="24" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="562" y="190.68" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">0</text>
+<rect x="572" y="174" width="20" height="24" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="582" y="190.68" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">1</text>
+<text x="372" y="220" font-size="13" fill="#1f2933" text-anchor="start">÷ 1101 → 나머지 111</text>
+<rect x="560" y="206" width="100" height="26" rx="13" fill="#ffffff" stroke="#e03131" stroke-width="1.2"/>
+<text x="610" y="223.68" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">오류 검출!</text>
+<text x="515" y="270" font-size="11" fill="#5B6B7F" text-anchor="middle">(붉은 비트 하나가 깨져 도착한 경우)</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 336" width="640" height="336" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="320" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">위성 통신: 위성이 지상국의 신호를 받아 다시 지상으로 중계</text>
+<path d="M0,262 Q320,214 640,262 L640,336 L0,336 Z" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.2"/>
+<path d="M320,96 L40,252 Q320,204 600,252 Z" fill="#B77A3E" opacity="0.08"/>
+<line x1="152" y1="204" x2="296" y2="102" stroke="#244F83" stroke-width="2.4" marker-end="url(#m-blue)"/>
+<line x1="344" y1="102" x2="488" y2="204" stroke="#e03131" stroke-width="2.4" marker-end="url(#m-red)"/>
+<text x="176" y="142" font-size="13" fill="#244F83" text-anchor="end" font-weight="bold">상향 링크</text>
+<text x="464" y="142" font-size="13" fill="#e03131" text-anchor="start" font-weight="bold">하향 링크</text>
+<g transform="translate(320,86) scale(1.1)"><line x1="-12" y1="0" x2="12" y2="0" stroke="#5B6B7F" stroke-width="2.4"/><rect x="-32" y="-9" width="20" height="18" rx="1" fill="#244F83"/><line x1="-27" y1="-9" x2="-27" y2="9" stroke="#ffffff" stroke-width="0.9"/><line x1="-22" y1="-9" x2="-22" y2="9" stroke="#ffffff" stroke-width="0.9"/><line x1="-17" y1="-9" x2="-17" y2="9" stroke="#ffffff" stroke-width="0.9"/><line x1="-32" y1="0" x2="-12" y2="0" stroke="#ffffff" stroke-width="0.9"/><rect x="12" y="-9" width="20" height="18" rx="1" fill="#244F83"/><line x1="17" y1="-9" x2="17" y2="9" stroke="#ffffff" stroke-width="0.9"/><line x1="22" y1="-9" x2="22" y2="9" stroke="#ffffff" stroke-width="0.9"/><line x1="27" y1="-9" x2="27" y2="9" stroke="#ffffff" stroke-width="0.9"/><line x1="12" y1="0" x2="32" y2="0" stroke="#ffffff" stroke-width="0.9"/><rect x="-8" y="-9" width="16" height="18" rx="2" fill="#5B6B7F"/><path d="M-6,9 Q0,17 6,9 Z" fill="#9BAABD"/><line x1="0" y1="12" x2="0" y2="14" stroke="#5B6B7F" stroke-width="1.4"/></g>
+<text x="362" y="78" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">정지 위성</text>
+<text x="362" y="94" font-size="13" fill="#5B6B7F" text-anchor="start">적도 상공 약 36,000km</text>
+<g transform="translate(136,226) scale(1)"><path d="M-4,10 L4,10 L10,22 L-10,22 Z" fill="#5B6B7F"/><line x1="0" y1="10" x2="-3" y2="2" stroke="#5B6B7F" stroke-width="3"/><path d="M-20,-14 A24,24 0 0 0 14,10 Z" fill="#244F83"/><line x1="-3" y1="-2" x2="9" y2="-14" stroke="#5B6B7F" stroke-width="1.6"/><circle cx="10" cy="-15" r="2.6" fill="#B77A3E"/></g>
+<g transform="translate(504,226) scale(1)"><g transform="scale(-1,1)"><path d="M-4,10 L4,10 L10,22 L-10,22 Z" fill="#5B6B7F"/><line x1="0" y1="10" x2="-3" y2="2" stroke="#5B6B7F" stroke-width="3"/><path d="M-20,-14 A24,24 0 0 0 14,10 Z" fill="#244F83"/><line x1="-3" y1="-2" x2="9" y2="-14" stroke="#5B6B7F" stroke-width="1.6"/><circle cx="10" cy="-15" r="2.6" fill="#B77A3E"/></g></g>
+<text x="136" y="266" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">지상국 A</text>
+<text x="504" y="266" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">지상국 B</text>
+<text x="320" y="222" font-size="13" fill="#B77A3E" text-anchor="middle">넓은 지역에 한 번에 서비스(광범위)</text>
+<rect x="20" y="290" width="164" height="30" rx="15" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<text x="102" y="309.68" font-size="13" fill="#244F83" text-anchor="middle">광대역: 대용량·고속</text>
+<rect x="196" y="290" width="164" height="30" rx="15" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<text x="278" y="309.68" font-size="13" fill="#244F83" text-anchor="middle">고품질: 오류율 낮음</text>
+<rect x="372" y="290" width="248" height="30" rx="15" fill="#ffffff" stroke="#e03131" stroke-width="1.2"/>
+<text x="496" y="309.68" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">전파 지연 큼: 먼 위성까지 왕복</text>
+</svg>

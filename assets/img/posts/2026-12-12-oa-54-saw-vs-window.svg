@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 240" width="680" height="240" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">프레임 8개를 보낼 때 — 정지-대기 대 슬라이딩 윈도(크기 4)</text>
+<text x="20" y="92" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">정지-대기</text>
+<rect x="130" y="70" width="26" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="143" y="90.32" font-size="12" fill="#1f2933" text-anchor="middle">0</text>
+<rect x="156" y="70" width="26" height="32" rx="0" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="169" y="90.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">W</text>
+<rect x="182" y="70" width="26" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="195" y="90.32" font-size="12" fill="#1f2933" text-anchor="middle">1</text>
+<rect x="208" y="70" width="26" height="32" rx="0" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="221" y="90.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">W</text>
+<rect x="234" y="70" width="26" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="247" y="90.32" font-size="12" fill="#1f2933" text-anchor="middle">2</text>
+<rect x="260" y="70" width="26" height="32" rx="0" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="273" y="90.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">W</text>
+<rect x="286" y="70" width="26" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="299" y="90.32" font-size="12" fill="#1f2933" text-anchor="middle">3</text>
+<rect x="312" y="70" width="26" height="32" rx="0" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="325" y="90.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">W</text>
+<rect x="338" y="70" width="26" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="351" y="90.32" font-size="12" fill="#1f2933" text-anchor="middle">4</text>
+<rect x="364" y="70" width="26" height="32" rx="0" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="377" y="90.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">W</text>
+<rect x="390" y="70" width="26" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="403" y="90.32" font-size="12" fill="#1f2933" text-anchor="middle">5</text>
+<rect x="416" y="70" width="26" height="32" rx="0" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="429" y="90.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">W</text>
+<rect x="442" y="70" width="26" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="455" y="90.32" font-size="12" fill="#1f2933" text-anchor="middle">6</text>
+<rect x="468" y="70" width="26" height="32" rx="0" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="481" y="90.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">W</text>
+<rect x="494" y="70" width="26" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="507" y="90.32" font-size="12" fill="#1f2933" text-anchor="middle">7</text>
+<rect x="520" y="70" width="26" height="32" rx="0" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="533" y="90.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">W</text>
+<text x="558" y="91" font-size="13" fill="#e03131" text-anchor="start" font-weight="bold">응답 대기 8번</text>
+<text x="20" y="166" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">슬라이딩 윈도</text>
+<rect x="130" y="144" width="26" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="143" y="164.32" font-size="12" fill="#1f2933" text-anchor="middle">0</text>
+<rect x="156" y="144" width="26" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="169" y="164.32" font-size="12" fill="#1f2933" text-anchor="middle">1</text>
+<rect x="182" y="144" width="26" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="195" y="164.32" font-size="12" fill="#1f2933" text-anchor="middle">2</text>
+<rect x="208" y="144" width="26" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="221" y="164.32" font-size="12" fill="#1f2933" text-anchor="middle">3</text>
+<rect x="234" y="144" width="26" height="32" rx="0" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="247" y="164.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">W</text>
+<rect x="260" y="144" width="26" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="273" y="164.32" font-size="12" fill="#1f2933" text-anchor="middle">4</text>
+<rect x="286" y="144" width="26" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="299" y="164.32" font-size="12" fill="#1f2933" text-anchor="middle">5</text>
+<rect x="312" y="144" width="26" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="325" y="164.32" font-size="12" fill="#1f2933" text-anchor="middle">6</text>
+<rect x="338" y="144" width="26" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="351" y="164.32" font-size="12" fill="#1f2933" text-anchor="middle">7</text>
+<rect x="364" y="144" width="26" height="32" rx="0" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="377" y="164.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">W</text>
+<text x="402" y="165" font-size="13" fill="#e03131" text-anchor="start" font-weight="bold">응답 대기 2번</text>
+<line x1="130" y1="192" x2="560" y2="192" stroke="#5B6B7F" stroke-width="1.2" marker-end="url(#m-gray)"/>
+<text x="566" y="196" font-size="12" fill="#5B6B7F" text-anchor="start">시간</text>
+<rect x="130" y="208" width="14" height="12" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="150" y="219" font-size="13" fill="#1f2933" text-anchor="start">프레임(번호)</text>
+<rect x="260" y="208" width="14" height="12" rx="0" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="280" y="219" font-size="13" fill="#1f2933" text-anchor="start">W = ACK를 기다리는 시간</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 250" width="680" height="250" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">RTP는 음성·영상을 실어 나르고, RTCP는 품질 정보를 주고받는다</text>
+<g transform="translate(60,120) scale(1)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g><text x="60" y="157" font-size="13" fill="#1f2933" text-anchor="middle">보내는 쪽</text>
+<g transform="translate(620,120) scale(1)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g><text x="620" y="157" font-size="13" fill="#1f2933" text-anchor="middle">받는 쪽</text>
+<rect x="120" y="74" width="70" height="34" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="155" y="89.32" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">RTP #1</text>
+<text x="155" y="103.96" font-size="11" fill="#5B6B7F" text-anchor="middle">t = 0</text>
+<rect x="200" y="74" width="70" height="34" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="235" y="89.32" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">RTP #2</text>
+<text x="235" y="103.96" font-size="11" fill="#5B6B7F" text-anchor="middle">t = 20</text>
+<rect x="280" y="74" width="70" height="34" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="315" y="89.32" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">RTP #3</text>
+<text x="315" y="103.96" font-size="11" fill="#5B6B7F" text-anchor="middle">t = 40</text>
+<rect x="360" y="74" width="70" height="34" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="395" y="89.32" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">RTP #4</text>
+<text x="395" y="103.96" font-size="11" fill="#5B6B7F" text-anchor="middle">t = 60</text>
+<rect x="440" y="74" width="70" height="34" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="475" y="89.32" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">RTP #5</text>
+<text x="475" y="103.96" font-size="11" fill="#5B6B7F" text-anchor="middle">t = 80</text>
+<line x1="120" y1="118" x2="584" y2="118" stroke="#244F83" stroke-width="2.2" marker-end="url(#m-blue)"/>
+<text x="352" y="66" font-size="12" fill="#244F83" text-anchor="middle">음성·영상 데이터 (순서 번호·타임스탬프)</text>
+<line x1="584" y1="152" x2="100" y2="152" stroke="#e03131" stroke-width="1.8" stroke-dasharray="6,4" marker-end="url(#m-red)"/>
+<line x1="100" y1="170" x2="584" y2="170" stroke="#e03131" stroke-width="1.8" stroke-dasharray="6,4" marker-end="url(#m-red)"/>
+<text x="342" y="192" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">RTCP: 송신·수신 보고를 주기적으로 주고받아 전송 품질 제어</text>
+<text x="342" y="212" font-size="12" fill="#e03131" text-anchor="middle">(RTCP 패킷은 항상 32비트 경계로 끝남)</text>
+<text x="340" y="238" font-size="12" fill="#5B6B7F" text-anchor="middle">둘 다 주로 UDP 위에서 동작</text>
+</svg>

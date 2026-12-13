@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 250" width="680" height="250" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">FDM 필요 대역폭 (예 1) — 채널 3개 × 4kHz + 보호 대역 2곳 × 1kHz</text>
+<rect x="60" y="70" width="160" height="70" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+<text x="140" y="102" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">채널 1</text>
+<text x="140" y="122" font-size="13" fill="#1f2933" text-anchor="middle">4kHz</text>
+<rect x="220" y="70" width="40" height="70" rx="0" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.4" stroke-dasharray="4,3"/>
+<text x="240" y="102" font-size="12" fill="#B77A3E" text-anchor="middle" font-weight="bold">보호</text>
+<text x="240" y="118" font-size="12" fill="#B77A3E" text-anchor="middle" font-weight="bold">대역</text>
+<text x="240" y="134" font-size="11" fill="#B77A3E" text-anchor="middle">1kHz</text>
+<rect x="260" y="70" width="160" height="70" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+<text x="340" y="102" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">채널 2</text>
+<text x="340" y="122" font-size="13" fill="#1f2933" text-anchor="middle">4kHz</text>
+<rect x="420" y="70" width="40" height="70" rx="0" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.4" stroke-dasharray="4,3"/>
+<text x="440" y="102" font-size="12" fill="#B77A3E" text-anchor="middle" font-weight="bold">보호</text>
+<text x="440" y="118" font-size="12" fill="#B77A3E" text-anchor="middle" font-weight="bold">대역</text>
+<text x="440" y="134" font-size="11" fill="#B77A3E" text-anchor="middle">1kHz</text>
+<rect x="460" y="70" width="160" height="70" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+<text x="540" y="102" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">채널 3</text>
+<text x="540" y="122" font-size="13" fill="#1f2933" text-anchor="middle">4kHz</text>
+<line x1="60" y1="140" x2="644" y2="140" stroke="#5B6B7F" stroke-width="1.4" marker-end="url(#m-gray)"/>
+<text x="636" y="160" font-size="13" fill="#5B6B7F" text-anchor="start">주파수</text>
+<line x1="60" y1="140" x2="60" y2="146" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="60" y="160" font-size="12" fill="#5B6B7F" text-anchor="middle">0</text>
+<line x1="220" y1="140" x2="220" y2="146" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="220" y="160" font-size="12" fill="#5B6B7F" text-anchor="middle">4</text>
+<line x1="260" y1="140" x2="260" y2="146" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="260" y="160" font-size="12" fill="#5B6B7F" text-anchor="middle">5</text>
+<line x1="420" y1="140" x2="420" y2="146" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="420" y="160" font-size="12" fill="#5B6B7F" text-anchor="middle">9</text>
+<line x1="460" y1="140" x2="460" y2="146" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="460" y="160" font-size="12" fill="#5B6B7F" text-anchor="middle">10</text>
+<line x1="620" y1="140" x2="620" y2="146" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="620" y="160" font-size="12" fill="#5B6B7F" text-anchor="middle">14</text>
+<path d="M60,172 L60,178 L620,178 L620,172" fill="none" stroke="#244F83" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="340" y="196" font-size="14" fill="#244F83" text-anchor="middle">필요한 전체 대역폭 = 3 × 4 + 2 × 1 = 14kHz</text>
+<text x="340" y="232" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">데이터에 쓰는 비율 = 12 ÷ 14 ≒ 86%  (보호 대역만큼 이용률이 낮아짐)</text>
+</svg>

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">양자화 레벨이 많을수록 양자화 잡음(오차)이 작다</text>
+<rect x="12" y="44" width="320" height="220" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="172" y="66" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">2비트 → 2² = 4레벨</text>
+<line x1="56" y1="238" x2="318" y2="238" stroke="#9BAABD" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="50" y="242" font-size="12" fill="#5B6B7F" text-anchor="end">0</text>
+<line x1="56" y1="188" x2="318" y2="188" stroke="#9BAABD" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="50" y="192" font-size="12" fill="#5B6B7F" text-anchor="end">1</text>
+<line x1="56" y1="138" x2="318" y2="138" stroke="#9BAABD" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="50" y="142" font-size="12" fill="#5B6B7F" text-anchor="end">2</text>
+<line x1="56" y1="88" x2="318" y2="88" stroke="#9BAABD" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="50" y="92" font-size="12" fill="#5B6B7F" text-anchor="end">3</text>
+<path d="M56.0,132.8 L58.6,129.9 L61.2,127.1 L63.9,124.4 L66.5,121.8 L69.1,119.3 L71.7,116.9 L74.3,114.7 L77.0,112.6 L79.6,110.7 L82.2,108.9 L84.8,107.2 L87.4,105.7 L90.1,104.4 L92.7,103.3 L95.3,102.3 L97.9,101.5 L100.5,100.8 L103.2,100.4 L105.8,100.1 L108.4,100.0 L111.0,100.1 L113.6,100.3 L116.3,100.8 L118.9,101.4 L121.5,102.2 L124.1,103.2 L126.7,104.3 L129.4,105.6 L132.0,107.1 L134.6,108.7 L137.2,110.5 L139.8,112.4 L142.5,114.5 L145.1,116.7 L147.7,119.0 L150.3,121.5 L152.9,124.1 L155.6,126.8 L158.2,129.6 L160.8,132.5 L163.4,135.5 L166.0,138.6 L168.7,141.7 L171.3,144.9 L173.9,148.1 L176.5,151.4 L179.1,154.7 L181.8,158.1 L184.4,161.4 L187.0,164.8 L189.6,168.2 L192.2,171.5 L194.9,174.8 L197.5,178.1 L200.1,181.4 L202.7,184.6 L205.3,187.7 L208.0,190.7 L210.6,193.7 L213.2,196.6 L215.8,199.4 L218.4,202.1 L221.1,204.7 L223.7,207.1 L226.3,209.5 L228.9,211.7 L231.5,213.8 L234.2,215.7 L236.8,217.4 L239.4,219.1 L242.0,220.5 L244.6,221.8 L247.3,222.9 L249.9,223.9 L252.5,224.7 L255.1,225.3 L257.7,225.7 L260.4,225.9 L263.0,226.0 L265.6,225.9 L268.2,225.6 L270.8,225.1 L273.5,224.5 L276.1,223.7 L278.7,222.7 L281.3,221.5 L283.9,220.2 L286.6,218.7 L289.2,217.0 L291.8,215.2 L294.4,213.2 L297.0,211.1 L299.7,208.9 L302.3,206.5 L304.9,204.0 L307.5,201.4 L310.1,198.7 L312.8,195.9 L315.4,193.0 L318.0,190.0" fill="none" stroke="#244F83" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="70.56" y1="117.95" x2="70.56" y2="138" stroke="#e03131" stroke-width="3.2"/>
+<rect x="66.06" y="133.5" width="9" height="9" rx="1" fill="#244F83"/>
+<circle cx="70.56" cy="117.95" r="2.6" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<line x1="99.67" y1="101.03" x2="99.67" y2="88" stroke="#e03131" stroke-width="3.2"/>
+<rect x="95.17" y="83.5" width="9" height="9" rx="1" fill="#244F83"/>
+<circle cx="99.67" cy="101.03" r="2.6" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<line x1="128.78" y1="105.29" x2="128.78" y2="88" stroke="#e03131" stroke-width="3.2"/>
+<rect x="124.28" y="83.5" width="9" height="9" rx="1" fill="#244F83"/>
+<circle cx="128.78" cy="105.29" r="2.6" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<line x1="157.89" y1="129.29" x2="157.89" y2="138" stroke="#e03131" stroke-width="3.2"/>
+<rect x="153.39" y="133.5" width="9" height="9" rx="1" fill="#244F83"/>
+<circle cx="157.89" cy="129.29" r="2.6" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<line x1="187" y1="164.81" x2="187" y2="188" stroke="#e03131" stroke-width="3.2"/>
+<rect x="182.5" y="183.5" width="9" height="9" rx="1" fill="#244F83"/>
+<circle cx="187" cy="164.81" r="2.6" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<line x1="216.11" y1="199.72" x2="216.11" y2="188" stroke="#e03131" stroke-width="3.2"/>
+<rect x="211.61" y="183.5" width="9" height="9" rx="1" fill="#244F83"/>
+<circle cx="216.11" cy="199.72" r="2.6" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<line x1="245.22" y1="222.07" x2="245.22" y2="238" stroke="#e03131" stroke-width="3.2"/>
+<rect x="240.72" y="233.5" width="9" height="9" rx="1" fill="#244F83"/>
+<circle cx="245.22" cy="222.07" r="2.6" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<line x1="274.33" y1="224.22" x2="274.33" y2="238" stroke="#e03131" stroke-width="3.2"/>
+<rect x="269.83" y="233.5" width="9" height="9" rx="1" fill="#244F83"/>
+<circle cx="274.33" cy="224.22" r="2.6" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<line x1="303.44" y1="205.44" x2="303.44" y2="188" stroke="#e03131" stroke-width="3.2"/>
+<rect x="298.94" y="183.5" width="9" height="9" rx="1" fill="#244F83"/>
+<circle cx="303.44" cy="205.44" r="2.6" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<rect x="348" y="44" width="320" height="220" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="508" y="66" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">3비트 → 2³ = 8레벨</text>
+<line x1="392" y1="238" x2="654" y2="238" stroke="#9BAABD" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="386" y="242" font-size="12" fill="#5B6B7F" text-anchor="end">0</text>
+<line x1="392" y1="216.57" x2="654" y2="216.57" stroke="#9BAABD" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="386" y="220.57" font-size="12" fill="#5B6B7F" text-anchor="end">1</text>
+<line x1="392" y1="195.14" x2="654" y2="195.14" stroke="#9BAABD" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="386" y="199.14" font-size="12" fill="#5B6B7F" text-anchor="end">2</text>
+<line x1="392" y1="173.71" x2="654" y2="173.71" stroke="#9BAABD" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="386" y="177.71" font-size="12" fill="#5B6B7F" text-anchor="end">3</text>
+<line x1="392" y1="152.29" x2="654" y2="152.29" stroke="#9BAABD" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="386" y="156.29" font-size="12" fill="#5B6B7F" text-anchor="end">4</text>
+<line x1="392" y1="130.86" x2="654" y2="130.86" stroke="#9BAABD" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="386" y="134.86" font-size="12" fill="#5B6B7F" text-anchor="end">5</text>
+<line x1="392" y1="109.43" x2="654" y2="109.43" stroke="#9BAABD" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="386" y="113.43" font-size="12" fill="#5B6B7F" text-anchor="end">6</text>
+<line x1="392" y1="88" x2="654" y2="88" stroke="#9BAABD" stroke-width="0.8" stroke-dasharray="3,3"/>
+<text x="386" y="92" font-size="12" fill="#5B6B7F" text-anchor="end">7</text>
+<path d="M392.0,132.8 L394.6,129.9 L397.2,127.1 L399.9,124.4 L402.5,121.8 L405.1,119.3 L407.7,116.9 L410.3,114.7 L413.0,112.6 L415.6,110.7 L418.2,108.9 L420.8,107.2 L423.4,105.7 L426.1,104.4 L428.7,103.3 L431.3,102.3 L433.9,101.5 L436.5,100.8 L439.2,100.4 L441.8,100.1 L444.4,100.0 L447.0,100.1 L449.6,100.3 L452.3,100.8 L454.9,101.4 L457.5,102.2 L460.1,103.2 L462.7,104.3 L465.4,105.6 L468.0,107.1 L470.6,108.7 L473.2,110.5 L475.8,112.4 L478.5,114.5 L481.1,116.7 L483.7,119.0 L486.3,121.5 L488.9,124.1 L491.6,126.8 L494.2,129.6 L496.8,132.5 L499.4,135.5 L502.0,138.6 L504.7,141.7 L507.3,144.9 L509.9,148.1 L512.5,151.4 L515.1,154.7 L517.8,158.1 L520.4,161.4 L523.0,164.8 L525.6,168.2 L528.2,171.5 L530.9,174.8 L533.5,178.1 L536.1,181.4 L538.7,184.6 L541.3,187.7 L544.0,190.7 L546.6,193.7 L549.2,196.6 L551.8,199.4 L554.4,202.1 L557.1,204.7 L559.7,207.1 L562.3,209.5 L564.9,211.7 L567.5,213.8 L570.2,215.7 L572.8,217.4 L575.4,219.1 L578.0,220.5 L580.6,221.8 L583.3,222.9 L585.9,223.9 L588.5,224.7 L591.1,225.3 L593.7,225.7 L596.4,225.9 L599.0,226.0 L601.6,225.9 L604.2,225.6 L606.8,225.1 L609.5,224.5 L612.1,223.7 L614.7,222.7 L617.3,221.5 L619.9,220.2 L622.6,218.7 L625.2,217.0 L627.8,215.2 L630.4,213.2 L633.0,211.1 L635.7,208.9 L638.3,206.5 L640.9,204.0 L643.5,201.4 L646.1,198.7 L648.8,195.9 L651.4,193.0 L654.0,190.0" fill="none" stroke="#244F83" stroke-width="1.6" stroke-linejoin="round"/>
+<line x1="406.56" y1="117.95" x2="406.56" y2="109.43" stroke="#e03131" stroke-width="3.2"/>
+<rect x="402.06" y="104.93" width="9" height="9" rx="1" fill="#244F83"/>
+<circle cx="406.56" cy="117.95" r="2.6" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<line x1="435.67" y1="101.03" x2="435.67" y2="109.43" stroke="#e03131" stroke-width="3.2"/>
+<rect x="431.17" y="104.93" width="9" height="9" rx="1" fill="#244F83"/>
+<circle cx="435.67" cy="101.03" r="2.6" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<line x1="464.78" y1="105.29" x2="464.78" y2="109.43" stroke="#e03131" stroke-width="3.2"/>
+<rect x="460.28" y="104.93" width="9" height="9" rx="1" fill="#244F83"/>
+<circle cx="464.78" cy="105.29" r="2.6" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<line x1="493.89" y1="129.29" x2="493.89" y2="130.86" stroke="#e03131" stroke-width="3.2"/>
+<rect x="489.39" y="126.36" width="9" height="9" rx="1" fill="#244F83"/>
+<circle cx="493.89" cy="129.29" r="2.6" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<line x1="523" y1="164.81" x2="523" y2="173.71" stroke="#e03131" stroke-width="3.2"/>
+<rect x="518.5" y="169.21" width="9" height="9" rx="1" fill="#244F83"/>
+<circle cx="523" cy="164.81" r="2.6" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<line x1="552.11" y1="199.72" x2="552.11" y2="195.14" stroke="#e03131" stroke-width="3.2"/>
+<rect x="547.61" y="190.64" width="9" height="9" rx="1" fill="#244F83"/>
+<circle cx="552.11" cy="199.72" r="2.6" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<line x1="581.22" y1="222.07" x2="581.22" y2="216.57" stroke="#e03131" stroke-width="3.2"/>
+<rect x="576.72" y="212.07" width="9" height="9" rx="1" fill="#244F83"/>
+<circle cx="581.22" cy="222.07" r="2.6" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<line x1="610.33" y1="224.22" x2="610.33" y2="216.57" stroke="#e03131" stroke-width="3.2"/>
+<rect x="605.83" y="212.07" width="9" height="9" rx="1" fill="#244F83"/>
+<circle cx="610.33" cy="224.22" r="2.6" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<line x1="639.44" y1="205.44" x2="639.44" y2="195.14" stroke="#e03131" stroke-width="3.2"/>
+<rect x="634.94" y="190.64" width="9" height="9" rx="1" fill="#244F83"/>
+<circle cx="639.44" cy="205.44" r="2.6" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<rect x="150" y="276" width="9" height="9" rx="1" fill="#244F83"/>
+<text x="164" y="285" font-size="13" fill="#1f2933" text-anchor="start">양자화 레벨</text>
+<line x1="270" y1="274" x2="270" y2="288" stroke="#e03131" stroke-width="3.2"/>
+<text x="278" y="285" font-size="13" fill="#e03131" text-anchor="start">양자화 잡음(원래 값과의 차이)</text>
+</svg>
