@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 812" width="700" height="812" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+  </defs>
+  <text xml:space="preserve" x="350" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">for (p = &amp;n1; p != NULL; p = p-&gt;next) sum += p-&gt;data;</text>
+  <rect x="8" y="42" width="684" height="172" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <circle cx="28" cy="59" r="12" fill="#244F83"/>
+  <text xml:space="preserve" x="28" y="64" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
+  <text xml:space="preserve" x="48" y="64" font-size="15" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">p = &amp;n1;  sum += p-&gt;data;</text>
+  <text xml:space="preserve" x="352" y="64" font-size="14" fill="#5B6B7F" text-anchor="start" font-weight="bold">p는 n1(0x100),  sum = 0 + 10</text>
+  <rect x="176" y="88" width="134" height="124" rx="6" fill="#FBFCFD" stroke="#244F83" stroke-width="2"/>
+  <path d="M176,109 V94 Q176,88 182,88 H207.4 V109 Z" fill="#DCE6F3" stroke="#244F83" stroke-width="1"/>
+  <text xml:space="preserve" x="191.7" y="103.5" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">n1</text>
+  <rect x="184" y="140" width="48" height="42" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="208" y="167.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">10</text>
+  <text xml:space="preserve" x="208" y="133" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x100</text>
+  <text xml:space="preserve" x="208" y="201" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">data</text>
+  <rect x="181" y="137" width="54" height="48" rx="0" fill="none" stroke="#e03131" stroke-width="3"/>
+  <rect x="232" y="140" width="70" height="42" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="267" y="166.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0x200</text>
+  <text xml:space="preserve" x="267" y="201" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">next</text>
+  <path d="M302,161 L342,161" fill="none" stroke="#B77A3E" stroke-width="2" stroke-linecap="round" marker-end="url(#ah)"/>
+  <rect x="344" y="88" width="134" height="124" rx="6" fill="#FBFCFD" stroke="#244F83" stroke-width="2"/>
+  <path d="M344,109 V94 Q344,88 350,88 H375.4 V109 Z" fill="#DCE6F3" stroke="#244F83" stroke-width="1"/>
+  <text xml:space="preserve" x="359.7" y="103.5" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">n2</text>
+  <rect x="352" y="140" width="48" height="42" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="376" y="167.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">20</text>
+  <text xml:space="preserve" x="376" y="133" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x200</text>
+  <text xml:space="preserve" x="376" y="201" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">data</text>
+  <rect x="400" y="140" width="70" height="42" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="435" y="166.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0x300</text>
+  <text xml:space="preserve" x="435" y="201" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">next</text>
+  <path d="M470,161 L510,161" fill="none" stroke="#B77A3E" stroke-width="2" stroke-linecap="round" marker-end="url(#ah)"/>
+  <rect x="512" y="88" width="134" height="124" rx="6" fill="#FBFCFD" stroke="#244F83" stroke-width="2"/>
+  <path d="M512,109 V94 Q512,88 518,88 H543.4 V109 Z" fill="#DCE6F3" stroke="#244F83" stroke-width="1"/>
+  <text xml:space="preserve" x="527.7" y="103.5" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">n3</text>
+  <rect x="520" y="140" width="48" height="42" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="544" y="167.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">30</text>
+  <text xml:space="preserve" x="544" y="133" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x300</text>
+  <text xml:space="preserve" x="544" y="201" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">data</text>
+  <rect x="568" y="140" width="70" height="42" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="603" y="166.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">NULL</text>
+  <text xml:space="preserve" x="603" y="201" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">next</text>
+  <line x1="638" y1="161" x2="668" y2="161" stroke="#1F2D3D" stroke-width="2"/>
+  <line x1="668" y1="161" x2="668" y2="175" stroke="#1F2D3D" stroke-width="2"/>
+  <line x1="655" y1="175" x2="681" y2="175" stroke="#1F2D3D" stroke-width="2"/>
+  <line x1="660" y1="180" x2="676" y2="180" stroke="#1F2D3D" stroke-width="2"/>
+  <line x1="664.5" y1="185" x2="671.5" y2="185" stroke="#1F2D3D" stroke-width="2"/>
+  <rect x="20" y="100" width="120" height="36" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="80" y="123.4" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0x100</text>
+  <text xml:space="preserve" x="146" y="123" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">p</text>
+  <rect x="20" y="152" width="120" height="36" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="50" y="176.12" font-size="14" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0</text>
+  <line x1="44.15" y1="171.64" x2="55.85" y2="171.64" stroke="#8A96A6" stroke-width="1.6"/>
+  <text xml:space="preserve" x="104" y="176.12" font-size="17" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">10</text>
+  <text xml:space="preserve" x="146" y="175" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">sum</text>
+  <path d="M80,98 L80,78 L243,78 L243,85" fill="none" stroke="#B77A3E" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/>
+  <rect x="8" y="218" width="684" height="172" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <circle cx="28" cy="235" r="12" fill="#244F83"/>
+  <text xml:space="preserve" x="28" y="240" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+  <text xml:space="preserve" x="48" y="240" font-size="15" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">p = p-&gt;next;  sum += p-&gt;data;</text>
+  <text xml:space="preserve" x="352" y="240" font-size="14" fill="#5B6B7F" text-anchor="start" font-weight="bold">p = n1.next = 0x200,  sum = 10 + 20</text>
+  <rect x="176" y="264" width="134" height="124" rx="6" fill="#FBFCFD" stroke="#244F83" stroke-width="2"/>
+  <path d="M176,285 V270 Q176,264 182,264 H207.4 V285 Z" fill="#DCE6F3" stroke="#244F83" stroke-width="1"/>
+  <text xml:space="preserve" x="191.7" y="279.5" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">n1</text>
+  <rect x="184" y="316" width="48" height="42" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="208" y="343.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">10</text>
+  <text xml:space="preserve" x="208" y="309" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x100</text>
+  <text xml:space="preserve" x="208" y="377" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">data</text>
+  <rect x="232" y="316" width="70" height="42" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="267" y="342.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0x200</text>
+  <text xml:space="preserve" x="267" y="377" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">next</text>
+  <rect x="229" y="313" width="76" height="48" rx="0" fill="none" stroke="#e03131" stroke-width="3" stroke-dasharray="7 4"/>
+  <path d="M302,337 L342,337" fill="none" stroke="#B77A3E" stroke-width="2" stroke-linecap="round" marker-end="url(#ah)"/>
+  <rect x="344" y="264" width="134" height="124" rx="6" fill="#FBFCFD" stroke="#244F83" stroke-width="2"/>
+  <path d="M344,285 V270 Q344,264 350,264 H375.4 V285 Z" fill="#DCE6F3" stroke="#244F83" stroke-width="1"/>
+  <text xml:space="preserve" x="359.7" y="279.5" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">n2</text>
+  <rect x="352" y="316" width="48" height="42" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="376" y="343.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">20</text>
+  <text xml:space="preserve" x="376" y="309" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x200</text>
+  <text xml:space="preserve" x="376" y="377" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">data</text>
+  <rect x="349" y="313" width="54" height="48" rx="0" fill="none" stroke="#e03131" stroke-width="3"/>
+  <rect x="400" y="316" width="70" height="42" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="435" y="342.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0x300</text>
+  <text xml:space="preserve" x="435" y="377" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">next</text>
+  <path d="M470,337 L510,337" fill="none" stroke="#B77A3E" stroke-width="2" stroke-linecap="round" marker-end="url(#ah)"/>
+  <rect x="512" y="264" width="134" height="124" rx="6" fill="#FBFCFD" stroke="#244F83" stroke-width="2"/>
+  <path d="M512,285 V270 Q512,264 518,264 H543.4 V285 Z" fill="#DCE6F3" stroke="#244F83" stroke-width="1"/>
+  <text xml:space="preserve" x="527.7" y="279.5" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">n3</text>
+  <rect x="520" y="316" width="48" height="42" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="544" y="343.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">30</text>
+  <text xml:space="preserve" x="544" y="309" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x300</text>
+  <text xml:space="preserve" x="544" y="377" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">data</text>
+  <rect x="568" y="316" width="70" height="42" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="603" y="342.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">NULL</text>
+  <text xml:space="preserve" x="603" y="377" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">next</text>
+  <line x1="638" y1="337" x2="668" y2="337" stroke="#1F2D3D" stroke-width="2"/>
+  <line x1="668" y1="337" x2="668" y2="351" stroke="#1F2D3D" stroke-width="2"/>
+  <line x1="655" y1="351" x2="681" y2="351" stroke="#1F2D3D" stroke-width="2"/>
+  <line x1="660" y1="356" x2="676" y2="356" stroke="#1F2D3D" stroke-width="2"/>
+  <line x1="664.5" y1="361" x2="671.5" y2="361" stroke="#1F2D3D" stroke-width="2"/>
+  <rect x="20" y="276" width="120" height="36" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="50" y="299.4" font-size="14" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x100</text>
+  <line x1="28.75" y1="294.92" x2="71.25" y2="294.92" stroke="#8A96A6" stroke-width="1.6"/>
+  <text xml:space="preserve" x="104" y="299.4" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0x200</text>
+  <text xml:space="preserve" x="146" y="299" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">p</text>
+  <rect x="20" y="328" width="120" height="36" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="50" y="352.12" font-size="14" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">10</text>
+  <line x1="40.3" y1="347.64" x2="59.7" y2="347.64" stroke="#8A96A6" stroke-width="1.6"/>
+  <text xml:space="preserve" x="104" y="352.12" font-size="17" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">30</text>
+  <text xml:space="preserve" x="146" y="351" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">sum</text>
+  <path d="M80,274 L80,254 L411,254 L411,261" fill="none" stroke="#B77A3E" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/>
+  <rect x="8" y="394" width="684" height="172" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <circle cx="28" cy="411" r="12" fill="#244F83"/>
+  <text xml:space="preserve" x="28" y="416" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <text xml:space="preserve" x="48" y="416" font-size="15" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">p = p-&gt;next;  sum += p-&gt;data;</text>
+  <text xml:space="preserve" x="352" y="416" font-size="14" fill="#5B6B7F" text-anchor="start" font-weight="bold">p = n2.next = 0x300,  sum = 30 + 30</text>
+  <rect x="176" y="440" width="134" height="124" rx="6" fill="#FBFCFD" stroke="#244F83" stroke-width="2"/>
+  <path d="M176,461 V446 Q176,440 182,440 H207.4 V461 Z" fill="#DCE6F3" stroke="#244F83" stroke-width="1"/>
+  <text xml:space="preserve" x="191.7" y="455.5" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">n1</text>
+  <rect x="184" y="492" width="48" height="42" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="208" y="519.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">10</text>
+  <text xml:space="preserve" x="208" y="485" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x100</text>
+  <text xml:space="preserve" x="208" y="553" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">data</text>
+  <rect x="232" y="492" width="70" height="42" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="267" y="518.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0x200</text>
+  <text xml:space="preserve" x="267" y="553" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">next</text>
+  <path d="M302,513 L342,513" fill="none" stroke="#B77A3E" stroke-width="2" stroke-linecap="round" marker-end="url(#ah)"/>
+  <rect x="344" y="440" width="134" height="124" rx="6" fill="#FBFCFD" stroke="#244F83" stroke-width="2"/>
+  <path d="M344,461 V446 Q344,440 350,440 H375.4 V461 Z" fill="#DCE6F3" stroke="#244F83" stroke-width="1"/>
+  <text xml:space="preserve" x="359.7" y="455.5" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">n2</text>
+  <rect x="352" y="492" width="48" height="42" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="376" y="519.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">20</text>
+  <text xml:space="preserve" x="376" y="485" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x200</text>
+  <text xml:space="preserve" x="376" y="553" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">data</text>
+  <rect x="400" y="492" width="70" height="42" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="435" y="518.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0x300</text>
+  <text xml:space="preserve" x="435" y="553" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">next</text>
+  <rect x="397" y="489" width="76" height="48" rx="0" fill="none" stroke="#e03131" stroke-width="3" stroke-dasharray="7 4"/>
+  <path d="M470,513 L510,513" fill="none" stroke="#B77A3E" stroke-width="2" stroke-linecap="round" marker-end="url(#ah)"/>
+  <rect x="512" y="440" width="134" height="124" rx="6" fill="#FBFCFD" stroke="#244F83" stroke-width="2"/>
+  <path d="M512,461 V446 Q512,440 518,440 H543.4 V461 Z" fill="#DCE6F3" stroke="#244F83" stroke-width="1"/>
+  <text xml:space="preserve" x="527.7" y="455.5" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">n3</text>
+  <rect x="520" y="492" width="48" height="42" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="544" y="519.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">30</text>
+  <text xml:space="preserve" x="544" y="485" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x300</text>
+  <text xml:space="preserve" x="544" y="553" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">data</text>
+  <rect x="517" y="489" width="54" height="48" rx="0" fill="none" stroke="#e03131" stroke-width="3"/>
+  <rect x="568" y="492" width="70" height="42" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="603" y="518.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">NULL</text>
+  <text xml:space="preserve" x="603" y="553" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">next</text>
+  <line x1="638" y1="513" x2="668" y2="513" stroke="#1F2D3D" stroke-width="2"/>
+  <line x1="668" y1="513" x2="668" y2="527" stroke="#1F2D3D" stroke-width="2"/>
+  <line x1="655" y1="527" x2="681" y2="527" stroke="#1F2D3D" stroke-width="2"/>
+  <line x1="660" y1="532" x2="676" y2="532" stroke="#1F2D3D" stroke-width="2"/>
+  <line x1="664.5" y1="537" x2="671.5" y2="537" stroke="#1F2D3D" stroke-width="2"/>
+  <rect x="20" y="452" width="120" height="36" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="50" y="475.4" font-size="14" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x200</text>
+  <line x1="28.75" y1="470.92" x2="71.25" y2="470.92" stroke="#8A96A6" stroke-width="1.6"/>
+  <text xml:space="preserve" x="104" y="475.4" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0x300</text>
+  <text xml:space="preserve" x="146" y="475" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">p</text>
+  <rect x="20" y="504" width="120" height="36" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="50" y="528.12" font-size="14" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">30</text>
+  <line x1="40.3" y1="523.64" x2="59.7" y2="523.64" stroke="#8A96A6" stroke-width="1.6"/>
+  <text xml:space="preserve" x="104" y="528.12" font-size="17" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">60</text>
+  <text xml:space="preserve" x="146" y="527" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">sum</text>
+  <path d="M80,450 L80,430 L579,430 L579,437" fill="none" stroke="#B77A3E" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/>
+  <rect x="8" y="570" width="684" height="172" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <circle cx="28" cy="587" r="12" fill="#244F83"/>
+  <text xml:space="preserve" x="28" y="592" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">4</text>
+  <text xml:space="preserve" x="48" y="592" font-size="15" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">p = p-&gt;next;</text>
+  <text xml:space="preserve" x="352" y="592" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold">p = n3.next = NULL → p != NULL 거짓, 반복 끝</text>
+  <rect x="176" y="616" width="134" height="124" rx="6" fill="#FBFCFD" stroke="#244F83" stroke-width="2"/>
+  <path d="M176,637 V622 Q176,616 182,616 H207.4 V637 Z" fill="#DCE6F3" stroke="#244F83" stroke-width="1"/>
+  <text xml:space="preserve" x="191.7" y="631.5" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">n1</text>
+  <rect x="184" y="668" width="48" height="42" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="208" y="695.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">10</text>
+  <text xml:space="preserve" x="208" y="661" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x100</text>
+  <text xml:space="preserve" x="208" y="729" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">data</text>
+  <rect x="232" y="668" width="70" height="42" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="267" y="694.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0x200</text>
+  <text xml:space="preserve" x="267" y="729" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">next</text>
+  <path d="M302,689 L342,689" fill="none" stroke="#B77A3E" stroke-width="2" stroke-linecap="round" marker-end="url(#ah)"/>
+  <rect x="344" y="616" width="134" height="124" rx="6" fill="#FBFCFD" stroke="#244F83" stroke-width="2"/>
+  <path d="M344,637 V622 Q344,616 350,616 H375.4 V637 Z" fill="#DCE6F3" stroke="#244F83" stroke-width="1"/>
+  <text xml:space="preserve" x="359.7" y="631.5" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">n2</text>
+  <rect x="352" y="668" width="48" height="42" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="376" y="695.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">20</text>
+  <text xml:space="preserve" x="376" y="661" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x200</text>
+  <text xml:space="preserve" x="376" y="729" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">data</text>
+  <rect x="400" y="668" width="70" height="42" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="435" y="694.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0x300</text>
+  <text xml:space="preserve" x="435" y="729" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">next</text>
+  <path d="M470,689 L510,689" fill="none" stroke="#B77A3E" stroke-width="2" stroke-linecap="round" marker-end="url(#ah)"/>
+  <rect x="512" y="616" width="134" height="124" rx="6" fill="#FBFCFD" stroke="#244F83" stroke-width="2"/>
+  <path d="M512,637 V622 Q512,616 518,616 H543.4 V637 Z" fill="#DCE6F3" stroke="#244F83" stroke-width="1"/>
+  <text xml:space="preserve" x="527.7" y="631.5" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">n3</text>
+  <rect x="520" y="668" width="48" height="42" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="544" y="695.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">30</text>
+  <text xml:space="preserve" x="544" y="661" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x300</text>
+  <text xml:space="preserve" x="544" y="729" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">data</text>
+  <rect x="568" y="668" width="70" height="42" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="603" y="694.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">NULL</text>
+  <text xml:space="preserve" x="603" y="729" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">next</text>
+  <rect x="565" y="665" width="76" height="48" rx="0" fill="none" stroke="#e03131" stroke-width="3" stroke-dasharray="7 4"/>
+  <line x1="638" y1="689" x2="668" y2="689" stroke="#1F2D3D" stroke-width="2"/>
+  <line x1="668" y1="689" x2="668" y2="703" stroke="#1F2D3D" stroke-width="2"/>
+  <line x1="655" y1="703" x2="681" y2="703" stroke="#1F2D3D" stroke-width="2"/>
+  <line x1="660" y1="708" x2="676" y2="708" stroke="#1F2D3D" stroke-width="2"/>
+  <line x1="664.5" y1="713" x2="671.5" y2="713" stroke="#1F2D3D" stroke-width="2"/>
+  <rect x="20" y="628" width="120" height="36" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="50" y="651.4" font-size="14" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x300</text>
+  <line x1="28.75" y1="646.92" x2="71.25" y2="646.92" stroke="#8A96A6" stroke-width="1.6"/>
+  <text xml:space="preserve" x="104" y="651.4" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">NULL</text>
+  <text xml:space="preserve" x="146" y="651" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">p</text>
+  <rect x="20" y="680" width="120" height="36" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="80" y="704.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">60</text>
+  <text xml:space="preserve" x="146" y="703" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">sum</text>
+  <text xml:space="preserve" x="350" y="770" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">printf("%d\n", sum);  -&gt;  60  (10 + 20 + 30)</text>
+  <text xml:space="preserve" x="350" y="796" font-size="14" fill="#5B6B7F" text-anchor="middle">주소는 예시. 붉은 칸 = 이번에 더한 p-&gt;data, 점선 칸 = p가 새로 받은 next 값</text>
+</svg>

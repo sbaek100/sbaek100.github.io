@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" width="680" height="320" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">구조체 배열 pts[3]: 8바이트짜리 구조체 3개가 빈틈없이 이어진다</text>
+  <text xml:space="preserve" x="340" y="58" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">struct point pts[3] = {{1, 2}, {3, 4}, {5, 6}};</text>
+  <rect x="40" y="80" width="200" height="124" rx="6" fill="#FBFCFD" stroke="#244F83" stroke-width="2"/>
+  <path d="M40,101 V86 Q40,80 46,80 H102.2 V101 Z" fill="#DCE6F3" stroke="#244F83" stroke-width="1"/>
+  <text xml:space="preserve" x="71.1" y="95.5" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">pts[0]</text>
+  <text xml:space="preserve" x="232" y="95.5" font-size="14" fill="#5B6B7F" text-anchor="end">8 bytes</text>
+  <rect x="52" y="132" width="88" height="42" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="96" y="159.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">1</text>
+  <text xml:space="preserve" x="96" y="125" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x100</text>
+  <text xml:space="preserve" x="96" y="193" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">pts[0].x</text>
+  <rect x="49" y="129" width="94" height="48" rx="0" fill="none" stroke="#e03131" stroke-width="3"/>
+  <rect x="140" y="132" width="88" height="42" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="184" y="159.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">2</text>
+  <text xml:space="preserve" x="184" y="125" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x104</text>
+  <text xml:space="preserve" x="184" y="193" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">pts[0].y</text>
+  <rect x="240" y="80" width="200" height="124" rx="6" fill="#FBFCFD" stroke="#244F83" stroke-width="2"/>
+  <path d="M240,101 V86 Q240,80 246,80 H302.2 V101 Z" fill="#DCE6F3" stroke="#244F83" stroke-width="1"/>
+  <text xml:space="preserve" x="271.1" y="95.5" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">pts[1]</text>
+  <text xml:space="preserve" x="432" y="95.5" font-size="14" fill="#5B6B7F" text-anchor="end">8 bytes</text>
+  <rect x="252" y="132" width="88" height="42" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="296" y="159.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">3</text>
+  <text xml:space="preserve" x="296" y="125" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x108</text>
+  <text xml:space="preserve" x="296" y="193" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">pts[1].x</text>
+  <rect x="340" y="132" width="88" height="42" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="384" y="159.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">4</text>
+  <text xml:space="preserve" x="384" y="125" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x10C</text>
+  <text xml:space="preserve" x="384" y="193" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">pts[1].y</text>
+  <rect x="337" y="129" width="94" height="48" rx="0" fill="none" stroke="#e03131" stroke-width="3"/>
+  <rect x="440" y="80" width="200" height="124" rx="6" fill="#FBFCFD" stroke="#244F83" stroke-width="2"/>
+  <path d="M440,101 V86 Q440,80 446,80 H502.2 V101 Z" fill="#DCE6F3" stroke="#244F83" stroke-width="1"/>
+  <text xml:space="preserve" x="471.1" y="95.5" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">pts[2]</text>
+  <text xml:space="preserve" x="632" y="95.5" font-size="14" fill="#5B6B7F" text-anchor="end">8 bytes</text>
+  <rect x="452" y="132" width="88" height="42" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="496" y="159.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">5</text>
+  <text xml:space="preserve" x="496" y="125" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x110</text>
+  <text xml:space="preserve" x="496" y="193" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">pts[2].x</text>
+  <rect x="449" y="129" width="94" height="48" rx="0" fill="none" stroke="#e03131" stroke-width="3"/>
+  <rect x="540" y="132" width="88" height="42" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="584" y="159.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">6</text>
+  <text xml:space="preserve" x="584" y="125" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x114</text>
+  <text xml:space="preserve" x="584" y="193" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">pts[2].y</text>
+  <rect x="537" y="129" width="94" height="48" rx="0" fill="none" stroke="#e03131" stroke-width="3"/>
+  <text xml:space="preserve" x="140" y="232" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">pts[0].x = 1</text>
+  <text xml:space="preserve" x="340" y="232" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">pts[1].y = 4</text>
+  <text xml:space="preserve" x="540" y="232" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">pts[2].x + pts[2].y</text>
+  <text xml:space="preserve" x="540" y="252" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">= 5 + 6 = 11</text>
+  <text xml:space="preserve" x="340" y="282" font-size="14" fill="#1F2D3D" text-anchor="middle">pts[i].x 읽는 순서: 첨자 [i]로 구조체 하나를 고르고 → 점(.)으로 그 안의 멤버를 고른다</text>
+  <text xml:space="preserve" x="340" y="306" font-size="14" fill="#5B6B7F" text-anchor="middle">요소 하나 = struct point 8바이트이므로 pts[1]은 0x100 + 8 = 0x108에서 시작</text>
+</svg>

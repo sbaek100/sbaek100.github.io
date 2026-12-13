@@ -135,15 +135,11 @@ LEE 155
 
 **구조체의 메모리 배치** — 멤버는 **선언한 순서대로** 메모리에 이어서 놓입니다. `struct point { int x; int y; } pt = {3, 4};`가 0x100번지에 있다면 다음과 같습니다.
 
-```text
-          pt (8 bytes)
-        +---------+---------+
-        |  x = 3  |  y = 4  |
-        +---------+---------+
-address   0x100     0x104
-```
+![struct point pt = {3, 4}가 0x100번지에 놓인 모습: 멤버 x(0x100, 값 3)와 y(0x104, 값 4)가 각각 4바이트씩 이어져 pt 전체가 8바이트](/assets/img/posts/2026-12-12-oa-39-struct-layout.svg){: width="640" height="330" }
 
 **[참고] 구조체 크기와 패딩** — 구조체 크기는 보통 멤버 크기의 합이지만, CPU가 데이터를 빨리 읽도록 멤버 사이에 빈 바이트(**패딩**)가 들어갈 수 있습니다. 예를 들어 `struct { char c; int n; }`은 1 + 4 = 5바이트가 아니라 대부분의 환경에서 **8바이트**입니다(c 뒤에 3바이트 패딩). 그래서 구조체 크기는 반드시 `sizeof`로 구합니다.
+
+![struct { char c; int n; }에서 c(1바이트) 뒤에 3바이트 패딩이 들어가 n이 0x104에서 시작하고 전체 크기가 8바이트가 되는 모습(주소는 예시)](/assets/img/posts/2026-12-12-oa-39-struct-padding.svg){: width="640" height="300" }
 
 
 # 2. 구조체 배열
@@ -160,13 +156,7 @@ struct point {
 struct point pts[3] = {{1, 2}, {3, 4}, {5, 6}};
 ```
 
-```text
-          pts[0]            pts[1]            pts[2]
-        +-------+-------+-------+-------+-------+-------+
-        | x=1   | y=2   | x=3   | y=4   | x=5   | y=6   |
-        +-------+-------+-------+-------+-------+-------+
-address  0x100   0x104   0x108   0x10C   0x110   0x114
-```
+![구조체 배열 pts[3]이 0x100부터 8바이트씩 이어진 모습: pts[0](1, 2), pts[1](3, 4), pts[2](5, 6)과 pts[0].x, pts[1].y, pts[2].x + pts[2].y 위치](/assets/img/posts/2026-12-12-oa-39-struct-array.svg){: width="680" height="320" }
 
 | 식 | 값 |
 |---|---|
@@ -275,13 +265,7 @@ int main(void) {
 }
 ```
 
-```text
-   p [0x200]             pt [0x100]
-  +---------+          +---------+---------+
-  |  0x100  | -------> |  x = 3  |  y = 4  |
-  +---------+          +---------+---------+
-                          p->x      p->y
-```
+![구조체 포인터 p(0x200, 값 0x100)가 pt(0x100)를 가리키고, p->x = 10과 (*p).y += 5로 pt의 x가 3에서 10, y가 4에서 9로 바뀌는 단계](/assets/img/posts/2026-12-12-oa-39-arrow-operator.svg){: width="660" height="646" }
 
 ```text
 10 9
@@ -380,6 +364,8 @@ int main(void) {
 | `dep_v(x, 50)` | 구조체 복사본 | `a.bal` | 100(그대로) |
 | `dep_p(&x, 50)` | x의 주소 | `a->bal` | **150** |
 
+![dep_v(x, 50)은 복사본 a의 bal만 150으로 바꾸고 x.bal은 100 그대로, dep_p(&x, 50)은 포인터 a가 x를 가리켜 x.bal을 150으로 바꾸는 비교(주소는 예시)](/assets/img/posts/2026-12-12-oa-39-pass-struct.svg){: width="680" height="560" }
+
 ## 3.4 자기 참조 구조체
 
 멤버 중에 **자기와 같은 구조체를 가리키는 포인터**가 있는 구조체를 **자기 참조 구조체**라고 합니다. 데이터를 화살표로 줄줄이 이어 붙이는 **연결 리스트(Linked List)** 를 만들 때 씁니다.
@@ -407,13 +393,7 @@ int main(void) {
 }
 ```
 
-```text
-  n1             n2             n3
-+----+----+    +----+----+    +----+------+
-| 10 |  --+--> | 20 |  --+--> | 30 | NULL |
-+----+----+    +----+----+    +----+------+
- data next      data next      data next
-```
+![자기 참조 구조체 n1(10) → n2(20) → n3(30)이 next 칸의 주소로 이어지고 n3의 next는 NULL인 연결 리스트, n1.next->next->data = 30(주소는 예시)](/assets/img/posts/2026-12-12-oa-39-linked-list.svg){: width="680" height="316" }
 
 ```text
 60
@@ -421,6 +401,8 @@ int main(void) {
 ```
 
 p는 n1 → n2 → n3로 옮겨 가며 10 + 20 + 30 = 60을 더하고, n3의 next가 NULL이면 끝납니다. `n1.next->next->data`는 n1에서 화살표를 두 번 따라간 n3의 data 30입니다.
+
+![for 문에서 p가 n1 → n2 → n3로 옮겨 가며 sum이 10, 30, 60이 되고 p가 NULL이 되면 반복이 끝나는 4단계(주소는 예시)](/assets/img/posts/2026-12-12-oa-39-list-traverse.svg){: width="700" height="812" }
 
 
 # 4. typedef와 공용체
@@ -502,26 +484,11 @@ int main(void) {
 
 같은 멤버를 구조체와 공용체로 선언했을 때 메모리 배치는 다음과 같습니다(0x100번지 기준).
 
-```text
-struct (each member has its own place, 16 bytes with padding)
-  0x100       0x104  0x105       0x108                     0x110
-  +-----------+------+-----------+-------------------------+
-  |   int i   |char c|  padding  |        double d         |
-  +-----------+------+-----------+-------------------------+
-
-union (all members start at 0x100, size = largest member = 8 bytes)
-  0x100       0x104                     0x108
-  +-----------------------------------------+
-  |              double d (8)               |
-  +-----------+-----------------------------+
-  |  int i    |   (4 bytes)
-  +------+----+
-  |char c|      (1 byte)
-  +------+
-  i, c, d all begin at the same address 0x100
-```
+![int i, char c, double d를 구조체로 선언하면 패딩 포함 16바이트(0x100~0x110)에 따로 놓이고, 공용체로 선언하면 모두 0x100에서 시작하는 8바이트를 함께 쓰는 비교](/assets/img/posts/2026-12-12-oa-39-struct-vs-union.svg){: width="680" height="500" }
 
 `u.d = 2.5;`를 하면 같은 칸에 있던 `u.i`의 65가 덮어써지므로, 그 뒤 `u.i`를 읽으면 의미 없는 값이 나옵니다. 공용체는 **마지막에 저장한 멤버만** 의미가 있습니다.
+
+![공용체 u에 u.i = 65를 저장한 뒤 u.d = 2.5를 저장하면 같은 8바이트가 덮어써져 65가 사라지는 2단계](/assets/img/posts/2026-12-12-oa-39-union-overwrite.svg){: width="640" height="424" }
 
 ## 4.3 구조체와 공용체 비교
 
@@ -619,6 +586,8 @@ int main(void) {
 
 `p = e + 1` 뒤에는 p가 e[1]을 가리키므로 `p->name`은 BAEK, `(p + 1)->age - p->age`는 28 - 31 = -3, `(p - 1)->name[1]`은 e[0]의 이름 "AN"의 1번 글자 N입니다.
 
+![예제 2의 구조체 배열 e(요소 하나 16바이트)를 p로 훑어 total = 550을 구하고, p = e + 1 뒤 p->name, (p + 1)->age - p->age, (p - 1)->name[1]이 가리키는 칸(주소는 예시)](/assets/img/posts/2026-12-12-oa-39-trace-emp.svg){: width="700" height="716" }
+
 ```text
 550
 BAEK -3
@@ -656,6 +625,8 @@ int main(void) {
 | 0 | &pos[0] | 0, 1 | pos[0] = (0, 1) |
 | 1 | &pos[1] | 1, 1 | pos[1] = (6, 6) |
 | 2 | &pos[0] | 2, 1 | pos[0] = (2, 2) |
+
+![예제 3에서 move의 매개변수 p가 pos[0], pos[1], pos[0]을 차례로 가리키며 값을 (0, 1), (6, 6), (2, 2)로 바꾸는 3단계(주소는 예시)](/assets/img/posts/2026-12-12-oa-39-trace-move.svg){: width="660" height="712" }
 
 ```text
 2 2 6 6
