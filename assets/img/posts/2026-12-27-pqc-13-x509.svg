@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 380" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="380" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">X.509 인증서의 구조와 ML-DSA-44 서버 인증서의 크기 (DER 4,040 B)</text>
+  <rect x="30" y="50" width="520" height="310" rx="10" fill="#ffffff" stroke="#475569" stroke-width="2"/>
+  <text x="45" y="72" text-anchor="start" font-size="14" font-weight="700" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">Certificate</text>
+  <rect x="45" y="82" width="490" height="196" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="60" y="102" text-anchor="start" font-size="13" font-weight="700" fill="#1e3a8a">tbsCertificate (서명 대상)</text>
+  <text x="70" y="124" text-anchor="start" font-size="12" font-weight="normal" fill="#1e293b">version · serialNumber · signature = ML-DSA-44</text>
+  <text x="70" y="142" text-anchor="start" font-size="12" font-weight="normal" fill="#1e293b">issuer = CN=PQC Lab Intermediate CA</text>
+  <text x="70" y="160" text-anchor="start" font-size="12" font-weight="normal" fill="#1e293b">validity (유효기간)</text>
+  <text x="70" y="178" text-anchor="start" font-size="12" font-weight="normal" fill="#1e293b">subject = CN=pqc.lab</text>
+  <rect x="60" y="194" width="460" height="40" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="70" y="211" text-anchor="start" font-size="11.5" font-weight="700" fill="#064e3b">subjectPublicKeyInfo: 알고리즘 ML-DSA-44 (OID 2.16.840.1.101.3.4.3.17)</text>
+  <text x="70" y="227" text-anchor="start" font-size="11.5" font-weight="normal" fill="#064e3b">공개키 1,312 B (주체의 키)</text>
+  <text x="70" y="254" text-anchor="start" font-size="12" font-weight="normal" fill="#1e293b">extensions: subjectAltName · keyUsage · extendedKeyUsage …</text>
+  <text x="70" y="270" text-anchor="middle" font-size="12" font-weight="normal" fill="#1e293b"></text>
+  <rect x="45" y="288" width="490" height="26" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="60" y="306" text-anchor="start" font-size="12" font-weight="normal" fill="#1e293b">signatureAlgorithm = ML-DSA-44 (발급자의 서명 방식)</text>
+  <rect x="45" y="320" width="490" height="30" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="60" y="340" text-anchor="start" font-size="12" font-weight="700" fill="#7f1d1d">signatureValue = 발급자(중간 CA)의 서명 2,420 B</text>
+  <text x="700" y="72" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">4,040 B의 구성</text>
+  <rect x="620" y="88" width="70" height="161.7" rx="2" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="700" y="173.85" text-anchor="start" font-size="12" font-weight="700" fill="#dc2626">발급자 서명 2,420 B (60%)</text>
+  <rect x="620" y="249.7" width="70" height="87.7" rx="2" fill="#ecfdf5" stroke="#059669" stroke-width="1.2"/>
+  <text x="700" y="298.55" text-anchor="start" font-size="12" font-weight="700" fill="#059669">주체 공개키 1,312 B (32%)</text>
+  <rect x="620" y="337.4" width="70" height="20.6" rx="2" fill="#f8fafc" stroke="#475569" stroke-width="1.2"/>
+  <text x="700" y="352.7" text-anchor="start" font-size="12" font-weight="700" fill="#475569">나머지 필드 308 B (8%)</text>
+</svg>

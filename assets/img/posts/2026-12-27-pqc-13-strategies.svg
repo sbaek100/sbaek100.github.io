@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="400" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">양자내성 인증서로 가는 네 가지 방법 (2026년 12월)</text>
+  <rect x="30" y="50" width="190" height="330" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="125" y="78" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1e3a8a">순수 PQC 체인</text>
+  <line x1="45" y1="92" x2="205" y2="92" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="125" y="122" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3a8a">체인 전체가 ML-DSA</text>
+  <text x="125" y="172" text-anchor="middle" font-size="12" font-weight="normal" fill="#1e3a8a">RFC 9881 (2025)</text>
+  <text x="125" y="222" text-anchor="middle" font-size="12" font-weight="normal" fill="#1e3a8a">인증 데이터 약 10~19 KB</text>
+  <text x="125" y="272" text-anchor="middle" font-size="12" font-weight="normal" fill="#1e3a8a">구형 클라이언트 접속 불가</text>
+  <text x="125" y="322" text-anchor="middle" font-size="12" font-weight="normal" fill="#1e3a8a">사설 PKI에 바로 적용</text>
+  <rect x="232" y="50" width="190" height="330" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="327" y="78" text-anchor="middle" font-size="14.5" font-weight="700" fill="#064e3b">이중 인증서</text>
+  <line x1="247" y1="92" x2="407" y2="92" stroke="#059669" stroke-width="1.2"/>
+  <text x="327" y="122" text-anchor="middle" font-size="12" font-weight="700" fill="#064e3b">ECDSA 체인 + ML-DSA 체인</text>
+  <text x="327" y="172" text-anchor="middle" font-size="12" font-weight="normal" fill="#064e3b">서버가 클라이언트별로 선택</text>
+  <text x="327" y="222" text-anchor="middle" font-size="12" font-weight="normal" fill="#064e3b">하위 호환 유지</text>
+  <text x="327" y="272" text-anchor="middle" font-size="12" font-weight="normal" fill="#064e3b">구형 연결은 고전 서명 (OR)</text>
+  <text x="327" y="322" text-anchor="middle" font-size="12" font-weight="normal" fill="#064e3b">nginx 실측 (3.2절)</text>
+  <rect x="434" y="50" width="190" height="330" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="529" y="78" text-anchor="middle" font-size="14.5" font-weight="700" fill="#4c1d95">복합 인증서</text>
+  <line x1="449" y1="92" x2="609" y2="92" stroke="#7c3aed" stroke-width="1.2"/>
+  <text x="529" y="122" text-anchor="middle" font-size="12" font-weight="700" fill="#4c1d95">키·서명이 둘씩 (ML-DSA+고전)</text>
+  <text x="529" y="172" text-anchor="middle" font-size="12" font-weight="normal" fill="#4c1d95">RFC 10073 (2026-11)</text>
+  <text x="529" y="222" text-anchor="middle" font-size="12" font-weight="normal" fill="#4c1d95">둘 다 검증 (AND)</text>
+  <text x="529" y="272" text-anchor="middle" font-size="12" font-weight="normal" fill="#4c1d95">크기 = 두 방식의 합</text>
+  <text x="529" y="322" text-anchor="middle" font-size="12" font-weight="normal" fill="#4c1d95">OpenSSL 3.5·3.6 미지원</text>
+  <rect x="636" y="50" width="190" height="330" rx="10" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="731" y="78" text-anchor="middle" font-size="14.5" font-weight="700" fill="#713f12">머클 트리 인증서</text>
+  <line x1="651" y1="92" x2="811" y2="92" stroke="#ca8a04" stroke-width="1.2"/>
+  <text x="731" y="122" text-anchor="middle" font-size="12" font-weight="700" fill="#713f12">CA가 트리 헤드에 한 번 서명</text>
+  <text x="731" y="172" text-anchor="middle" font-size="12" font-weight="normal" fill="#713f12">CA 서명 대신 포함 증명</text>
+  <text x="731" y="222" text-anchor="middle" font-size="12" font-weight="normal" fill="#713f12">증명은 수백 바이트</text>
+  <text x="731" y="272" text-anchor="middle" font-size="12" font-weight="normal" fill="#713f12">IETF PLANTS 작업반</text>
+  <text x="731" y="322" text-anchor="middle" font-size="12" font-weight="normal" fill="#713f12">Chrome 2027 목표</text>
+</svg>
