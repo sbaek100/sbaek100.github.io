@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 340" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="340" fill="#ffffff"/>
+  <rect x="560" y="18" width="240" height="62" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="680.0" y="44.6" text-anchor="middle" font-size="15" font-weight="700" fill="#4c1d95">밥의 키 쌍 생성</text>
+  <text x="680.0" y="66.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#4c1d95">공개키 pk  ·  개인키 sk</text>
+  <rect x="15" y="175" width="105" height="64" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="67.5" y="202.6" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">앨리스</text>
+  <text x="67.5" y="224.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e3a8a">송신자</text>
+  <rect x="170" y="167" width="160" height="80" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="250.0" y="202.6" text-anchor="middle" font-size="15" font-weight="700" fill="#064e3b">암호화</text>
+  <text x="250.0" y="224.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#064e3b">밥의 공개키 pk</text>
+  <rect x="380" y="187" width="140" height="40" rx="20" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="450.0" y="211.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e293b">암호문</text>
+  <rect x="570" y="167" width="160" height="80" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="650.0" y="202.6" text-anchor="middle" font-size="15" font-weight="700" fill="#7f1d1d">복호화</text>
+  <text x="650.0" y="224.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#7f1d1d">밥의 개인키 sk</text>
+  <rect x="775" y="175" width="70" height="64" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="810.0" y="202.6" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">밥</text>
+  <text x="810.0" y="224.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e3a8a">수신자</text>
+  <line x1="120" y1="207" x2="166" y2="207" stroke="#475569" stroke-width="2" marker-end="url(#a_gray)"/>
+  <text x="143.0" y="199" text-anchor="middle" font-size="12" font-weight="normal" fill="#475569">평문</text>
+  <line x1="330" y1="207" x2="376" y2="207" stroke="#475569" stroke-width="2" marker-end="url(#a_gray)"/>
+  <line x1="520" y1="207" x2="566" y2="207" stroke="#475569" stroke-width="2" marker-end="url(#a_gray)"/>
+  <line x1="730" y1="207" x2="771" y2="207" stroke="#475569" stroke-width="2" marker-end="url(#a_gray)"/>
+  <path d="M 560 49 L 250 49 L 250 163" fill="none" stroke="#059669" stroke-width="2" marker-end="url(#a_green)"/>
+  <text x="400" y="42" text-anchor="middle" font-size="12.5" font-weight="700" fill="#059669">pk는 누구에게나 공개 (인증서·디렉터리)</text>
+  <line x1="680" y1="80" x2="680" y2="163" stroke="#dc2626" stroke-width="2" marker-end="url(#a_red)"/>
+  <text x="690" y="125" text-anchor="start" font-size="12" font-weight="700" fill="#dc2626">sk는 밥만 보관</text>
+  <rect x="370" y="262" width="160" height="68" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="450.0" y="286.4" text-anchor="middle" font-size="15" font-weight="700" fill="#7f1d1d">공격자</text>
+  <text x="450.0" y="305.9" text-anchor="middle" font-size="11" font-weight="normal" fill="#7f1d1d">pk와 암호문을 보아도</text>
+  <text x="450.0" y="320.2" text-anchor="middle" font-size="11" font-weight="normal" fill="#7f1d1d">평문을 얻을 수 없다</text>
+  <line x1="450" y1="262" x2="450" y2="231" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a_red)"/>
+</svg>

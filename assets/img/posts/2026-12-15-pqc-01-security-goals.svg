@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 890 440" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="890" height="440" fill="#ffffff"/>
+  <text x="145" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">보안 목표</text>
+  <text x="695" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">암호 기술</text>
+  <rect x="20" y="48" width="250" height="72" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="145.0" y="79.9" text-anchor="middle" font-size="15" font-weight="700" fill="#312e81">기밀성 (Confidentiality)</text>
+  <text x="145.0" y="101.6" text-anchor="middle" font-size="12" font-weight="normal" fill="#312e81">허가받지 않은 자가 내용을 알 수 없다</text>
+  <rect x="20" y="143" width="250" height="72" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="145.0" y="174.9" text-anchor="middle" font-size="15" font-weight="700" fill="#312e81">무결성 (Integrity)</text>
+  <text x="145.0" y="196.6" text-anchor="middle" font-size="12" font-weight="normal" fill="#312e81">내용이 바뀌지 않았음을 확인한다</text>
+  <rect x="20" y="238" width="250" height="72" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="145.0" y="269.9" text-anchor="middle" font-size="15" font-weight="700" fill="#312e81">신원확인 (Authentication)</text>
+  <text x="145.0" y="291.6" text-anchor="middle" font-size="12" font-weight="normal" fill="#312e81">상대가 주장하는 그 주체임을 확인한다</text>
+  <rect x="20" y="333" width="250" height="72" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="145.0" y="364.9" text-anchor="middle" font-size="15" font-weight="700" fill="#312e81">부인방지 (Non-repudiation)</text>
+  <text x="145.0" y="386.6" text-anchor="middle" font-size="12" font-weight="normal" fill="#312e81">보낸 사실을 나중에 부인할 수 없다</text>
+  <rect x="560" y="48" width="270" height="72" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="695.0" y="79.6" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">대칭키 암호</text>
+  <text x="695.0" y="101.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e3a8a">AES, ChaCha20</text>
+  <rect x="560" y="143" width="270" height="72" rx="10" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="695.0" y="174.6" text-anchor="middle" font-size="15" font-weight="700" fill="#713f12">해시 함수 · MAC</text>
+  <text x="695.0" y="196.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#713f12">SHA-256, HMAC</text>
+  <rect x="560" y="238" width="270" height="72" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2.5"/>
+  <text x="695.0" y="269.6" text-anchor="middle" font-size="15" font-weight="700" fill="#7f1d1d">전자서명</text>
+  <text x="695.0" y="291.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#7f1d1d">RSA, ECDSA  →  ML-DSA</text>
+  <rect x="560" y="333" width="270" height="72" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2.5"/>
+  <text x="695.0" y="364.6" text-anchor="middle" font-size="15" font-weight="700" fill="#7f1d1d">키 설정</text>
+  <text x="695.0" y="386.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#7f1d1d">RSA, ECDH  →  ML-KEM</text>
+  <line x1="270" y1="84" x2="556" y2="84" stroke="#475569" stroke-width="1.6" marker-end="url(#a_gray)"/>
+  <line x1="270" y1="179" x2="556" y2="179" stroke="#475569" stroke-width="1.6" marker-end="url(#a_gray)"/>
+  <line x1="270" y1="179" x2="556" y2="274" stroke="#475569" stroke-width="1.6" marker-end="url(#a_gray)"/>
+  <line x1="270" y1="274" x2="556" y2="274" stroke="#475569" stroke-width="1.6" marker-end="url(#a_gray)"/>
+  <line x1="270" y1="369" x2="556" y2="274" stroke="#475569" stroke-width="1.6" marker-end="url(#a_gray)"/>
+  <path d="M 830 369 C 862 369, 862 84, 834 84" fill="none" stroke="#2563eb" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#a_blue)"/>
+  <text x="878" y="230" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2563eb" transform="rotate(90 878 230)">키 공급 (세션 키)</text>
+  <text x="430" y="428" text-anchor="middle" font-size="12.5" font-weight="700" fill="#dc2626">붉은 테두리: 공개키 암호에 기반한 기술 — 양자컴퓨터(쇼어 알고리즘)의 직접 공격 대상</text>
+</svg>

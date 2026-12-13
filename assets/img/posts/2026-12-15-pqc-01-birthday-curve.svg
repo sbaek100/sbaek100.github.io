@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 380" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="380" fill="#ffffff"/>
+  <line x1="80" y1="320" x2="820" y2="320" stroke="#475569" stroke-width="0.6"/>
+  <text x="70" y="324" text-anchor="end" font-size="12" font-weight="normal" fill="#334155">0%</text>
+  <line x1="80" y1="255.0" x2="820" y2="255.0" stroke="#475569" stroke-width="0.6" stroke-dasharray="6 5"/>
+  <text x="70" y="259.0" text-anchor="end" font-size="12" font-weight="normal" fill="#334155">25%</text>
+  <line x1="80" y1="190.0" x2="820" y2="190.0" stroke="#475569" stroke-width="0.6" stroke-dasharray="6 5"/>
+  <text x="70" y="194.0" text-anchor="end" font-size="12" font-weight="normal" fill="#334155">50%</text>
+  <line x1="80" y1="125.0" x2="820" y2="125.0" stroke="#475569" stroke-width="0.6" stroke-dasharray="6 5"/>
+  <text x="70" y="129.0" text-anchor="end" font-size="12" font-weight="normal" fill="#334155">75%</text>
+  <line x1="80" y1="60.0" x2="820" y2="60.0" stroke="#475569" stroke-width="0.6" stroke-dasharray="6 5"/>
+  <text x="70" y="64.0" text-anchor="end" font-size="12" font-weight="normal" fill="#334155">100%</text>
+  <line x1="80.0" y1="320" x2="80.0" y2="325" stroke="#475569" stroke-width="1"/>
+  <text x="80.0" y="340" text-anchor="middle" font-size="12" font-weight="normal" fill="#334155">0</text>
+  <line x1="203.3" y1="320" x2="203.3" y2="325" stroke="#475569" stroke-width="1"/>
+  <text x="203.3" y="340" text-anchor="middle" font-size="12" font-weight="normal" fill="#334155">2,500</text>
+  <line x1="326.7" y1="320" x2="326.7" y2="325" stroke="#475569" stroke-width="1"/>
+  <text x="326.7" y="340" text-anchor="middle" font-size="12" font-weight="normal" fill="#334155">5,000</text>
+  <line x1="450.0" y1="320" x2="450.0" y2="325" stroke="#475569" stroke-width="1"/>
+  <text x="450.0" y="340" text-anchor="middle" font-size="12" font-weight="normal" fill="#334155">7,500</text>
+  <line x1="573.3" y1="320" x2="573.3" y2="325" stroke="#475569" stroke-width="1"/>
+  <text x="573.3" y="340" text-anchor="middle" font-size="12" font-weight="normal" fill="#334155">10,000</text>
+  <line x1="696.7" y1="320" x2="696.7" y2="325" stroke="#475569" stroke-width="1"/>
+  <text x="696.7" y="340" text-anchor="middle" font-size="12" font-weight="normal" fill="#334155">12,500</text>
+  <line x1="820.0" y1="320" x2="820.0" y2="325" stroke="#475569" stroke-width="1"/>
+  <text x="820.0" y="340" text-anchor="middle" font-size="12" font-weight="normal" fill="#334155">15,000</text>
+  <line x1="80" y1="320" x2="80" y2="60" stroke="#475569" stroke-width="1.2"/>
+  <polyline points="80.0,320.0 87.4,319.8 94.8,319.3 102.2,318.4 109.6,317.2 117.0,315.7 124.4,313.8 131.8,311.6 139.2,309.1 146.6,306.3 154.0,303.1 161.4,299.7 168.8,296.1 176.2,292.2 183.6,288.0 191.0,283.6 198.4,279.0 205.8,274.2 213.2,269.2 220.6,264.1 228.0,258.8 235.4,253.5 242.8,248.0 250.2,242.4 257.6,236.7 265.0,231.0 272.4,225.3 279.8,219.5 287.2,213.7 294.6,208.0 302.0,202.2 309.4,196.5 316.8,190.9 324.2,185.3 331.6,179.8 339.0,174.4 346.4,169.1 353.8,163.8 361.2,158.7 368.6,153.8 376.0,148.9 383.4,144.2 390.8,139.7 398.2,135.3 405.6,131.0 413.0,126.9 420.4,122.9 427.8,119.1 435.2,115.5 442.6,112.0 450.0,108.6 457.4,105.5 464.8,102.4 472.2,99.5 479.6,96.8 487.0,94.2 494.4,91.8 501.8,89.4 509.2,87.3 516.6,85.2 524.0,83.3 531.4,81.5 538.8,79.8 546.2,78.2 553.6,76.7 561.0,75.3 568.4,74.0 575.8,72.8 583.2,71.7 590.6,70.7 598.0,69.7 605.4,68.9 612.8,68.0 620.2,67.3 627.6,66.6 635.0,66.0 642.4,65.4 649.8,64.9 657.2,64.4 664.6,64.0 672.0,63.6 679.4,63.2 686.8,62.9 694.2,62.6 701.6,62.3 709.0,62.0 716.4,61.8 723.8,61.6 731.2,61.4 738.6,61.3 746.0,61.1 753.4,61.0 760.8,60.9 768.2,60.8 775.6,60.7 783.0,60.6 790.4,60.5 797.8,60.5 805.2,60.4 812.6,60.4 820.0,60.3" fill="none" stroke="#2563eb" stroke-width="3"/>
+  <line x1="317.9" y1="320" x2="317.9" y2="190.0" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="6 5"/>
+  <line x1="80" y1="190.0" x2="317.9" y2="190.0" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="6 5"/>
+  <text x="325.9" y="212.0" text-anchor="start" font-size="13" font-weight="700" fill="#dc2626">약 4,823회에서 50%</text>
+  <circle cx="247.4" cy="244.5" r="6" fill="#facc15" stroke="#ca8a04" stroke-width="2"/>
+  <circle cx="255.1" cy="238.6" r="6" fill="#facc15" stroke="#ca8a04" stroke-width="2"/>
+  <circle cx="197.8" cy="279.4" r="6" fill="#facc15" stroke="#ca8a04" stroke-width="2"/>
+  <circle cx="173.7" cy="293.5" r="6" fill="#facc15" stroke="#ca8a04" stroke-width="2"/>
+  <circle cx="638.3" cy="65.7" r="6" fill="#facc15" stroke="#ca8a04" stroke-width="2"/>
+  <text x="450" y="28" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">24비트로 자른 SHA-256에서 충돌이 한 번 이상 생길 확률</text>
+  <text x="450" y="48" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#334155">가능한 해시값은 2²⁴ = 16,777,216개지만, 수천 번만 계산해도 충돌이 생긴다</text>
+  <circle cx="612" cy="248" r="6" fill="#facc15" stroke="#ca8a04" stroke-width="2"/>
+  <text x="624" y="253" text-anchor="start" font-size="12" font-weight="normal" fill="#713f12">birthday.py 실측 5회 (1,899 ~ 11,316회)</text>
+  <text x="450" y="368" text-anchor="middle" font-size="13" font-weight="normal" fill="#334155">계산한 해시 개수 k</text>
+</svg>

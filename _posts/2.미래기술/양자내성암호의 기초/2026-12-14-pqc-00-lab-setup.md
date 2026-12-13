@@ -33,6 +33,8 @@ mermaid: false
 
 각 편은 **[이론]** 절 바로 뒤에 그 내용을 확인하는 **[체험]** 절을 두는 방식으로 구성한다. 정리나 성질의 근거가 필요한 곳에는 증명 과정을 **[참고]** 상자로 따로 제시하므로, 처음 읽을 때에는 건너뛰어도 흐름을 따라가는 데 지장이 없다.
 
+![과정 구성도: 1부 왜 양자내성암호인가(00~04), 2부 알고리즘(05~10), 3부 전환의 기술 체험(11~13), 4부 전환의 이론과 실행(14~17)](/assets/img/posts/2026-12-14-pqc-00-roadmap.svg){: width="860" height="360" }
+
 ### 0.2 실습 환경
 
 | 구분 | 주소 | 역할 | 주요 소프트웨어 |
@@ -65,6 +67,12 @@ TLS 1.3에서는 키 설정에 사용할 수학적 방식을 **그룹(group)** �
 | `X25519MLKEM768` | X25519 + ML-KEM-768 결합 | 안전 (ML-KEM-768이 안전한 한) |
 
 `X25519MLKEM768`은 기존 방식인 X25519와 양자내성암호인 ML-KEM-768을 **함께** 수행하여 두 공유 비밀을 결합하는 **하이브리드(hybrid) 방식**이다. 이 그룹은 2026년 8월 IETF RFC 10024로 표준화되었으며, Chrome은 131 버전(2024년 11월)부터, Firefox는 132 버전부터 기본값으로 사용한다. 하이브리드 방식을 쓰는 이유와 결합 방법은 12편에서 자세히 다룬다.
+
+![하이브리드 키 설정: key_share로부터 ML-KEM-768과 X25519가 각각 32바이트 공유 비밀을 만들고, 두 값을 이어 붙인 64바이트를 HKDF에 넣어 세션 키를 유도한다](/assets/img/posts/2026-12-14-pqc-00-hybrid-combine.svg){: width="860" height="300" }
+
+두 공유 비밀을 결합하므로 하이브리드 방식의 `key_share`는 기존 방식보다 훨씬 크다. RFC 10024에 정해진 크기를 비교하면 다음과 같다.
+
+![TLS 1.3 key_share 크기: X25519는 32바이트, X25519MLKEM768은 클라이언트 1,216바이트(ML-KEM-768 캡슐화 키 1,184 + X25519 32), 서버 1,120바이트(ML-KEM-768 암호문 1,088 + X25519 32)](/assets/img/posts/2026-12-14-pqc-00-keyshare-size.svg){: width="860" height="270" }
 
 ## 1.2 [체험] 브라우저의 키 설정 방식 확인 (Windows)
 
@@ -108,6 +116,8 @@ kex=X25519MLKEM768
 ## 2.1 [이론] Python 구현을 사용하는 이유
 
 2부(05~10편)에서는 알고리즘의 내부 동작을 코드로 확인한다. 이를 위해 다음 두 종류의 구현을 함께 사용한다.
+
+![Python 패키지 구성: 교육용 kyber-py, dilithium-py, slh-dsa는 순수 Python으로 FIPS 의사코드와 대응하고, 실무용 cryptography는 OpenSSL을, pqcrypto는 PQClean C 구현을 호출한다](/assets/img/posts/2026-12-14-pqc-00-python-stack.svg){: width="860" height="300" }
 
 | 구분 | 패키지 | 특징 |
 |---|---|---|
@@ -186,6 +196,8 @@ ML-KEM-768 : 1184 1088 True
 | Kali Linux | 클라이언트·분석 | 두 서버에 접속하여 협상 결과를 비교하고, Wireshark로 패킷을 분석한다. |
 
 Ubuntu는 장기 지원(Long Term Support, LTS) 판의 수명 동안 OpenSSL의 주 버전을 올리지 않는다. 따라서 Ubuntu 24.04에서는 패키지를 갱신해도 OpenSSL 3.0이 유지되며, 양자내성암호를 쓰려면 **운영체제 또는 암호 라이브러리 자체를 교체**해야 한다. 이처럼 암호 알고리즘의 교체가 소프트웨어 구성 전체의 교체로 이어진다는 점이 양자내성암호 전환을 어렵게 만드는 핵심 원인이며, 15편에서 이 전환을 직접 수행한다.
+
+![Ubuntu LTS와 OpenSSL 버전: 22.04는 OpenSSL 3.0.2, 24.04는 3.0.13, 26.04는 3.5.5이며, PQC는 2025년 4월 OpenSSL 3.5부터 지원된다. LTS는 수명 동안 주 버전을 올리지 않는다](/assets/img/posts/2026-12-14-pqc-00-lts-openssl.svg){: width="860" height="290" }
 
 ## 3.2 [체험] NAT 네트워크 `LabNet` 확인
 
@@ -293,6 +305,8 @@ ssh student@192.168.0.31 'grep PRETTY /etc/os-release'
 
 라이브러리가 지원하더라도 설정에서 제외되어 있으면 사용되지 않고, 설정에 명시하지 않았더라도 기본값에 의해 사용될 수 있다. 「민간 양자내성암호 전환 가이드」(과학기술정보통신부·한국인터넷진흥원, 2026년 12월 초안)도 이 구분을 강조한다. 이 절에서는 **지원** 여부를, 5절에서는 **사용** 여부를 확인한다.
 
+![양자내성암호 적용의 세 층위: 지원(openssl list, ssh -Q kex), 설정(nginx ssl_ecdh_curve, sshd -T), 사용(s_client, ssh -v, Wireshark). 지원해도 사용되지 않거나, 설정에 없어도 기본값으로 사용될 수 있다](/assets/img/posts/2026-12-14-pqc-00-three-layers.svg){: width="860" height="300" }
+
 ## 4.2 [체험] OpenSSL의 양자내성암호 지원 확인
 
 두 Ubuntu 서버에서 각각 다음 명령을 실행한다.
@@ -381,6 +395,8 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "^(tls|kex)="
 | Ubuntu 24.04 | `tls=TLSv1.3` / `kex=X25519` |
 
 접속 대상과 명령이 같고 TLS 버전도 1.3으로 같지만, 키 설정 방식은 다르다. Cloudflare 서버는 두 방식을 모두 지원하므로, **클라이언트의 OpenSSL 버전이 결과를 결정**한다. Ubuntu 24.04에서 오늘 암호화하여 전송한 데이터는, 누군가 저장해 두었다가 미래에 양자컴퓨터로 해독할 수 있는 상태에 있다. 이 위협을 HNDL(Harvest Now, Decrypt Later)이라 하며, 02편에서 직접 재현한다.
+
+![같은 명령, 다른 결과: 두 방식을 모두 지원하는 Cloudflare 서버에 Ubuntu 24.04(OpenSSL 3.0.13)는 X25519로, Ubuntu 26.04(OpenSSL 3.5.5)는 X25519MLKEM768로 접속한다](/assets/img/posts/2026-12-14-pqc-00-same-command.svg){: width="860" height="300" }
 
 ## 5.2 [체험] 로컬 TLS 서버로 기본 협상 확인
 

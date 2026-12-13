@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="330" fill="#ffffff"/>
+  <rect x="20" y="20" width="260" height="290" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="150" y="50" text-anchor="middle" font-size="16" font-weight="700" fill="#1e3a8a">역상 저항성</text>
+  <text x="150" y="70" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#2563eb" font-style="italic">preimage resistance</text>
+  <text x="150" y="104" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e3a8a">h가 주어졌을 때</text>
+  <text x="150" y="124" text-anchor="middle" font-size="12.2" font-weight="700" fill="#1e3a8a">H(x) = h인 x를 찾기 어렵다</text>
+  <rect x="50" y="150" width="60" height="34" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="80.0" y="171.6" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">x = ?</text>
+  <rect x="190" y="150" width="60" height="34" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="220.0" y="171.9" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a8a" font-family="Consolas,'D2Coding',monospace">h</text>
+  <line x1="186" y1="167" x2="114" y2="167" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a_red)"/>
+  <text x="150.0" y="160" text-anchor="middle" font-size="11" font-weight="normal" fill="#dc2626">역방향</text>
+  <text x="150" y="248" text-anchor="middle" font-size="12" font-weight="normal" fill="#334155">일반 공격 비용 (n비트 해시)</text>
+  <text x="150" y="276" text-anchor="middle" font-size="24" font-weight="700" fill="#2563eb">2ⁿ</text>
+  <text x="150" y="299" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a8a">SHA-256: 2²⁵⁶</text>
+  <rect x="300" y="20" width="260" height="290" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="430" y="50" text-anchor="middle" font-size="16" font-weight="700" fill="#4c1d95">제2역상 저항성</text>
+  <text x="430" y="70" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#7c3aed" font-style="italic">second-preimage resistance</text>
+  <text x="430" y="104" text-anchor="middle" font-size="13" font-weight="normal" fill="#4c1d95">x가 주어졌을 때</text>
+  <text x="430" y="124" text-anchor="middle" font-size="12.2" font-weight="700" fill="#4c1d95">H(x′) = H(x)인 x′ ≠ x를 찾기 어렵다</text>
+  <rect x="320" y="140" width="50" height="30" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="345.0" y="159.6" text-anchor="middle" font-size="13" font-weight="700" fill="#4c1d95" font-family="Consolas,'D2Coding',monospace">x</text>
+  <rect x="320" y="182" width="50" height="30" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="345.0" y="201.6" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">x′ ?</text>
+  <rect x="480" y="160" width="60" height="34" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="510.0" y="181.9" text-anchor="middle" font-size="14" font-weight="700" fill="#4c1d95" font-family="Consolas,'D2Coding',monospace">h</text>
+  <line x1="370" y1="155" x2="476" y2="172" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#a_purple)"/>
+  <line x1="370" y1="197" x2="476" y2="182" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#a_red)"/>
+  <text x="430" y="248" text-anchor="middle" font-size="12" font-weight="normal" fill="#334155">일반 공격 비용 (n비트 해시)</text>
+  <text x="430" y="276" text-anchor="middle" font-size="24" font-weight="700" fill="#7c3aed">2ⁿ</text>
+  <text x="430" y="299" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4c1d95">SHA-256: 2²⁵⁶</text>
+  <rect x="580" y="20" width="260" height="290" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="710" y="50" text-anchor="middle" font-size="16" font-weight="700" fill="#7f1d1d">충돌 저항성</text>
+  <text x="710" y="70" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#dc2626" font-style="italic">collision resistance</text>
+  <text x="710" y="104" text-anchor="middle" font-size="13" font-weight="normal" fill="#7f1d1d">아무 제약 없이</text>
+  <text x="710" y="124" text-anchor="middle" font-size="12.2" font-weight="700" fill="#7f1d1d">H(x) = H(x′)인 x ≠ x′를 찾기 어렵다</text>
+  <rect x="600" y="140" width="50" height="30" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="625.0" y="159.6" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">x ?</text>
+  <rect x="600" y="182" width="50" height="30" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="625.0" y="201.6" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">x′ ?</text>
+  <rect x="760" y="160" width="60" height="34" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="790.0" y="181.9" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">h ?</text>
+  <line x1="650" y1="155" x2="756" y2="172" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#a_red)"/>
+  <line x1="650" y1="197" x2="756" y2="182" stroke="#dc2626" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#a_red)"/>
+  <text x="710" y="248" text-anchor="middle" font-size="12" font-weight="normal" fill="#334155">일반 공격 비용 (n비트 해시)</text>
+  <text x="710" y="276" text-anchor="middle" font-size="24" font-weight="700" fill="#dc2626">2ⁿᐟ²</text>
+  <text x="710" y="299" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7f1d1d">SHA-256: 2¹²⁸</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 300" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="300" fill="#ffffff"/>
+  <rect x="20" y="40" width="255" height="150" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="147.5" y="97.5" text-anchor="middle" font-size="15" font-weight="700" fill="#312e81">① 지원</text>
+  <text x="147.5" y="119.2" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#312e81">라이브러리가 구현하고 있는가?</text>
+  <text x="147.5" y="137.3" text-anchor="middle" font-size="6" font-weight="normal" fill="#312e81"></text>
+  <text x="147.5" y="146.0" text-anchor="middle" font-size="12" font-weight="700" fill="#312e81" font-family="Consolas,'D2Coding',monospace">openssl list · ssh -Q kex</text>
+  <line x1="277" y1="115" x2="303" y2="115" stroke="#475569" stroke-width="2" marker-end="url(#a_gray)"/>
+  <rect x="305" y="40" width="255" height="150" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="432.5" y="97.5" text-anchor="middle" font-size="15" font-weight="700" fill="#4c1d95">② 설정</text>
+  <text x="432.5" y="119.2" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#4c1d95">서비스 설정이 그 알고리즘을 허용하는가?</text>
+  <text x="432.5" y="137.3" text-anchor="middle" font-size="6" font-weight="normal" fill="#4c1d95"></text>
+  <text x="432.5" y="146.0" text-anchor="middle" font-size="12" font-weight="700" fill="#4c1d95" font-family="Consolas,'D2Coding',monospace">nginx ssl_ecdh_curve · sshd -T</text>
+  <line x1="562" y1="115" x2="588" y2="115" stroke="#475569" stroke-width="2" marker-end="url(#a_gray)"/>
+  <rect x="590" y="40" width="255" height="150" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="717.5" y="97.5" text-anchor="middle" font-size="15" font-weight="700" fill="#064e3b">③ 사용</text>
+  <text x="717.5" y="119.2" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#064e3b">실제 연결에서 협상되었는가?</text>
+  <text x="717.5" y="137.3" text-anchor="middle" font-size="6" font-weight="normal" fill="#064e3b"></text>
+  <text x="717.5" y="146.0" text-anchor="middle" font-size="12" font-weight="700" fill="#064e3b" font-family="Consolas,'D2Coding',monospace">s_client · ssh -v · Wireshark</text>
+  <rect x="20" y="215" width="395" height="66" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="217.5" y="243.9" text-anchor="middle" font-size="15" font-weight="700" fill="#7f1d1d">지원해도 사용되지 않는 경우</text>
+  <text x="217.5" y="265.6" text-anchor="middle" font-size="12" font-weight="normal" fill="#7f1d1d">설정에서 고전 곡선만 지정 · 상대가 미지원 · 중계 장비</text>
+  <rect x="445" y="215" width="395" height="66" rx="10" fill="#fefce8" stroke="#ca8a04" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="642.5" y="243.9" text-anchor="middle" font-size="15" font-weight="700" fill="#713f12">설정에 없어도 사용되는 경우</text>
+  <text x="642.5" y="265.6" text-anchor="middle" font-size="12" font-weight="normal" fill="#713f12">기본값이 하이브리드 (OpenSSL 3.5 · OpenSSH 10)</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 290" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="290" fill="#ffffff"/>
+  <line x1="70" y1="150" x2="810" y2="150" stroke="#475569" stroke-width="2"/>
+  <line x1="70.0" y1="144" x2="70.0" y2="156" stroke="#475569" stroke-width="2"/>
+  <text x="70.0" y="176" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">2022</text>
+  <line x1="218.0" y1="144" x2="218.0" y2="156" stroke="#475569" stroke-width="2"/>
+  <text x="218.0" y="176" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">2023</text>
+  <line x1="366.0" y1="144" x2="366.0" y2="156" stroke="#475569" stroke-width="2"/>
+  <text x="366.0" y="176" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">2024</text>
+  <line x1="514.0" y1="144" x2="514.0" y2="156" stroke="#475569" stroke-width="2"/>
+  <text x="514.0" y="176" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">2025</text>
+  <line x1="662.0" y1="144" x2="662.0" y2="156" stroke="#475569" stroke-width="2"/>
+  <text x="662.0" y="176" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">2026</text>
+  <line x1="810.0" y1="144" x2="810.0" y2="156" stroke="#475569" stroke-width="2"/>
+  <text x="810.0" y="176" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">2027</text>
+  <rect x="554.0" y="132" width="256.0" height="36" rx="4" fill="#bbf7d0" stroke="#059669" stroke-width="0"/>
+  <text x="560.0" y="128" text-anchor="start" font-size="12" font-weight="700" fill="#059669">OpenSSL 3.5 (2025-04) 이후 PQC 지원</text>
+  <circle cx="114.4" cy="150" r="7" fill="#dc2626" stroke="#dc2626" stroke-width="2"/>
+  <rect x="36.400000000000006" y="195" width="156" height="54" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="114.4" y="217.6" text-anchor="middle" font-size="15" font-weight="700" fill="#7f1d1d">Ubuntu 22.04 LTS</text>
+  <text x="114.4" y="239.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#7f1d1d" font-family="Consolas,'D2Coding',monospace">OpenSSL 3.0.2</text>
+  <line x1="114.4" y1="157" x2="114.4" y2="195" stroke="#dc2626" stroke-width="1.5"/>
+  <circle cx="410.4" cy="150" r="7" fill="#dc2626" stroke="#dc2626" stroke-width="2"/>
+  <rect x="332.4" y="195" width="156" height="54" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="410.4" y="217.6" text-anchor="middle" font-size="15" font-weight="700" fill="#7f1d1d">Ubuntu 24.04 LTS</text>
+  <text x="410.4" y="239.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#7f1d1d" font-family="Consolas,'D2Coding',monospace">OpenSSL 3.0.13</text>
+  <line x1="410.4" y1="157" x2="410.4" y2="195" stroke="#dc2626" stroke-width="1.5"/>
+  <circle cx="706.4" cy="150" r="7" fill="#059669" stroke="#059669" stroke-width="2"/>
+  <rect x="628.4" y="195" width="156" height="54" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="706.4" y="217.6" text-anchor="middle" font-size="15" font-weight="700" fill="#064e3b">Ubuntu 26.04 LTS</text>
+  <text x="706.4" y="239.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#064e3b" font-family="Consolas,'D2Coding',monospace">OpenSSL 3.5.5</text>
+  <line x1="706.4" y1="157" x2="706.4" y2="195" stroke="#059669" stroke-width="1.5"/>
+  <text x="430" y="40" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">Ubuntu LTS는 수명 동안 OpenSSL 주 버전을 올리지 않는다</text>
+  <text x="430" y="62" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#7f1d1d">24.04에서 apt upgrade를 해도 3.0에 머문다 → PQC를 쓰려면 운영체제(또는 라이브러리) 교체</text>
+  <text x="430" y="276" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#334155">패키지 갱신으로는 보안 패치만 들어오고, 새 알고리즘은 들어오지 않는다</text>
+</svg>

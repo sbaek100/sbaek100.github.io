@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="420" fill="#ffffff"/>
+  <text x="20" y="30" text-anchor="start" font-size="15" font-weight="700" fill="#7c3aed">① 키 생성</text>
+  <rect x="20" y="44" width="140" height="62" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="90.0" y="70.9" text-anchor="middle" font-size="13.5" font-weight="700" fill="#4c1d95" font-family="Consolas,'D2Coding',monospace">p = 61, q = 53</text>
+  <text x="90.0" y="90.5" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#4c1d95">두 소수 선택</text>
+  <rect x="178" y="44" width="150" height="62" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="253.0" y="70.9" text-anchor="middle" font-size="13.5" font-weight="700" fill="#4c1d95" font-family="Consolas,'D2Coding',monospace">n = p·q = 3233</text>
+  <text x="253.0" y="90.5" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#4c1d95">공개 모듈러스</text>
+  <line x1="161" y1="75" x2="176" y2="75" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#a_purple)"/>
+  <rect x="346" y="44" width="170" height="62" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="431.0" y="70.9" text-anchor="middle" font-size="13.5" font-weight="700" fill="#4c1d95" font-family="Consolas,'D2Coding',monospace">φ(n) = 60·52 = 3120</text>
+  <text x="431.0" y="90.5" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#4c1d95">오일러 피 함수</text>
+  <line x1="329" y1="75" x2="344" y2="75" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#a_purple)"/>
+  <rect x="534" y="44" width="115" height="62" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="591.5" y="70.9" text-anchor="middle" font-size="13.5" font-weight="700" fill="#4c1d95" font-family="Consolas,'D2Coding',monospace">e = 17</text>
+  <text x="591.5" y="90.5" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#4c1d95">gcd(e, φ) = 1</text>
+  <line x1="517" y1="75" x2="532" y2="75" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#a_purple)"/>
+  <rect x="667" y="44" width="145" height="62" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="739.5" y="70.9" text-anchor="middle" font-size="13.5" font-weight="700" fill="#4c1d95" font-family="Consolas,'D2Coding',monospace">d = 2753</text>
+  <text x="739.5" y="90.5" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#4c1d95">e·d ≡ 1 (mod φ)</text>
+  <line x1="650" y1="75" x2="665" y2="75" stroke="#7c3aed" stroke-width="1.6" marker-end="url(#a_purple)"/>
+  <rect x="120" y="130" width="270" height="50" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="255.0" y="159.9" text-anchor="middle" font-size="14" font-weight="700" fill="#064e3b">공개키 (n, e) = (3233, 17)</text>
+  <rect x="470" y="130" width="270" height="50" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="605.0" y="151.2" text-anchor="middle" font-size="14" font-weight="700" fill="#7f1d1d">개인키 d = 2753</text>
+  <text x="605.0" y="171.6" text-anchor="middle" font-size="11" font-weight="normal" fill="#7f1d1d">p, q, φ(n)도 비밀</text>
+  <text x="20" y="215" text-anchor="start" font-size="15" font-weight="700" fill="#2563eb">② 암호화와 복호화</text>
+  <rect x="40" y="230" width="120" height="56" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="100.0" y="254.1" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a" font-family="Consolas,'D2Coding',monospace">m = 65</text>
+  <text x="100.0" y="275.9" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#1e3a8a">평문(수)</text>
+  <rect x="330" y="230" width="160" height="56" rx="8" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="410.0" y="254.1" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">c = 2790</text>
+  <text x="410.0" y="275.9" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#1e293b">암호문</text>
+  <rect x="660" y="230" width="140" height="56" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="730.0" y="254.1" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a" font-family="Consolas,'D2Coding',monospace">m = 65</text>
+  <text x="730.0" y="275.9" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#1e3a8a">복원된 평문</text>
+  <line x1="160" y1="258" x2="326" y2="258" stroke="#059669" stroke-width="2" marker-end="url(#a_green)"/>
+  <text x="243.0" y="250" text-anchor="middle" font-size="12" font-weight="700" fill="#059669" font-family="Consolas,'D2Coding',monospace">c = m¹⁷ mod 3233</text>
+  <line x1="490" y1="258" x2="656" y2="258" stroke="#dc2626" stroke-width="2" marker-end="url(#a_red)"/>
+  <text x="573.0" y="250" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626" font-family="Consolas,'D2Coding',monospace">m = c²⁷⁵³ mod 3233</text>
+  <text x="20" y="330" text-anchor="start" font-size="15" font-weight="700" fill="#dc2626">③ 공격: n의 인수분해</text>
+  <rect x="40" y="345" width="150" height="50" rx="8" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="115.0" y="374.9" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">n = 3233</text>
+  <rect x="260" y="345" width="150" height="50" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="335.0" y="374.9" text-anchor="middle" font-size="14" font-weight="700" fill="#7f1d1d" font-family="Consolas,'D2Coding',monospace">53 × 61</text>
+  <rect x="480" y="345" width="150" height="50" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="555.0" y="374.9" text-anchor="middle" font-size="14" font-weight="700" fill="#7f1d1d">d = 2753 복원</text>
+  <line x1="190" y1="370" x2="256" y2="370" stroke="#dc2626" stroke-width="1.8" marker-end="url(#a_red)"/>
+  <line x1="410" y1="370" x2="476" y2="370" stroke="#dc2626" stroke-width="1.8" marker-end="url(#a_red)"/>
+  <text x="650" y="366" text-anchor="start" font-size="12.5" font-weight="normal" fill="#7f1d1d">인수분해가 쉬워지면</text>
+  <text x="650" y="384" text-anchor="start" font-size="12.5" font-weight="700" fill="#7f1d1d">RSA는 깨진다 (쇼어 알고리즘)</text>
+</svg>

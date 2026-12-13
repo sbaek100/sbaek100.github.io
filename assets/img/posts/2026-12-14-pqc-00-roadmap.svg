@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 360" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="360" fill="#ffffff"/>
+  <rect x="15" y="20" width="195" height="320" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="112" y="50" text-anchor="middle" font-size="18" font-weight="700" fill="#4f46e5">1부</text>
+  <text x="112" y="74" text-anchor="middle" font-size="14" font-weight="700" fill="#312e81">왜 양자내성암호인가</text>
+  <line x1="30" y1="88" x2="195" y2="88" stroke="#4f46e5" stroke-width="1"/>
+  <text x="37" y="116" text-anchor="start" font-size="13.5" font-weight="normal" fill="#312e81">00 실습 환경</text>
+  <text x="37" y="150" text-anchor="start" font-size="13.5" font-weight="normal" fill="#312e81">01 암호 기초</text>
+  <text x="37" y="184" text-anchor="start" font-size="13.5" font-weight="normal" fill="#312e81">02 양자컴퓨터의 위협</text>
+  <text x="37" y="218" text-anchor="start" font-size="13.5" font-weight="normal" fill="#312e81">03 PQC·QKD·QRNG</text>
+  <text x="37" y="252" text-anchor="start" font-size="13.5" font-weight="normal" fill="#312e81">04 표준화의 역사</text>
+  <line x1="212" y1="180" x2="227" y2="180" stroke="#475569" stroke-width="2" marker-end="url(#a_gray)"/>
+  <rect x="228" y="20" width="195" height="320" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="325" y="50" text-anchor="middle" font-size="18" font-weight="700" fill="#7c3aed">2부</text>
+  <text x="325" y="74" text-anchor="middle" font-size="14" font-weight="700" fill="#4c1d95">알고리즘</text>
+  <line x1="243" y1="88" x2="408" y2="88" stroke="#7c3aed" stroke-width="1"/>
+  <text x="250" y="116" text-anchor="start" font-size="13.5" font-weight="normal" fill="#4c1d95">05 격자와 LWE</text>
+  <text x="250" y="150" text-anchor="start" font-size="13.5" font-weight="normal" fill="#4c1d95">06 ML-KEM</text>
+  <text x="250" y="184" text-anchor="start" font-size="13.5" font-weight="normal" fill="#4c1d95">07 슈노르 서명</text>
+  <text x="250" y="218" text-anchor="start" font-size="13.5" font-weight="normal" fill="#4c1d95">08 ML-DSA·FN-DSA</text>
+  <text x="250" y="252" text-anchor="start" font-size="13.5" font-weight="normal" fill="#4c1d95">09 해시 기반 서명</text>
+  <text x="250" y="286" text-anchor="start" font-size="13.5" font-weight="normal" fill="#4c1d95">10 코드 기반 암호</text>
+  <line x1="425" y1="180" x2="440" y2="180" stroke="#475569" stroke-width="2" marker-end="url(#a_gray)"/>
+  <rect x="441" y="20" width="195" height="320" rx="10" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="538" y="50" text-anchor="middle" font-size="18" font-weight="700" fill="#ca8a04">3부</text>
+  <text x="538" y="74" text-anchor="middle" font-size="14" font-weight="700" fill="#713f12">전환의 기술 체험</text>
+  <line x1="456" y1="88" x2="621" y2="88" stroke="#ca8a04" stroke-width="1"/>
+  <text x="463" y="116" text-anchor="start" font-size="13.5" font-weight="normal" fill="#713f12">11 실측 비교</text>
+  <text x="463" y="150" text-anchor="start" font-size="13.5" font-weight="normal" fill="#713f12">12 하이브리드 TLS</text>
+  <text x="463" y="184" text-anchor="start" font-size="13.5" font-weight="normal" fill="#713f12">13 PQC 인증서</text>
+  <line x1="638" y1="180" x2="653" y2="180" stroke="#475569" stroke-width="2" marker-end="url(#a_gray)"/>
+  <rect x="654" y="20" width="195" height="320" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="751" y="50" text-anchor="middle" font-size="18" font-weight="700" fill="#059669">4부</text>
+  <text x="751" y="74" text-anchor="middle" font-size="14" font-weight="700" fill="#064e3b">전환의 이론과 실행</text>
+  <line x1="669" y1="88" x2="834" y2="88" stroke="#059669" stroke-width="1"/>
+  <text x="676" y="116" text-anchor="start" font-size="13.5" font-weight="normal" fill="#064e3b">14 암호자산 식별</text>
+  <text x="676" y="150" text-anchor="start" font-size="13.5" font-weight="normal" fill="#064e3b">15 전환 계획</text>
+  <text x="676" y="184" text-anchor="start" font-size="13.5" font-weight="normal" fill="#064e3b">16 국내외 정책</text>
+  <text x="676" y="218" text-anchor="start" font-size="13.5" font-weight="normal" fill="#064e3b">17 종합 과제</text>
+</svg>

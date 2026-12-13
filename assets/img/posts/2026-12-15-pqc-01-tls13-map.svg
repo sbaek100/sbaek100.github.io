@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 520" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="520" fill="#ffffff"/>
+  <rect x="20" y="14" width="150" height="44" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="95.0" y="41.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">클라이언트</text>
+  <rect x="390" y="14" width="150" height="44" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="465.0" y="41.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">서버</text>
+  <line x1="95" y1="58" x2="95" y2="505" stroke="#2563eb" stroke-width="2"/>
+  <line x1="465" y1="58" x2="465" y2="505" stroke="#2563eb" stroke-width="2"/>
+  <line x1="97" y1="90" x2="461" y2="90" stroke="#475569" stroke-width="1.8" marker-end="url(#a_gray)"/>
+  <text x="280" y="82" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" font-family="Consolas,'D2Coding',monospace">ClientHello  + key_share</text>
+  <rect x="490" y="68" width="355" height="38" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="667.5" y="91.2" text-anchor="middle" font-size="12" font-weight="700" fill="#7f1d1d">키 설정: X25519MLKEM768 공개값 1,216 B</text>
+  <line x1="463" y1="140" x2="99" y2="140" stroke="#475569" stroke-width="1.8" marker-end="url(#a_gray)"/>
+  <text x="280" y="132" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" font-family="Consolas,'D2Coding',monospace">ServerHello  + key_share</text>
+  <rect x="490" y="118" width="355" height="38" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="667.5" y="141.2" text-anchor="middle" font-size="12" font-weight="700" fill="#7f1d1d">키 설정: X25519 공개값 + ML-KEM 암호문 1,120 B</text>
+  <line x1="463" y1="210" x2="99" y2="210" stroke="#475569" stroke-width="1.8" marker-end="url(#a_gray)"/>
+  <text x="280" y="202" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" font-family="Consolas,'D2Coding',monospace">{Certificate}</text>
+  <rect x="490" y="188" width="355" height="38" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="667.5" y="211.2" text-anchor="middle" font-size="12" font-weight="700" fill="#7f1d1d">전자서명: CA가 서명한 서버 인증서</text>
+  <line x1="463" y1="260" x2="99" y2="260" stroke="#475569" stroke-width="1.8" marker-end="url(#a_gray)"/>
+  <text x="280" y="252" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" font-family="Consolas,'D2Coding',monospace">{CertificateVerify}</text>
+  <rect x="490" y="238" width="355" height="38" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="667.5" y="261.2" text-anchor="middle" font-size="12" font-weight="700" fill="#7f1d1d">전자서명: ecdsa_secp256r1_sha256</text>
+  <line x1="463" y1="310" x2="99" y2="310" stroke="#475569" stroke-width="1.8" marker-end="url(#a_gray)"/>
+  <text x="280" y="302" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" font-family="Consolas,'D2Coding',monospace">{Finished}</text>
+  <rect x="490" y="288" width="355" height="38" rx="8" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="667.5" y="311.2" text-anchor="middle" font-size="12" font-weight="700" fill="#713f12">MAC: HMAC-SHA384로 핸드셰이크 무결성 확인</text>
+  <line x1="97" y1="360" x2="461" y2="360" stroke="#475569" stroke-width="1.8" marker-end="url(#a_gray)"/>
+  <text x="280" y="352" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" font-family="Consolas,'D2Coding',monospace">{Finished}</text>
+  <rect x="490" y="338" width="355" height="38" rx="8" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="667.5" y="361.2" text-anchor="middle" font-size="12" font-weight="700" fill="#713f12">MAC: HMAC-SHA384</text>
+  <line x1="99" y1="430" x2="461" y2="430" stroke="#475569" stroke-width="1.8" marker-start="url(#a_gray)" marker-end="url(#a_gray)"/>
+  <text x="280" y="422" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a" font-family="Consolas,'D2Coding',monospace">[Application Data]</text>
+  <rect x="490" y="408" width="355" height="38" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="667.5" y="431.2" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3a8a">대칭키 암호: AES-256-GCM</text>
+  <rect x="70" y="176" width="420" height="210" rx="6" fill="none" stroke="#475569" stroke-width="1.2" stroke-dasharray="7 5"/>
+  <text x="80" y="380" text-anchor="start" font-size="11.5" font-weight="normal" fill="#475569">{ } : 핸드셰이크 키로 암호화된 구간</text>
+  <rect x="150" y="456" width="260" height="46" rx="8" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="280.0" y="474.9" text-anchor="middle" font-size="13" font-weight="700" fill="#713f12" font-family="Consolas,'D2Coding',monospace">HKDF-SHA384</text>
+  <text x="280.0" y="493.7" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#713f12">공유 비밀 → 세션 키 유도 (해시)</text>
+  <text x="660" y="470" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#334155">실측: TLS_AES_256_GCM_SHA384</text>
+  <text x="660" y="490" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#334155" font-family="Consolas,'D2Coding',monospace">Negotiated group: X25519MLKEM768</text>
+</svg>
