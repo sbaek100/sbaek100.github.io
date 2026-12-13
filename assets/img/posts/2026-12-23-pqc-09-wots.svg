@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 340" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="340" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">빈테르니츠 일회용 서명(WOTS): 해시 사슬 하나로 비트 여러 개를 서명한다</text>
+  <rect x="50" y="70" width="56" height="40" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="78" y="95" text-anchor="middle" font-size="13" font-weight="700" fill="#7c3aed" font-family="Consolas,'D2Coding',monospace">sk</text>
+  <rect x="128" y="70" width="56" height="40" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1"/>
+  <text x="156" y="95" text-anchor="middle" font-size="13" font-weight="700" fill="#475569" font-family="Consolas,'D2Coding',monospace">H1</text>
+  <line x1="108" y1="90" x2="126" y2="90" stroke="#475569" stroke-width="1.5" marker-end="url(#a_gray)"/>
+  <rect x="206" y="70" width="56" height="40" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1"/>
+  <text x="234" y="95" text-anchor="middle" font-size="13" font-weight="700" fill="#475569" font-family="Consolas,'D2Coding',monospace">H2</text>
+  <line x1="186" y1="90" x2="204" y2="90" stroke="#475569" stroke-width="1.5" marker-end="url(#a_gray)"/>
+  <rect x="284" y="70" width="56" height="40" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1"/>
+  <text x="312" y="95" text-anchor="middle" font-size="13" font-weight="700" fill="#475569" font-family="Consolas,'D2Coding',monospace">H3</text>
+  <line x1="264" y1="90" x2="282" y2="90" stroke="#475569" stroke-width="1.5" marker-end="url(#a_gray)"/>
+  <rect x="362" y="70" width="56" height="40" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1"/>
+  <text x="390" y="95" text-anchor="middle" font-size="13" font-weight="700" fill="#475569" font-family="Consolas,'D2Coding',monospace">H4</text>
+  <line x1="342" y1="90" x2="360" y2="90" stroke="#475569" stroke-width="1.5" marker-end="url(#a_gray)"/>
+  <rect x="440" y="70" width="56" height="40" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1"/>
+  <text x="468" y="95" text-anchor="middle" font-size="13" font-weight="700" fill="#475569" font-family="Consolas,'D2Coding',monospace">H5</text>
+  <line x1="420" y1="90" x2="438" y2="90" stroke="#475569" stroke-width="1.5" marker-end="url(#a_gray)"/>
+  <rect x="518" y="70" width="56" height="40" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="546" y="95" text-anchor="middle" font-size="13" font-weight="700" fill="#dc2626" font-family="Consolas,'D2Coding',monospace">H6</text>
+  <line x1="498" y1="90" x2="516" y2="90" stroke="#475569" stroke-width="1.5" marker-end="url(#a_gray)"/>
+  <rect x="596" y="70" width="56" height="40" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1"/>
+  <text x="624" y="95" text-anchor="middle" font-size="13" font-weight="700" fill="#475569" font-family="Consolas,'D2Coding',monospace">H7</text>
+  <line x1="576" y1="90" x2="594" y2="90" stroke="#475569" stroke-width="1.5" marker-end="url(#a_gray)"/>
+  <rect x="674" y="70" width="56" height="40" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1"/>
+  <text x="702" y="95" text-anchor="middle" font-size="13" font-weight="700" fill="#475569" font-family="Consolas,'D2Coding',monospace">H8</text>
+  <line x1="654" y1="90" x2="672" y2="90" stroke="#475569" stroke-width="1.5" marker-end="url(#a_gray)"/>
+  <rect x="752" y="70" width="56" height="40" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="780" y="95" text-anchor="middle" font-size="13" font-weight="700" fill="#059669" font-family="Consolas,'D2Coding',monospace">pk</text>
+  <line x1="732" y1="90" x2="750" y2="90" stroke="#475569" stroke-width="1.5" marker-end="url(#a_gray)"/>
+  <text x="546" y="134" text-anchor="middle" font-size="13" font-weight="700" fill="#dc2626">↑ 숫자 6을 서명 = sk를 6번 해시한 값</text>
+  <text x="560" y="156" text-anchor="middle" font-size="13" font-weight="700" fill="#059669">검증 = 서명을 9−6 = 3번 더 해시하면 pk (이 그림은 w = 10)</text>
+  <rect x="30" y="175" width="390" height="150" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="225.0" y="219.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">w = 16일 때</text>
+  <text x="225.0" y="240.9" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#1e3a8a">(XMSS·SLH-DSA의 w = 16, LMS의 w = 4비트 설정)</text>
+  <text x="225.0" y="257.6" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e3a8a">SHA-256 해시 256비트 = 4비트 숫자 64개</text>
+  <text x="225.0" y="275.7" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e3a8a">+ 체크섬 숫자 3개 = 사슬 67개</text>
+  <text x="225.0" y="293.8" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a8a">서명 67 × 32 = 2,144 B (램포트 8,192 B)</text>
+  <rect x="440" y="175" width="390" height="150" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="635.0" y="227.5" text-anchor="middle" font-size="15" font-weight="700" fill="#7f1d1d">대가와 약점</text>
+  <text x="635.0" y="249.2" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#7f1d1d">사슬이 길수록 서명은 작지만 계산이 늘어난다</text>
+  <text x="635.0" y="267.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#7f1d1d">누구나 사슬을 '앞으로' 더 해시할 수 있다</text>
+  <text x="635.0" y="285.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7f1d1d">→ 숫자를 키우는 위조를 체크섬으로 막는다</text>
+</svg>

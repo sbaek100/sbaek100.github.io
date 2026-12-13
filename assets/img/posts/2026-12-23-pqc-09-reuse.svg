@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 360" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="360" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">같은 램포트 키로 여러 번 서명하면: 잠긴 비트가 빠르게 줄어든다 (lamport_reuse.py)</text>
+  <line x1="110" y1="280" x2="820" y2="280" stroke="#475569" stroke-width="1.5"/>
+  <rect x="125" y="70.0" width="50" height="210.0" rx="2" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="150" y="62.0" text-anchor="middle" font-size="13" font-weight="700" fill="#059669">256</text>
+  <line x1="121" y1="70.0" x2="179" y2="70.0" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="150" y="298" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e293b">1번</text>
+  <rect x="212" y="170.1" width="50" height="109.9" rx="2" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="237" y="162.1" text-anchor="middle" font-size="13" font-weight="700" fill="#059669">134</text>
+  <line x1="208" y1="175.0" x2="266" y2="175.0" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="237" y="298" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e293b">2번</text>
+  <rect x="299" y="230.0" width="50" height="50.0" rx="2" fill="#fefce8" stroke="#ca8a04" stroke-width="1.5"/>
+  <text x="324" y="222.0" text-anchor="middle" font-size="13" font-weight="700" fill="#ca8a04">61</text>
+  <line x1="295" y1="227.5" x2="353" y2="227.5" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="324" y="298" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e293b">3번</text>
+  <rect x="386" y="255.4" width="50" height="24.6" rx="2" fill="#fefce8" stroke="#ca8a04" stroke-width="1.5"/>
+  <text x="411" y="247.4" text-anchor="middle" font-size="13" font-weight="700" fill="#ca8a04">30</text>
+  <line x1="382" y1="253.8" x2="440" y2="253.8" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="411" y="298" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e293b">4번</text>
+  <rect x="473" y="265.2" width="50" height="14.8" rx="2" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="498" y="257.2" text-anchor="middle" font-size="13" font-weight="700" fill="#dc2626">18</text>
+  <line x1="469" y1="266.9" x2="527" y2="266.9" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="498" y="298" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e293b">5번</text>
+  <rect x="560" y="270.2" width="50" height="9.8" rx="2" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="585" y="262.2" text-anchor="middle" font-size="13" font-weight="700" fill="#dc2626">12</text>
+  <line x1="556" y1="273.4" x2="614" y2="273.4" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="585" y="298" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e293b">6번</text>
+  <rect x="647" y="274.3" width="50" height="5.7" rx="2" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="672" y="266.3" text-anchor="middle" font-size="13" font-weight="700" fill="#dc2626">7</text>
+  <line x1="643" y1="276.7" x2="701" y2="276.7" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="672" y="298" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e293b">7번</text>
+  <rect x="734" y="275.9" width="50" height="4.1" rx="2" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="759" y="267.9" text-anchor="middle" font-size="13" font-weight="700" fill="#dc2626">5</text>
+  <line x1="730" y1="278.4" x2="788" y2="278.4" stroke="#475569" stroke-width="1.5" stroke-dasharray="6 5"/>
+  <text x="759" y="298" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e293b">8번</text>
+  <text x="100" y="175.0" text-anchor="end" font-size="12" font-weight="normal" fill="#475569">잠긴 비트</text>
+  <text x="430" y="320" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#475569">서명 횟수 (점선: 이론값 256 / 2^(k−1)), 위조에 필요한 시도 ≈ 2^(잠긴 비트)</text>
+  <text x="660" y="92" text-anchor="middle" font-size="13" font-weight="700" fill="#dc2626">8번 서명 후: 5비트만 잠김</text>
+  <text x="660" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#dc2626">→ 88번 시도로 위조 성공</text>
+</svg>

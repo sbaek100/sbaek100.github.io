@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="330" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">상태형 서명의 사고: 백업에서 상태 파일을 되살리면 잎이 재사용된다 (state_restore.py)</text>
+  <rect x="30" y="60" width="124" height="66" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="92.0" y="88.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">v1.0 서명</text>
+  <text x="92.0" y="110.6" text-anchor="middle" font-size="12" font-weight="normal" fill="#1e3a8a">잎 0</text>
+  <rect x="166" y="60" width="124" height="66" rx="8" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="228.0" y="88.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">야간 백업</text>
+  <text x="228.0" y="110.6" text-anchor="middle" font-size="12" font-weight="normal" fill="#1e293b">next = 1</text>
+  <line x1="156" y1="93" x2="165" y2="93" stroke="#475569" stroke-width="1.5" marker-end="url(#a_gray)"/>
+  <rect x="302" y="60" width="124" height="66" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="364.0" y="88.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">v1.1 서명</text>
+  <text x="364.0" y="110.6" text-anchor="middle" font-size="12" font-weight="normal" fill="#1e3a8a">잎 1</text>
+  <line x1="292" y1="93" x2="301" y2="93" stroke="#475569" stroke-width="1.5" marker-end="url(#a_gray)"/>
+  <rect x="438" y="60" width="124" height="66" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="500.0" y="88.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">v1.2 서명</text>
+  <text x="500.0" y="110.6" text-anchor="middle" font-size="12" font-weight="normal" fill="#1e3a8a">잎 2</text>
+  <line x1="428" y1="93" x2="437" y2="93" stroke="#475569" stroke-width="1.5" marker-end="url(#a_gray)"/>
+  <rect x="574" y="60" width="124" height="66" rx="8" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="636.0" y="88.9" text-anchor="middle" font-size="15" font-weight="700" fill="#713f12">디스크 고장</text>
+  <text x="636.0" y="110.6" text-anchor="middle" font-size="12" font-weight="normal" fill="#713f12">백업 복원 → next = 1</text>
+  <line x1="564" y1="93" x2="573" y2="93" stroke="#475569" stroke-width="1.5" marker-end="url(#a_gray)"/>
+  <rect x="710" y="60" width="124" height="66" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="772.0" y="88.9" text-anchor="middle" font-size="15" font-weight="700" fill="#7f1d1d">v2.0 서명</text>
+  <text x="772.0" y="110.6" text-anchor="middle" font-size="12" font-weight="normal" fill="#7f1d1d">잎 1 (재사용!)</text>
+  <line x1="700" y1="93" x2="709" y2="93" stroke="#475569" stroke-width="1.5" marker-end="url(#a_gray)"/>
+  <rect x="30" y="160" width="390" height="145" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="225.0" y="200.9" text-anchor="middle" font-size="15" font-weight="700" fill="#7f1d1d">결과</text>
+  <text x="225.0" y="222.7" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#7f1d1d">네 서명 모두 검증에 성공한다</text>
+  <text x="225.0" y="240.8" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#7f1d1d">공개된 서명만 봐도 잎 1이 두 번 쓰인 것이 보인다</text>
+  <text x="225.0" y="258.9" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#7f1d1d">두 메시지의 해시가 다른 129비트에서</text>
+  <text x="225.0" y="277.1" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7f1d1d">s0·s1이 모두 공개됨 (1.4절)</text>
+  <rect x="440" y="160" width="390" height="145" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="635.0" y="200.9" text-anchor="middle" font-size="15" font-weight="700" fill="#064e3b">대책 (NIST SP 800-208)</text>
+  <text x="635.0" y="222.7" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#064e3b">키 생성·서명은 하드웨어 보안 모듈(HSM) 안에서</text>
+  <text x="635.0" y="240.8" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#064e3b">개인키와 상태를 밖으로 복사·백업하지 않는다</text>
+  <text x="635.0" y="258.9" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#064e3b">서명 전에 상태를 먼저 갱신해 저장한다</text>
+  <text x="635.0" y="277.1" text-anchor="middle" font-size="12.5" font-weight="700" fill="#064e3b">가상머신 스냅숏 복원도 같은 사고를 낸다</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 300" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="300" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">머클 서명의 구성과 검증 (merkle.py: 높이 3, 잎 8개)</text>
+  <rect x="30" y="55" width="112" height="60" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="86.0" y="80.6" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">잎 번호</text>
+  <text x="86.0" y="102.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e293b">4 B</text>
+  <rect x="156" y="55" width="252" height="60" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="282.0" y="80.6" text-anchor="middle" font-size="15" font-weight="700" fill="#4c1d95">램포트 서명</text>
+  <text x="282.0" y="102.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#4c1d95">8,192 B</text>
+  <rect x="422" y="55" width="252" height="60" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="548.0" y="80.6" text-anchor="middle" font-size="15" font-weight="700" fill="#064e3b">램포트 공개키</text>
+  <text x="548.0" y="102.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#064e3b">16,384 B</text>
+  <rect x="688" y="55" width="152" height="60" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="764.0" y="80.6" text-anchor="middle" font-size="15" font-weight="700" fill="#7f1d1d">인증 경로</text>
+  <text x="764.0" y="102.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#7f1d1d">32 × 3 = 96 B</text>
+  <text x="430" y="140" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">합계 24,676 B. 트리를 키워도 늘어나는 것은 인증 경로(높이 × 32 B)뿐이다</text>
+  <rect x="30" y="165" width="256" height="70" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="158.0" y="195.6" text-anchor="middle" font-size="15" font-weight="700" fill="#4c1d95">① 램포트 서명이</text>
+  <text x="158.0" y="217.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#4c1d95">램포트 공개키로 검증되는가?</text>
+  <rect x="302" y="165" width="256" height="70" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="430.0" y="195.6" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">② 공개키를 해시한 잎에서</text>
+  <text x="430.0" y="217.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e3a8a">경로로 올라가 루트를 계산</text>
+  <line x1="288" y1="200" x2="300" y2="200" stroke="#475569" stroke-width="2" marker-end="url(#a_gray)"/>
+  <rect x="574" y="165" width="256" height="70" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="702.0" y="195.6" text-anchor="middle" font-size="15" font-weight="700" fill="#064e3b">③ 계산한 루트가</text>
+  <text x="702.0" y="217.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#064e3b">공개된 루트와 같은가?</text>
+  <line x1="560" y1="200" x2="572" y2="200" stroke="#475569" stroke-width="2" marker-end="url(#a_gray)"/>
+  <text x="430" y="270" text-anchor="middle" font-size="12.5" font-weight="700" fill="#dc2626">공개키는 루트 32바이트뿐이지만, 잎마다 한 번만 쓸 수 있으므로 서명자는 '다음 잎 번호'를 기억해야 한다</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="440" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">SLH-DSA의 구조: 머클 트리를 여러 층 쌓은 하이퍼트리 + 맨 아래 FORS</text>
+  <path d="M 300 50 L 225.0 120 L 375.0 120 Z" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="300" y="110" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">층 d−1 (맨 위)</text>
+  <text x="300" y="46" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">공개키 = 맨 위 루트 + 공개 시드</text>
+  <line x1="330" y1="120" x2="330" y2="140" stroke="#475569" stroke-width="1.5"/>
+  <path d="M 330 140 L 255.0 210 L 405.0 210 Z" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="330" y="200" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">층 d−2</text>
+  <text x="345" y="232" text-anchor="middle" font-size="18" font-weight="normal" fill="#475569">⋮</text>
+  <path d="M 360 245 L 285.0 315 L 435.0 315 Z" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="360" y="305" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">층 0</text>
+  <line x1="398" y1="315" x2="398" y2="335" stroke="#475569" stroke-width="1.5"/>
+  <path d="M 330 335 L 315.0 375 L 345.0 375 Z" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="330" y="365" text-anchor="middle" font-size="12" font-weight="700" fill="#ca8a04"></text>
+  <path d="M 364 335 L 349.0 375 L 379.0 375 Z" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="364" y="365" text-anchor="middle" font-size="12" font-weight="700" fill="#ca8a04"></text>
+  <path d="M 398 335 L 383.0 375 L 413.0 375 Z" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="398" y="365" text-anchor="middle" font-size="12" font-weight="700" fill="#ca8a04"></text>
+  <path d="M 432 335 L 417.0 375 L 447.0 375 Z" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="432" y="365" text-anchor="middle" font-size="12" font-weight="700" fill="#ca8a04"></text>
+  <path d="M 466 335 L 451.0 375 L 481.0 375 Z" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="466" y="365" text-anchor="middle" font-size="12" font-weight="700" fill="#ca8a04"></text>
+  <text x="400" y="395" text-anchor="middle" font-size="12" font-weight="700" fill="#ca8a04">FORS (k개의 작은 트리)</text>
+  <text x="400" y="413" text-anchor="middle" font-size="12" font-weight="normal" fill="#ca8a04">메시지 해시에 서명</text>
+  <rect x="560" y="60" width="270" height="150" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="695.0" y="103.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">각 층의 트리 (XMSS)</text>
+  <text x="695.0" y="125.2" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e3a8a">높이 h/d, 잎마다 WOTS 키</text>
+  <text x="695.0" y="143.3" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e3a8a">위층 잎의 WOTS가</text>
+  <text x="695.0" y="161.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e3a8a">아래층 트리의 루트에 서명</text>
+  <text x="695.0" y="179.6" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a8a">128s: 7층 × 높이 9 = 63</text>
+  <rect x="560" y="230" width="270" height="150" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="695.0" y="273.4" text-anchor="middle" font-size="15" font-weight="700" fill="#064e3b">상태가 필요 없는 이유</text>
+  <text x="695.0" y="295.2" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#064e3b">어느 잎을 쓸지를 메시지와</text>
+  <text x="695.0" y="313.3" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#064e3b">난수의 해시로 정한다</text>
+  <text x="695.0" y="331.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#064e3b">잎이 2⁶³개라 겹칠 일이 드물고,</text>
+  <text x="695.0" y="349.6" text-anchor="middle" font-size="12.5" font-weight="700" fill="#064e3b">겹쳐도 FORS가 몇 번은 버틴다</text>
+  <rect x="30" y="290" width="180" height="130" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="120.0" y="324.8" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">서명에 들어가는 것</text>
+  <text x="120.0" y="346.5" text-anchor="middle" font-size="12" font-weight="normal" fill="#1e293b">R (무작위값)</text>
+  <text x="120.0" y="363.9" text-anchor="middle" font-size="12" font-weight="normal" fill="#1e293b">+ FORS 서명</text>
+  <text x="120.0" y="381.3" text-anchor="middle" font-size="12" font-weight="normal" fill="#1e293b">+ 층마다 WOTS 서명</text>
+  <text x="120.0" y="398.7" text-anchor="middle" font-size="12" font-weight="normal" fill="#1e293b">+ 층마다 인증 경로</text>
+</svg>

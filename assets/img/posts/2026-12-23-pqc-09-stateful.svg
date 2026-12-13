@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 350" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="350" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">상태형(LMS·XMSS)과 상태 없는(SLH-DSA) 해시 기반 서명</text>
+  <text x="100" y="75" text-anchor="middle" font-size="13.5" font-weight="700" fill="#334155"></text>
+  <text x="390" y="75" text-anchor="middle" font-size="14" font-weight="700" fill="#2563eb">LMS / XMSS</text>
+  <text x="690" y="75" text-anchor="middle" font-size="14" font-weight="700" fill="#059669">SLH-DSA</text>
+  <rect x="30" y="94" width="800" height="38" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="1"/>
+  <text x="100" y="119" text-anchor="middle" font-size="13.5" font-weight="700" fill="#334155">표준</text>
+  <text x="390" y="119" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e293b">RFC 8554 / 8391, NIST SP 800-208 (2020)</text>
+  <text x="690" y="119" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e293b">FIPS 205 (2024)</text>
+  <rect x="30" y="138" width="800" height="38" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1"/>
+  <text x="100" y="163" text-anchor="middle" font-size="13.5" font-weight="700" fill="#334155">상태 관리</text>
+  <text x="390" y="163" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e293b">필수: 잎 번호를 절대 되돌리면 안 된다</text>
+  <text x="690" y="163" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e293b">불필요</text>
+  <rect x="30" y="182" width="800" height="38" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="1"/>
+  <text x="100" y="207" text-anchor="middle" font-size="13.5" font-weight="700" fill="#334155">서명 수</text>
+  <text x="390" y="207" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e293b">트리 크기로 제한 (예: 2²⁰개)</text>
+  <text x="690" y="207" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e293b">사실상 제한 없음 (2⁶⁴까지 분석)</text>
+  <rect x="30" y="226" width="800" height="38" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1"/>
+  <text x="100" y="251" text-anchor="middle" font-size="13.5" font-weight="700" fill="#334155">서명 크기</text>
+  <text x="390" y="251" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e293b">수 KB (높이 20: LMS w=8 약 1.8 KB, w=4·XMSS 약 2.8 KB)</text>
+  <text x="690" y="251" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e293b">7.9 ~ 49.9 KB</text>
+  <rect x="30" y="270" width="800" height="38" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="1"/>
+  <text x="100" y="295" text-anchor="middle" font-size="13.5" font-weight="700" fill="#334155">주 용도</text>
+  <text x="390" y="295" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e293b">펌웨어·부트로더·코드 서명 (HSM 안에서)</text>
+  <text x="690" y="295" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e293b">범용 서명의 보수적 예비 수단</text>
+  <text x="430" y="336" text-anchor="middle" font-size="12.5" font-weight="700" fill="#475569">미국 CNSA 2.0은 소프트웨어·펌웨어 서명에 LMS·XMSS를 지정하였다</text>
+</svg>
