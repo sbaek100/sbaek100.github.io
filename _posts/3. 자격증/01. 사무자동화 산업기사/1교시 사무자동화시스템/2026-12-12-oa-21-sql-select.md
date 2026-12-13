@@ -24,7 +24,7 @@ mermaid: false
 | 5. 하위 질의 | 질의 안에 질의를 넣으면 어떤 순서로 실행되는가 |
 | 6. 조인 | 두 테이블을 공통 열로 어떻게 연결하는가 |
 
-> <b style="color:#e03131">붉은 글씨</b>는 2026년 1·2회 필기 기출에 나온 키워드입니다. 시험 직전에는 붉은 글씨부터 외웁니다.
+> <b style="color:#e03131">붉은 글씨</b>는 2026년 필기 기출(1·2회 문제지)과 2026년 1~3회 응시 후기에서 확인한 키워드입니다. 시험 직전에는 붉은 글씨부터 외웁니다.
 {: .prompt-danger }
 
 **예제 데이터** — 이 글의 모든 예제는 다음 두 테이블을 씁니다. STUDENT는 학생(학번 sno, 이름 name, 학년 year, 학과 dept, 사는 곳 city), ENROLL은 수강 성적(학번 sno, 과목번호 cno, 과목이름 cname, 학점 grade, 점수 score)입니다. 106번 Han은 사는 곳이 비어 있고(NULL), 아무 과목도 듣지 않습니다.
@@ -52,6 +52,8 @@ ENROLL:
 | 104 | C30 | OS | B+ | 87 |
 | 105 | C30 | OS | B | 81 |
 
+![예제 데이터 STUDENT 6행과 ENROLL 7행을 학번 sno로 이은 모습: 103·104는 두 과목씩 듣고 106 Han은 수강 기록이 없으며 city가 NULL이다](/assets/img/posts/2026-12-12-oa-21-sample-data.svg){: width="700" height="350" }
+
 
 # 1. SELECT 문의 기본 구조
 
@@ -74,6 +76,8 @@ FROM table_list
 | **HAVING** | 그룹에 대한 조건 — 조건에 맞는 그룹만 남김 | 4 |
 | <b style="color:#e03131">SELECT</b> | 출력할 열 지정 | 5 |
 | **ORDER BY** | 결과를 정렬(**ASC** 오름차순, **DESC** 내림차순) | 6 |
+
+![SELECT 문은 SELECT·FROM·WHERE·GROUP BY·HAVING·ORDER BY 순서로 쓰지만 실제로는 FROM→WHERE→GROUP BY→HAVING→SELECT→ORDER BY 순서로 처리된다](/assets/img/posts/2026-12-12-oa-21-clause-order.svg){: width="680" height="330" }
 
 | 키워드 | 뜻 |
 |---|---|
@@ -116,6 +120,8 @@ SELECT DISTINCT dept FROM STUDENT;
 | EE | |
 
 DISTINCT는 중복을 지우므로 **서로 다른 값의 개수**만큼 행이 나옵니다. 예를 들어 동아리 테이블에 CS 학생 40명, EE 학생 25명, ME 학생 35명이 있다면 `SELECT dept FROM CLUB;` 은 **100행**, `SELECT DISTINCT dept FROM CLUB;` 은 **3행**입니다.
+
+![SELECT dept는 6행을 모두 보여 주고, SELECT DISTINCT dept는 중복을 지워 CS·EE·ME 3행만 보여 준다](/assets/img/posts/2026-12-12-oa-21-distinct.svg){: width="620" height="290" }
 
 **예제 4 — 계산식과 별칭.** C30 수강생의 점수와, 5점을 더한 점수를 bonus라는 이름으로 보여 줍니다.
 
@@ -188,6 +194,8 @@ WHERE dept = 'EE' OR year = 3;
 | 105 | Jung | 3 | ME |
 | 106 | Han | 3 | EE |
 
+![AND는 두 조건의 교집합(103 Park, 104 Choi), OR는 두 조건의 합집합(102 Lee, 105 Jung, 106 Han)이다](/assets/img/posts/2026-12-12-oa-21-and-or-venn.svg){: width="700" height="300" }
+
 **예제 4 — NOT과 `<>`.** `WHERE NOT dept = 'CS'` 와 `WHERE dept <> 'CS'` 는 같은 결과로, CS가 아닌 102 Lee, 103 Park, 105 Jung, 106 Han이 나옵니다.
 
 **예제 5 — 우선순위와 괄호.** 괄호가 있으면 결과가 달라집니다.
@@ -196,6 +204,8 @@ WHERE dept = 'EE' OR year = 3;
 |---|---|---|
 | `dept = 'CS' OR dept = 'ME' AND year = 3` | AND 먼저: (ME이면서 3학년 = 105) OR (CS = 101, 104) | 101, 104, 105 |
 | `(dept = 'CS' OR dept = 'ME') AND year = 3` | 괄호 먼저: (CS 또는 ME = 101, 103, 104, 105) 중 3학년 | 105 |
+
+![괄호가 없으면 AND가 먼저 묶여 101·104·105가, 괄호가 있으면 OR가 먼저 묶여 105만 결과가 되는 두 조건식의 계산 트리](/assets/img/posts/2026-12-12-oa-21-precedence.svg){: width="700" height="290" }
 
 ## 2.2 LIKE·BETWEEN·IN·IS NULL
 
@@ -224,6 +234,8 @@ LIKE에서는 두 가지 **와일드카드(대표 문자)** 를 씁니다.
 | `'%o%'` | o를 포함 | Choi |
 | `'_a%'` | 두 번째 글자가 a | Park, Han |
 | `'____'` | 정확히 4글자 | Park, Choi, Jung |
+
+![다섯 가지 LIKE 패턴을 STUDENT의 여섯 이름에 맞춰 본 결과: 맞는 칸은 초록색, 패턴에 해당하는 글자는 붉은색](/assets/img/posts/2026-12-12-oa-21-like.svg){: width="700" height="330" }
 
 **예제 1 — K로 시작하는 학생.**
 
@@ -269,6 +281,8 @@ WHERE score BETWEEN 85 AND 92;
 
 92는 끝값이지만 **포함**됩니다.
 
+![ENROLL의 점수 일곱 개를 수직선에 놓으면 BETWEEN 85 AND 92 구간에 92·88·87 세 개가 들어가며 끝값 92도 포함된다](/assets/img/posts/2026-12-12-oa-21-between.svg){: width="680" height="240" }
+
 **예제 2 — NOT BETWEEN.** `WHERE score NOT BETWEEN 85 AND 92` 는 85 미만이거나 92 초과인 행으로, (102, C20, 98), (103, C20, 84), (104, C20, 94), (105, C30, 81)의 4행이 나옵니다.
 
 > BETWEEN 뒤에는 반드시 **AND**가 옵니다. `height BETWEEN 170 OR 180` 처럼 OR를 쓰면 **문법 오류**입니다. 여러 줄짜리 SQL에서 "오류가 있는 줄"을 고르는 문제에 자주 나옵니다.
@@ -312,6 +326,8 @@ SELECT sno, name FROM STUDENT WHERE city IS NULL;
 | `city IS NULL` | 106 Han (1행) |
 | `city IS NOT NULL` | 101~105 (5행) |
 | `city = NULL` | **0행** — NULL과의 비교는 참이 되지 않음 |
+
+![city IS NULL은 106 Han 1행, IS NOT NULL은 5행, city = NULL은 참이 되는 행이 없어 0행이다](/assets/img/posts/2026-12-12-oa-21-is-null.svg){: width="660" height="260" }
 
 
 # 3. 정렬 — ORDER BY
@@ -358,6 +374,8 @@ ORDER BY year DESC, name ASC;
 | Kim | 1 |
 | Lee | 1 |
 
+![ORDER BY year DESC, name ASC: 학년을 3→2→1로 먼저 정렬하고, 같은 학년 안에서만 이름을 알파벳순으로 정렬한다](/assets/img/posts/2026-12-12-oa-21-order-by-two.svg){: width="620" height="260" }
+
 > ORDER BY는 **항상 SELECT 문의 맨 마지막**에 씁니다. "오름차순 정렬 시 생략 가능한 키워드"를 물으면 **ASC**입니다.
 {: .prompt-tip }
 
@@ -390,6 +408,8 @@ FROM ENROLL;
 
 계산 과정: 합계 = 92 + 98 + 88 + 84 + 94 + 87 + 81 = **624**, 평균 = 624 ÷ 7 ≈ **89.14** 입니다.
 
+![ENROLL의 점수 7개에 COUNT·SUM·AVG·MAX·MIN을 적용하면 7, 624, 89.14, 98, 81 한 값씩 나온다](/assets/img/posts/2026-12-12-oa-21-aggregate.svg){: width="680" height="310" }
+
 **예제 2 — 조건을 붙인 집계.** C20 과목만의 평균입니다.
 
 ```sql
@@ -409,6 +429,8 @@ SELECT COUNT(*), COUNT(city), COUNT(DISTINCT dept) FROM STUDENT;
 | 6 | 5 | 3 |
 
 Han의 city가 NULL이어서 COUNT(city)는 5입니다. COUNT(DISTINCT dept)는 서로 다른 학과 CS·EE·ME의 개수입니다.
+
+![COUNT(*)는 6, NULL을 뺀 COUNT(city)는 5, COUNT(DISTINCT dept)는 3](/assets/img/posts/2026-12-12-oa-21-count-null.svg){: width="680" height="270" }
 
 > 집계 함수는 **WHERE 절에 쓸 수 없습니다.** `WHERE AVG(score) >= 90` 은 오류이고, 그룹의 조건은 4.2절의 **HAVING**에 씁니다. 또 "집계 함수가 아닌 것"을 고르는 문제에서 CREATE·ALTER·DROP 같은 명령어는 집계 함수가 아닙니다.
 {: .prompt-tip }
@@ -447,6 +469,8 @@ GROUP BY cno;
 | C10 | 2 | 90 |
 | C20 | 3 | 92 |
 | C30 | 2 | 84 |
+
+![GROUP BY cno가 ENROLL 7행을 C10·C20·C30 세 그룹으로 묶고 그룹마다 COUNT와 AVG를 계산한 결과](/assets/img/posts/2026-12-12-oa-21-group-by.svg){: width="700" height="320" }
 
 **예제 2 — WHERE와 HAVING을 함께.** 점수가 90점 이상인 학생이 1명 이상인 과목의 과목이름별 학생 수를 구합니다.
 
@@ -489,6 +513,8 @@ HAVING AVG(score) >= 90;
 | C10 | 90 |
 | C20 | 92 |
 
+![HAVING AVG(score) >= 90이 그룹 평균 90·92·84 가운데 C10·C20 그룹만 남기는 모습](/assets/img/posts/2026-12-12-oa-21-having.svg){: width="660" height="220" }
+
 > GROUP BY를 쓰면 SELECT 절에는 **GROUP BY에 쓴 열**과 **집계 함수**만 올 수 있습니다. 예제 1에서 `SELECT cno, sno, COUNT(*)` 처럼 sno를 넣으면, 한 그룹 안에 sno가 여러 개라 무엇을 보여 줄지 정할 수 없어 오류가 납니다.
 {: .prompt-tip }
 
@@ -520,6 +546,8 @@ WHERE sno IN (SELECT sno FROM ENROLL WHERE cno = 'C20');
 | Lee |
 | Park |
 | Choi |
+
+![안쪽 질의가 먼저 102·103·104를 돌려주고, 바깥 질의가 그 값을 IN 목록으로 받아 Lee·Park·Choi를 찾는다](/assets/img/posts/2026-12-12-oa-21-subquery-in.svg){: width="700" height="240" }
 
 **예제 2 — NOT IN.** 아무 과목도 수강하지 않은 학생을 구합니다.
 
@@ -563,6 +591,8 @@ WHERE sno = (SELECT sno FROM ENROLL
 | 2. 가운데: `SELECT sno FROM ENROLL WHERE score = 98` | 102 |
 | 3. 바깥: `SELECT name FROM STUDENT WHERE sno = 102` | **Lee** |
 
+![세 겹의 질의를 안쪽부터 풀면 MAX가 98, 98점의 학번이 102, 102번의 이름이 Lee가 된다](/assets/img/posts/2026-12-12-oa-21-subquery-nested.svg){: width="700" height="270" }
+
 > 하위 질의는 **안쪽부터** 풀고, 그 결과를 괄호 자리에 **값으로 바꿔 넣어** 읽으면 됩니다. 결과가 여러 개인데 `=` 를 쓰면 오류이므로, 여러 값일 때는 **IN**을 씁니다.
 {: .prompt-tip }
 
@@ -578,6 +608,8 @@ WHERE sno = (SELECT sno FROM ENROLL
 | **외부 조인(Outer Join)** | 짝이 없는 행도 버리지 않고 **NULL로 채워** 함께 보여 줌(LEFT·RIGHT·FULL) |
 | **교차 조인(Cross Join)** | 조인 조건 없이 **모든 행을 모든 행과** 짝지음(카티션 곱) |
 | **셀프 조인(Self Join)** | 한 테이블을 자기 자신과 조인 |
+
+![INNER·LEFT OUTER·RIGHT OUTER·FULL OUTER 조인이 두 테이블에서 남기는 부분을 원으로 비교한 그림](/assets/img/posts/2026-12-12-oa-21-join-venn.svg){: width="700" height="270" }
 
 조인 조건을 쓰는 방법은 두 가지가 있고 결과는 같습니다.
 
@@ -679,6 +711,8 @@ FROM STUDENT S LEFT OUTER JOIN ENROLL E ON S.sno = E.sno;
 
 **[참고] 조인 조건을 빠뜨리면** — `SELECT * FROM STUDENT, ENROLL;` 처럼 조인 조건 없이 두 테이블을 나열하면 **교차 조인(카티션 곱)** 이 되어 STUDENT 6행 × ENROLL 7행 = **42행**이 나옵니다. Kim이 남의 성적과도 모두 짝지어지므로 의미 없는 결과입니다.
 
+![STUDENT 6행과 ENROLL 7행의 모든 짝 42칸 가운데 S.sno = E.sno를 만족하는 7칸만 동등 조인 결과가 된다](/assets/img/posts/2026-12-12-oa-21-cross-join.svg){: width="700" height="330" }
+
 **[참고] SQL 집합 연산자** — 조인이 테이블을 **옆으로** 붙인다면, 집합 연산자는 두 SELECT 문의 결과를 **위아래로** 합치거나 비교합니다. 두 SELECT 문의 열 개수와 자료형이 같아야 합니다(19번의 합병 가능 조건).
 
 | 연산자 | 결과 | 관계 대수(19번) |
@@ -704,6 +738,8 @@ SELECT sno FROM ENROLL WHERE cno = 'C20';
 | UNION ALL | 101, 104, 102, 103, 104 | 5 |
 | INTERSECT | 104 | 1 |
 | EXCEPT | 101 | 1 |
+
+![CS 학과 학번 {101, 104}와 C20 수강 학번 {102, 103, 104}에 UNION·UNION ALL·INTERSECT·EXCEPT를 적용한 결과](/assets/img/posts/2026-12-12-oa-21-set-ops.svg){: width="700" height="290" }
 
 
 # 7. 확인 문제

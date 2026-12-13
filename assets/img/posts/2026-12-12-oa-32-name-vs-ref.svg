@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 330" width="690" height="330" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="345" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">예 2: call q(A[i]) — 참조 호출은 A[1], 이름 호출은 A[2]를 바꾼다</text>
+  <rect x="10" y="44" width="330" height="272" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="175" y="68" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">참조 호출: 호출할 때(i = 1) 주소를 정함</text>
+  <rect x="50" y="112" width="50" height="36" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="63.5" y="136.12" font-size="14" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">1</text>
+  <line x1="57.65" y1="131.64" x2="69.35" y2="131.64" stroke="#8A96A6" stroke-width="1.6"/>
+  <text xml:space="preserve" x="85" y="136.12" font-size="17" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">2</text>
+  <text xml:space="preserve" x="75" y="105" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">i</text>
+  <rect x="160" y="112" width="80" height="36" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="181.6" y="136.12" font-size="14" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">10</text>
+  <line x1="171.9" y1="131.64" x2="191.3" y2="131.64" stroke="#8A96A6" stroke-width="1.6"/>
+  <text xml:space="preserve" x="216" y="136.12" font-size="17" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">110</text>
+  <rect x="157" y="109" width="86" height="42" rx="0" fill="none" stroke="#e03131" stroke-width="2.6"/>
+  <text xml:space="preserve" x="200" y="105" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">A[1]</text>
+  <rect x="246" y="112" width="80" height="36" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="286" y="136.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">20</text>
+  <text xml:space="preserve" x="286" y="105" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">A[2]</text>
+  <rect x="50" y="214" width="64" height="36" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="42" y="237" font-size="14" fill="#244F83" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">x</text>
+  <text xml:space="preserve" x="82" y="238" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">A[1]</text>
+  <path d="M114,228 C180,228 200,200 200,154" fill="none" stroke="#B77A3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+  <text xml:space="preserve" x="175" y="280" font-size="13" fill="#5B6B7F" text-anchor="middle">① i = i + 1 → 2,  ② x = x + 100</text>
+  <text xml:space="preserve" x="175" y="300" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">x는 처음 정한 A[1]을 가리킴 → 110, 20</text>
+  <rect x="350" y="44" width="330" height="272" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="515" y="68" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">이름 호출: x를 쓸 때마다 A[i]를 다시 계산</text>
+  <rect x="390" y="112" width="50" height="36" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="403.5" y="136.12" font-size="14" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">1</text>
+  <line x1="397.65" y1="131.64" x2="409.35" y2="131.64" stroke="#8A96A6" stroke-width="1.6"/>
+  <text xml:space="preserve" x="425" y="136.12" font-size="17" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">2</text>
+  <text xml:space="preserve" x="415" y="105" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">i</text>
+  <rect x="500" y="112" width="80" height="36" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="540" y="136.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">10</text>
+  <text xml:space="preserve" x="540" y="105" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">A[1]</text>
+  <rect x="586" y="112" width="80" height="36" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="607.6" y="136.12" font-size="14" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">20</text>
+  <line x1="597.9" y1="131.64" x2="617.3" y2="131.64" stroke="#8A96A6" stroke-width="1.6"/>
+  <text xml:space="preserve" x="642" y="136.12" font-size="17" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">120</text>
+  <rect x="583" y="109" width="86" height="42" rx="0" fill="none" stroke="#e03131" stroke-width="2.6"/>
+  <text xml:space="preserve" x="626" y="105" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">A[2]</text>
+  <rect x="390" y="214" width="64" height="36" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="382" y="237" font-size="14" fill="#244F83" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">x</text>
+  <text xml:space="preserve" x="422" y="238" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">"A[i]"</text>
+  <path d="M454,228 C550,228 626,210 626,154" fill="none" stroke="#B77A3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+  <path d="M454,236 C500,250 540,220 540,156" fill="none" stroke="#9BAABD" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#ahg)"/>
+  <text xml:space="preserve" x="515" y="280" font-size="13" fill="#5B6B7F" text-anchor="middle">① i = i + 1 → 2,  ② A[i] = A[i] + 100</text>
+  <text xml:space="preserve" x="515" y="300" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">쓸 때 i가 이미 2 → A[2]가 바뀜 → 10, 120</text>
+</svg>

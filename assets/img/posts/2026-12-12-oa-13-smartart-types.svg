@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 300" width="690" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="345" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">SmartArt 유형: 내용의 구조에 맞는 도식을 고른다</text>
+  <rect x="60" y="54" width="120" height="22" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <rect x="60" y="82" width="120" height="22" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <rect x="60" y="110" width="120" height="22" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="120" y="152" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">목록형</text>
+  <text xml:space="preserve" x="120" y="170" font-size="11" fill="#5B6B7F" text-anchor="middle">순서 없는 항목</text>
+  <rect x="259" y="74" width="50" height="34" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <line x1="310" y1="91" x2="320" y2="91" stroke="#244F83" stroke-width="1.6" marker-end="url(#ab)"/>
+  <rect x="321" y="74" width="50" height="34" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <line x1="372" y1="91" x2="382" y2="91" stroke="#244F83" stroke-width="1.6" marker-end="url(#ab)"/>
+  <rect x="383" y="74" width="50" height="34" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="345" y="152" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">프로세스형</text>
+  <text xml:space="preserve" x="345" y="170" font-size="11" fill="#5B6B7F" text-anchor="middle">단계·절차의 흐름</text>
+  <circle cx="570" cy="54" r="11" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <circle cx="602" cy="86" r="11" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <circle cx="570" cy="118" r="11" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <circle cx="538" cy="86" r="11" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <path d="M582,52 A32,32 0 0,1 604,74" fill="none" stroke="#244F83" stroke-width="1.6" marker-end="url(#ab)"/>
+  <path d="M604,98 A32,32 0 0,1 582,120" fill="none" stroke="#244F83" stroke-width="1.6" marker-end="url(#ab)"/>
+  <path d="M558,120 A32,32 0 0,1 536,98" fill="none" stroke="#244F83" stroke-width="1.6" marker-end="url(#ab)"/>
+  <path d="M536,74 A32,32 0 0,1 558,52" fill="none" stroke="#244F83" stroke-width="1.6" marker-end="url(#ab)"/>
+  <text xml:space="preserve" x="570" y="152" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">주기형</text>
+  <text xml:space="preserve" x="570" y="170" font-size="11" fill="#5B6B7F" text-anchor="middle">반복 순환(계획→실행→점검→개선)</text>
+  <rect x="95" y="180" width="50" height="22" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <rect x="40" y="230" width="46" height="22" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <path d="M120,202 V216 H63 V230" fill="none" stroke="#244F83" stroke-width="1.2"/>
+  <rect x="98" y="230" width="46" height="22" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <path d="M120,202 V216 H121 V230" fill="none" stroke="#244F83" stroke-width="1.2"/>
+  <rect x="156" y="230" width="46" height="22" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <path d="M120,202 V216 H179 V230" fill="none" stroke="#244F83" stroke-width="1.2"/>
+  <text xml:space="preserve" x="120" y="278" font-size="1" fill="#1F2D3D" text-anchor="middle"></text>
+  <text xml:space="preserve" x="120" y="276" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">계층 구조형</text>
+  <text xml:space="preserve" x="120" y="294" font-size="11" fill="#5B6B7F" text-anchor="middle">조직도·상하 관계</text>
+  <circle cx="325" cy="216" r="30" fill="#C9DAF2" stroke="#244F83" stroke-width="1.4"/>
+  <circle cx="365" cy="216" r="30" fill="#FFE8CC" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="345" y="276" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">관계형</text>
+  <text xml:space="preserve" x="345" y="294" font-size="11" fill="#5B6B7F" text-anchor="middle">벤 다이어그램 등</text>
+  <polygon points="570,176 620,252 520,252" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <line x1="546" y1="214" x2="594" y2="214" stroke="#244F83" stroke-width="1.2"/>
+  <text xml:space="preserve" x="570" y="276" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">피라미드형·행렬형</text>
+  <text xml:space="preserve" x="570" y="294" font-size="11" fill="#5B6B7F" text-anchor="middle">쌓이는 비례 / 사분면 비교</text>
+</svg>

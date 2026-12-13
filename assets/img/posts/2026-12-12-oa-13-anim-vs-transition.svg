@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 250" width="690" height="250" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="345" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">애니메이션은 슬라이드 안의 개체에, 화면 전환은 슬라이드와 슬라이드 사이에</text>
+  <rect x="40" y="60" width="240" height="140" rx="3" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="160" y="52" font-size="12" fill="#5B6B7F" text-anchor="middle">슬라이드 1</text>
+  <rect x="130" y="76" width="120" height="30" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="190" y="95.68" font-size="13" fill="#1F2D3D" text-anchor="middle">제목</text>
+  <line x1="60" y1="91" x2="126" y2="91" stroke="#e03131" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#ar)"/>
+  <text xml:space="preserve" x="84" y="82" font-size="11" fill="#e03131" text-anchor="middle" font-weight="bold">날아오기</text>
+  <circle cx="190" cy="150" r="26" fill="#FFE8CC" stroke="#B77A3E" stroke-width="1.4"/>
+  <path d="M222,140 A34,34 0 0,1 214,178" fill="none" stroke="#e03131" stroke-width="2" marker-end="url(#ar)"/>
+  <text xml:space="preserve" x="250" y="164" font-size="11" fill="#e03131" text-anchor="middle" font-weight="bold">회전</text>
+  <text xml:space="preserve" x="160" y="222" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">애니메이션: [애니메이션] 탭</text>
+  <rect x="410" y="60" width="240" height="140" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="530" y="52" font-size="12" fill="#5B6B7F" text-anchor="middle">슬라이드 2</text>
+  <text xml:space="preserve" x="530" y="136" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">다음 슬라이드</text>
+  <line x1="286" y1="130" x2="404" y2="130" stroke="#B77A3E" stroke-width="3" marker-end="url(#ao)"/>
+  <text xml:space="preserve" x="345" y="120" font-size="12" fill="#B77A3E" text-anchor="middle" font-weight="bold">밀어내기</text>
+  <text xml:space="preserve" x="530" y="222" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">화면 전환: [전환] 탭</text>
+</svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 290" width="690" height="290" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="345" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">목표값 찾기: 원하는 결과(B3)에서 입력값(B2)을 거꾸로 찾는다</text>
+  <rect x="20" y="54" width="34" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="54" y="54" width="70" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="89" y="72.04" font-size="13" fill="#5B6B7F" text-anchor="middle">A</text>
+  <rect x="124" y="54" width="100" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="174" y="72.04" font-size="13" fill="#5B6B7F" text-anchor="middle">B</text>
+  <rect x="20" y="80" width="34" height="34" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="37" y="102.04" font-size="13" fill="#5B6B7F" text-anchor="middle">1</text>
+  <rect x="54" y="80" width="70" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="89" y="102.04" font-size="14" fill="#1F2D3D" text-anchor="middle">단가</text>
+  <rect x="124" y="80" width="100" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="174" y="102.04" font-size="14" fill="#1F2D3D" text-anchor="middle">25,000</text>
+  <rect x="20" y="114" width="34" height="34" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="37" y="136.04" font-size="13" fill="#5B6B7F" text-anchor="middle">2</text>
+  <rect x="54" y="114" width="70" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="89" y="136.04" font-size="14" fill="#1F2D3D" text-anchor="middle">수량</text>
+  <rect x="124" y="114" width="100" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="174" y="136.04" font-size="14" fill="#1F2D3D" text-anchor="middle">30</text>
+  <rect x="20" y="148" width="34" height="34" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="37" y="170.04" font-size="13" fill="#5B6B7F" text-anchor="middle">3</text>
+  <rect x="54" y="148" width="70" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="89" y="170.04" font-size="14" fill="#1F2D3D" text-anchor="middle">매출</text>
+  <rect x="124" y="148" width="100" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="174" y="170.04" font-size="14" fill="#1F2D3D" text-anchor="middle">750,000</text>
+  <text xml:space="preserve" x="139" y="202" font-size="12" fill="#5B6B7F" text-anchor="middle">B3 = B1*B2</text>
+  <line x1="250" y1="120" x2="300" y2="120" stroke="#B77A3E" stroke-width="2.2" marker-end="url(#ao)"/>
+  <rect x="310" y="54" width="34" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="344" y="54" width="70" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="379" y="72.04" font-size="13" fill="#5B6B7F" text-anchor="middle">A</text>
+  <rect x="414" y="54" width="100" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="464" y="72.04" font-size="13" fill="#5B6B7F" text-anchor="middle">B</text>
+  <rect x="310" y="80" width="34" height="34" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="327" y="102.04" font-size="13" fill="#5B6B7F" text-anchor="middle">1</text>
+  <rect x="344" y="80" width="70" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="379" y="102.04" font-size="14" fill="#1F2D3D" text-anchor="middle">단가</text>
+  <rect x="414" y="80" width="100" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="464" y="102.04" font-size="14" fill="#1F2D3D" text-anchor="middle">25,000</text>
+  <rect x="310" y="114" width="34" height="34" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="327" y="136.04" font-size="13" fill="#5B6B7F" text-anchor="middle">2</text>
+  <rect x="344" y="114" width="70" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="379" y="136.04" font-size="14" fill="#1F2D3D" text-anchor="middle">수량</text>
+  <rect x="414" y="114" width="100" height="34" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="464" y="136.04" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">40</text>
+  <rect x="310" y="148" width="34" height="34" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="327" y="170.04" font-size="13" fill="#5B6B7F" text-anchor="middle">3</text>
+  <rect x="344" y="148" width="70" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="379" y="170.04" font-size="14" fill="#1F2D3D" text-anchor="middle">매출</text>
+  <rect x="414" y="148" width="100" height="34" fill="#FFE8CC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="464" y="170.04" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">1,000,000</text>
+  <rect x="414" y="114" width="100" height="34" fill="none" stroke="#e03131" stroke-width="2.4"/>
+  <rect x="414" y="148" width="100" height="34" fill="none" stroke="#B77A3E" stroke-width="2.4"/>
+  <rect x="540" y="54" width="140" height="136" rx="6" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="610" y="76" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">목표값 찾기</text>
+  <text xml:space="preserve" x="550" y="102" font-size="11" fill="#5B6B7F" text-anchor="start">수식 셀</text>
+  <rect x="620" y="88" width="54" height="22" rx="2" fill="#ffffff" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="647" y="103.32" font-size="12" fill="#B77A3E" text-anchor="middle" font-weight="bold">B3</text>
+  <text xml:space="preserve" x="550" y="132" font-size="11" fill="#5B6B7F" text-anchor="start">찾는 값</text>
+  <rect x="620" y="118" width="54" height="22" rx="2" fill="#ffffff" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="647" y="132.6" font-size="10" fill="#B77A3E" text-anchor="middle" font-weight="bold">1000000</text>
+  <text xml:space="preserve" x="550" y="162" font-size="11" fill="#5B6B7F" text-anchor="start">값을 바꿀 셀</text>
+  <rect x="620" y="148" width="54" height="22" rx="2" fill="#ffffff" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="647" y="163.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">B2</text>
+  <text xml:space="preserve" x="20" y="236" font-size="13" fill="#1F2D3D" text-anchor="start">예시 1: 매출 1,000,000을 만들려면 수량은? → B2가 40으로 바뀜 (25,000 × 40 = 1,000,000)</text>
+  <text xml:space="preserve" x="20" y="262" font-size="13" fill="#5B6B7F" text-anchor="start">예시 2: 70·80점과 세 번째 점수의 평균(B4)을 80으로 → B3이 90 · 바꿀 수 있는 셀은 하나</text>
+</svg>

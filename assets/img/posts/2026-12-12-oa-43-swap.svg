@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 236" width="660" height="236" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="330.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">a, b = b, a: 오른쪽을 먼저 (2, 1)로 만든 뒤 왼쪽에 차례로 넣는다</text>
+  <rect x="8" y="44" width="316" height="172" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="336" y="44" width="316" height="172" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <circle cx="28" cy="66" r="11" fill="#244F83" stroke="none" stroke-width="1.5"/>
+  <text xml:space="preserve" x="28" y="71" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+  <text xml:space="preserve" x="46" y="72" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold">오른쪽 b, a 계산</text>
+  <rect x="40" y="100" width="56" height="36" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="68.0" y="124.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">1</text>
+  <text xml:space="preserve" x="32" y="123.04" font-size="14" fill="#244F83" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a</text>
+  <rect x="40" y="150" width="56" height="36" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="68.0" y="174.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">2</text>
+  <text xml:space="preserve" x="32" y="173.04" font-size="14" fill="#244F83" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">b</text>
+  <text xml:space="preserve" x="140" y="92" font-size="12" fill="#5B6B7F" text-anchor="start">튜플 (b, a)</text>
+  <rect x="140" y="110" width="140" height="44" rx="8" fill="#FFF3D6" stroke="#C9A227" stroke-width="1.5"/>
+  <text xml:space="preserve" x="210" y="139" font-size="18" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">(2, 1)</text>
+  <line x1="98" y1="168" x2="150" y2="156" stroke="#B77A3E" stroke-width="1.8" marker-end="url(#ao)"/>
+  <line x1="98" y1="118" x2="150" y2="126" stroke="#B77A3E" stroke-width="1.8" marker-end="url(#ao)"/>
+  <circle cx="356" cy="66" r="11" fill="#244F83" stroke="none" stroke-width="1.5"/>
+  <text xml:space="preserve" x="356" y="71" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">2</text>
+  <text xml:space="preserve" x="374" y="72" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold">왼쪽 a, b에 차례로</text>
+  <rect x="360" y="110" width="120" height="44" rx="8" fill="#FFF3D6" stroke="#C9A227" stroke-width="1.5"/>
+  <text xml:space="preserve" x="420" y="139" font-size="18" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">(2, 1)</text>
+  <rect x="560" y="92" width="64" height="36" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="579.2" y="116.12" font-size="15" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">1</text>
+  <text xml:space="preserve" x="603.52" y="116.12" font-size="17" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">2</text>
+  <text xml:space="preserve" x="552" y="115.04" font-size="14" fill="#244F83" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a</text>
+  <rect x="560" y="150" width="64" height="36" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="579.2" y="174.12" font-size="15" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">2</text>
+  <text xml:space="preserve" x="603.52" y="174.12" font-size="17" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">1</text>
+  <text xml:space="preserve" x="552" y="173.04" font-size="14" fill="#244F83" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">b</text>
+  <line x1="480" y1="124" x2="530" y2="110" stroke="#B77A3E" stroke-width="1.8" marker-end="url(#ao)"/>
+  <line x1="480" y1="140" x2="530" y2="164" stroke="#B77A3E" stroke-width="1.8" marker-end="url(#ao)"/>
+  <text xml:space="preserve" x="330" y="230" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">임시 변수 없이 맞바꿈 → print(a, b)는 2 1</text>
+</svg>

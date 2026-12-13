@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 320" width="660" height="320" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="330.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">인터페이스: 하나의 클래스가 여러 인터페이스를 implements</text>
+  <rect x="40" y="50" width="200" height="81" rx="4" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.5"/>
+  <rect x="40" y="50" width="200" height="44" rx="4" fill="#244F83" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="140.0" y="67" font-size="12" fill="#ffffff" text-anchor="middle">«interface»</text>
+  <text xml:space="preserve" x="140.0" y="86" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace" font-style="italic">Flyable</text>
+  <line x1="40" y1="102" x2="240" y2="102" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="50" y="121.75" font-size="14" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">void fly();</text>
+  <rect x="300" y="50" width="200" height="81" rx="4" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.5"/>
+  <rect x="300" y="50" width="200" height="44" rx="4" fill="#244F83" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="400.0" y="67" font-size="12" fill="#ffffff" text-anchor="middle">«interface»</text>
+  <text xml:space="preserve" x="400.0" y="86" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace" font-style="italic">Swimmable</text>
+  <line x1="300" y1="102" x2="500" y2="102" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="310" y="121.75" font-size="14" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">void swim();</text>
+  <rect x="150" y="196" width="240" height="84" rx="4" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.5"/>
+  <rect x="150" y="196" width="240" height="28" rx="4" fill="#244F83" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="270.0" y="215" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">Duck</text>
+  <line x1="150" y1="232" x2="390" y2="232" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="160" y="251.0" font-size="14" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">public void fly()</text>
+  <text xml:space="preserve" x="160" y="271.0" font-size="14" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">public void swim()</text>
+  <line x1="230" y1="196" x2="160" y2="132" stroke="#5B6B7F" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#tri)"/>
+  <line x1="310" y1="196" x2="380" y2="132" stroke="#5B6B7F" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#tri)"/>
+  <text xml:space="preserve" x="270" y="178" font-size="12" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">implements Flyable, Swimmable</text>
+  <text xml:space="preserve" x="524" y="64" font-size="12" fill="#5B6B7F" text-anchor="start">점선 + △</text>
+  <text xml:space="preserve" x="524" y="82" font-size="12" fill="#5B6B7F" text-anchor="start">= 구현(implements)</text>
+  <text xml:space="preserve" x="524" y="112" font-size="12" fill="#e03131" text-anchor="start" font-weight="bold">extends: 하나만</text>
+  <text xml:space="preserve" x="524" y="130" font-size="12" fill="#2F7D4F" text-anchor="start" font-weight="bold">implements: 여러 개</text>
+  <text xml:space="preserve" x="430" y="220" font-size="13" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">Flyable f = d;</text>
+  <text xml:space="preserve" x="430" y="248" font-size="13" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">f.fly()  → Duck flies</text>
+  <text xml:space="preserve" x="430" y="272" font-size="13" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">d.swim() → Duck swims</text>
+  <text xml:space="preserve" x="330" y="308" font-size="12" fill="#5B6B7F" text-anchor="middle">인터페이스형 변수 f도 Duck 객체를 가리켜 다형성을 만든다</text>
+</svg>

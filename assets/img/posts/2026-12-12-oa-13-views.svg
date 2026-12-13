@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 300" width="690" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="345" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">보기 방식: 편집은 기본 보기, 순서 조정은 여러 슬라이드, 노트 보며 발표는 발표자 보기</text>
+  <rect x="20" y="46" width="150" height="26" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="95" y="63.68" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="bold">기본 보기</text>
+  <rect x="20" y="80" width="150" height="100" rx="2" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.4"/>
+  <rect x="26" y="86" width="30" height="18" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.4"/>
+  <rect x="26" y="108" width="30" height="18" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.4"/>
+  <rect x="26" y="130" width="30" height="18" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.4"/>
+  <rect x="62" y="86" width="102" height="64" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <rect x="62" y="154" width="102" height="20" rx="0" fill="#FFF4E6" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="95" y="200" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">편집 중심</text>
+  <rect x="190" y="46" width="150" height="26" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="265" y="63.68" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="bold">여러 슬라이드 보기</text>
+  <rect x="190" y="80" width="150" height="100" rx="2" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.4"/>
+  <rect x="198" y="86" width="40" height="26" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="218" y="103" font-size="10" fill="#5B6B7F" text-anchor="middle">1</text>
+  <rect x="244" y="86" width="40" height="26" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="264" y="103" font-size="10" fill="#5B6B7F" text-anchor="middle">2</text>
+  <rect x="290" y="86" width="40" height="26" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="310" y="103" font-size="10" fill="#5B6B7F" text-anchor="middle">3</text>
+  <rect x="198" y="117" width="40" height="26" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="218" y="134" font-size="10" fill="#5B6B7F" text-anchor="middle">4</text>
+  <rect x="244" y="117" width="40" height="26" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="264" y="134" font-size="10" fill="#5B6B7F" text-anchor="middle">5</text>
+  <rect x="290" y="117" width="40" height="26" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="310" y="134" font-size="10" fill="#5B6B7F" text-anchor="middle">6</text>
+  <rect x="198" y="148" width="40" height="26" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="218" y="165" font-size="10" fill="#5B6B7F" text-anchor="middle">7</text>
+  <rect x="244" y="148" width="40" height="26" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="264" y="165" font-size="10" fill="#5B6B7F" text-anchor="middle">8</text>
+  <rect x="290" y="148" width="40" height="26" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="310" y="165" font-size="10" fill="#5B6B7F" text-anchor="middle">9</text>
+  <text xml:space="preserve" x="265" y="200" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">순서 조정·복사·숨기기</text>
+  <rect x="360" y="46" width="150" height="26" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="435" y="63.68" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="bold">슬라이드 노트</text>
+  <rect x="395" y="80" width="80" height="104" rx="2" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.4"/>
+  <rect x="403" y="86" width="64" height="40" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.4"/>
+  <line x1="405" y1="138" x2="465" y2="138" stroke="#B77A3E" stroke-width="1"/>
+  <line x1="405" y1="148" x2="465" y2="148" stroke="#B77A3E" stroke-width="1"/>
+  <line x1="405" y1="158" x2="465" y2="158" stroke="#B77A3E" stroke-width="1"/>
+  <line x1="405" y1="168" x2="465" y2="168" stroke="#B77A3E" stroke-width="1"/>
+  <text xml:space="preserve" x="435" y="200" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">슬라이드 + 메모 한 쪽</text>
+  <rect x="530" y="46" width="150" height="26" rx="6" fill="#e03131" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="605" y="63.68" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="bold">발표자 보기</text>
+  <rect x="530" y="80" width="90" height="62" rx="2" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.4"/>
+  <rect x="536" y="86" width="50" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <rect x="590" y="86" width="24" height="16" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="602" y="112" font-size="8" fill="#5B6B7F" text-anchor="middle">다음</text>
+  <rect x="536" y="122" width="78" height="16" rx="0" fill="#FFF4E6" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="575" y="156" font-size="10" fill="#5B6B7F" text-anchor="middle">발표자 화면</text>
+  <rect x="628" y="92" width="52" height="40" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="654" y="156" font-size="10" fill="#5B6B7F" text-anchor="middle">청중 화면</text>
+  <text xml:space="preserve" x="605" y="200" font-size="11" fill="#e03131" text-anchor="middle" font-weight="bold">메모·다음 슬라이드·타이머</text>
+  <rect x="20" y="222" width="650" height="66" rx="6" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="34" y="246" font-size="12" fill="#1F2D3D" text-anchor="start">개요 보기: 슬라이드의 텍스트만 계층 구조로 · 읽기용 보기: 창 안에서 쇼처럼 재생</text>
+  <text xml:space="preserve" x="34" y="270" font-size="12" fill="#5B6B7F" text-anchor="start">슬라이드 쇼: 전체 화면 발표 모드(편집하는 모드가 아님)</text>
+</svg>

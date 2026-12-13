@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 262" width="680" height="262" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">컴파일 언어는 미리 전체를, 스크립트 언어는 실행하면서 한 줄씩</text>
+  <text xml:space="preserve" x="20" y="70" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">컴파일 언어 (C, C++, COBOL)</text>
+  <rect x="20" y="82" width="120" height="40" rx="6" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="80.0" y="106.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">원시 코드</text>
+  <rect x="180" y="82" width="120" height="40" rx="6" fill="#FFF3D6" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="240.0" y="106.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">컴파일러</text>
+  <rect x="340" y="82" width="170" height="40" rx="6" fill="#E6F4EA" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="425.0" y="106.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">실행 파일(목적 프로그램)</text>
+  <rect x="540" y="82" width="110" height="40" rx="6" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="595.0" y="106.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">실행</text>
+  <line x1="140" y1="102" x2="178" y2="102" stroke="#5B6B7F" stroke-width="2" marker-end="url(#ad)"/>
+  <line x1="300" y1="102" x2="338" y2="102" stroke="#5B6B7F" stroke-width="2" marker-end="url(#ad)"/>
+  <line x1="510" y1="102" x2="538" y2="102" stroke="#5B6B7F" stroke-width="2" marker-end="url(#ad)"/>
+  <text xml:space="preserve" x="240" y="140" font-size="12" fill="#5B6B7F" text-anchor="middle">실행 전에 전체 번역, 오류는 컴파일 단계에서</text>
+  <text xml:space="preserve" x="20" y="182" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">스크립트 언어 (Python, JavaScript, PHP)</text>
+  <rect x="20" y="194" width="120" height="40" rx="6" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="80.0" y="218.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">원시 코드</text>
+  <line x1="140" y1="214" x2="178" y2="214" stroke="#5B6B7F" stroke-width="2" marker-end="url(#ad)"/>
+  <rect x="180" y="190" width="300" height="48" rx="6" fill="#FFF3D6" stroke="#C9A227" stroke-width="1.5"/>
+  <text xml:space="preserve" x="330" y="210" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">인터프리터: 한 줄 번역 → 실행 →</text>
+  <text xml:space="preserve" x="330" y="229" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">다음 줄 번역 → 실행 …</text>
+  <path d="M470,238 C500,256 170,262 190,238" fill="none" stroke="#B77A3E" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 3"/>
+  <text xml:space="preserve" x="580" y="210" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">실행 파일 없음</text>
+  <text xml:space="preserve" x="580" y="228" font-size="12" fill="#5B6B7F" text-anchor="middle">오류는 그 줄에서</text>
+</svg>

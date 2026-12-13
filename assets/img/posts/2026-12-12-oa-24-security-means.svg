@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 260" width="700" height="260" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="350.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">데이터베이스를 지키는 보안 수단</text>
+  <circle cx="40" cy="103.0" r="7.0" fill="#244F83" stroke="none" stroke-width="1.5"/>
+  <path d="M28.0,126.0 Q28.0,111.0 40,111.0 Q52.0,111.0 52.0,126.0 Z" fill="#244F83"/>
+  <line x1="80" y1="112" x2="110" y2="112" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <rect x="112" y="84" width="120" height="56" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="172.0" y="107.59" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">인증</text>
+  <text xml:space="preserve" x="172.0" y="126.49000000000001" font-size="11" fill="#5B6B7F" text-anchor="middle">누구인가?</text>
+  <line x1="232" y1="112" x2="262" y2="112" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <rect x="264" y="84" width="120" height="56" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="324.0" y="107.59" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">접근 통제</text>
+  <text xml:space="preserve" x="324.0" y="126.49000000000001" font-size="11" fill="#5B6B7F" text-anchor="middle">무엇을 할 수 있나?</text>
+  <line x1="384" y1="112" x2="414" y2="112" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <rect x="416" y="84" width="120" height="56" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="476.0" y="107.59" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">뷰</text>
+  <text xml:space="preserve" x="476.0" y="126.49000000000001" font-size="11" fill="#5B6B7F" text-anchor="middle">필요한 것만 보임</text>
+  <line x1="536" y1="112" x2="566" y2="112" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <path d="M568.0,81.52 V142.48 A48.0,11.52 0 0 0 664.0,142.48 V81.52" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.6"/>
+  <ellipse cx="616" cy="81.52" rx="48.0" ry="11.52" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.6"/>
+  <text xml:space="preserve" x="616" y="113.41" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold">DB</text>
+  <text xml:space="preserve" x="616" y="132.91" font-size="11" fill="#1F2D3D" text-anchor="middle" font-weight="bold">(암호화 저장)</text>
+  <rect x="200" y="180" width="300" height="40" rx="6" fill="#FDECEC" stroke="#e03131" stroke-width="1.5"/>
+  <text xml:space="preserve" x="350.0" y="204.68" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">감사 추적: 누가 언제 무엇을 했는지 기록</text>
+  <path d="M350,180 V150" fill="none" stroke="#e03131" stroke-width="1.4" stroke-linecap="round" stroke-dasharray="4 3" marker-end="url(#ar)"/>
+  <text xml:space="preserve" x="350" y="248" font-size="12" fill="#5B6B7F" text-anchor="middle">앞의 세 관문을 지나도 데이터는 암호화로, 행동은 감사로 한 번 더 지킨다</text>
+</svg>

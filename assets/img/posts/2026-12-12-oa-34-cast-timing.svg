@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">형 변환을 나누기 전에 하느냐, 후에 하느냐 (a = 7, b = 2)</text>
+  <rect x="14" y="52" width="652" height="68" rx="6" fill="#FBFCFD" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="30" y="92" font-size="15" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">r1 = a / b;</text>
+  <rect x="240" y="68" width="120" height="36" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="300" y="90.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">7 / 2</text>
+  <line x1="362" y1="86" x2="378" y2="86" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ahd)"/>
+  <rect x="380" y="68" width="120" height="36" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="440" y="90.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">3 (정수 나눗셈)</text>
+  <line x1="502" y1="86" x2="553" y2="86" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ahd)"/>
+  <rect x="555" y="68" width="70" height="36" rx="4" fill="#FDECEC" stroke="#e03131" stroke-width="1.5"/>
+  <text xml:space="preserve" x="590" y="92.12" font-size="17" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">3.0</text>
+  <rect x="14" y="130" width="652" height="68" rx="6" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="30" y="170" font-size="15" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">r2 = (double)a / b;</text>
+  <rect x="240" y="146" width="120" height="36" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="300" y="168.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">(double)7 = 7.0</text>
+  <line x1="362" y1="164" x2="378" y2="164" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ahd)"/>
+  <rect x="380" y="146" width="120" height="36" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="440" y="168.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">7.0 / 2</text>
+  <line x1="502" y1="164" x2="553" y2="164" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ahd)"/>
+  <rect x="555" y="146" width="70" height="36" rx="4" fill="#EAF6EC" stroke="#2B8A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="590" y="170.12" font-size="17" fill="#2B8A3E" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">3.5</text>
+  <rect x="14" y="208" width="652" height="68" rx="6" fill="#FBFCFD" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="30" y="248" font-size="15" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">r3 = (double)(a / b);</text>
+  <rect x="240" y="224" width="120" height="36" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="300" y="246.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">7 / 2 = 3</text>
+  <line x1="362" y1="242" x2="378" y2="242" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ahd)"/>
+  <rect x="380" y="224" width="120" height="36" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="440" y="246.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">(double)3</text>
+  <line x1="502" y1="242" x2="553" y2="242" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ahd)"/>
+  <rect x="555" y="224" width="70" height="36" rx="4" fill="#FDECEC" stroke="#e03131" stroke-width="1.5"/>
+  <text xml:space="preserve" x="590" y="248.12" font-size="17" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">3.0</text>
+  <text xml:space="preserve" x="340" y="290" font-size="13" fill="#2B8A3E" text-anchor="middle" font-weight="bold">평균처럼 정확한 몫이 필요하면 (double)sum / n — 나누기 전에 바꾼다</text>
+</svg>

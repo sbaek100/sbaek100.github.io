@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">오류는 언제 발견되는가</text>
+  <rect x="20" y="56" width="380" height="120" rx="8" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="210" y="78" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">컴파일할 때(컴파일러가 찾아 줌)</text>
+  <rect x="420" y="56" width="240" height="120" rx="8" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="540" y="78" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">실행할 때(사람이 찾음)</text>
+  <rect x="36" y="92" width="168" height="70" rx="6" fill="#FFFFFF" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="120" y="113.04" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">구문 오류</text>
+  <text xml:space="preserve" x="120" y="132.04" font-size="12" fill="#5B6B7F" text-anchor="middle">구문 분석</text>
+  <text xml:space="preserve" x="120" y="151.04" font-size="12" fill="#1F2D3D" text-anchor="middle">세미콜론 빠뜨림</text>
+  <rect x="216" y="92" width="168" height="70" rx="6" fill="#FFFFFF" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="300" y="113.04" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">의미 오류</text>
+  <text xml:space="preserve" x="300" y="132.04" font-size="12" fill="#5B6B7F" text-anchor="middle">의미 분석</text>
+  <text xml:space="preserve" x="300" y="151.04" font-size="12" fill="#1F2D3D" text-anchor="middle">형 불일치</text>
+  <rect x="436" y="92" width="208" height="70" rx="6" fill="#FFFFFF" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="540" y="113.04" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">논리 오류</text>
+  <text xml:space="preserve" x="540" y="132.04" font-size="12" fill="#5B6B7F" text-anchor="middle">디버깅 대상</text>
+  <text xml:space="preserve" x="540" y="151.04" font-size="12" fill="#1F2D3D" text-anchor="middle">평균인데 개수로 안 나눔</text>
+  <line x1="20" y1="196" x2="650" y2="196" stroke="#5B6B7F" stroke-width="2" marker-end="url(#ad)"/>
+  <text xml:space="preserve" x="20" y="216" font-size="12" fill="#5B6B7F" text-anchor="start">원시 프로그램</text>
+  <text xml:space="preserve" x="660" y="216" font-size="12" fill="#5B6B7F" text-anchor="end">결과</text>
+  <text xml:space="preserve" x="540" y="236" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">디버거로 실행하며 찾기</text>
+  <rect x="426" y="248" width="72" height="40" rx="6" fill="#FFFFFF" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="462" y="265.04" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold">중단점</text>
+  <text xml:space="preserve" x="462" y="281.04" font-size="11" fill="#5B6B7F" text-anchor="middle">멈춤</text>
+  <rect x="506" y="248" width="72" height="40" rx="6" fill="#FFFFFF" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="542" y="265.04" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold">한 줄씩</text>
+  <text xml:space="preserve" x="542" y="281.04" font-size="11" fill="#5B6B7F" text-anchor="middle">Step</text>
+  <rect x="586" y="248" width="72" height="40" rx="6" fill="#FFFFFF" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="622" y="265.04" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold">값 관찰</text>
+  <text xml:space="preserve" x="622" y="281.04" font-size="11" fill="#5B6B7F" text-anchor="middle">Watch</text>
+  <text xml:space="preserve" x="210" y="256" font-size="12" fill="#244F83" text-anchor="middle">문법·뜻이 틀리면 번역이 끝나지 않음</text>
+  <text xml:space="preserve" x="210" y="276" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">논리 오류는 컴파일러가 잡지 못함</text>
+</svg>

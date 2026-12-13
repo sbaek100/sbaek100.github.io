@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">응집도는 강하게, 결합도는 약하게(응강결약)</text>
+  <text xml:space="preserve" x="170" y="60" font-size="15" fill="#2B8A3E" text-anchor="middle" font-weight="bold">좋은 모듈화</text>
+  <rect x="30" y="88" width="120" height="84" rx="14" fill="#FFFFFF" stroke="#2B8A3E" stroke-width="1.8"/>
+  <line x1="62" y1="116" x2="118" y2="116" stroke="#2B8A3E" stroke-width="2.4"/>
+  <line x1="62" y1="116" x2="90" y2="150" stroke="#2B8A3E" stroke-width="2.4"/>
+  <line x1="118" y1="116" x2="90" y2="150" stroke="#2B8A3E" stroke-width="2.4"/>
+  <circle cx="62" cy="116" r="7" fill="#2B8A3E" stroke="#2B8A3E" stroke-width="1.4"/>
+  <circle cx="118" cy="116" r="7" fill="#2B8A3E" stroke="#2B8A3E" stroke-width="1.4"/>
+  <circle cx="90" cy="150" r="7" fill="#2B8A3E" stroke="#2B8A3E" stroke-width="1.4"/>
+  <rect x="190" y="88" width="120" height="84" rx="14" fill="#FFFFFF" stroke="#2B8A3E" stroke-width="1.8"/>
+  <line x1="222" y1="116" x2="278" y2="116" stroke="#2B8A3E" stroke-width="2.4"/>
+  <line x1="222" y1="116" x2="250" y2="150" stroke="#2B8A3E" stroke-width="2.4"/>
+  <line x1="278" y1="116" x2="250" y2="150" stroke="#2B8A3E" stroke-width="2.4"/>
+  <circle cx="222" cy="116" r="7" fill="#2B8A3E" stroke="#2B8A3E" stroke-width="1.4"/>
+  <circle cx="278" cy="116" r="7" fill="#2B8A3E" stroke="#2B8A3E" stroke-width="1.4"/>
+  <circle cx="250" cy="150" r="7" fill="#2B8A3E" stroke="#2B8A3E" stroke-width="1.4"/>
+  <rect x="110" y="194" width="120" height="84" rx="14" fill="#FFFFFF" stroke="#2B8A3E" stroke-width="1.8"/>
+  <line x1="142" y1="222" x2="198" y2="222" stroke="#2B8A3E" stroke-width="2.4"/>
+  <line x1="142" y1="222" x2="170" y2="256" stroke="#2B8A3E" stroke-width="2.4"/>
+  <line x1="198" y1="222" x2="170" y2="256" stroke="#2B8A3E" stroke-width="2.4"/>
+  <circle cx="142" cy="222" r="7" fill="#2B8A3E" stroke="#2B8A3E" stroke-width="1.4"/>
+  <circle cx="198" cy="222" r="7" fill="#2B8A3E" stroke="#2B8A3E" stroke-width="1.4"/>
+  <circle cx="170" cy="256" r="7" fill="#2B8A3E" stroke="#2B8A3E" stroke-width="1.4"/>
+  <line x1="150" y1="130" x2="190" y2="130" stroke="#5B6B7F" stroke-width="1.2"/>
+  <line x1="200" y1="194" x2="220" y2="172" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="170" y="292" font-size="13" fill="#2B8A3E" text-anchor="middle" font-weight="bold">안은 단단히(응집도↑), 밖은 느슨히(결합도↓)</text>
+  <line x1="340" y1="50" x2="340" y2="296" stroke="#9BAABD" stroke-width="1" stroke-dasharray="4 4"/>
+  <text xml:space="preserve" x="510" y="60" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold">나쁜 모듈화</text>
+  <rect x="370" y="88" width="120" height="84" rx="14" fill="#FFFFFF" stroke="#e03131" stroke-width="1.8"/>
+  <circle cx="402" cy="116" r="7" fill="#e03131" stroke="#e03131" stroke-width="1.4"/>
+  <circle cx="458" cy="116" r="7" fill="#e03131" stroke="#e03131" stroke-width="1.4"/>
+  <circle cx="430" cy="150" r="7" fill="#e03131" stroke="#e03131" stroke-width="1.4"/>
+  <rect x="530" y="88" width="120" height="84" rx="14" fill="#FFFFFF" stroke="#e03131" stroke-width="1.8"/>
+  <circle cx="562" cy="116" r="7" fill="#e03131" stroke="#e03131" stroke-width="1.4"/>
+  <circle cx="618" cy="116" r="7" fill="#e03131" stroke="#e03131" stroke-width="1.4"/>
+  <circle cx="590" cy="150" r="7" fill="#e03131" stroke="#e03131" stroke-width="1.4"/>
+  <rect x="450" y="194" width="120" height="84" rx="14" fill="#FFFFFF" stroke="#e03131" stroke-width="1.8"/>
+  <circle cx="482" cy="222" r="7" fill="#e03131" stroke="#e03131" stroke-width="1.4"/>
+  <circle cx="538" cy="222" r="7" fill="#e03131" stroke="#e03131" stroke-width="1.4"/>
+  <circle cx="510" cy="256" r="7" fill="#e03131" stroke="#e03131" stroke-width="1.4"/>
+  <line x1="458" y1="116" x2="562" y2="116" stroke="#e03131" stroke-width="1.2"/>
+  <line x1="430" y1="150" x2="590" y2="150" stroke="#e03131" stroke-width="1.2"/>
+  <line x1="402" y1="116" x2="618" y2="116" stroke="#e03131" stroke-width="1.2"/>
+  <line x1="430" y1="150" x2="482" y2="222" stroke="#e03131" stroke-width="1.2"/>
+  <line x1="590" y1="150" x2="538" y2="222" stroke="#e03131" stroke-width="1.2"/>
+  <line x1="458" y1="116" x2="510" y2="256" stroke="#e03131" stroke-width="1.2"/>
+  <line x1="562" y1="116" x2="510" y2="256" stroke="#e03131" stroke-width="1.2"/>
+  <text xml:space="preserve" x="510" y="292" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">안은 따로 놀고, 모듈끼리 얽힘</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 310" width="640" height="310" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="320" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">셀의 기본 정렬 방향으로 Excel이 인식한 종류를 안다</text>
+  <rect x="30" y="46" width="34" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="64" y="46" width="170" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="149" y="64.04" font-size="13" fill="#5B6B7F" text-anchor="middle">A</text>
+  <rect x="30" y="72" width="34" height="32" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="47" y="93.04" font-size="13" fill="#5B6B7F" text-anchor="middle">1</text>
+  <rect x="64" y="72" width="170" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="70" y="93.04" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold">홍길동</text>
+  <rect x="30" y="104" width="34" height="32" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="47" y="125.04" font-size="13" fill="#5B6B7F" text-anchor="middle">2</text>
+  <rect x="64" y="104" width="170" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="70" y="125.04" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold">0010</text>
+  <rect x="30" y="136" width="34" height="32" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="47" y="157.04" font-size="13" fill="#5B6B7F" text-anchor="middle">3</text>
+  <rect x="64" y="136" width="170" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="228" y="157.04" font-size="14" fill="#244F83" text-anchor="end" font-weight="bold">1234</text>
+  <rect x="30" y="168" width="34" height="32" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="47" y="189.04" font-size="13" fill="#5B6B7F" text-anchor="middle">4</text>
+  <rect x="64" y="168" width="170" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="228" y="189.04" font-size="14" fill="#244F83" text-anchor="end" font-weight="bold">10</text>
+  <rect x="30" y="200" width="34" height="32" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="47" y="221.04" font-size="13" fill="#5B6B7F" text-anchor="middle">5</text>
+  <rect x="64" y="200" width="170" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="228" y="221.04" font-size="14" fill="#244F83" text-anchor="end" font-weight="bold">2025-10-18</text>
+  <rect x="30" y="232" width="34" height="32" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="47" y="253.04" font-size="13" fill="#5B6B7F" text-anchor="middle">6</text>
+  <rect x="64" y="232" width="170" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="149" y="253.04" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">TRUE</text>
+  <rect x="30" y="264" width="34" height="32" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="47" y="285.04" font-size="13" fill="#5B6B7F" text-anchor="middle">7</text>
+  <rect x="64" y="264" width="170" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="228" y="285.04" font-size="14" fill="#244F83" text-anchor="end" font-weight="bold">8</text>
+  <text xml:space="preserve" x="250" y="93" font-size="14" fill="#1F2D3D" text-anchor="start">문자 → 왼쪽</text>
+  <text xml:space="preserve" x="250" y="125" font-size="14" fill="#1F2D3D" text-anchor="start">'0010 (작은따옴표) → 문자로 유지, 왼쪽</text>
+  <text xml:space="preserve" x="250" y="157" font-size="14" fill="#1F2D3D" text-anchor="start">숫자 → 오른쪽</text>
+  <text xml:space="preserve" x="250" y="189" font-size="14" fill="#1F2D3D" text-anchor="start">0010을 그냥 입력 → 숫자 10, 오른쪽</text>
+  <text xml:space="preserve" x="250" y="221" font-size="14" fill="#1F2D3D" text-anchor="start">날짜 → 오른쪽 (내부는 일련번호)</text>
+  <text xml:space="preserve" x="250" y="253" font-size="14" fill="#1F2D3D" text-anchor="start">논리값 → 가운데</text>
+  <text xml:space="preserve" x="250" y="285" font-size="14" fill="#1F2D3D" text-anchor="start">=A1+B1 → 계산 결과(예시)</text>
+  <text xml:space="preserve" x="250" y="62" font-size="12" fill="#5B6B7F" text-anchor="start">← 셀 안의 위치를 보면 종류가 보인다</text>
+</svg>

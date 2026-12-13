@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">continue는 다음 반복으로, break는 반복문 밖으로</text>
+  <rect x="8" y="44" width="328" height="220" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="172" y="68" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">continue — 짝수만 더하기</text>
+  <text xml:space="preserve" x="30" y="104" font-size="14" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">for (int i = 1; i &lt;= 10; i++) {</text>
+  <text xml:space="preserve" x="30" y="130" font-size="14" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">    if (i % 2 == 1) continue;</text>
+  <text xml:space="preserve" x="30" y="156" font-size="14" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">    sum += i;</text>
+  <text xml:space="preserve" x="30" y="182" font-size="14" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">}</text>
+  <text xml:space="preserve" x="30" y="208" font-size="14" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">println(sum);  // 30</text>
+  <rect x="219" y="87" width="30" height="22" rx="4" fill="none" stroke="#2F7D4F" stroke-width="2"/>
+  <rect x="181" y="113" width="68" height="22" rx="4" fill="none" stroke="#2F7D4F" stroke-width="2"/>
+  <path d="M249,124 C300,124 300,98 253,98" fill="none" stroke="#2F7D4F" stroke-width="2.2" stroke-linecap="round" marker-end="url(#agr)"/>
+  <text xml:space="preserve" x="206" y="162" font-size="12" fill="#2F7D4F" text-anchor="start" font-weight="bold">남은 문장을</text>
+  <text xml:space="preserve" x="206" y="178" font-size="12" fill="#2F7D4F" text-anchor="start" font-weight="bold">건너뛰고 i++로</text>
+  <text xml:space="preserve" x="172" y="252" font-size="12" fill="#5B6B7F" text-anchor="middle">홀수면 sum += i를 건너뜀: 2+4+6+8+10</text>
+  <rect x="344" y="44" width="328" height="220" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="508" y="68" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">break — 처음 n*n &gt; 50인 n</text>
+  <text xml:space="preserve" x="366" y="104" font-size="14" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">while (true) {</text>
+  <text xml:space="preserve" x="366" y="130" font-size="14" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">    n++;</text>
+  <text xml:space="preserve" x="366" y="156" font-size="14" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">    if (n * n &gt; 50) break;</text>
+  <text xml:space="preserve" x="366" y="182" font-size="14" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">}</text>
+  <text xml:space="preserve" x="366" y="208" font-size="14" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">println(n);  // 8</text>
+  <rect x="517" y="139" width="44" height="22" rx="4" fill="none" stroke="#e03131" stroke-width="2"/>
+  <path d="M561,150 C650,165 650,240 470,236 C440,235 425,232 418,218" fill="none" stroke="#e03131" stroke-width="2.2" stroke-linecap="round" marker-end="url(#ar)"/>
+  <rect x="363" y="192" width="92" height="22" rx="4" fill="none" stroke="#e03131" stroke-width="2"/>
+  <text xml:space="preserve" x="508" y="256" font-size="12" fill="#5B6B7F" text-anchor="middle">n = 8일 때 64 &gt; 50 → 반복문을 빠져나감</text>
+  <text xml:space="preserve" x="340" y="288" font-size="13" fill="#5B6B7F" text-anchor="middle">break·continue는 가장 가까운 반복문 하나에만 적용된다</text>
+</svg>

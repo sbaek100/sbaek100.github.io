@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" width="700" height="330" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="350.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">차수와 카디널리티 — 무엇을 추가하면 어느 쪽이 바뀌나</text>
+  <rect x="100" y="76" width="76" height="28" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="138.0" y="94.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">상품코드</text>
+  <rect x="176" y="76" width="64" height="28" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="208.0" y="94.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">상품명</text>
+  <rect x="240" y="76" width="60" height="28" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="270.0" y="94.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">단가</text>
+  <rect x="300" y="76" width="56" height="28" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="328.0" y="94.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">재고</text>
+  <rect x="356" y="76" width="56" height="28" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="384.0" y="94.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">분류</text>
+  <rect x="100" y="104" width="76" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="138.0" y="122.68" font-size="13" fill="#1F2D3D" text-anchor="middle">P01</text>
+  <rect x="176" y="104" width="64" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="208.0" y="122.68" font-size="13" fill="#1F2D3D" text-anchor="middle">볼펜</text>
+  <rect x="240" y="104" width="60" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="270.0" y="122.68" font-size="13" fill="#1F2D3D" text-anchor="middle">500</text>
+  <rect x="300" y="104" width="56" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="328.0" y="122.68" font-size="13" fill="#1F2D3D" text-anchor="middle">120</text>
+  <rect x="356" y="104" width="56" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="384.0" y="122.68" font-size="13" fill="#1F2D3D" text-anchor="middle">문구</text>
+  <rect x="100" y="132" width="76" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="138.0" y="150.68" font-size="13" fill="#1F2D3D" text-anchor="middle">P02</text>
+  <rect x="176" y="132" width="64" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="208.0" y="150.68" font-size="13" fill="#1F2D3D" text-anchor="middle">공책</text>
+  <rect x="240" y="132" width="60" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="270.0" y="150.68" font-size="13" fill="#1F2D3D" text-anchor="middle">1200</text>
+  <rect x="300" y="132" width="56" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="328.0" y="150.68" font-size="13" fill="#1F2D3D" text-anchor="middle">80</text>
+  <rect x="356" y="132" width="56" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="384.0" y="150.68" font-size="13" fill="#1F2D3D" text-anchor="middle">문구</text>
+  <rect x="100" y="160" width="76" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="138.0" y="178.68" font-size="13" fill="#1F2D3D" text-anchor="middle">P03</text>
+  <rect x="176" y="160" width="64" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="208.0" y="178.68" font-size="13" fill="#1F2D3D" text-anchor="middle">우유</text>
+  <rect x="240" y="160" width="60" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="270.0" y="178.68" font-size="13" fill="#1F2D3D" text-anchor="middle">1500</text>
+  <rect x="300" y="160" width="56" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="328.0" y="178.68" font-size="13" fill="#1F2D3D" text-anchor="middle">30</text>
+  <rect x="356" y="160" width="56" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="384.0" y="178.68" font-size="13" fill="#1F2D3D" text-anchor="middle">식품</text>
+  <rect x="100" y="188" width="76" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="138.0" y="206.68" font-size="13" fill="#1F2D3D" text-anchor="middle">P04</text>
+  <rect x="176" y="188" width="64" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="208.0" y="206.68" font-size="13" fill="#1F2D3D" text-anchor="middle">빵</text>
+  <rect x="240" y="188" width="60" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="270.0" y="206.68" font-size="13" fill="#1F2D3D" text-anchor="middle">2000</text>
+  <rect x="300" y="188" width="56" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="328.0" y="206.68" font-size="13" fill="#1F2D3D" text-anchor="middle">15</text>
+  <rect x="356" y="188" width="56" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="384.0" y="206.68" font-size="13" fill="#1F2D3D" text-anchor="middle">식품</text>
+  <rect x="412" y="76" width="70" height="140" rx="0" fill="#ffffff" stroke="#B77A3E" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <text xml:space="preserve" x="447" y="95" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">제조사</text>
+  <rect x="100" y="216" width="312" height="28" rx="0" fill="#ffffff" stroke="#2F7D4F" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <text xml:space="preserve" x="256.0" y="235" font-size="13" fill="#2F7D4F" text-anchor="middle">새 튜플</text>
+  <rect x="100" y="244" width="312" height="28" rx="0" fill="#ffffff" stroke="#2F7D4F" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <text xml:space="preserve" x="256.0" y="263" font-size="13" fill="#2F7D4F" text-anchor="middle">새 튜플</text>
+  <path d="M100,64 H412" fill="none" stroke="#244F83" stroke-width="1.8" stroke-linecap="round" marker-end="url(#ab)" marker-start="url(#ab)"/>
+  <text xml:space="preserve" x="256.0" y="58" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">차수(속성 수) = 5</text>
+  <path d="M86,104 V216" fill="none" stroke="#244F83" stroke-width="1.8" stroke-linecap="round" marker-end="url(#ab)" marker-start="url(#ab)"/>
+  <text xml:space="preserve" x="78" y="160" font-size="13" fill="#244F83" text-anchor="end" font-weight="bold">카디널리티</text>
+  <text xml:space="preserve" x="78" y="180" font-size="13" fill="#244F83" text-anchor="end" font-weight="bold">= 4</text>
+  <rect x="498" y="80" width="190" height="84" rx="8" fill="#FDF4EC" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="510" y="104" font-size="14" fill="#B77A3E" text-anchor="start" font-weight="bold">제조사 속성 1개 추가</text>
+  <text xml:space="preserve" x="510" y="128" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold">차수 5 → 6</text>
+  <text xml:space="preserve" x="510" y="152" font-size="13" fill="#1F2D3D" text-anchor="start">카디널리티 4 그대로</text>
+  <rect x="498" y="186" width="190" height="84" rx="8" fill="#E6F4EA" stroke="#2F7D4F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="510" y="210" font-size="14" fill="#2F7D4F" text-anchor="start" font-weight="bold">튜플 2개 추가</text>
+  <text xml:space="preserve" x="510" y="234" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold">카디널리티 4 → 6</text>
+  <text xml:space="preserve" x="510" y="258" font-size="13" fill="#1F2D3D" text-anchor="start">차수 5 그대로</text>
+</svg>

@@ -23,7 +23,7 @@ mermaid: false
 | 4. 입출력 — print와 input | print의 sep·end는 무엇이고, input은 어떤 자료형을 돌려주는가 |
 | 5. 연산자 | `/`와 `//`, `%`, `**`, and/or는 어떤 결과를 내는가 |
 
-> <b style="color:#e03131">붉은 글씨</b>는 2026년 1·2회 필기 기출에 나온 키워드입니다. 시험 직전에는 붉은 글씨부터 외웁니다.
+> <b style="color:#e03131">붉은 글씨</b>는 2026년 필기 기출(1·2회 문제지)과 2026년 1~3회 응시 후기에서 확인한 키워드입니다. 시험 직전에는 붉은 글씨부터 외웁니다.
 {: .prompt-danger }
 
 
@@ -42,6 +42,8 @@ mermaid: false
 | 실행 속도 | 빠름 | 상대적으로 느림 |
 | 수정 후 다시 실행 | 다시 컴파일해야 함 | 고치고 바로 실행 |
 | 예 | C, C++, COBOL, FORTRAN | Python, JavaScript, PHP, ASP, JSP, VBScript |
+
+![컴파일 언어는 실행 전에 전체를 번역해 실행 파일을 만들고, 스크립트 언어는 인터프리터가 한 줄씩 번역하며 바로 실행하는 비교](/assets/img/posts/2026-12-12-oa-43-compile-vs-interpret.svg){: width="680" height="262" }
 
 > 스크립트 언어는 **연극 대본(Script)을 배우가 읽으면서 바로 연기하는 것**과 같습니다. 대본 전체를 미리 다른 언어로 번역해 두지 않고, 현장에서 한 줄씩 읽고 바로 움직입니다.
 {: .prompt-info }
@@ -62,6 +64,8 @@ mermaid: false
 
 > PHP는 처음에 Personal Home Page의 약자였고, 지금은 "PHP: Hypertext Preprocessor"라는 이름을 씁니다. 보기에서 "Hypertext Preprocessor"라는 말이 보이면 PHP입니다. 세 서버 측 언어는 **Windows 전용 → ASP, Java 기반 → JSP, HTML 안에 포함·DB 연동·여러 OS → PHP**로 구별합니다.
 {: .prompt-tip }
+
+![브라우저의 요청을 받은 웹 서버가 PHP·JSP·ASP를 실행하고 DB를 조회해 결과 HTML만 돌려주는 흐름](/assets/img/posts/2026-12-12-oa-43-server-script-flow.svg){: width="680" height="250" }
 
 PHP에서 쓰는 연산자는 다음과 같습니다. 대부분 C·Java와 같고, `===`(값과 자료형이 모두 같음)·`<>`(같지 않음)·`and`/`or`/`xor` 같은 표기가 더 있습니다.
 
@@ -122,6 +126,8 @@ print(type(x))
 <class 'float'>
 ```
 
+![변수 x라는 이름표가 10(int), "ten"(str), 3.5(float)로 옮겨 붙으며 type(x)가 바뀌는 동적 타이핑](/assets/img/posts/2026-12-12-oa-43-dynamic-typing.svg){: width="660" height="244" }
+
 | 구분 | 정적 타이핑(C, Java) | 동적 타이핑(Python, JavaScript) |
 |---|---|---|
 | 변수 선언 | `int x = 10;`처럼 자료형을 적어야 함 | `x = 10`처럼 값만 넣으면 됨 |
@@ -155,6 +161,8 @@ big
 still inside if
 outside
 ```
+
+![if x > 3: 아래 4칸 들여 쓴 두 줄이 if 블록이고 들여쓰기를 멈춘 print("outside")는 블록 밖임을 나타낸 그림](/assets/img/posts/2026-12-12-oa-43-indent-block.svg){: width="600" height="250" }
 
 | 규칙 | 설명 |
 |---|---|
@@ -217,6 +225,8 @@ print(c, d)
 
 `a, b = b, a`는 오른쪽 값 `(2, 1)`을 먼저 만든 다음 왼쪽에 차례로 넣으므로, 임시 변수 없이 두 값을 **맞바꿀(swap)** 수 있습니다.
 
+![a, b = b, a에서 오른쪽 튜플 (2, 1)을 먼저 만들고 왼쪽 a, b에 차례로 넣어 값이 맞바뀌는 2단계](/assets/img/posts/2026-12-12-oa-43-swap.svg){: width="660" height="236" }
+
 
 # 4. 입출력 — print와 input
 
@@ -244,6 +254,8 @@ AB
 12
 A-B!C
 ```
+
+![print의 sep(값 사이)과 end(맨 끝)가 출력에 들어가는 자리를 칸으로 나타낸 그림](/assets/img/posts/2026-12-12-oa-43-print-sep-end.svg){: width="660" height="318" }
 
 값과 문자열을 섞어 출력하는 방법은 세 가지가 있습니다.
 
@@ -288,8 +300,10 @@ Enter: 5
 <class 'str'>
 ```
 
-> `a + b`가 8이 아니라 **35**인 이유는 `"3" + "5"`가 문자열 **이어 붙이기**이기 때문입니다. input으로 받은 값으로 계산하는 코드 추적 문제에서 자주 나오는 함정입니다.
+> `a + b`가 8이 아니라 **35**인 이유는 `"3" + "5"`가 문자열 <b style="color:#e03131">이어 붙이기</b>이기 때문입니다. input으로 받은 값으로 계산하는 코드 추적 문제에서 자주 나오는 함정입니다.
 {: .prompt-tip }
+
+![input()으로 받은 "3"과 "5"는 + 하면 "35"이고, int()로 바꾼 뒤 더하면 8이 되는 비교](/assets/img/posts/2026-12-12-oa-43-input-str.svg){: width="640" height="230" }
 
 
 # 5. 연산자
@@ -345,10 +359,14 @@ True False
 | `0 or 5` | `5` | or는 앞이 거짓이면 **뒤의 값** |
 | `~5` | `-6` | 비트 반전: ~x = -(x + 1) |
 
+![3 and 5 → 5, 0 and 5 → 0, 3 or 5 → 3, 0 or 5 → 5에서 and·or가 돌려주는 피연산자와 보지 않는 피연산자](/assets/img/posts/2026-12-12-oa-43-and-or-value.svg){: width="660" height="250" }
+
 > C·Java에서는 `-7 / 2`가 -3, `-7 % 2`가 -1이지만, Python에서는 `-7 // 2`가 **-4**, `-7 % 2`가 **1**입니다. 음수의 몫·나머지 문제에서 언어를 꼭 확인합니다.
 {: .prompt-tip }
 
-**연산자 우선순위**(위가 먼저)는 다음과 같습니다.
+![수직선에서 -3.5를 Python //는 -4로 내리고 C·Java는 -3으로 버리며, -7 % 2 = 1이 되는 계산](/assets/img/posts/2026-12-12-oa-43-floor-division.svg){: width="680" height="270" }
+
+<b style="color:#e03131">연산자 우선순위</b>(위가 먼저)는 다음과 같습니다.
 
 | 순위 | 연산자 |
 |---|---|
@@ -373,6 +391,8 @@ True False
   2. `15 // 4` = 3 → `3 * 2` = 6, `15 % 16` = 15
   3. `6 + 15` = **21**
 
+![10 - 4 * 2 ** 2 // 3 = 5와 15 // 4 * 2 + 15 % 4 ** 2 = 21을 우선순위대로 한 단계씩 계산한 그림](/assets/img/posts/2026-12-12-oa-43-precedence-steps.svg){: width="680" height="206" }
+
 복합 대입 연산자도 순서대로 따라가면 됩니다.
 
 ```python
@@ -389,8 +409,16 @@ print(x)
 
 x는 10 → `10 % 4` = 2 → `2 ** 2` = 4 → `4 // 3` = **1** 로 바뀝니다.
 
+![x가 10에서 x %= 4로 2, x **= 2로 4, x //= 3으로 1로 바뀌는 4단계](/assets/img/posts/2026-12-12-oa-43-compound.svg){: width="660" height="170" }
+
 > Python에는 `x++`, `x--`가 없습니다(쓰면 `SyntaxError`). 1 증가는 `x += 1`로 씁니다. 반대로 자바스크립트·PHP·C·Java에는 `++`·`--`가 있습니다.
 {: .prompt-tip }
+
+> **[2026년 응시 후기 보충]** 본문에서 다루지 않았지만 2026년 응시 후기에 나온 내용입니다.
+>
+> - <b style="color:#e03131">pip</b>: Python 패키지를 설치·관리하는 명령입니다. 예를 들어 `pip install requests`는 requests 패키지를 설치하고, `pip list`는 설치된 패키지 목록을 보여 줍니다.
+{: .prompt-info }
+
 
 
 # 6. 확인 문제

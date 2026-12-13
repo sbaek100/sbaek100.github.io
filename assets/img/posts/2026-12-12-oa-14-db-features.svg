@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" width="680" height="380" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">데이터베이스의 네 가지 특징</text>
+  <rect x="14" y="44" width="320" height="156" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="174" y="68" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">실시간 접근성</text>
+  <rect x="346" y="44" width="320" height="156" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="506" y="68" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">계속적인 변화</text>
+  <rect x="14" y="210" width="320" height="156" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="174" y="234" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">동시 공유</text>
+  <rect x="346" y="210" width="320" height="156" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="506" y="234" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">내용에 의한 참조</text>
+  <circle cx="60" cy="103.0" r="7.0" fill="#244F83" stroke="none" stroke-width="1.5"/>
+  <path d="M48.0,126.0 Q48.0,111.0 60,111.0 Q72.0,111.0 72.0,126.0 Z" fill="#244F83"/>
+  <path d="M241.0,98.4 V145.6 A35.0,8.4 0 0 0 311.0,145.6 V98.4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+  <ellipse cx="276" cy="98.4" rx="35.0" ry="8.4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+  <text xml:space="preserve" x="276" y="131.24" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">DB</text>
+  <line x1="86" y1="106" x2="236" y2="106" stroke="#5B6B7F" stroke-width="2" marker-end="url(#ad)"/>
+  <text xml:space="preserve" x="161" y="99" font-size="12" fill="#5B6B7F" text-anchor="middle">성적 조회 (비정형 질의)</text>
+  <line x1="236" y1="136" x2="86" y2="136" stroke="#e03131" stroke-width="2" marker-end="url(#ar)"/>
+  <text xml:space="preserve" x="161" y="156" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">실시간으로 바로 응답</text>
+  <rect x="406" y="84" width="60" height="20" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="436.0" y="98.32" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">학번</text>
+  <rect x="466" y="84" width="60" height="20" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="496.0" y="98.32" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">이름</text>
+  <rect x="406" y="104" width="60" height="20" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="436.0" y="118.32" font-size="12" fill="#1F2D3D" text-anchor="middle">s01</text>
+  <rect x="466" y="104" width="60" height="20" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="496.0" y="118.32" font-size="12" fill="#1F2D3D" text-anchor="middle">김</text>
+  <rect x="406" y="124" width="60" height="20" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="436.0" y="138.32" font-size="12" fill="#e03131" text-anchor="middle">s02</text>
+  <rect x="466" y="124" width="60" height="20" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="496.0" y="138.32" font-size="12" fill="#e03131" text-anchor="middle">이</text>
+  <rect x="406" y="144" width="60" height="20" rx="0" fill="#E6F4EA" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="436.0" y="158.32" font-size="12" fill="#1F2D3D" text-anchor="middle">s03</text>
+  <rect x="466" y="144" width="60" height="20" rx="0" fill="#E6F4EA" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="496.0" y="158.32" font-size="12" fill="#1F2D3D" text-anchor="middle">박</text>
+  <text xml:space="preserve" x="536" y="123" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">← 갱신</text>
+  <text xml:space="preserve" x="536" y="143" font-size="13" fill="#e03131" text-anchor="start" font-weight="bold">← 삭제</text>
+  <text xml:space="preserve" x="536" y="163" font-size="13" fill="#2F7D4F" text-anchor="start" font-weight="bold">← 삽입</text>
+  <text xml:space="preserve" x="506" y="188" font-size="12" fill="#5B6B7F" text-anchor="middle">바뀌어도 항상 현재의 정확한 상태</text>
+  <circle cx="54" cy="249.6" r="5.6000000000000005" fill="#244F83" stroke="none" stroke-width="1.5"/>
+  <path d="M44.4,268.0 Q44.4,256.0 54,256.0 Q63.6,256.0 63.6,268.0 Z" fill="#244F83"/>
+  <line x1="72" y1="256" x2="224" y2="288" stroke="#5B6B7F" stroke-width="2" marker-end="url(#ad)"/>
+  <circle cx="54" cy="281.6" r="5.6000000000000005" fill="#244F83" stroke="none" stroke-width="1.5"/>
+  <path d="M44.4,300.0 Q44.4,288.0 54,288.0 Q63.6,288.0 63.6,300.0 Z" fill="#244F83"/>
+  <line x1="72" y1="288" x2="224" y2="288" stroke="#5B6B7F" stroke-width="2" marker-end="url(#ad)"/>
+  <circle cx="54" cy="313.6" r="5.6000000000000005" fill="#244F83" stroke="none" stroke-width="1.5"/>
+  <path d="M44.4,332.0 Q44.4,320.0 54,320.0 Q63.6,320.0 63.6,332.0 Z" fill="#244F83"/>
+  <line x1="72" y1="320" x2="224" y2="288" stroke="#5B6B7F" stroke-width="2" marker-end="url(#ad)"/>
+  <path d="M231.0,266.4 V313.6 A35.0,8.4 0 0 0 301.0,313.6 V266.4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+  <ellipse cx="266" cy="266.4" rx="35.0" ry="8.4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+  <text xml:space="preserve" x="266" y="299.24" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">DB</text>
+  <text xml:space="preserve" x="174" y="354" font-size="12" fill="#e03131" text-anchor="middle">여러 사용자가 동시에 같은 데이터</text>
+  <rect x="362" y="250" width="288" height="36" rx="6" fill="#E6F4EA" stroke="#2F7D4F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="506.0" y="273.04" font-size="14" fill="#2F7D4F" text-anchor="middle" font-weight="bold">학과 = 'IT' 인 학생 찾기  ✓</text>
+  <rect x="362" y="298" width="288" height="36" rx="6" fill="#FDECEC" stroke="#e03131" stroke-width="1.5"/>
+  <text xml:space="preserve" x="506.0" y="321.04" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">디스크 3번째 위치의 데이터  ✗</text>
+  <text xml:space="preserve" x="506" y="354" font-size="12" fill="#5B6B7F" text-anchor="middle">주소·위치가 아니라 내용(값)으로 찾는다</text>
+</svg>

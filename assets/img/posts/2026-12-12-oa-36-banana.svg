@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 200" width="620" height="200" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="310" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">"banana"에서 'a'를 만날 때마다 cnt++</text>
+  <rect x="100" y="70" width="62" height="40" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="131" y="95.76" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">b</text>
+  <text xml:space="preserve" x="131" y="62" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">[0]</text>
+  <rect x="162" y="70" width="62" height="40" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="193" y="95.76" font-size="16" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a</text>
+  <text xml:space="preserve" x="193" y="62" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">[1]</text>
+  <rect x="224" y="70" width="62" height="40" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="255" y="95.76" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">n</text>
+  <text xml:space="preserve" x="255" y="62" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">[2]</text>
+  <rect x="286" y="70" width="62" height="40" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="317" y="95.76" font-size="16" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a</text>
+  <text xml:space="preserve" x="317" y="62" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">[3]</text>
+  <rect x="348" y="70" width="62" height="40" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="379" y="95.76" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">n</text>
+  <text xml:space="preserve" x="379" y="62" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">[4]</text>
+  <rect x="410" y="70" width="62" height="40" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="441" y="95.76" font-size="16" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a</text>
+  <text xml:space="preserve" x="441" y="62" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">[5]</text>
+  <rect x="472" y="70" width="62" height="40" rx="0" fill="#FDECEC" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="503" y="95.76" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">\0</text>
+  <text xml:space="preserve" x="503" y="62" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">[6]</text>
+  <text xml:space="preserve" x="193" y="136" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">cnt=1</text>
+  <text xml:space="preserve" x="317" y="136" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">cnt=2</text>
+  <text xml:space="preserve" x="441" y="136" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">cnt=3</text>
+  <text xml:space="preserve" x="503" y="136" font-size="12" fill="#5B6B7F" text-anchor="middle">멈춤</text>
+  <text xml:space="preserve" x="310" y="184" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold">출력 3</text>
+</svg>

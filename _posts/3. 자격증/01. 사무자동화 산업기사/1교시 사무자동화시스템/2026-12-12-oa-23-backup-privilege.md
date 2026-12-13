@@ -23,7 +23,7 @@ mermaid: false
 | 4. 역할(Role) | 권한을 묶어서 주면 무엇이 편해지는가 |
 | 5. 트리거(Trigger) | 트리거는 무엇이고 장단점은 무엇인가 |
 
-> <b style="color:#e03131">붉은 글씨</b>는 2026년 1·2회 필기 기출에 나온 키워드입니다. 시험 직전에는 붉은 글씨부터 외웁니다.
+> <b style="color:#e03131">붉은 글씨</b>는 2026년 필기 기출(1·2회 문제지)과 2026년 1~3회 응시 후기에서 확인한 키워드입니다. 시험 직전에는 붉은 글씨부터 외웁니다.
 {: .prompt-danger }
 
 
@@ -39,6 +39,8 @@ mermaid: false
 | 한 번 백업하는 양·시간 | 가장 큼 | 날이 갈수록 커짐 | 가장 작음 |
 | 복구할 때 필요한 것 | 전체 백업 **1개** | 전체 백업 + **마지막 차등 백업 1개** | 전체 백업 + **그 뒤의 증분 백업 전부(순서대로)** |
 | 복구 속도 | 가장 빠름 | 중간 | 가장 느림 |
+
+![수요일 밤 기준으로 전체 백업은 데이터 전부, 차등 백업은 마지막 전체 이후의 월·화·수 변경분, 증분 백업은 직전 백업 이후인 수요일 변경분만 담는다](/assets/img/posts/2026-12-12-oa-23-backup-types.svg){: width="700" height="300" }
 
 **예제 1** — 일요일 밤에 전체 백업(100GB)을 하고, 월요일부터 매일 밤 백업합니다. 매일 새로 바뀌는 데이터는 10GB씩입니다.
 
@@ -83,6 +85,8 @@ mermaid: false
 
 **[참고] 3-2-1 규칙** — 데이터 사본을 **3개** 두고, **2가지** 서로 다른 매체에 저장하며, 그중 **1개**는 다른 장소(원격지)에 보관하라는 백업 원칙입니다.
 
+![3-2-1 규칙: 원본과 사본을 합쳐 3개, 디스크와 테이프·클라우드의 2가지 매체, 그중 1개는 다른 장소에 보관](/assets/img/posts/2026-12-12-oa-23-rule-321.svg){: width="660" height="250" }
+
 
 # 2. 장애 유형과 복구
 
@@ -93,6 +97,8 @@ mermaid: false
 | **미디어 장애** | 디스크 헤드 손상, 디스크 파손 | 디스크의 데이터 손실 | **백업본을 복원**한 뒤 보관한 로그로 **Redo** |
 | **사용자 실수** | 중요한 테이블을 실수로 DROP | 해당 데이터 | 백업본에서 해당 시점까지 복원 |
 
+![트랜잭션·시스템 장애는 주기억장치의 작업을, 미디어 장애는 디스크의 데이터를 잃게 하며 각각 Undo, Redo와 Undo, 백업 복원과 Redo로 복구한다](/assets/img/posts/2026-12-12-oa-23-failure-types.svg){: width="700" height="320" }
+
 **예제 — 미디어 장애의 복구 순서.** 매일 0시에 전체 백업을 하고 로그는 다른 디스크에 따로 보관합니다. 오후 3시에 데이터 디스크가 고장 났습니다.
 
 | 순서 | 작업 | 결과 |
@@ -100,6 +106,8 @@ mermaid: false
 | 1 | 새 디스크에 **0시 전체 백업을 복원** | 0시 상태로 돌아감 |
 | 2 | 보관한 로그에서 0시~오후 3시 사이 **commit된 트랜잭션을 Redo** | 오후 3시 직전의 완료된 작업까지 되살아남 |
 | 3 | 오후 3시에 진행 중이던(commit 전) 트랜잭션은 **Undo** | 일관된 상태로 서비스 재개 |
+
+![0시 전체 백업을 복원하고, 로그로 0시부터 15시 사이 commit된 트랜잭션을 Redo한 뒤, 진행 중이던 트랜잭션은 Undo하는 미디어 장애 복구 순서](/assets/img/posts/2026-12-12-oa-23-media-recovery.svg){: width="700" height="270" }
 
 > 로그를 데이터와 **같은 디스크**에 두면 미디어 장애 때 로그까지 잃습니다. 로그는 반드시 **다른 디스크**에 보관합니다.
 {: .prompt-info }
@@ -115,6 +123,8 @@ mermaid: false
 | <b style="color:#e03131">데이터 복구</b> | 손실된 <b style="color:#e03131">특정 파일이나 데이터만</b> 골라 복원 |
 | 미러링 | 데이터를 두 곳에 실시간으로 똑같이 기록해 두었다가, 한쪽이 고장 나면 다른 쪽으로 바로 전환 |
 
+![복구 방법 네 가지: 전체 복구는 시스템 전체, 이미지 복구는 디스크 이미지 통째로, 데이터 복구는 특정 파일만, 미러링은 다른 쪽으로 즉시 전환](/assets/img/posts/2026-12-12-oa-23-recovery-methods.svg){: width="700" height="240" }
+
 ## 2.2 시스템 모니터링과 로그 활용
 
 <b style="color:#e03131">시스템 모니터링(Monitoring)</b>은 <b style="color:#e03131">장애를 예방하기 위해 시스템 상태를 실시간으로 탐지</b>하는 활동입니다. 이미 일어난 장애를 되돌리는 복구, 미리 복사해 두는 백업, 하드웨어를 바꾸는 성능 개선과는 목적이 다릅니다.
@@ -124,6 +134,8 @@ mermaid: false
 | 모니터링 | 상태를 **실시간으로 감시**하여 장애를 **예방** |
 | <b style="color:#e03131">백업</b> | 장애 때 <b style="color:#e03131">데이터 손실을 최소화하고 신속하게 복구</b>하려고 데이터를 **미리 복사** |
 | 복구 | 손상된 데이터·시스템을 정상 상태로 **되돌림** |
+
+![장애 전에는 모니터링으로 예방하고 백업으로 미리 복사해 두며, 장애 뒤에는 복구로 정상 상태로 되돌린다](/assets/img/posts/2026-12-12-oa-23-monitor-backup.svg){: width="700" height="220" }
 
 | 모니터링 분야 | 지표(정상 작동 여부를 확인하는 항목) |
 |---|---|
@@ -180,6 +192,8 @@ REVOKE INSERT ON department FROM X1;
 | 둘째 문장 | SELECT, INSERT | SELECT |
 | 셋째 문장 | SELECT | SELECT |
 
+![세 문장을 실행하면서 X1은 SELECT·INSERT를 받았다가 INSERT를 잃고, 다른 사용자는 PUBLIC으로 SELECT를 받는다](/assets/img/posts/2026-12-12-oa-23-grant-steps.svg){: width="700" height="250" }
+
 **예제 2 — 열 단위 권한.** 조교 ta1에게 성적 테이블을 보고 점수 열만 고칠 수 있게 합니다.
 
 ```sql
@@ -192,6 +206,8 @@ GRANT SELECT, UPDATE(score) ON ENROLL TO ta1;
 | `UPDATE ENROLL SET score = 90 WHERE sno = 101;` | 성공 |
 | `UPDATE ENROLL SET cno = 'C99' WHERE sno = 101;` | **거부**(cno 변경 권한 없음) |
 | `DELETE FROM ENROLL WHERE sno = 101;` | **거부**(DELETE 권한 없음) |
+
+![ta1은 ENROLL 전체를 읽을 수 있지만 score 열만 고칠 수 있어 cno 변경과 DELETE는 거부된다](/assets/img/posts/2026-12-12-oa-23-column-privilege.svg){: width="680" height="260" }
 
 > 전치사를 꼭 구별합니다. **GRANT ... TO**(~에게 준다), **REVOKE ... FROM**(~로부터 빼앗는다). "사용자 X1에게 부여한 department 테이블의 검색 권한을 회수하라"의 답은 `REVOKE SELECT ON department FROM X1;` 입니다. `remove`, `delete` 같은 키워드나 `TO` 는 오답입니다.
 {: .prompt-tip }
@@ -227,6 +243,8 @@ GRANT SELECT ON STUDENT TO U3;
 | `REVOKE GRANT OPTION FOR SELECT ON STUDENT FROM U1 CASCADE;` | **SELECT는 남음**(부여 권한만 잃음) | 없음 | 없음 |
 | `REVOKE SELECT ON STUDENT FROM U1 RESTRICT;` | **취소 거부**(U1이 U2에게 넘겨준 권한이 있음) | 그대로 | 그대로 |
 
+![CASCADE는 U1·U2·U3의 권한을 줄줄이 회수하고, GRANT OPTION FOR는 U1의 SELECT는 남기며, RESTRICT는 넘겨준 권한이 있어 취소를 거부한다](/assets/img/posts/2026-12-12-oa-23-revoke-cascade.svg){: width="700" height="330" }
+
 > WITH GRANT OPTION은 **"남에게 다시 줄 수 있는 권한"**, GRANT OPTION FOR는 **"그 다시 줄 수 있는 권한만 빼앗기"**, CASCADE는 **"넘겨준 것까지 줄줄이 회수"** 입니다.
 {: .prompt-tip }
 
@@ -259,6 +277,8 @@ DROP ROLE clerk;
 |---|---|
 | 사용자마다 개별 부여 | 30명 × 4개 = **120번** |
 | 역할 사용 | 역할에 권한 4번 + 사용자에게 역할 30번 = **34번** |
+
+![사원 30명에게 권한 4개를 줄 때 개별 부여는 선이 120개, clerk 역할을 거치면 4 + 30 = 34개로 줄어든다](/assets/img/posts/2026-12-12-oa-23-role-count.svg){: width="700" height="300" }
 
 ![clerk 역할에 ORDERS·PRODUCT 권한 4개를 묶고 사용자에게는 역할만 부여하며, lee는 REVOKE로 역할을 잃는다](/assets/img/posts/2026-12-12-oa-23-role.svg){: width="640" height="260" }
 
@@ -293,7 +313,9 @@ FOR EACH ROW
 | P1 | 20 | **17**(트리거가 자동으로 3 감소) |
 | P2 | 15 | 15 |
 
-**예제 2 — 삭제 기록 남기기(감사).** 학생 행이 삭제될 때마다 누가 언제 지웠는지 로그 테이블에 자동으로 남깁니다.
+![사용자가 ORDERS에 (1, 'P1', 3)을 INSERT하면 트리거 trg_stock이 자동 실행되어 PRODUCT의 P1 재고가 20에서 17로 줄어든다](/assets/img/posts/2026-12-12-oa-23-trigger-stock.svg){: width="700" height="260" }
+
+**예제 2 — 삭제 기록 남기기(감사).** 학생 행이 삭제될 때마다 지워진 학번과 삭제 시각을 로그 테이블에 자동으로 남깁니다.
 
 ```sql
 CREATE TRIGGER trg_audit
@@ -304,6 +326,8 @@ FOR EACH ROW
 ```
 
 `OLD` 는 삭제되기 전의 행입니다. `DELETE FROM STUDENT WHERE sno = 104;` 를 실행하면 DEL_LOG에 (104, 삭제 시각) 행이 자동으로 추가됩니다.
+
+![STUDENT에서 104번 행을 DELETE하면 트리거 trg_audit이 OLD.sno = 104로 DEL_LOG에 삭제 기록 행을 자동으로 추가한다](/assets/img/posts/2026-12-12-oa-23-trigger-audit.svg){: width="700" height="250" }
 
 > "데이터베이스에서 **삽입·갱신·삭제 등의 이벤트가 발생할 때마다 관련 작업이 자동으로 수행**되는 절차형 SQL"은 **트리거**입니다.
 {: .prompt-tip }

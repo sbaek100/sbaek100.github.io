@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="330" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">C2:C7 점수를 크기순으로 놓고 보면: RANK.EQ · LARGE · SMALL · MEDIAN</text>
+  <rect x="170" y="76" width="80" height="44" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="210" y="104.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold">60</text>
+  <text xml:space="preserve" x="210" y="138" font-size="12" fill="#5B6B7F" text-anchor="middle">Jung</text>
+  <text xml:space="preserve" x="210" y="172" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">5</text>
+  <text xml:space="preserve" x="210" y="206" font-size="16" fill="#B77A3E" text-anchor="middle" font-weight="bold">1</text>
+  <rect x="262" y="76" width="80" height="44" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="302" y="104.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold">70</text>
+  <text xml:space="preserve" x="302" y="138" font-size="12" fill="#5B6B7F" text-anchor="middle">Park</text>
+  <text xml:space="preserve" x="302" y="172" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">4</text>
+  <text xml:space="preserve" x="302" y="206" font-size="16" fill="#B77A3E" text-anchor="middle" font-weight="bold">2</text>
+  <rect x="354" y="76" width="80" height="44" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="394" y="104.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold">80</text>
+  <text xml:space="preserve" x="394" y="138" font-size="12" fill="#5B6B7F" text-anchor="middle">Kim</text>
+  <text xml:space="preserve" x="394" y="172" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">3</text>
+  <text xml:space="preserve" x="394" y="206" font-size="16" fill="#B77A3E" text-anchor="middle" font-weight="bold">3</text>
+  <rect x="446" y="76" width="80" height="44" rx="6" fill="#FFE8CC" stroke="#e03131" stroke-width="2.2"/>
+  <text xml:space="preserve" x="486" y="104.12" font-size="17" fill="#e03131" text-anchor="middle" font-weight="bold">85</text>
+  <text xml:space="preserve" x="486" y="138" font-size="12" fill="#5B6B7F" text-anchor="middle">Choi</text>
+  <text xml:space="preserve" x="486" y="172" font-size="16" fill="#e03131" text-anchor="middle" font-weight="bold">2</text>
+  <text xml:space="preserve" x="486" y="206" font-size="16" fill="#e03131" text-anchor="middle" font-weight="bold">4</text>
+  <rect x="538" y="76" width="80" height="44" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="578" y="104.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold">95</text>
+  <text xml:space="preserve" x="578" y="138" font-size="12" fill="#5B6B7F" text-anchor="middle">Lee</text>
+  <text xml:space="preserve" x="578" y="172" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">1</text>
+  <text xml:space="preserve" x="578" y="206" font-size="16" fill="#B77A3E" text-anchor="middle" font-weight="bold">5</text>
+  <text xml:space="preserve" x="20" y="103" font-size="13" fill="#5B6B7F" text-anchor="start">작은 값 → 큰 값</text>
+  <text xml:space="preserve" x="20" y="172" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">내림차순 순위</text>
+  <text xml:space="preserve" x="20" y="206" font-size="13" fill="#B77A3E" text-anchor="start" font-weight="bold">오름차순 순위</text>
+  <line x1="20" y1="222" x2="640" y2="222" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="20" y="248" font-size="13" text-anchor="start"><tspan fill="#1F2D3D" font-family="'Consolas','D2Coding',monospace">=RANK.EQ(C5,$C$2:$C$7)</tspan><tspan fill="#1F2D3D"> → 85는 내림차순 </tspan><tspan fill="#e03131" font-weight="bold">2</tspan><tspan fill="#1F2D3D">위,  인수 1을 주면 오름차순 </tspan><tspan fill="#e03131" font-weight="bold">4</tspan><tspan fill="#1F2D3D">위</tspan></text>
+  <text xml:space="preserve" x="20" y="278" font-size="12" fill="#1F2D3D" text-anchor="start">SMALL(C2:C7,2) = 70   ·   MEDIAN(C2:C7) = 80 (가운데 값)   ·   LARGE(C2:C7,2) = 85   ·   빈 셀(Han)은 제외</text>
+</svg>

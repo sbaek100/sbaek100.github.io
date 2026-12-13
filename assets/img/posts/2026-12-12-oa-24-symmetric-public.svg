@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 300" width="700" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="350.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">비밀키(대칭키)와 공개키(비대칭키)</text>
+  <text xml:space="preserve" x="20" y="64" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold">대칭키 — 같은 키 1개</text>
+  <rect x="20" y="82" width="90" height="40" rx="6" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="65.0" y="106.68" font-size="13" fill="#1F2D3D" text-anchor="middle">평문</text>
+  <line x1="112" y1="102" x2="196" y2="102" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <rect x="200" y="82" width="100" height="40" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="250.0" y="106.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">암호문</text>
+  <line x1="302" y1="102" x2="386" y2="102" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <rect x="390" y="82" width="90" height="40" rx="6" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="435.0" y="106.68" font-size="13" fill="#1F2D3D" text-anchor="middle">평문</text>
+  <circle cx="136" cy="130" r="9" fill="#ffffff" stroke="#244F83" stroke-width="3"/>
+  <line x1="145" y1="130" x2="170" y2="130" stroke="#244F83" stroke-width="3"/>
+  <line x1="164" y1="130" x2="164" y2="138" stroke="#244F83" stroke-width="3"/>
+  <circle cx="326" cy="130" r="9" fill="#ffffff" stroke="#244F83" stroke-width="3"/>
+  <line x1="335" y1="130" x2="360" y2="130" stroke="#244F83" stroke-width="3"/>
+  <line x1="354" y1="130" x2="354" y2="138" stroke="#244F83" stroke-width="3"/>
+  <text xml:space="preserve" x="250" y="160" font-size="12" fill="#244F83" text-anchor="middle">암호화 키 = 복호화 키 (비밀로 보관)</text>
+  <text xml:space="preserve" x="500" y="96" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">빠름 · DES·AES·SEED·ARIA</text>
+  <text xml:space="preserve" x="500" y="116" font-size="12" fill="#5B6B7F" text-anchor="start">약점: 키 전달 중 노출</text>
+  <text xml:space="preserve" x="20" y="188" font-size="15" fill="#B77A3E" text-anchor="start" font-weight="bold">공개키 — 서로 다른 키 2개</text>
+  <rect x="20" y="206" width="90" height="40" rx="6" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="65.0" y="230.68" font-size="13" fill="#1F2D3D" text-anchor="middle">평문</text>
+  <line x1="112" y1="226" x2="196" y2="226" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <rect x="200" y="206" width="100" height="40" rx="6" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="250.0" y="230.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">암호문</text>
+  <line x1="302" y1="226" x2="386" y2="226" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <rect x="390" y="206" width="90" height="40" rx="6" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="435.0" y="230.68" font-size="13" fill="#1F2D3D" text-anchor="middle">평문</text>
+  <circle cx="136" cy="254" r="9" fill="#ffffff" stroke="#2F7D4F" stroke-width="3"/>
+  <line x1="145" y1="254" x2="170" y2="254" stroke="#2F7D4F" stroke-width="3"/>
+  <line x1="164" y1="254" x2="164" y2="262" stroke="#2F7D4F" stroke-width="3"/>
+  <circle cx="326" cy="254" r="9" fill="#ffffff" stroke="#e03131" stroke-width="3"/>
+  <line x1="335" y1="254" x2="360" y2="254" stroke="#e03131" stroke-width="3"/>
+  <line x1="354" y1="254" x2="354" y2="262" stroke="#e03131" stroke-width="3"/>
+  <text xml:space="preserve" x="155" y="280" font-size="12" fill="#2F7D4F" text-anchor="middle" font-weight="bold">공개키(공개)</text>
+  <text xml:space="preserve" x="345" y="280" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">개인키(비밀)</text>
+  <text xml:space="preserve" x="500" y="220" font-size="13" fill="#B77A3E" text-anchor="start" font-weight="bold">느림 · RSA·ECC</text>
+  <text xml:space="preserve" x="500" y="240" font-size="12" fill="#5B6B7F" text-anchor="start">약점: 많은 데이터에 느림</text>
+</svg>

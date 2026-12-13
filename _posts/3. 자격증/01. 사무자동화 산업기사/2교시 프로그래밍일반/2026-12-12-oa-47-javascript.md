@@ -24,7 +24,7 @@ mermaid: false
 | 5. 객체와 배열 | instanceof·delete·in 같은 연산자와 push·pop·shift·slice·splice·sort는 무엇을 하는가 |
 | 6. DOM·출력 메서드·이벤트 | DOM은 무엇이고, getElementById·innerHTML·console.log·document.write·alert은 어떻게 다른가 |
 
-> <b style="color:#e03131">붉은 글씨</b>는 2026년 1·2회 필기 기출에 나온 키워드입니다. 시험 직전에는 붉은 글씨부터 외웁니다.
+> <b style="color:#e03131">붉은 글씨</b>는 2026년 필기 기출(1·2회 문제지)과 2026년 1~3회 응시 후기에서 확인한 키워드입니다. 시험 직전에는 붉은 글씨부터 외웁니다.
 {: .prompt-danger }
 
 
@@ -39,6 +39,8 @@ mermaid: false
 | HTML | 문서의 구조와 내용 | 집의 골조 |
 | CSS | 글꼴·색·배치 같은 모양 | 인테리어 |
 | **JavaScript** | 클릭 처리, 내용 바꾸기 같은 동작 | 전기 배선과 스위치 |
+
+![HTML은 구조와 내용, CSS는 글꼴·색·배치, JavaScript는 클릭 처리 같은 동작을 맡는 웹 페이지의 세 층](/assets/img/posts/2026-12-12-oa-47-web-layers.svg){: width="660" height="236" }
 
 ## 1.2 자바스크립트의 특징
 
@@ -65,6 +67,8 @@ mermaid: false
 | **렌더링(Rendering)** | DOM 트리와 CSS 스타일 정보를 바탕으로 웹 페이지를 **화면에 그림** |
 
 자바스크립트가 HTML 요소를 찾아 바꾸려면 그 요소가 **DOM 트리에 이미 만들어져 있어야** 합니다. 이 점이 2절의 `<script>` 위치, 6절의 getElementById 사용 시점과 연결됩니다.
+
+![브라우저가 HTML·CSS를 파싱해 DOM 트리를 만들고 렌더링해 화면에 그리며, JavaScript는 DOM에 만들어진 요소만 바꿀 수 있음을 나타낸 그림](/assets/img/posts/2026-12-12-oa-47-load-process.svg){: width="680" height="236" }
 
 
 # 2. HTML에 삽입하는 방법
@@ -98,6 +102,8 @@ function myFunction() {
 ```
 
 처음에는 문단에 `Before`가 보이고, **Change 버튼을 누르면** onclick 이벤트로 myFunction()이 실행되어 id가 `exam`인 문단의 내용이 `After`로 바뀝니다.
+
+![Change 버튼 클릭이 onclick 이벤트로 myFunction()을 실행해 getElementById("exam").innerHTML = "After"로 문단이 Before에서 After로 바뀌는 흐름](/assets/img/posts/2026-12-12-oa-47-onclick-flow.svg){: width="680" height="220" }
 
 **예 2** — 같은 기능을 `<body>` 끝에 `<script>`를 두어 작성할 수도 있습니다.
 
@@ -134,6 +140,8 @@ function myFunction() {
 > 자바스크립트를 넣는 태그는 **`<script>`** 하나뿐입니다. `<java>`, `<javascript>`, `<scripting>`, `<htmlscript>` 같은 태그는 없습니다. 외부 파일은 `href`가 아니라 **`src`** 속성으로 연결합니다(`href`는 CSS의 `<link>` 태그에서 씀).
 {: .prompt-tip }
 
+![HTML 문서 안에서 내부 방식(head 안 또는 body 끝의 script), 인라인 이벤트 속성(onclick), 외부 방식(script src)의 위치](/assets/img/posts/2026-12-12-oa-47-script-placement.svg){: width="680" height="300" }
+
 
 # 3. 변수·자료형·연산자
 
@@ -147,6 +155,8 @@ function myFunction() {
 | `var` | 가능 | 함수 단위 | 선언 전에 써도 오류 없이 `undefined`(호이스팅) |
 | `let` | 가능 | 블록 `{ }` 단위 | 선언 전에 쓰면 ReferenceError |
 | `const` | **불가**(상수) | 블록 단위 | 선언과 동시에 값을 넣어야 함. 재대입하면 TypeError |
+
+![예시 함수 안에서 var a는 함수 전체에서 보이고 블록 안의 let b, const c는 블록 밖에서 ReferenceError가 나는 범위와 재대입 가능 여부](/assets/img/posts/2026-12-12-oa-47-var-let-const.svg){: width="660" height="270" }
 
 ```javascript
 console.log(hv);
@@ -169,6 +179,8 @@ TypeError
 
 > const는 **변수에 다른 값을 다시 대입하는 것**만 막습니다. const로 선언한 배열에 `push`로 원소를 추가하는 것은 가능합니다.
 {: .prompt-info }
+
+![const PI에 다시 대입하면 TypeError이지만 const ca = [1]에 push(2)로 원소를 추가하는 것은 되는 차이](/assets/img/posts/2026-12-12-oa-47-const-array.svg){: width="640" height="200" }
 
 ## 3.2 변수명 규칙
 
@@ -210,6 +222,8 @@ object object function number
 
 > 자주 나오는 함정 세 가지입니다. ① **`typeof null`은 `"object"`**(초기 구현의 버그가 그대로 남은 것), ② **배열도 `"object"`**(배열인지는 `Array.isArray()`나 `instanceof Array`로 확인), ③ **NaN(Not a Number)도 `"number"`** 입니다.
 {: .prompt-tip }
+
+![10, 3.14, "hi", true, undefined, 함수, null, [1, 2], NaN의 typeof 결과와 함정인 null·배열("object"), NaN("number")](/assets/img/posts/2026-12-12-oa-47-typeof-traps.svg){: width="680" height="262" }
 
 ## 3.4 연산자와 우선순위
 
@@ -255,12 +269,16 @@ console.log(x, z);
 | `y = x++` | y에 5를 넣은 **뒤** x 증가 | 6 | y = 5 |
 | `z = ++x` | x를 **먼저** 7로 증가한 뒤 z에 넣음 | 7 | z = 7 |
 
+![y = x++는 y에 5를 넣은 뒤 x를 6으로, z = ++x는 x를 7로 올린 뒤 z에 넣는 순서](/assets/img/posts/2026-12-12-oa-47-incdec.svg){: width="640" height="210" }
+
 ## 3.5 `==`와 `===`, 문자열과 `+`
 
 | 연산자 | 이름 | 비교 방법 |
 |---|---|---|
 | `==` / `!=` | 동등 연산자 | 자료형이 다르면 **자동으로 형 변환한 뒤** 값 비교 |
 | `===` / `!==` | **일치(엄격 비교)** 연산자 | **값과 자료형이 모두** 같아야 true |
+
+![5 == "5"는 "5"를 숫자로 바꿔 true, 5 === "5"는 number와 string이 달라 false가 되는 비교](/assets/img/posts/2026-12-12-oa-47-eq-strict.svg){: width="660" height="250" }
 
 ```javascript
 console.log(5 == "5", 5 === "5", 0 == false, 0 === false, null == undefined, null === undefined, NaN == NaN);
@@ -285,6 +303,8 @@ true false true false true false false
 
 > `+`는 **왼쪽부터 차례로** 계산하므로, 문자열이 처음 나타나는 순간부터 뒤는 모두 문자열 연결이 됩니다. `1 + 2 + "3"`은 `"33"`, `"1" + 2 + 3`은 `"123"`입니다.
 {: .prompt-tip }
+
+![5 + 3 + "1"은 8 + "1"로 "81", "1" + 5 + 3은 "15" + 3으로 "153"이 되는 왼쪽부터의 계산](/assets/img/posts/2026-12-12-oa-47-plus-order.svg){: width="660" height="200" }
 
 **자료형 변환 함수**
 
@@ -327,6 +347,8 @@ console.log(j);
 > **while은 "검사 후 실행"(0번 이상), do-while은 "실행 후 검사"(최소 1번)** 입니다. do-while 끝의 `while (조건);`에는 세미콜론이 붙습니다.
 {: .prompt-tip }
 
+![while(j < 5)는 조건부터 검사해 본문을 0번 실행하고 j = 10, do-while은 본문을 먼저 실행해 i = 11이 되는 순서도 비교](/assets/img/posts/2026-12-12-oa-47-do-while.svg){: width="660" height="260" }
+
 **switch와 break** — case에 `break`가 없으면 그 아래 case들도 **이어서 실행**됩니다(fall-through).
 
 ```javascript
@@ -353,6 +375,8 @@ AB B CD D
 | `grade(3)` | case 3(break 없음) → default | `CD` |
 | `grade(9)` | 맞는 case 없음 → default | `D` |
 
+![grade(1)은 case 1부터 break까지 AB, grade(3)은 case 3과 default로 CD, grade(9)는 default만 실행해 D가 되는 경로](/assets/img/posts/2026-12-12-oa-47-switch-js.svg){: width="660" height="236" }
+
 **for 문과 break·continue**
 
 ```javascript
@@ -377,6 +401,8 @@ console.log(sum);
 | `for (const i in 배열)` | **인덱스(키)**, 문자열 | "0", "1", "2" |
 | `for (const v of 배열)` | **값** | "x", "y", "z" |
 | `for (const k in 객체)` | 객체의 속성 이름(키) | — |
+
+![배열 ["x", "y", "z"]에서 for...in은 인덱스 "0", "1", "2"를, for...of는 값 "x", "y", "z"를 꺼내는 비교](/assets/img/posts/2026-12-12-oa-47-for-in-of.svg){: width="600" height="196" }
 
 ## 4.2 함수
 
@@ -411,6 +437,8 @@ NaN 3
 | `noRet()` → undefined | return이 없는 함수는 **undefined**를 돌려줌(Python은 None) |
 | `f(1)` → NaN | 넘기지 않은 b는 undefined, 1 + undefined = NaN |
 | `f(1, 2, 3)` → 3 | 남는 인수(3)는 무시됨 |
+
+![add(1)은 b가 기본값 10이라 11, f(1)은 b가 undefined라 NaN, f(1, 2, 3)은 남는 3을 무시해 3이 되는 인수 대응](/assets/img/posts/2026-12-12-oa-47-js-args.svg){: width="660" height="236" }
 
 
 # 5. 객체와 배열
@@ -465,6 +493,8 @@ Kim 20 true false
 | 한계 | 배열·null도 `"object"` | 원시값(`"s"`)에는 false |
 
 `Object.assign()`은 뒤의 객체 속성이 앞을 덮어쓰므로 `a`는 3이 됩니다. `...`(전개 연산자)는 배열 `[1, 2]`를 1, 2로 펼쳐서 새 배열에 넣거나 함수의 인수로 넘깁니다.
+
+![obj에서 delete obj.age로 age가 사라져 "age" in obj가 false가 되고, Object.assign이 {a: 1}과 {b: 2, a: 3}을 합쳐 {a: 3, b: 2}를 만드는 모습](/assets/img/posts/2026-12-12-oa-47-object-ops.svg){: width="660" height="250" }
 
 ## 5.2 배열의 속성
 
@@ -535,6 +565,8 @@ console.log(A.unshift(0), A);
 > **push/pop은 뒤쪽, shift/unshift는 앞쪽**입니다. 넣는 것은 push·unshift(새 길이 반환), 빼는 것은 pop·shift(뺀 원소 반환)입니다. "un"이 붙은 unshift가 앞에 **넣는** 쪽입니다.
 {: .prompt-tip }
 
+![A = [1, 2, 3]에 push(4, 5), pop(), shift(), unshift(0)을 차례로 적용할 때 배열과 반환값의 변화](/assets/img/posts/2026-12-12-oa-47-push-pop-shift.svg){: width="660" height="284" }
+
 **slice와 splice** — 이름이 비슷하지만 원본을 바꾸는지가 다릅니다.
 
 ```javascript
@@ -565,6 +597,8 @@ console.log(E.splice(1, 1, 99), E);
 > splice의 두 번째 값은 끝 인덱스가 아니라 **삭제할 개수**입니다. slice의 두 번째 값은 끝 인덱스(포함 안 함)입니다.
 {: .prompt-tip }
 
+![B.slice(1, 3)은 복사만 하고, C.splice(1, 2)는 2개 삭제, D.splice(1, 0, 15, 17)은 삽입, E.splice(1, 1, 99)는 교체하는 비교](/assets/img/posts/2026-12-12-oa-47-slice-splice.svg){: width="680" height="290" }
+
 **sort와 reverse**
 
 ```javascript
@@ -593,6 +627,8 @@ console.log([1, 2].concat([3], 4), [1, 2, 3].join("-"), [1, 2, 3].join());
 
 > 비교 함수 없이 `sort()`를 쓰면 숫자도 문자열로 비교해서 `[10, 9, 1, 25, 100]`이 `[1, 10, 100, 25, 9]`가 됩니다. 숫자 오름차순은 `sort((a, b) => a - b)`, 내림차순은 `sort((a, b) => b - a)`입니다. reverse()는 정렬이 아니라 **순서 뒤집기**라서, 내림차순 정렬을 하려면 `sort()` 뒤에 `reverse()`를 붙입니다.
 {: .prompt-tip }
+
+![[10, 9, 1, 25, 100].sort()는 문자열 사전 순으로 [1, 10, 100, 25, 9]가 되고 sort((a, b) => a - b)는 숫자 순 [1, 9, 10, 25, 100]이 되는 비교](/assets/img/posts/2026-12-12-oa-47-sort-string.svg){: width="660" height="236" }
 
 **[참고] 자주 쓰는 문자열 속성·메서드** — `s = "Hello World"`일 때 `s.length` → 11, `s.charAt(1)`·`s[1]` → "e", `s.indexOf("o")` → 4, `s.toUpperCase()` → "HELLO WORLD", `s.substring(0, 5)` → "Hello", `s.slice(-5)` → "World", `s.split(" ")` → ["Hello", "World"], `s.replace("World", "JS")` → "Hello JS", `"  hi  ".trim()` → "hi"입니다.
 
@@ -646,6 +682,8 @@ document
 > 네 가지를 **어디에 나타나는가**로 구별하면 쉽습니다. console.log는 **개발자 콘솔**, document.write는 **문서 본문**, alert는 **팝업 창**, getElementById는 출력이 아니라 **요소 선택**(innerHTML과 함께 써서 특정 요소의 내용을 바꿈)입니다.
 {: .prompt-tip }
 
+![document.write()는 문서 본문, getElementById()는 요소 선택, alert()는 알림 창, console.log()는 개발자 도구 콘솔에 나타나는 위치](/assets/img/posts/2026-12-12-oa-47-output-methods.svg){: width="680" height="270" }
+
 ## 6.3 이벤트
 
 **이벤트(Event)** 는 클릭, 키 입력, 페이지 로드처럼 웹 페이지에서 일어나는 일입니다. 이벤트가 일어났을 때 실행할 함수를 **이벤트 핸들러**라고 합니다.
@@ -672,6 +710,8 @@ document.getElementById("btn").addEventListener("click", function () {
 ```
 
 첫째 줄은 HTML 태그의 **이벤트 속성**에 직접 쓰는 방법이고, `<script>` 안은 **addEventListener**로 연결하는 방법입니다. 버튼을 누르면 알림 창이 뜨고 콘솔에 `clicked`가 출력됩니다. addEventListener에는 이벤트 이름을 `on` 없이(`"click"`) 씁니다.
+
+![버튼 클릭 이벤트를 onclick 속성으로 연결하는 방법과 addEventListener("click", 함수)로 연결하는 방법](/assets/img/posts/2026-12-12-oa-47-event-handler.svg){: width="660" height="236" }
 
 
 # 7. 확인 문제

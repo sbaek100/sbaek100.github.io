@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 270" width="700" height="270" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="350.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">A 계좌 잔액의 변화 — ROLLBACK은 되돌리고 COMMIT은 확정한다</text>
+  <text xml:space="preserve" x="74" y="62" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">0 처음</text>
+  <rect x="24" y="76" width="100" height="50" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="74.0" y="108.2" font-size="20" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">1000</text>
+  <text xml:space="preserve" x="74" y="146" font-size="12" fill="#244F83" text-anchor="middle"></text>
+  <line x1="126" y1="101" x2="158" y2="101" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#ad)"/>
+  <text xml:space="preserve" x="210" y="62" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">1 UPDATE −300</text>
+  <rect x="160" y="76" width="100" height="50" rx="6" fill="#ffffff" stroke="#B77A3E" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text xml:space="preserve" x="210.0" y="108.2" font-size="20" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">700</text>
+  <text xml:space="preserve" x="210" y="146" font-size="12" fill="#B77A3E" text-anchor="middle">미확정</text>
+  <line x1="262" y1="101" x2="294" y2="101" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#ad)"/>
+  <text xml:space="preserve" x="346" y="62" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">2 ROLLBACK</text>
+  <rect x="296" y="76" width="100" height="50" rx="6" fill="#EAF1FB" stroke="#e03131" stroke-width="1.5"/>
+  <text xml:space="preserve" x="346.0" y="108.2" font-size="20" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">1000</text>
+  <text xml:space="preserve" x="346" y="146" font-size="12" fill="#e03131" text-anchor="middle">취소됨</text>
+  <line x1="398" y1="101" x2="430" y2="101" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#ad)"/>
+  <text xml:space="preserve" x="482" y="62" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">3 UPDATE +200</text>
+  <rect x="432" y="76" width="100" height="50" rx="6" fill="#ffffff" stroke="#B77A3E" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text xml:space="preserve" x="482.0" y="108.2" font-size="20" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">1200</text>
+  <text xml:space="preserve" x="482" y="146" font-size="12" fill="#B77A3E" text-anchor="middle">미확정</text>
+  <line x1="534" y1="101" x2="566" y2="101" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#ad)"/>
+  <text xml:space="preserve" x="618" y="62" font-size="13" fill="#2F7D4F" text-anchor="middle" font-weight="bold">4 COMMIT</text>
+  <rect x="568" y="76" width="100" height="50" rx="6" fill="#E6F4EA" stroke="#2F7D4F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="618.0" y="108.2" font-size="20" fill="#2F7D4F" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">1200</text>
+  <text xml:space="preserve" x="618" y="146" font-size="12" fill="#2F7D4F" text-anchor="middle">확정</text>
+  <path d="M378,128 C378,190 96,190 76,130" fill="none" stroke="#e03131" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="5 4" marker-end="url(#ar)"/>
+  <text xml:space="preserve" x="230" y="196" font-size="12" fill="#e03131" text-anchor="middle">마지막 COMMIT 이후의 변경 취소</text>
+  <rect x="560" y="160" width="126" height="40" rx="6" fill="none" stroke="#2F7D4F" stroke-width="1.6"/>
+  <text xml:space="preserve" x="623" y="186" font-size="12" fill="#2F7D4F" text-anchor="middle" font-weight="bold">디스크에 영구 저장</text>
+  <text xml:space="preserve" x="350" y="236" font-size="13" fill="#5B6B7F" text-anchor="middle">COMMIT 뒤에는 ROLLBACK해도 1000으로 돌아가지 않는다</text>
+  <text xml:space="preserve" x="350" y="258" font-size="12" fill="#5B6B7F" text-anchor="middle">(점선 상자 = 아직 확정되지 않은 값)</text>
+</svg>

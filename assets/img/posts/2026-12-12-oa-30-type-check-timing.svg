@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">형 검사 시점: 정적은 번역 중, 동적은 실행 중</text>
+  <line x1="30" y1="80" x2="650" y2="80" stroke="#5B6B7F" stroke-width="2" marker-end="url(#ad)"/>
+  <circle cx="100" cy="80" r="7" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="100" y="62" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">작성</text>
+  <circle cx="310" cy="80" r="7" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="310" y="62" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">번역(컴파일)</text>
+  <circle cx="540" cy="80" r="7" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="540" y="62" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">실행</text>
+  <rect x="20" y="104" width="640" height="80" rx="8" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="36" y="128" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">정적 형 검사 (C, Java)</text>
+  <text xml:space="preserve" x="36" y="152" font-size="13" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">int x = 10;</text>
+  <text xml:space="preserve" x="36" y="172" font-size="13" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">x = "ten";</text>
+  <line x1="150" y1="166" x2="300" y2="140" stroke="#e03131" stroke-width="1.6" marker-end="url(#ar)"/>
+  <rect x="300" y="124" width="210" height="34" rx="6" fill="#FFFFFF" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="405" y="146.04" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">컴파일 단계에서 오류(또는 경고)</text>
+  <text xml:space="preserve" x="585" y="146" font-size="13" fill="#244F83" text-anchor="middle">실행 전에 걸러짐</text>
+  <rect x="20" y="196" width="640" height="92" rx="8" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="36" y="220" font-size="14" fill="#B77A3E" text-anchor="start" font-weight="bold">동적 형 검사 (Python, JavaScript)</text>
+  <text xml:space="preserve" x="36" y="244" font-size="13" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">x = 10  →  x = "ten"</text>
+  <text xml:space="preserve" x="36" y="270" font-size="13" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">print("1" + 2)</text>
+  <text xml:space="preserve" x="330" y="244" font-size="13" fill="#5B6B7F" text-anchor="middle">번역 때는 문제 삼지 않음</text>
+  <line x1="170" y1="265" x2="470" y2="260" stroke="#e03131" stroke-width="1.6" marker-end="url(#ar)"/>
+  <rect x="474" y="244" width="176" height="34" rx="6" fill="#FFFFFF" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="562" y="266.04" font-size="12.5" fill="#e03131" text-anchor="middle" font-weight="bold">실행 중 그 줄에서 TypeError</text>
+</svg>

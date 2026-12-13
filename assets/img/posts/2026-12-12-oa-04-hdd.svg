@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 340" width="690" height="340" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="345" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">하드 디스크: 트랙·섹터·실린더와 접근 시간 = 탐색 + 회전 지연 + 전송</text>
+  <circle cx="150" cy="170" r="110" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+  <circle cx="150" cy="170" r="85" fill="#ffffff" stroke="#244F83" stroke-width="2.4"/>
+  <circle cx="150" cy="170" r="60" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+  <circle cx="150" cy="170" r="18" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+  <line x1="168" y1="170" x2="260" y2="170" stroke="#9BAABD" stroke-width="0.8"/>
+  <line x1="162.728" y1="182.728" x2="227.782" y2="247.782" stroke="#9BAABD" stroke-width="0.8"/>
+  <line x1="150" y1="188" x2="150" y2="280" stroke="#9BAABD" stroke-width="0.8"/>
+  <line x1="137.272" y1="182.728" x2="72.2183" y2="247.782" stroke="#9BAABD" stroke-width="0.8"/>
+  <line x1="132" y1="170" x2="40" y2="170" stroke="#9BAABD" stroke-width="0.8"/>
+  <line x1="137.272" y1="157.272" x2="72.2183" y2="92.2183" stroke="#9BAABD" stroke-width="0.8"/>
+  <line x1="150" y1="152" x2="150" y2="60" stroke="#9BAABD" stroke-width="0.8"/>
+  <line x1="162.728" y1="157.272" x2="227.782" y2="92.2183" stroke="#9BAABD" stroke-width="0.8"/>
+  <path d="M192.4,127.6 A60,60 0 0 1 210.0,170.0 L235.0,170.0 A85,85 0 0 0 210.1,109.9 Z" fill="none" stroke="#e03131" stroke-width="1.6"/>
+  <text xml:space="preserve" x="228" y="150" font-size="1" fill="#1F2D3D" text-anchor="middle"></text>
+  <line x1="272" y1="120" x2="226" y2="148" stroke="#e03131" stroke-width="1.2"/>
+  <text xml:space="preserve" x="276" y="118" font-size="12" fill="#e03131" text-anchor="start" font-weight="bold">섹터(읽고 쓰는 단위)</text>
+  <line x1="272" y1="196" x2="234" y2="190" stroke="#244F83" stroke-width="1.2"/>
+  <text xml:space="preserve" x="276" y="200" font-size="12" fill="#244F83" text-anchor="start" font-weight="bold">트랙(동심원 하나)</text>
+  <path d="M0,80 L120,164" fill="none" stroke="#B77A3E" stroke-width="4"/>
+  <text xml:space="preserve" x="20" y="64" font-size="12" fill="#B77A3E" text-anchor="start" font-weight="bold">헤드(암)</text>
+  <text xml:space="preserve" x="276" y="236" font-size="12" fill="#1F2D3D" text-anchor="start">실린더 = 여러 원판의 같은 위치 트랙 모음</text>
+  <text xml:space="preserve" x="150" y="306" font-size="11" fill="#5B6B7F" text-anchor="middle">원판(플래터)이 회전</text>
+  <text xml:space="preserve" x="470" y="62" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold">예 1: 평균 탐색 8ms, 7,200rpm, 전송 0.5ms</text>
+  <rect x="440" y="76" width="144" height="28" rx="0" fill="#B77A3E" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="512" y="95" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">탐색 8</text>
+  <rect x="584" y="76" width="75.06" height="28" rx="0" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="621.44" y="95" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">회전 4.17</text>
+  <rect x="659.06" y="76" width="11" height="28" rx="0" fill="#e03131" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="672.06" y="95" font-size="1" fill="#1F2D3D" text-anchor="middle"></text>
+  <text xml:space="preserve" x="666.06" y="122" font-size="12" fill="#e03131" text-anchor="end" font-weight="bold">전송 0.5 → 합 12.67ms</text>
+  <text xml:space="preserve" x="470" y="150" font-size="11" fill="#5B6B7F" text-anchor="middle">1회전 60 ÷ 7,200 = 8.33ms, 평균 회전 지연 = 절반</text>
+  <text xml:space="preserve" x="470" y="274" font-size="12" fill="#B77A3E" text-anchor="middle">트랙 이동 = 탐색 시간</text>
+  <text xml:space="preserve" x="470" y="294" font-size="12" fill="#244F83" text-anchor="middle">섹터가 헤드 아래로 = 회전 지연</text>
+</svg>

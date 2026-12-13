@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 230" width="680" height="230" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">n % 10으로 끝자리를 꺼내 더하고, n /= 10으로 끝자리를 떼어 낸다</text>
+  <rect x="40" y="60" width="90" height="38" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="85" y="85.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">1234</text>
+  <line x1="132" y1="79" x2="168" y2="79" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ahd)"/>
+  <text xml:space="preserve" x="150" y="72" font-size="11" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">/10</text>
+  <line x1="110" y1="100" x2="110" y2="130" stroke="#e03131" stroke-width="1.6" marker-end="url(#ahr)"/>
+  <text xml:space="preserve" x="110" y="150" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">% 10 → 4</text>
+  <rect x="86" y="166" width="48" height="32" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="110" y="187.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">4</text>
+  <rect x="170" y="60" width="90" height="38" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="215" y="85.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">123</text>
+  <line x1="262" y1="79" x2="298" y2="79" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ahd)"/>
+  <text xml:space="preserve" x="280" y="72" font-size="11" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">/10</text>
+  <line x1="240" y1="100" x2="240" y2="130" stroke="#e03131" stroke-width="1.6" marker-end="url(#ahr)"/>
+  <text xml:space="preserve" x="240" y="150" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">% 10 → 3</text>
+  <rect x="216" y="166" width="48" height="32" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="240" y="187.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">7</text>
+  <rect x="300" y="60" width="90" height="38" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="345" y="85.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">12</text>
+  <line x1="392" y1="79" x2="428" y2="79" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ahd)"/>
+  <text xml:space="preserve" x="410" y="72" font-size="11" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">/10</text>
+  <line x1="370" y1="100" x2="370" y2="130" stroke="#e03131" stroke-width="1.6" marker-end="url(#ahr)"/>
+  <text xml:space="preserve" x="370" y="150" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">% 10 → 2</text>
+  <rect x="346" y="166" width="48" height="32" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="370" y="187.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">9</text>
+  <rect x="430" y="60" width="90" height="38" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="475" y="85.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">1</text>
+  <line x1="522" y1="79" x2="558" y2="79" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ahd)"/>
+  <text xml:space="preserve" x="540" y="72" font-size="11" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">/10</text>
+  <line x1="500" y1="100" x2="500" y2="130" stroke="#e03131" stroke-width="1.6" marker-end="url(#ahr)"/>
+  <text xml:space="preserve" x="500" y="150" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">% 10 → 1</text>
+  <rect x="476" y="166" width="48" height="32" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="500" y="187.4" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">10</text>
+  <rect x="560" y="60" width="90" height="38" rx="4" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.5"/>
+  <text xml:space="preserve" x="605" y="85.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0</text>
+  <text xml:space="preserve" x="605" y="120" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">n &gt; 0 거짓</text>
+  <text xml:space="preserve" x="605" y="138" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">→ 종료</text>
+  <text xml:space="preserve" x="30" y="187" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">sum</text>
+  <text xml:space="preserve" x="340" y="222" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">4 + 3 + 2 + 1 = 10</text>
+</svg>

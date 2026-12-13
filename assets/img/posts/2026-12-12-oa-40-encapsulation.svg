@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 330" width="660" height="330" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="330.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">캡슐화와 정보 은닉: 공개된 메소드로만 balance에 닿는다</text>
+  <rect x="10" y="50" width="250" height="250" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="22" y="72" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">바깥 코드 (main)</text>
+  <circle cx="26" cy="91" r="10" fill="#244F83" stroke="none" stroke-width="1.5"/>
+  <text xml:space="preserve" x="26" y="96" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+  <text xml:space="preserve" x="42" y="96" font-size="13" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">acc.deposit(1000);</text>
+  <circle cx="26" cy="131" r="10" fill="#244F83" stroke="none" stroke-width="1.5"/>
+  <text xml:space="preserve" x="26" y="136" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">2</text>
+  <text xml:space="preserve" x="42" y="136" font-size="13" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">acc.deposit(-500);</text>
+  <circle cx="26" cy="191" r="10" fill="#244F83" stroke="none" stroke-width="1.5"/>
+  <text xml:space="preserve" x="26" y="196" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">3</text>
+  <text xml:space="preserve" x="42" y="196" font-size="13" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">acc.balance = 99999;</text>
+  <circle cx="26" cy="251" r="10" fill="#244F83" stroke="none" stroke-width="1.5"/>
+  <text xml:space="preserve" x="26" y="256" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">4</text>
+  <text xml:space="preserve" x="42" y="256" font-size="13" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">acc.getBalance()</text>
+  <rect x="380" y="56" width="266" height="240" rx="40" fill="#FBFCFD" stroke="#244F83" stroke-width="3"/>
+  <text xml:space="preserve" x="560" y="84" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">Account 객체</text>
+  <rect x="334" y="100" width="85.30000000000001" height="22" rx="4" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="1"/>
+  <text xml:space="preserve" x="376.65" y="116.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">deposit()</text>
+  <rect x="334" y="248" width="108.40000000000002" height="22" rx="4" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="1"/>
+  <text xml:space="preserve" x="388.2" y="264.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">getBalance()</text>
+  <text xml:space="preserve" x="428" y="105" font-size="13" fill="#5B6B7F" text-anchor="start" font-family="'Consolas','D2Coding',monospace">if (amount &gt; 0)</text>
+  <text xml:space="preserve" x="566" y="230" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">private int balance</text>
+  <rect x="510" y="170" width="84" height="40" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="535.2" y="196.12" font-size="15" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">0</text>
+  <text xml:space="preserve" x="567.12" y="196.12" font-size="17" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">1000</text>
+  <text xml:space="preserve" x="566" y="248" font-size="12" fill="#5B6B7F" text-anchor="middle">바깥에서 직접 못 봄</text>
+  <path d="M421,111 H520 Q552,111 552,166" fill="none" stroke="#2F7D4F" stroke-width="2" stroke-linecap="round" marker-end="url(#agr)"/>
+  <path d="M508,200 C470,212 470,258 452,258" fill="none" stroke="#2F7D4F" stroke-width="1.8" stroke-linecap="round" stroke-dasharray="5 3" marker-end="url(#agr)"/>
+  <line x1="188" y1="91" x2="330" y2="108" stroke="#2F7D4F" stroke-width="2" marker-end="url(#agr)"/>
+  <text xml:space="preserve" x="250" y="88" font-size="12" fill="#2F7D4F" text-anchor="middle" font-weight="bold">1000 &gt; 0 → 더함</text>
+  <line x1="186" y1="131" x2="304" y2="122" stroke="#e03131" stroke-width="2" marker-end="url(#ar)"/>
+  <text xml:space="preserve" x="316" y="128" font-size="18" fill="#e03131" text-anchor="middle" font-weight="bold">✕</text>
+  <text xml:space="preserve" x="240" y="156" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">-500은 if가 거짓 → 무시</text>
+  <line x1="202" y1="191" x2="370" y2="191" stroke="#e03131" stroke-width="2" marker-end="url(#ar)"/>
+  <text xml:space="preserve" x="372" y="199" font-size="20" fill="#e03131" text-anchor="start" font-weight="bold">✕</text>
+  <text xml:space="preserve" x="290" y="216" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">private → 컴파일 오류</text>
+  <line x1="170" y1="251" x2="330" y2="259" stroke="#2F7D4F" stroke-width="2" marker-end="url(#agr)"/>
+  <text xml:space="preserve" x="250" y="284" font-size="12" fill="#2F7D4F" text-anchor="middle" font-weight="bold">1000을 돌려줌</text>
+  <text xml:space="preserve" x="330" y="318" font-size="13" fill="#5B6B7F" text-anchor="middle">캡슐화 = 데이터와 메소드를 묶음, 정보 은닉 = private으로 숨김</text>
+</svg>

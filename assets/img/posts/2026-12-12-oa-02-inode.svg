@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 280" width="680" height="280" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">파일 이름은 디렉터리 항목에, 파일 정보는 i-node에, 내용은 데이터 블록에</text>
+  <text xml:space="preserve" x="110" y="56" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">디렉터리 항목</text>
+  <rect x="20" y="66" width="100" height="30" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="70" y="85.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold">파일 이름</text>
+  <rect x="120" y="66" width="90" height="30" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="165" y="85.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold">i-node 번호</text>
+  <rect x="20" y="96" width="100" height="30" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="70" y="115.32" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">report.txt</text>
+  <rect x="120" y="96" width="90" height="30" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="165" y="115.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">1052</text>
+  <rect x="20" y="126" width="100" height="30" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="70" y="145.32" font-size="12" fill="#1F2D3D" text-anchor="middle">memo.txt</text>
+  <rect x="120" y="126" width="90" height="30" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="165" y="145.32" font-size="12" fill="#1F2D3D" text-anchor="middle">1077</text>
+  <line x1="212" y1="111" x2="268" y2="111" stroke="#e03131" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="272" y="56" width="220" height="196" rx="6" fill="#FFF4E6" stroke="#B77A3E" stroke-width="1.6"/>
+  <text xml:space="preserve" x="382" y="76" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">i-node 1052</text>
+  <text xml:space="preserve" x="286" y="102" font-size="12" fill="#1F2D3D" text-anchor="start">소유자 ID · 그룹 ID</text>
+  <text xml:space="preserve" x="286" y="126" font-size="12" fill="#1F2D3D" text-anchor="start">파일 크기</text>
+  <text xml:space="preserve" x="286" y="150" font-size="12" fill="#1F2D3D" text-anchor="start">최종 수정·접근 시간</text>
+  <text xml:space="preserve" x="286" y="174" font-size="12" fill="#1F2D3D" text-anchor="start">링크 수</text>
+  <text xml:space="preserve" x="286" y="198" font-size="12" fill="#1F2D3D" text-anchor="start">파일 유형 · 접근 권한</text>
+  <text xml:space="preserve" x="286" y="222" font-size="12" fill="#e03131" text-anchor="start" font-weight="bold">데이터 블록 주소 →</text>
+  <rect x="540" y="120" width="110" height="32" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="595" y="139.96" font-size="11" fill="#1F2D3D" text-anchor="middle">데이터 블록 1</text>
+  <line x1="470" y1="222" x2="538" y2="136" stroke="#e03131" stroke-width="1.2" marker-end="url(#ar)"/>
+  <rect x="540" y="160" width="110" height="32" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="595" y="179.96" font-size="11" fill="#1F2D3D" text-anchor="middle">데이터 블록 2</text>
+  <line x1="470" y1="222" x2="538" y2="176" stroke="#e03131" stroke-width="1.2" marker-end="url(#ar)"/>
+  <rect x="540" y="200" width="110" height="32" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="595" y="219.96" font-size="11" fill="#1F2D3D" text-anchor="middle">데이터 블록 3</text>
+  <line x1="470" y1="222" x2="538" y2="216" stroke="#e03131" stroke-width="1.2" marker-end="url(#ar)"/>
+  <text xml:space="preserve" x="595" y="108" font-size="11" fill="#244F83" text-anchor="middle" font-weight="bold">실제 내용</text>
+  <text xml:space="preserve" x="340" y="272" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">i-node 안에 파일 이름은 없다 (번호는 예시)</text>
+</svg>

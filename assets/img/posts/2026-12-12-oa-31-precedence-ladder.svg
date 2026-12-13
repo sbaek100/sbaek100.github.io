@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 410" width="680" height="410" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">연산자 우선순위: 위 칸일수록 먼저 계산한다</text>
+  <rect x="56" y="58" width="290" height="34" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="68" y="81" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold">괄호</text>
+  <text xml:space="preserve" x="334" y="81" font-size="15" fill="#e03131" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">( )</text>
+  <rect x="82" y="98" width="290" height="34" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="94" y="121" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold">단항 연산자</text>
+  <text xml:space="preserve" x="360" y="121" font-size="15" fill="#244F83" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">-x   !x</text>
+  <rect x="108" y="138" width="290" height="34" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="120" y="161" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold">거듭제곱</text>
+  <text xml:space="preserve" x="386" y="161" font-size="15" fill="#244F83" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">**</text>
+  <rect x="134" y="178" width="290" height="34" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="146" y="201" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold">곱셈·나눗셈·나머지</text>
+  <text xml:space="preserve" x="412" y="201" font-size="15" fill="#244F83" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">*  /  %</text>
+  <rect x="160" y="218" width="290" height="34" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="172" y="241" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold">덧셈·뺄셈</text>
+  <text xml:space="preserve" x="438" y="241" font-size="15" fill="#244F83" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">+  -</text>
+  <rect x="186" y="258" width="290" height="34" rx="4" fill="#FFF6EC" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="198" y="281" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold">관계 연산</text>
+  <text xml:space="preserve" x="464" y="281" font-size="15" fill="#244F83" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">&lt;  &gt;=  ==</text>
+  <rect x="212" y="298" width="290" height="34" rx="4" fill="#FFF6EC" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="224" y="321" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold">논리 연산</text>
+  <text xml:space="preserve" x="490" y="321" font-size="15" fill="#244F83" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">&amp;&amp;  ||</text>
+  <rect x="238" y="338" width="290" height="34" rx="4" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="250" y="361" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold">대입</text>
+  <text xml:space="preserve" x="516" y="361" font-size="15" fill="#244F83" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">=</text>
+  <text xml:space="preserve" x="28" y="52" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">높음</text>
+  <line x1="28" y1="60" x2="28" y2="370" stroke="#9BAABD" stroke-width="2" marker-end="url(#ahg)"/>
+  <text xml:space="preserve" x="28" y="390" font-size="13" fill="#9BAABD" text-anchor="middle" font-weight="bold">낮음</text>
+  <path d="M462,140 h8 V250 h-8" fill="none" stroke="#5B6B7F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text xml:space="preserve" x="478" y="200" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">산술: 계산하고</text>
+  <path d="M488,260 h8 V290 h-8" fill="none" stroke="#5B6B7F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text xml:space="preserve" x="504" y="280" font-size="14" fill="#B77A3E" text-anchor="start" font-weight="bold">관계: 비교하고</text>
+  <path d="M514,300 h8 V330 h-8" fill="none" stroke="#5B6B7F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text xml:space="preserve" x="530" y="320" font-size="14" fill="#B77A3E" text-anchor="start" font-weight="bold">논리: 판단해서</text>
+  <path d="M540,340 h8 V370 h-8" fill="none" stroke="#5B6B7F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text xml:space="preserve" x="556" y="360" font-size="14" fill="#B77A3E" text-anchor="start" font-weight="bold">대입: 넣는다</text>
+</svg>

@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 300" width="690" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="345" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">데이터베이스 함수 =DSUM(A1:C6,"매출",E1:E2)</text>
+  <rect x="20" y="50" width="28" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="48" y="50" width="64" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="80" y="67.68" font-size="12" fill="#5B6B7F" text-anchor="middle">A</text>
+  <rect x="112" y="50" width="64" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="144" y="67.68" font-size="12" fill="#5B6B7F" text-anchor="middle">B</text>
+  <rect x="176" y="50" width="64" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="208" y="67.68" font-size="12" fill="#5B6B7F" text-anchor="middle">C</text>
+  <rect x="240" y="50" width="30" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="255" y="67.68" font-size="12" fill="#5B6B7F" text-anchor="middle">D</text>
+  <rect x="270" y="50" width="70" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="305" y="67.68" font-size="12" fill="#5B6B7F" text-anchor="middle">E</text>
+  <rect x="20" y="76" width="28" height="32" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="34" y="96.68" font-size="12" fill="#5B6B7F" text-anchor="middle">1</text>
+  <rect x="48" y="76" width="64" height="32" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="80" y="96.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">이름</text>
+  <rect x="112" y="76" width="64" height="32" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="144" y="96.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">부서</text>
+  <rect x="176" y="76" width="64" height="32" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="208" y="96.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">매출</text>
+  <rect x="240" y="76" width="30" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="255" y="96.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="270" y="76" width="70" height="32" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="305" y="96.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">부서</text>
+  <rect x="20" y="108" width="28" height="32" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="34" y="128.68" font-size="12" fill="#5B6B7F" text-anchor="middle">2</text>
+  <rect x="48" y="108" width="64" height="32" fill="#FFF4E6" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="80" y="128.68" font-size="13" fill="#1F2D3D" text-anchor="middle">Kim</text>
+  <rect x="112" y="108" width="64" height="32" fill="#FFF4E6" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="144" y="128.68" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">영업</text>
+  <rect x="176" y="108" width="64" height="32" fill="#FFE8CC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="208" y="128.68" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">500</text>
+  <rect x="240" y="108" width="30" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="255" y="128.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="270" y="108" width="70" height="32" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="305" y="128.68" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">영업</text>
+  <rect x="20" y="140" width="28" height="32" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="34" y="160.68" font-size="12" fill="#5B6B7F" text-anchor="middle">3</text>
+  <rect x="48" y="140" width="64" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="80" y="160.68" font-size="13" fill="#1F2D3D" text-anchor="middle">Lee</text>
+  <rect x="112" y="140" width="64" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="144" y="160.68" font-size="13" fill="#1F2D3D" text-anchor="middle">인사</text>
+  <rect x="176" y="140" width="64" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="208" y="160.68" font-size="13" fill="#1F2D3D" text-anchor="middle">300</text>
+  <rect x="240" y="140" width="30" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="255" y="160.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="270" y="140" width="70" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="305" y="160.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="20" y="172" width="28" height="32" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="34" y="192.68" font-size="12" fill="#5B6B7F" text-anchor="middle">4</text>
+  <rect x="48" y="172" width="64" height="32" fill="#FFF4E6" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="80" y="192.68" font-size="13" fill="#1F2D3D" text-anchor="middle">Park</text>
+  <rect x="112" y="172" width="64" height="32" fill="#FFF4E6" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="144" y="192.68" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">영업</text>
+  <rect x="176" y="172" width="64" height="32" fill="#FFE8CC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="208" y="192.68" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">700</text>
+  <rect x="240" y="172" width="30" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="255" y="192.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="270" y="172" width="70" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="305" y="192.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="20" y="204" width="28" height="32" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="34" y="224.68" font-size="12" fill="#5B6B7F" text-anchor="middle">5</text>
+  <rect x="48" y="204" width="64" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="80" y="224.68" font-size="13" fill="#1F2D3D" text-anchor="middle">Choi</text>
+  <rect x="112" y="204" width="64" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="144" y="224.68" font-size="13" fill="#1F2D3D" text-anchor="middle">전산</text>
+  <rect x="176" y="204" width="64" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="208" y="224.68" font-size="13" fill="#1F2D3D" text-anchor="middle">400</text>
+  <rect x="240" y="204" width="30" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="255" y="224.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="270" y="204" width="70" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="305" y="224.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="20" y="236" width="28" height="32" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="34" y="256.68" font-size="12" fill="#5B6B7F" text-anchor="middle">6</text>
+  <rect x="48" y="236" width="64" height="32" fill="#FFF4E6" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="80" y="256.68" font-size="13" fill="#1F2D3D" text-anchor="middle">Jung</text>
+  <rect x="112" y="236" width="64" height="32" fill="#FFF4E6" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="144" y="256.68" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">영업</text>
+  <rect x="176" y="236" width="64" height="32" fill="#FFE8CC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="208" y="256.68" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">600</text>
+  <rect x="240" y="236" width="30" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="255" y="256.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="270" y="236" width="70" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="305" y="256.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="270" y="76" width="70" height="32" fill="none" stroke="#244F83" stroke-width="2.4"/>
+  <rect x="270" y="108" width="70" height="32" fill="none" stroke="#244F83" stroke-width="2.4"/>
+  <rect x="48" y="76" width="192" height="192" rx="0" fill="none" stroke="#1F2D3D" stroke-width="1.6" stroke-dasharray="6 3"/>
+  <text xml:space="preserve" x="144" y="290" font-size="12" fill="#1F2D3D" text-anchor="middle">데이터베이스 범위 A1:C6 (머리글 포함)</text>
+  <text xml:space="preserve" x="340" y="290" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">조건 범위 E1:E2</text>
+  <text xml:space="preserve" x="400" y="70" font-size="1" fill="#1F2D3D" text-anchor="middle"></text>
+  <text xml:space="preserve" x="420" y="90" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">① 조건 범위: 부서 = 영업</text>
+  <text xml:space="preserve" x="420" y="118" font-size="14" fill="#1F2D3D" text-anchor="start">② 맞는 레코드: Kim·Park·Jung</text>
+  <text xml:space="preserve" x="420" y="146" font-size="14" fill="#B77A3E" text-anchor="start" font-weight="bold">③ 필드 "매출" 합계</text>
+  <text xml:space="preserve" x="440" y="170" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold">500 + 700 + 600 = 1800</text>
+  <text xml:space="preserve" x="420" y="212" font-size="12" fill="#5B6B7F" text-anchor="start">DAVERAGE → 600, DCOUNT(필드 3) → 3</text>
+  <text xml:space="preserve" x="420" y="232" font-size="12" fill="#5B6B7F" text-anchor="start">DMAX → 700</text>
+  <text xml:space="preserve" x="420" y="256" font-size="12" fill="#5B6B7F" text-anchor="start">같은 결과: =SUMIF(B2:B6,"영업",C2:C6)</text>
+</svg>

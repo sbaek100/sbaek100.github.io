@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 330" width="690" height="330" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="345" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">제어장치 안에서 명령어가 흐르는 순서(① ~ ⑦)</text>
+  <rect x="20" y="50" width="470" height="260" rx="10" fill="#ffffff" stroke="#244F83" stroke-width="1.6"/>
+  <text xml:space="preserve" x="40" y="72" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">CPU의 제어장치</text>
+  <rect x="40" y="90" width="120" height="50" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="100" y="110.04" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">PC</text>
+  <text xml:space="preserve" x="100" y="130.04" font-size="10" fill="#5B6B7F" text-anchor="middle">다음 명령어 주소</text>
+  <rect x="200" y="90" width="120" height="50" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="260" y="110.04" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">MAR</text>
+  <text xml:space="preserve" x="260" y="130.04" font-size="10" fill="#5B6B7F" text-anchor="middle">기억장치 주소</text>
+  <rect x="200" y="170" width="120" height="50" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="260" y="190.04" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">MBR</text>
+  <text xml:space="preserve" x="260" y="210.04" font-size="10" fill="#5B6B7F" text-anchor="middle">읽어 온 데이터</text>
+  <rect x="40" y="170" width="120" height="50" rx="6" fill="#FDECEC" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="100" y="190.04" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold">IR</text>
+  <text xml:space="preserve" x="100" y="210.04" font-size="10" fill="#5B6B7F" text-anchor="middle">현재 명령어</text>
+  <rect x="40" y="246" width="120" height="46" rx="6" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="100" y="265.04" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">명령 해독기</text>
+  <text xml:space="preserve" x="100" y="283.04" font-size="10" fill="#5B6B7F" text-anchor="middle">Decoder</text>
+  <rect x="200" y="246" width="120" height="46" rx="6" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="260" y="265.04" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">부호기</text>
+  <text xml:space="preserve" x="260" y="283.04" font-size="10" fill="#5B6B7F" text-anchor="middle">Encoder</text>
+  <rect x="550" y="120" width="120" height="120" rx="6" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="610" y="164.32" font-size="12" fill="#1F2D3D" text-anchor="middle">주기억장치</text>
+  <text xml:space="preserve" x="610" y="184.32" font-size="12" fill="#1F2D3D" text-anchor="middle"></text>
+  <text xml:space="preserve" x="610" y="204.32" font-size="12" fill="#1F2D3D" text-anchor="middle">명령어·데이터</text>
+  <line x1="162" y1="115" x2="198" y2="115" stroke="#244F83" stroke-width="1.8" marker-end="url(#ab)"/>
+  <text xml:space="preserve" x="180" y="106" font-size="12" fill="#244F83" text-anchor="middle">①</text>
+  <line x1="322" y1="115" x2="548" y2="150" stroke="#244F83" stroke-width="1.8" marker-end="url(#ab)"/>
+  <text xml:space="preserve" x="430" y="118" font-size="12" fill="#244F83" text-anchor="middle">② 주소</text>
+  <line x1="548" y1="210" x2="322" y2="195" stroke="#B77A3E" stroke-width="1.8" marker-end="url(#ao)"/>
+  <text xml:space="preserve" x="430" y="216" font-size="12" fill="#B77A3E" text-anchor="middle">③ 명령어</text>
+  <line x1="198" y1="195" x2="162" y2="195" stroke="#B77A3E" stroke-width="1.8" marker-end="url(#ao)"/>
+  <text xml:space="preserve" x="180" y="186" font-size="12" fill="#B77A3E" text-anchor="middle">④</text>
+  <line x1="100" y1="222" x2="100" y2="244" stroke="#1F2D3D" stroke-width="1.6" marker-end="url(#ak)"/>
+  <text xml:space="preserve" x="112" y="238" font-size="12" fill="#1F2D3D" text-anchor="start">⑤</text>
+  <line x1="162" y1="269" x2="198" y2="269" stroke="#1F2D3D" stroke-width="1.6" marker-end="url(#ak)"/>
+  <text xml:space="preserve" x="180" y="260" font-size="12" fill="#1F2D3D" text-anchor="middle">⑥</text>
+  <line x1="322" y1="269" x2="420" y2="269" stroke="#e03131" stroke-width="2" marker-end="url(#ar)"/>
+  <text xml:space="preserve" x="410" y="260" font-size="12" fill="#e03131" text-anchor="end" font-weight="bold">⑦ 제어 신호</text>
+  <text xml:space="preserve" x="455" y="290" font-size="12" fill="#e03131" text-anchor="middle">→ 각 장치</text>
+  <text xml:space="preserve" x="100" y="156" font-size="10" fill="#244F83" text-anchor="middle">(꺼낸 뒤 PC + 1)</text>
+</svg>

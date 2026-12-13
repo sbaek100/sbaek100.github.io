@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 220" width="660" height="220" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="330" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">성능 평가 기준 "처·반·사·신": 반환 시간만 작을수록 좋다</text>
+  <rect x="20" y="56" width="146" height="72" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="93" y="86.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">처리 능력</text>
+  <text xml:space="preserve" x="93" y="108.04" font-size="11" fill="#5B6B7F" text-anchor="middle">Throughput</text>
+  <text xml:space="preserve" x="93" y="160" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">↑ 클수록</text>
+  <rect x="178" y="56" width="146" height="72" rx="6" fill="#FDECEC" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="251" y="86.04" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">반환(응답) 시간</text>
+  <text xml:space="preserve" x="251" y="108.04" font-size="11" fill="#5B6B7F" text-anchor="middle">Turnaround</text>
+  <text xml:space="preserve" x="251" y="160" font-size="16" fill="#e03131" text-anchor="middle" font-weight="bold">↓ 짧을수록</text>
+  <rect x="336" y="56" width="146" height="72" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="409" y="86.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">사용 가능도</text>
+  <text xml:space="preserve" x="409" y="108.04" font-size="11" fill="#5B6B7F" text-anchor="middle">Availability</text>
+  <text xml:space="preserve" x="409" y="160" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">↑ 클수록</text>
+  <rect x="494" y="56" width="146" height="72" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="567" y="86.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">신뢰도</text>
+  <text xml:space="preserve" x="567" y="108.04" font-size="11" fill="#5B6B7F" text-anchor="middle">Reliability</text>
+  <text xml:space="preserve" x="567" y="160" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">↑ 클수록</text>
+  <text xml:space="preserve" x="330" y="200" font-size="12" fill="#5B6B7F" text-anchor="middle">운영체제의 목적(처리 능력 향상·반환 시간 단축·사용 가능도 향상·신뢰도 향상)과 같다</text>
+</svg>

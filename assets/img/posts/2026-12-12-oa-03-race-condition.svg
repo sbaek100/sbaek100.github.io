@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 290" width="690" height="290" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="345" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">병행 프로세스의 오류: 둘 다 10,000원을 읽고 각자 7,000원을 기록</text>
+  <text xml:space="preserve" x="140" y="58" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">프로세스 A</text>
+  <text xml:space="preserve" x="550" y="58" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">프로세스 B</text>
+  <rect x="285" y="52" width="120" height="40" rx="6" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="345" y="67.82" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold">잔액</text>
+  <text xml:space="preserve" x="345" y="84.82" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold">10,000</text>
+  <rect x="40" y="100" width="200" height="34" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="140" y="121.32" font-size="12" fill="#1F2D3D" text-anchor="middle">① 잔액 읽기: 10,000</text>
+  <rect x="450" y="100" width="200" height="34" rx="6" fill="#FFF4E6" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="550" y="121.32" font-size="12" fill="#1F2D3D" text-anchor="middle">② 잔액 읽기: 10,000</text>
+  <rect x="40" y="150" width="200" height="34" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="140" y="171.32" font-size="12" fill="#1F2D3D" text-anchor="middle">③ 10,000 − 3,000 = 7,000</text>
+  <rect x="450" y="150" width="200" height="34" rx="6" fill="#FFF4E6" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="550" y="171.32" font-size="12" fill="#1F2D3D" text-anchor="middle">④ 10,000 − 3,000 = 7,000</text>
+  <rect x="40" y="200" width="200" height="34" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="140" y="221.32" font-size="12" fill="#1F2D3D" text-anchor="middle">⑤ 잔액에 7,000 기록</text>
+  <rect x="450" y="200" width="200" height="34" rx="6" fill="#FFF4E6" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="550" y="221.32" font-size="12" fill="#1F2D3D" text-anchor="middle">⑥ 잔액에 7,000 기록</text>
+  <rect x="285" y="210" width="120" height="40" rx="6" fill="#FDECEC" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="345" y="225.82" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">잔액</text>
+  <text xml:space="preserve" x="345" y="242.82" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">7,000 ✕</text>
+  <line x1="242" y1="217" x2="283" y2="225" stroke="#244F83" stroke-width="1.4" marker-end="url(#ab)"/>
+  <line x1="448" y1="217" x2="407" y2="225" stroke="#B77A3E" stroke-width="1.4" marker-end="url(#ao)"/>
+  <text xml:space="preserve" x="345" y="278" font-size="12" fill="#e03131" text-anchor="middle">6,000원을 뺐으니 4,000원이어야 한다 → 잔액을 고치는 부분(임계 구역)은 한 번에 하나만</text>
+</svg>

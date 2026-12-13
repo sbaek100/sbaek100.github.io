@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 220" width="560" height="220" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="280" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">n % 10은 일의 자리, n / 10은 일의 자리를 떼어 낸 수</text>
+  <rect x="170" y="60" width="50" height="42" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="195" y="88.2" font-size="20" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">1</text>
+  <rect x="220" y="60" width="50" height="42" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="245" y="88.2" font-size="20" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">2</text>
+  <rect x="270" y="60" width="50" height="42" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="295" y="88.2" font-size="20" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">3</text>
+  <rect x="320" y="60" width="50" height="42" rx="0" fill="#FDECEC" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="345" y="88.2" font-size="20" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">4</text>
+  <text xml:space="preserve" x="150" y="88" font-size="16" fill="#5B6B7F" text-anchor="end" font-family="'Consolas','D2Coding',monospace">1234</text>
+  <path d="M172,110 v6 H318 v-6" fill="none" stroke="#244F83" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text xml:space="preserve" x="245" y="132" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">1234 / 10 = 123</text>
+  <path d="M322,110 v6 H368 v-6" fill="none" stroke="#e03131" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text xml:space="preserve" x="345" y="166" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold">1234 % 10 = 4</text>
+  <text xml:space="preserve" x="280" y="206" font-size="13" fill="#5B6B7F" text-anchor="middle">짝수 판정은 n % 2 == 0</text>
+</svg>

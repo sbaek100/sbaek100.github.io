@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="330" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">민감도 분석(What-if): 입력값 하나만 바꾸면 결과가 자동으로 다시 계산된다</text>
+  <circle cx="42" cy="62" r="12" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="42" y="67.04" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">①</text>
+  <text xml:space="preserve" x="62" y="67" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold">수량 10을 입력</text>
+  <rect x="30" y="85" width="34" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="64" y="85" width="100" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="114" y="103.04" font-size="13" fill="#5B6B7F" text-anchor="middle">A</text>
+  <rect x="164" y="85" width="130" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="229" y="103.04" font-size="13" fill="#5B6B7F" text-anchor="middle">B</text>
+  <rect x="30" y="111" width="34" height="34" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="47" y="133.04" font-size="13" fill="#5B6B7F" text-anchor="middle">1</text>
+  <rect x="64" y="111" width="100" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="114" y="133.04" font-size="14" fill="#1F2D3D" text-anchor="middle">단가</text>
+  <rect x="164" y="111" width="130" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="229" y="133.04" font-size="14" fill="#1F2D3D" text-anchor="middle">1,500</text>
+  <rect x="30" y="145" width="34" height="34" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="47" y="167.04" font-size="13" fill="#5B6B7F" text-anchor="middle">2</text>
+  <rect x="64" y="145" width="100" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="114" y="167.04" font-size="14" fill="#1F2D3D" text-anchor="middle">수량</text>
+  <rect x="164" y="145" width="130" height="34" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="229" y="167.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">10</text>
+  <rect x="30" y="179" width="34" height="34" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="47" y="201.04" font-size="13" fill="#5B6B7F" text-anchor="middle">3</text>
+  <rect x="64" y="179" width="100" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="114" y="201.04" font-size="14" fill="#1F2D3D" text-anchor="middle">합계</text>
+  <rect x="164" y="179" width="130" height="34" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="229" y="201.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">15,000</text>
+  <text xml:space="preserve" x="294" y="233" font-size="13" fill="#5B6B7F" text-anchor="end">B3 수식: =B1*B2</text>
+  <circle cx="372" cy="62" r="12" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="372" y="67.04" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">②</text>
+  <text xml:space="preserve" x="392" y="67" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold">수량만 12로 바꿈</text>
+  <rect x="360" y="85" width="34" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="394" y="85" width="100" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="444" y="103.04" font-size="13" fill="#5B6B7F" text-anchor="middle">A</text>
+  <rect x="494" y="85" width="130" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="559" y="103.04" font-size="13" fill="#5B6B7F" text-anchor="middle">B</text>
+  <rect x="360" y="111" width="34" height="34" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="377" y="133.04" font-size="13" fill="#5B6B7F" text-anchor="middle">1</text>
+  <rect x="394" y="111" width="100" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="444" y="133.04" font-size="14" fill="#1F2D3D" text-anchor="middle">단가</text>
+  <rect x="494" y="111" width="130" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="559" y="133.04" font-size="14" fill="#1F2D3D" text-anchor="middle">1,500</text>
+  <rect x="360" y="145" width="34" height="34" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="377" y="167.04" font-size="13" fill="#5B6B7F" text-anchor="middle">2</text>
+  <rect x="394" y="145" width="100" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="444" y="167.04" font-size="14" fill="#1F2D3D" text-anchor="middle">수량</text>
+  <rect x="494" y="145" width="130" height="34" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="559" y="167.04" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">12</text>
+  <rect x="360" y="179" width="34" height="34" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="377" y="201.04" font-size="13" fill="#5B6B7F" text-anchor="middle">3</text>
+  <rect x="394" y="179" width="100" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="444" y="201.04" font-size="14" fill="#1F2D3D" text-anchor="middle">합계</text>
+  <rect x="494" y="179" width="130" height="34" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="559" y="201.04" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">18,000</text>
+  <rect x="494" y="145" width="130" height="34" fill="none" stroke="#e03131" stroke-width="2.4"/>
+  <rect x="494" y="179" width="130" height="34" fill="none" stroke="#e03131" stroke-width="2.4"/>
+  <text xml:space="preserve" x="624" y="233" font-size="13" fill="#5B6B7F" text-anchor="end">B3 수식: =B1*B2</text>
+  <line x1="300" y1="150" x2="350" y2="150" stroke="#B77A3E" stroke-width="2.2" marker-end="url(#ao)"/>
+  <rect x="30" y="240" width="600" height="44" rx="6" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="330" y="258.23" font-size="13" fill="#1F2D3D" text-anchor="middle">입력(수량)을 바꾸는 순간 수식 셀(합계)이 다시 계산됨 → 변화가 결과에 주는 영향을 바로 확인</text>
+  <text xml:space="preserve" x="330" y="275.13" font-size="13" fill="#1F2D3D" text-anchor="middle">(값은 예시)</text>
+</svg>

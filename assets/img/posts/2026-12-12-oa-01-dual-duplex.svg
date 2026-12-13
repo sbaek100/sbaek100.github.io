@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" width="640" height="230" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="320" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">듀얼 시스템과 듀플렉스 시스템: CPU 두 개로 신뢰도를 높인다</text>
+  <text xml:space="preserve" x="160" y="58" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">듀얼 시스템</text>
+  <rect x="60" y="76" width="80" height="40" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="100" y="100.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">CPU A</text>
+  <text xml:space="preserve" x="100" y="136" font-size="11" fill="#244F83" text-anchor="middle">같은 업무 처리</text>
+  <rect x="180" y="76" width="80" height="40" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="220" y="100.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">CPU B</text>
+  <text xml:space="preserve" x="220" y="136" font-size="11" fill="#244F83" text-anchor="middle">같은 업무 처리</text>
+  <path d="M142,96 H178" fill="none" stroke="#B77A3E" stroke-width="1.6" marker-end="url(#ao)" marker-start="url(#ao)"/>
+  <text xml:space="preserve" x="160" y="88" font-size="11" fill="#B77A3E" text-anchor="middle" font-weight="bold">비교</text>
+  <text xml:space="preserve" x="160" y="176" font-size="12" fill="#1F2D3D" text-anchor="middle">둘 다 동시에 일하고 결과를 비교</text>
+  <text xml:space="preserve" x="160" y="198" font-size="12" fill="#5B6B7F" text-anchor="middle">한쪽 고장 → 나머지로 계속</text>
+  <text xml:space="preserve" x="480" y="58" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">듀플렉스 시스템</text>
+  <rect x="380" y="76" width="80" height="40" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="420" y="100.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">CPU A</text>
+  <text xml:space="preserve" x="420" y="136" font-size="11" fill="#244F83" text-anchor="middle">작업 중</text>
+  <rect x="500" y="76" width="80" height="40" rx="6" fill="#ffffff" stroke="#9BAABD" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text xml:space="preserve" x="540" y="100.68" font-size="13" fill="#5B6B7F" text-anchor="middle" font-weight="bold">CPU B</text>
+  <text xml:space="preserve" x="540" y="136" font-size="11" fill="#5B6B7F" text-anchor="middle">대기</text>
+  <path d="M462,104 H498" fill="none" stroke="#e03131" stroke-width="1.6" marker-end="url(#ar)"/>
+  <text xml:space="preserve" x="480" y="124" font-size="1" fill="#1F2D3D" text-anchor="middle"></text>
+  <text xml:space="preserve" x="480" y="176" font-size="12" fill="#1F2D3D" text-anchor="middle">한 CPU만 일하고 다른 하나는 대기</text>
+  <text xml:space="preserve" x="480" y="198" font-size="12" fill="#5B6B7F" text-anchor="middle">고장 → 대기 CPU가 즉시 넘겨받음</text>
+  <line x1="320" y1="50" x2="320" y2="210" stroke="#9BAABD" stroke-width="1" stroke-dasharray="4 4"/>
+</svg>

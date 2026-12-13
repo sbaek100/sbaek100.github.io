@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 290" width="680" height="290" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">결합도·응집도의 종류: 왼쪽일수록 좋은 설계</text>
+  <text xml:space="preserve" x="24" y="80" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold">결합도</text>
+  <line x1="150" y1="75" x2="640" y2="75" stroke="#5B6B7F" stroke-width="1.5" marker-end="url(#ad)"/>
+  <text xml:space="preserve" x="160" y="68" font-size="12" fill="#2F7D4F" text-anchor="start" font-weight="bold">약함 (좋음)</text>
+  <text xml:space="preserve" x="630" y="68" font-size="12" fill="#e03131" text-anchor="end" font-weight="bold">강함 (나쁨)</text>
+  <rect x="14.0" y="86" width="108.7" height="56" rx="0" fill="#D3F0DD" stroke="#ffffff" stroke-width="2"/>
+  <text xml:space="preserve" x="68.3" y="110" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold">자료</text>
+  <text xml:space="preserve" x="68.3" y="130" font-size="12" fill="#5B6B7F" text-anchor="middle">Data</text>
+  <rect x="122.7" y="86" width="108.7" height="56" rx="0" fill="#E4F2D5" stroke="#ffffff" stroke-width="2"/>
+  <text xml:space="preserve" x="177.0" y="110" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold">스탬프</text>
+  <text xml:space="preserve" x="177.0" y="130" font-size="12" fill="#5B6B7F" text-anchor="middle">Stamp</text>
+  <rect x="231.3" y="86" width="108.7" height="56" rx="0" fill="#F3F1CF" stroke="#ffffff" stroke-width="2"/>
+  <text xml:space="preserve" x="285.7" y="110" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold">제어</text>
+  <text xml:space="preserve" x="285.7" y="130" font-size="12" fill="#5B6B7F" text-anchor="middle">Control</text>
+  <rect x="340.0" y="86" width="108.7" height="56" rx="0" fill="#F9DBCB" stroke="#ffffff" stroke-width="2"/>
+  <text xml:space="preserve" x="394.3" y="110" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold">외부</text>
+  <text xml:space="preserve" x="394.3" y="130" font-size="12" fill="#5B6B7F" text-anchor="middle">External</text>
+  <rect x="448.7" y="86" width="108.7" height="56" rx="0" fill="#F7D0CF" stroke="#ffffff" stroke-width="2"/>
+  <text xml:space="preserve" x="503.0" y="110" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold">공통</text>
+  <text xml:space="preserve" x="503.0" y="130" font-size="12" fill="#5B6B7F" text-anchor="middle">Common</text>
+  <rect x="557.3" y="86" width="108.7" height="56" rx="0" fill="#F4C7C7" stroke="#ffffff" stroke-width="2"/>
+  <text xml:space="preserve" x="611.7" y="110" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold">내용</text>
+  <text xml:space="preserve" x="611.7" y="130" font-size="12" fill="#5B6B7F" text-anchor="middle">Content</text>
+  <text xml:space="preserve" x="24" y="164" font-size="13" fill="#5B6B7F" text-anchor="start">외우기: 자·스·제·외·공·내 — 자료가 최선, 내용이 최악</text>
+  <text xml:space="preserve" x="24" y="196" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold">응집도</text>
+  <line x1="150" y1="191" x2="640" y2="191" stroke="#5B6B7F" stroke-width="1.5" marker-end="url(#ad)"/>
+  <text xml:space="preserve" x="160" y="184" font-size="12" fill="#2F7D4F" text-anchor="start" font-weight="bold">강함 (좋음)</text>
+  <text xml:space="preserve" x="630" y="184" font-size="12" fill="#e03131" text-anchor="end" font-weight="bold">약함 (나쁨)</text>
+  <rect x="14.0" y="202" width="93.1" height="56" rx="0" fill="#D3F0DD" stroke="#ffffff" stroke-width="2"/>
+  <text xml:space="preserve" x="60.6" y="226" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold">기능적</text>
+  <text xml:space="preserve" x="60.6" y="246" font-size="12" fill="#5B6B7F" text-anchor="middle">Functional</text>
+  <rect x="107.1" y="202" width="93.1" height="56" rx="0" fill="#E4F2D5" stroke="#ffffff" stroke-width="2"/>
+  <text xml:space="preserve" x="153.7" y="226" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold">순차적</text>
+  <text xml:space="preserve" x="153.7" y="246" font-size="12" fill="#5B6B7F" text-anchor="middle">Sequential</text>
+  <rect x="200.3" y="202" width="93.1" height="56" rx="0" fill="#F3F1CF" stroke="#ffffff" stroke-width="2"/>
+  <text xml:space="preserve" x="246.9" y="226" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold">교환적</text>
+  <text xml:space="preserve" x="246.9" y="246" font-size="11" fill="#5B6B7F" text-anchor="middle">Communicational</text>
+  <rect x="293.4" y="202" width="93.1" height="56" rx="0" fill="#F9E7CC" stroke="#ffffff" stroke-width="2"/>
+  <text xml:space="preserve" x="340.0" y="226" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold">절차적</text>
+  <text xml:space="preserve" x="340.0" y="246" font-size="12" fill="#5B6B7F" text-anchor="middle">Procedural</text>
+  <rect x="386.6" y="202" width="93.1" height="56" rx="0" fill="#F9DBCB" stroke="#ffffff" stroke-width="2"/>
+  <text xml:space="preserve" x="433.1" y="226" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold">시간적</text>
+  <text xml:space="preserve" x="433.1" y="246" font-size="12" fill="#5B6B7F" text-anchor="middle">Temporal</text>
+  <rect x="479.7" y="202" width="93.1" height="56" rx="0" fill="#F7D0CF" stroke="#ffffff" stroke-width="2"/>
+  <text xml:space="preserve" x="526.3" y="226" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold">논리적</text>
+  <text xml:space="preserve" x="526.3" y="246" font-size="12" fill="#5B6B7F" text-anchor="middle">Logical</text>
+  <rect x="572.9" y="202" width="93.1" height="56" rx="0" fill="#F4C7C7" stroke="#ffffff" stroke-width="2"/>
+  <text xml:space="preserve" x="619.4" y="226" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold">우연적</text>
+  <text xml:space="preserve" x="619.4" y="246" font-size="12" fill="#5B6B7F" text-anchor="middle">Coincidental</text>
+  <text xml:space="preserve" x="24" y="280" font-size="13" fill="#5B6B7F" text-anchor="start">외우기: 기·순·교·절·시·논·우 — 기능이 최선, 우연이 최악</text>
+</svg>

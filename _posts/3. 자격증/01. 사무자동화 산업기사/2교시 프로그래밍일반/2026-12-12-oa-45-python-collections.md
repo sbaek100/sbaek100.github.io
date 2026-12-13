@@ -37,6 +37,8 @@ mermaid: false
 > 빈 중괄호 `{}`는 **빈 딕셔너리**입니다. 빈 세트는 반드시 `set()`으로 만듭니다. `type({})`는 `<class 'dict'>`입니다.
 {: .prompt-tip }
 
+![리스트는 순서·변경 가능, 튜플은 변경 불가, 딕셔너리는 키로 값을 찾고, 세트는 순서와 중복이 없음을 모양으로 비교한 그림](/assets/img/posts/2026-12-12-oa-45-four-collections.svg){: width="680" height="296" }
+
 
 # 1. 리스트(list)
 
@@ -67,6 +69,8 @@ print([1, 2] + [3], [0] * 3, 3 in [1, 2, 3])
 | `len()` 길이 | `len(a)` | `4` (중첩 리스트는 원소 1개로 셈) |
 | `del` 삭제 | `del b[1]` | 1번 원소 삭제 |
 
+![a = [1, "two", 3.0, [4, 5]]에서 a[3]이 안쪽 리스트 [4, 5]를, a[3][0]이 4를, a[-1][-1]이 5를 가리키는 모습](/assets/img/posts/2026-12-12-oa-45-nested-list.svg){: width="620" height="206" }
+
 슬라이스 자리에 대입하면 여러 원소를 한꺼번에 바꾸거나 지울 수 있습니다.
 
 ```python
@@ -83,6 +87,8 @@ print(b)
 ```
 
 `b[1:3]`(30, 40 두 개)이 `[7, 8, 9]` 세 개로 바뀌어 길이가 하나 늘었습니다.
+
+![del b[1]로 20이 빠져 [10, 30, 40, 50]이 되고, b[1:3] = [7, 8, 9]로 30, 40 자리에 세 값이 들어가 [10, 7, 8, 9, 50]이 되는 2단계](/assets/img/posts/2026-12-12-oa-45-slice-assign.svg){: width="680" height="236" }
 
 **2차원(중첩) 리스트**는 행과 열로 생각하면 쉽습니다.
 
@@ -101,6 +107,8 @@ print(m[1][2], m[0][-1] + m[1][0], len(m), len(m[0]))
 | `m[0][-1] + m[1][0]` | 3 + 4 → 7 |
 | `len(m)` | 행의 개수 2 |
 | `len(m[0])` | 0행 원소 개수 3 |
+
+![m = [[1, 2, 3], [4, 5, 6]]을 2행 3열 격자로 그리고 m[0][-1] = 3, m[1][0] = 4, m[1][2] = 6의 위치를 표시한 그림](/assets/img/posts/2026-12-12-oa-45-matrix-2d.svg){: width="600" height="230" }
 
 
 # 2. 튜플(tuple)
@@ -151,6 +159,8 @@ print(x, y, z)
 1 2 3
 ```
 
+![pk = 1, 2, 3이 튜플로 묶이고 x, y, z = pk로 나눠 담기는 패킹·언패킹과, (5,)는 tuple이고 (5)는 int인 차이](/assets/img/posts/2026-12-12-oa-45-tuple-pack.svg){: width="660" height="236" }
+
 
 # 3. 딕셔너리(dict)
 
@@ -184,6 +194,8 @@ True False
 
 > 딕셔너리에서 `in`은 **키**가 있는지를 봅니다. 값 95가 들어 있어도 `95 in d`는 **False**입니다. 값을 찾으려면 `95 in d.values()`로 씁니다.
 {: .prompt-tip }
+
+![d["park"] = 70은 새 쌍을 추가하고 d["kim"] = 95는 90을 덮어쓰며, "kim" in d는 True, 95 in d는 False인 딕셔너리](/assets/img/posts/2026-12-12-oa-45-dict-keyvalue.svg){: width="660" height="262" }
 
 키에는 **바뀌지 않는 값**(숫자, 문자열, 튜플)만 쓸 수 있습니다. 리스트를 키로 쓰면 `TypeError: unhashable type: 'list'`입니다. 같은 키를 두 번 쓰면 뒤의 값만 남습니다(`{"a": 1, "a": 2}` → `{'a': 2}`).
 
@@ -220,6 +232,8 @@ park 70
 | `for v in d.values():` | 값 |
 | `for k, v in d.items():` | 키와 값(튜플을 언패킹) |
 
+![d = {"kim": 95, "lee": 85, "park": 70}에서 keys()는 키, values()는 값, items()는 (키, 값) 쌍을 꺼내는 그림](/assets/img/posts/2026-12-12-oa-45-dict-iter.svg){: width="660" height="236" }
+
 > `for x in 딕셔너리`는 **키**를 하나씩 꺼냅니다. 값이 필요하면 `d[x]`로 꺼내거나 `items()`를 씁니다. Python 3.7부터 딕셔너리는 **넣은 순서**를 기억하므로 순회 순서는 입력 순서와 같습니다.
 {: .prompt-tip }
 
@@ -245,6 +259,8 @@ print(sorted(set([5, 3, 5, 1])))
 ```
 
 `set("hello")`는 h, e, l, o 네 글자만 남습니다(l 중복 제거). 리스트의 중복을 없앨 때 `set()`으로 바꾸는 방법을 자주 씁니다. 세트는 순서가 없으므로 출력 순서에 의미를 두지 않으며, 순서가 필요하면 `sorted()`로 정렬된 리스트를 만듭니다.
+
+![{3, 1, 2, 3, 1}은 중복이 지워져 {1, 2, 3}(길이 3), set("hello")는 h, e, l, o(길이 4)가 되는 모습](/assets/img/posts/2026-12-12-oa-45-set-dedup.svg){: width="640" height="210" }
 
 **집합 연산**
 
@@ -304,6 +320,8 @@ L.append([7, 8]); print(L, len(L))
 > **append는 통째로 한 개, extend는 풀어서 여러 개**입니다. `append([7, 8])`은 리스트 `[7, 8]`이 원소 **하나**로 들어가 길이가 1만 늘어납니다.
 {: .prompt-tip }
 
+![L = [3, 1, 2]에 append(4), extend([5, 6]), append([7, 8])을 차례로 했을 때 칸이 늘어나는 모습(길이 4, 6, 7)](/assets/img/posts/2026-12-12-oa-45-append-extend.svg){: width="680" height="262" }
+
 **sort()와 sorted()의 차이** — 둘 다 정렬하지만 동작이 다릅니다.
 
 ```python
@@ -326,6 +344,8 @@ print(c, d)
 | 원본 | **원본을 바꿈** | 원본은 그대로 |
 | 반환값 | **None** | 정렬된 **새 리스트** |
 | 쓸 수 있는 대상 | 리스트만 | 문자열·튜플·세트 등 모두(`sorted("bca")` → `['a', 'b', 'c']`) |
+
+![b = a.sort()는 원본 a를 [3, 5, 8]로 바꾸고 b는 None, d = sorted(c)는 c를 그대로 두고 새 리스트 d를 만드는 비교](/assets/img/posts/2026-12-12-oa-45-sort-sorted.svg){: width="660" height="236" }
 
 > 원본을 바꾸는 리스트 메서드(`append`, `extend`, `insert`, `remove`, `sort`, `reverse`, `clear`)는 모두 **None을 돌려줍니다**. 그래서 `b = a.sort()`나 `print([1, 2, 3].reverse())`는 `None`이 출력됩니다. 값을 돌려주는 대표 메서드는 **`pop()`**(꺼낸 값), `index()`, `count()`, `copy()`입니다.
 {: .prompt-tip }
@@ -408,6 +428,8 @@ print(L, v)
 | `remove(10)` | `[20, 25, 30, 40]` | **값** 10 삭제 |
 | `pop(1)` | `[20, 30, 40]` | **1번 자리** 원소 25를 꺼내 v에 저장 |
 
+![L = [10, 20, 30, 40]에 insert(2, 25), remove(10), pop(1)을 차례로 적용해 L = [20, 30, 40], v = 25가 되는 과정](/assets/img/posts/2026-12-12-oa-45-method-trace.svg){: width="660" height="290" }
+
 > `remove(x)`는 **값**으로, `pop(i)`와 `del L[i]`는 **위치(인덱스)** 로 지웁니다. `L.remove(1)`은 "1번 자리"가 아니라 "값 1"을 지웁니다.
 {: .prompt-tip }
 
@@ -448,6 +470,8 @@ print(cnt)
 | a | 있음(1) → 2 | `{'b': 1, 'a': 2, 'n': 1}` |
 | n | 있음(1) → 2 | `{'b': 1, 'a': 2, 'n': 2}` |
 | a | 있음(2) → 3 | `{'b': 1, 'a': 3, 'n': 2}` |
+
+!["banana"의 여섯 글자가 키 'b', 'a', 'n'으로 모여 cnt = {'b': 1, 'a': 3, 'n': 2}가 되는 모습](/assets/img/posts/2026-12-12-oa-45-banana-count.svg){: width="640" height="250" }
 
 
 # 7. 확인 문제

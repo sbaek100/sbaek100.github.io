@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 260" width="680" height="260" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">자동 형 변환: 작은 자료형이 큰 자료형으로 바뀐 뒤 계산</text>
+  <rect x="22" y="116" width="92" height="34" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="68" y="138.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">char</text>
+  <line x1="116" y1="132" x2="130" y2="132" stroke="#e03131" stroke-width="2" marker-end="url(#ahr)"/>
+  <rect x="132" y="108" width="92" height="42" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="178" y="134.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">short</text>
+  <line x1="226" y1="132" x2="240" y2="132" stroke="#e03131" stroke-width="2" marker-end="url(#ahr)"/>
+  <rect x="242" y="100" width="92" height="50" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="288" y="130.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int</text>
+  <line x1="336" y1="132" x2="350" y2="132" stroke="#e03131" stroke-width="2" marker-end="url(#ahr)"/>
+  <rect x="352" y="92" width="92" height="58" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="398" y="126.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">long</text>
+  <line x1="446" y1="132" x2="460" y2="132" stroke="#e03131" stroke-width="2" marker-end="url(#ahr)"/>
+  <rect x="462" y="84" width="92" height="66" rx="4" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="508" y="122.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">float</text>
+  <line x1="556" y1="132" x2="570" y2="132" stroke="#e03131" stroke-width="2" marker-end="url(#ahr)"/>
+  <rect x="572" y="76" width="92" height="74" rx="4" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="618" y="118.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">double</text>
+  <text xml:space="preserve" x="340" y="176" font-size="13" fill="#5B6B7F" text-anchor="middle">작음  ─────────────────────────────→  큼</text>
+  <text xml:space="preserve" x="40" y="210" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">3 + 2.5</text>
+  <text xml:space="preserve" x="140" y="210" font-size="13" fill="#5B6B7F" text-anchor="start">→ 3이 3.0으로 바뀌어 5.5</text>
+  <text xml:space="preserve" x="360" y="210" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">'A' + 1</text>
+  <text xml:space="preserve" x="440" y="210" font-size="13" fill="#5B6B7F" text-anchor="start">→ 65가 int로 66</text>
+  <text xml:space="preserve" x="40" y="240" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int n = 3.7;</text>
+  <text xml:space="preserve" x="160" y="240" font-size="13" fill="#e03131" text-anchor="start">→ 실수를 정수 변수에 넣으면 소수점 아래를 버려 n = 3</text>
+</svg>

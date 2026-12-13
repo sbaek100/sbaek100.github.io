@@ -24,7 +24,7 @@ mermaid: false
 | 5. 추상 클래스와 인터페이스 | abstract와 interface는 어떻게 다른가 |
 | 6. 코드 실행 추적 | 정적 변수·오버라이딩·참조 전달이 섞인 코드의 결과를 어떻게 구하는가 |
 
-> <b style="color:#e03131">붉은 글씨</b>는 2026년 1·2회 필기 기출에 나온 키워드입니다. 시험 직전에는 붉은 글씨부터 외웁니다.
+> <b style="color:#e03131">붉은 글씨</b>는 2026년 필기 기출(1·2회 문제지)과 2026년 1~3회 응시 후기에서 확인한 키워드입니다. 시험 직전에는 붉은 글씨부터 외웁니다.
 {: .prompt-danger }
 
 
@@ -54,17 +54,13 @@ public class ClassName {    // access modifier: public or (none = default)
 
 클래스 앞에 붙는 접근 지정자는 **public**이거나 **아무것도 쓰지 않는 것(default)** 두 가지 중 하나만 쓸 수 있습니다.
 
+![클래스 ClassName이 필드(상태 값), 생성자(초기화), 메소드(행위) 세 부분으로 이루어진 모습](/assets/img/posts/2026-12-12-oa-42-class-parts.svg){: width="640" height="290" }
+
 ## 1.2 객체 생성과 참조 변수
 
 클래스를 선언했으면 **`new` 연산자**로 객체를 만들고, 그 객체를 가리키는 **참조 변수(레퍼런스 변수)** 를 선언해 사용합니다.
 
-```text
-Box b1 = new Box();
- |   |    |
- |   |    +-- new: create an object in memory (heap) and call the constructor
- |   +------- reference variable: holds where the object is
- +----------- type: class name
-```
+![Box b1 = new Box();에서 Box는 자료형(클래스 이름), b1은 참조 변수, new Box()는 힙에 객체를 만들고 생성자를 호출하는 부분임을 나타낸 그림](/assets/img/posts/2026-12-12-oa-42-new-anatomy.svg){: width="680" height="330" }
 
 참조 변수에는 객체 자체가 아니라 **객체가 있는 곳(참조)** 이 들어 있습니다. 그래서 참조 변수를 다른 변수에 대입하면 객체가 복사되는 것이 아니라 **같은 객체를 함께 가리키게** 됩니다.
 
@@ -155,6 +151,8 @@ public class Main {
 
 main 메소드가 실행을 시작하면 `new`로 객체 두 개가 생성되고, 참조 변수 b1·b2로 `setValue()`·`getValue()`를 호출해 각 객체의 필드에 값을 넣고 꺼냅니다. 두 객체는 같은 클래스로 만들었어도 **필드를 따로** 가집니다.
 
+![참조 변수 b1, b2가 각자의 Box 객체를 가리키고 value가 0에서 250, 125로 따로 바뀌는 모습](/assets/img/posts/2026-12-12-oa-42-two-boxes.svg){: width="640" height="250" }
+
 ## 1.4 String 클래스의 주요 메소드
 
 Java의 문자열은 기본형이 아니라 **String 클래스의 객체**입니다. 따라서 문자열을 다룰 때는 `참조변수.메소드()` 형태로 String 클래스가 제공하는 메소드를 호출합니다. 위치(인덱스)는 **0부터** 셉니다.
@@ -191,6 +189,8 @@ false true
 1 0 -2
 ```
 
+!["Java Office"의 인덱스 0~10과 charAt(2), substring(0, 4), substring(5), split(" ")이 꺼내는 부분](/assets/img/posts/2026-12-12-oa-42-string-methods.svg){: width="680" height="330" }
+
 > **substring은 위치로 잘라 내기, split은 구분자로 나누기**입니다. 시험에서는 두 설명을 바꿔 써 놓고 틀린 것을 고르게 합니다. compareTo는 같으면 **0**이고, 다르면 1이 아니라 처음 다른 문자의 **코드값 차이**를 돌려줍니다("A"와 "C"는 65 - 67 = -2, 한쪽이 다른 쪽의 앞부분이면 길이의 차이). 또 문자열의 내용이 같은지는 `==`가 아니라 equals로 비교합니다.
 {: .prompt-tip }
 
@@ -210,6 +210,8 @@ false true
 | **기본 생성자** | 생성자를 **하나도 쓰지 않으면** 컴파일러가 매개 변수 없는 기본 생성자 `클래스명() { }`를 바이트코드 파일에 **자동으로 추가** |
 | 주의 | 매개 변수가 있는 생성자를 하나라도 만들면 기본 생성자는 **자동으로 추가되지 않음** → `new 클래스명()`은 컴파일 오류 |
 | 상속 | 생성자는 **상속되지 않음**(4.1절) |
+
+![생성자가 없는 class A에는 컴파일러가 A()를 추가해 new A()가 되지만, B(int x)만 있는 class B는 new B()가 컴파일 오류인 비교](/assets/img/posts/2026-12-12-oa-42-default-constructor.svg){: width="680" height="270" }
 
 ## 2.2 this와 this()
 
@@ -261,6 +263,8 @@ Point(int,int)
 > `this(1, 1)`이 먼저 실행되므로 **"Point(int,int)"가 "Point()"보다 먼저** 출력됩니다. 호출받은 생성자가 끝나야 호출한 생성자의 나머지가 실행되기 때문입니다.
 {: .prompt-tip }
 
+![new Point()에서 Point()의 첫 줄 this(1, 1)이 Point(int, int)를 먼저 실행하고 돌아와 나머지를 실행하는 순서](/assets/img/posts/2026-12-12-oa-42-this-call.svg){: width="680" height="330" }
+
 
 # 3. 접근 제어자와 static
 
@@ -281,6 +285,8 @@ Point(int,int)
 | protected | O | O | O | X |
 | default | O | O | X | X |
 | private | O | X | X | X |
+
+![private(같은 클래스) ⊂ default(같은 패키지) ⊂ protected(+다른 패키지 하위 클래스) ⊂ public(모든 곳)의 범위](/assets/img/posts/2026-12-12-oa-42-access-scope.svg){: width="680" height="330" }
 
 > 넓은 순서로 "**public > protected > default > private**"입니다. Java의 접근 제어자는 이 네 가지뿐이므로 `internal`, `friend`, `global` 같은 단어가 보기에 나오면 Java의 접근 제어자가 아닙니다(`internal`은 C#에서 씁니다).
 {: .prompt-tip }
@@ -371,7 +377,7 @@ public class Main {
 
 ## 4.1 extends와 super
 
-**상속(Inheritance)** 은 부모 클래스의 속성(필드)과 메소드를 자식 클래스가 물려받는 것입니다. 부모 클래스는 **상위·슈퍼·기반(Base)** 클래스, 자식 클래스는 **하위·서브·파생(Derived)** 클래스라고도 부릅니다. Java에서는 예약어 **`extends`** 로 상속합니다.
+**상속(Inheritance)** 은 부모 클래스의 속성(필드)과 메소드를 자식 클래스가 물려받는 것입니다. 부모 클래스는 **상위·슈퍼·기반(Base)** 클래스, 자식 클래스는 **하위·서브·파생(Derived)** 클래스라고도 부릅니다. Java에서는 예약어 <code style="color:#e03131">extends</code> 로 <b style="color:#e03131">상속</b>합니다.
 
 ```java
 class Parent {
@@ -390,7 +396,9 @@ class Child extends Parent {
 | **단일 상속** | Java의 클래스는 **부모를 하나만** 가질 수 있음(`extends A, B`는 컴파일 오류) |
 | 최상위 클래스 | 모든 클래스는 `extends`를 쓰지 않아도 **`java.lang.Object`** 클래스를 자동으로 상속받음 |
 
-**super**는 부모를 가리키는 말입니다.
+![Object ← Parent ← Child 상속 관계와 물려받는 것(필드·메소드), 못 물려받는 것(생성자·private), 단일 상속 규칙](/assets/img/posts/2026-12-12-oa-42-extends.svg){: width="660" height="360" }
+
+<b style="color:#e03131">super</b>는 <b style="color:#e03131">부모를 가리키는 말</b>입니다.
 
 | 표현 | 뜻 |
 |---|---|
@@ -468,6 +476,8 @@ C(5)
 
 `new Child()`는 super()가 자동으로 들어가 **P()** 가, `new Child(5)`는 `super(n)`이 있어 **P(5)** 가 먼저 실행됩니다.
 
+![new Child()는 자동 super()로 Parent()를, new Child(5)는 super(n)으로 Parent(int n)을 먼저 실행해 P() C() P(5) C(5)가 출력되는 흐름](/assets/img/posts/2026-12-12-oa-42-super-n.svg){: width="680" height="270" }
+
 > 생성자 호출은 **자식부터 시작**하지만 **출력은 부모부터** 나옵니다. 건물을 지을 때 위층(자식)을 주문해도 1층(부모)부터 올라가는 것과 같습니다.
 {: .prompt-info }
 
@@ -504,6 +514,8 @@ Car,Carry
 
 `Truck`은 `name` 필드를 선언하지 않았지만 부모 `Car`에서 물려받아 "Car"를 출력합니다. `run()`은 자식이 재정의했으므로 참조 변수 t가 가리키는 Truck 객체의 `run()`이 실행되어 "Carry"가 출력됩니다.
 
+![Truck 객체 안에 Car에서 물려받은 name = "Car"와 재정의한 run()이 있어 t.run()이 Carry를 출력하는 모습](/assets/img/posts/2026-12-12-oa-42-override-truck.svg){: width="640" height="260" }
+
 재정의한 메소드 안에서 부모의 원래 메소드도 쓰고 싶으면 **`super.메소드()`** 로 부릅니다.
 
 ```java
@@ -532,6 +544,8 @@ public class Main {
 Phone
 Phone+App
 ```
+
+![SmartPhone의 info()가 super.info()로 Phone의 "Phone"을 받아 "+App"을 붙여 "Phone+App"을 만드는 과정](/assets/img/posts/2026-12-12-oa-42-super-method.svg){: width="640" height="240" }
 
 **동적 바인딩** — 부모형 참조 변수에 자식 객체를 넣을 수 있습니다(`Parent p = new Child();`). 이때 **메소드는 실제 객체(자식)의 것**이 실행되지만, **필드와 static 메소드는 참조 변수의 형(부모)** 을 따릅니다.
 
@@ -568,6 +582,8 @@ P.st
 | `obj.show()` | 인스턴스 메소드 → **실제 객체(C)** | C.show 2 (C 안에서 v는 C의 v = 2) |
 | `obj.v` | 필드 → **참조 변수의 형(P)** | 1 |
 | `obj.st()` | static 메소드는 오버라이딩되지 않음 → **참조 변수의 형(P)** | P.st |
+
+![P형 변수 obj가 C 객체를 가리킬 때 obj.show()는 C의 메소드, obj.v는 P의 필드, obj.st()는 P의 static 메소드가 쓰이는 모습](/assets/img/posts/2026-12-12-oa-42-dynamic-binding.svg){: width="680" height="360" }
 
 > "**메소드는 객체를 따라가고, 필드와 static은 변수의 형을 따라간다**"로 외웁니다. Java에서 static 메소드는 오버라이딩을 허용하지 않으므로 자식에 같은 이름의 static 메소드가 있어도 부모형 변수로 부르면 부모 것이 실행됩니다.
 {: .prompt-tip }
@@ -656,6 +672,8 @@ area=7
 
 `print()`는 부모 `Shape`에 있지만, 그 안에서 부르는 `area()`는 실제 객체의 것이 실행됩니다. Rect는 3 × 4 = 12, Tri는 5 × 3 / 2 = 15 / 2 = **7**(정수 나눗셈)입니다.
 
+![추상 클래스 Shape의 추상 메소드 area()를 Rect와 Tri가 구현해 print()가 area=12, area=7을 출력하는 구조](/assets/img/posts/2026-12-12-oa-42-abstract-shape.svg){: width="660" height="350" }
+
 **인터페이스(Interface)** 는 구현할 메소드의 **목록(약속)** 만 정해 둔 것입니다. 클래스는 **`implements`** 로 인터페이스를 구현하며, **여러 인터페이스를 동시에** 구현할 수 있어 Java의 단일 상속 제약을 보완합니다.
 
 ```java
@@ -684,6 +702,8 @@ public class Main {
 Duck flies
 Duck swims
 ```
+
+![Duck이 Flyable과 Swimmable 두 인터페이스를 implements하고 Flyable f = d로 f.fly()를 부르는 구조](/assets/img/posts/2026-12-12-oa-42-interface-duck.svg){: width="660" height="320" }
 
 | 구분 | 추상 클래스 | 인터페이스 |
 |---|---|---|
@@ -735,6 +755,8 @@ public class Main {
 
 생성자의 `this.price = price;`에서 왼쪽 `this.price`는 필드, 오른쪽 `price`는 매개 변수입니다. `total`은 static이라 세 객체의 가격이 누적됩니다.
 
+![new Item(100), new Item(250), new Item(50)마다 static total이 0, 100, 350, 400으로 누적되고 c가 세 번째 객체를 가리키는 모습](/assets/img/posts/2026-12-12-oa-42-item-total.svg){: width="660" height="290" }
+
 **예시 2 — 오버라이딩과 오버로딩이 섞인 경우**
 
 ```java
@@ -765,6 +787,8 @@ public class Main {
 12 9 8
 ```
 
+![a.calc(4)는 B가 재정의한 calc(int)로 12, b.calc(4, 5)는 오버로딩된 calc(int, int)로 9, new A().calc(4)는 A의 calc(int)로 8이 되는 선택](/assets/img/posts/2026-12-12-oa-42-calc-binding.svg){: width="680" height="344" }
+
 **예시 3 — 값 전달과 참조 전달**
 
 ```java
@@ -791,6 +815,8 @@ public class Main {
 |---|---|---|
 | `n` (기본형 int) | **값의 복사본** | 반영 안 됨 → main의 n은 1 그대로 |
 | `arr` (배열, 참조형) | **같은 배열을 가리키는 참조**의 복사본 | 같은 배열을 고쳤으므로 반영됨 → arr[0] = 100 |
+
+![change(n, arr) 호출 때 n은 값이, arr은 같은 배열을 가리키는 참조가 복사되어 n = 100은 main에 반영되지 않고 arr[0] = 100은 반영되는 2단계](/assets/img/posts/2026-12-12-oa-42-pass-value-ref.svg){: width="680" height="452" }
 
 **예시 4 — 지역 변수·this·super의 같은 이름**
 
@@ -819,6 +845,8 @@ public class Main {
 ```
 
 `x`는 가장 가까운 **지역 변수**(30), `this.x`는 **자기 클래스의 필드**(20), `super.x`는 **부모 클래스의 필드**(10)입니다.
+
+![C 객체 안의 부모 필드 x = 10(super.x), 자기 필드 x = 20(this.x), show()의 지역 변수 x = 30(x)](/assets/img/posts/2026-12-12-oa-42-name-scopes.svg){: width="640" height="306" }
 
 **예시 5 — 배열을 돌려주는 static 메소드**
 
@@ -852,6 +880,8 @@ public class Main {
 ```
 
 main()이 static이므로, 객체를 만들지 않고 바로 부르려면 `make()`도 **static**이어야 합니다.
+
+![make()가 돌려준 배열 {0, 2, 4, 6, 8}에서 i = 1, 3일 때 r[1] = 2, r[3] = 6을 출력하고 i = 5에서 끝나는 모습](/assets/img/posts/2026-12-12-oa-42-make-array.svg){: width="640" height="266" }
 
 
 # 7. 확인 문제

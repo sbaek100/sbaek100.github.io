@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 300" width="700" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="350.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">접근 통제 세 가지 — 누가 권한을 정하는가</text>
+  <rect x="20" y="52" width="212" height="230" rx="8" fill="#ffffff" stroke="#244F83" stroke-width="1.6"/>
+  <text xml:space="preserve" x="126" y="78" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">DAC 임의</text>
+  <text xml:space="preserve" x="126" y="98" font-size="12" fill="#5B6B7F" text-anchor="middle">소유자가 정함</text>
+  <rect x="248" y="52" width="212" height="230" rx="8" fill="#ffffff" stroke="#e03131" stroke-width="1.6"/>
+  <text xml:space="preserve" x="354" y="78" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold">MAC 강제</text>
+  <text xml:space="preserve" x="354" y="98" font-size="12" fill="#5B6B7F" text-anchor="middle">시스템이 등급으로</text>
+  <rect x="476" y="52" width="212" height="230" rx="8" fill="#ffffff" stroke="#2F7D4F" stroke-width="1.6"/>
+  <text xml:space="preserve" x="582" y="78" font-size="15" fill="#2F7D4F" text-anchor="middle" font-weight="bold">RBAC 역할 기반</text>
+  <text xml:space="preserve" x="582" y="98" font-size="12" fill="#5B6B7F" text-anchor="middle">역할에 권한</text>
+  <circle cx="70" cy="127.0" r="7.0" fill="#244F83" stroke="none" stroke-width="1.5"/>
+  <path d="M58.0,150.0 Q58.0,135.0 70,135.0 Q82.0,135.0 82.0,150.0 Z" fill="#244F83"/>
+  <text xml:space="preserve" x="70" y="166" font-size="12" fill="#244F83" text-anchor="middle">소유자</text>
+  <line x1="92" y1="138" x2="160" y2="138" stroke="#244F83" stroke-width="1.6" marker-end="url(#ab)"/>
+  <text xml:space="preserve" x="126" y="130" font-size="11" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">GRANT</text>
+  <circle cx="180" cy="127.0" r="7.0" fill="#5B6B7F" stroke="none" stroke-width="1.5"/>
+  <path d="M168.0,150.0 Q168.0,135.0 180,135.0 Q192.0,135.0 192.0,150.0 Z" fill="#5B6B7F"/>
+  <text xml:space="preserve" x="180" y="166" font-size="12" fill="#5B6B7F" text-anchor="middle">다른 사용자</text>
+  <text xml:space="preserve" x="126" y="210" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">판단 기준: 신원</text>
+  <text xml:space="preserve" x="126" y="234" font-size="12" fill="#5B6B7F" text-anchor="middle">유연하지만</text>
+  <text xml:space="preserve" x="126" y="252" font-size="12" fill="#5B6B7F" text-anchor="middle">권한이 퍼질 수 있음</text>
+  <rect x="268" y="106" width="80" height="24" rx="6" fill="#FDECEC" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="308.0" y="122.32" font-size="12" fill="#1F2D3D" text-anchor="middle">3 일급비밀</text>
+  <rect x="268" y="134" width="80" height="24" rx="6" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="308.0" y="150.32" font-size="12" fill="#1F2D3D" text-anchor="middle">2 비밀</text>
+  <rect x="268" y="162" width="80" height="24" rx="6" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="308.0" y="178.32" font-size="12" fill="#1F2D3D" text-anchor="middle">1 공개</text>
+  <circle cx="408" cy="127.0" r="7.0" fill="#e03131" stroke="none" stroke-width="1.5"/>
+  <path d="M396.0,150.0 Q396.0,135.0 408,135.0 Q420.0,135.0 420.0,150.0 Z" fill="#e03131"/>
+  <text xml:space="preserve" x="408" y="166" font-size="12" fill="#e03131" text-anchor="middle">사용자 등급 2</text>
+  <text xml:space="preserve" x="354" y="210" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">판단 기준: 보안 등급</text>
+  <text xml:space="preserve" x="354" y="234" font-size="12" fill="#5B6B7F" text-anchor="middle">엄격함</text>
+  <text xml:space="preserve" x="354" y="252" font-size="12" fill="#5B6B7F" text-anchor="middle">군사·정부 기관</text>
+  <circle cx="506" cy="125.6" r="5.6000000000000005" fill="#5B6B7F" stroke="none" stroke-width="1.5"/>
+  <path d="M496.4,144.0 Q496.4,132.0 506,132.0 Q515.6,132.0 515.6,144.0 Z" fill="#5B6B7F"/>
+  <circle cx="506" cy="153.6" r="5.6000000000000005" fill="#5B6B7F" stroke="none" stroke-width="1.5"/>
+  <path d="M496.4,172.0 Q496.4,160.0 506,160.0 Q515.6,160.0 515.6,172.0 Z" fill="#5B6B7F"/>
+  <rect x="552" y="124" width="60" height="30" rx="6" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="582.0" y="143.32" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">clerk</text>
+  <line x1="518" y1="132" x2="550" y2="139" stroke="#5B6B7F" stroke-width="1.2"/>
+  <line x1="518" y1="160" x2="550" y2="141" stroke="#5B6B7F" stroke-width="1.2"/>
+  <line x1="614" y1="139" x2="642" y2="124" stroke="#5B6B7F" stroke-width="1.2"/>
+  <line x1="614" y1="139" x2="642" y2="156" stroke="#5B6B7F" stroke-width="1.2"/>
+  <rect x="642" y="114" width="39.1" height="22" rx="4" fill="#B77A3E" stroke="#B77A3E" stroke-width="1"/>
+  <text xml:space="preserve" x="661.55" y="128.96" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">권한</text>
+  <rect x="642" y="146" width="39.1" height="22" rx="4" fill="#B77A3E" stroke="#B77A3E" stroke-width="1"/>
+  <text xml:space="preserve" x="661.55" y="160.96" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">권한</text>
+  <text xml:space="preserve" x="582" y="210" font-size="13" fill="#2F7D4F" text-anchor="middle" font-weight="bold">판단 기준: 역할(직무)</text>
+  <text xml:space="preserve" x="582" y="234" font-size="12" fill="#5B6B7F" text-anchor="middle">인사이동이 잦은</text>
+  <text xml:space="preserve" x="582" y="252" font-size="12" fill="#5B6B7F" text-anchor="middle">기업에 적합</text>
+</svg>

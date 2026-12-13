@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 270" width="690" height="270" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="345" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">입력 마스크: 입력 모양을 강제한다</text>
+  <text xml:space="preserve" x="20" y="76" font-size="12" fill="#5B6B7F" text-anchor="start">마스크</text>
+  <rect x="80" y="56" width="26" height="30" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="93" y="76.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0</text>
+  <rect x="108" y="56" width="26" height="30" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="121" y="76.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0</text>
+  <rect x="136" y="56" width="26" height="30" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="149" y="76.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0</text>
+  <rect x="164" y="56" width="26" height="30" rx="2" fill="#ffffff" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="177" y="76.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">-</text>
+  <rect x="192" y="56" width="26" height="30" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="205" y="76.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0</text>
+  <rect x="220" y="56" width="26" height="30" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="233" y="76.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0</text>
+  <rect x="248" y="56" width="26" height="30" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="261" y="76.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0</text>
+  <rect x="276" y="56" width="26" height="30" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="289" y="76.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0</text>
+  <rect x="304" y="56" width="26" height="30" rx="2" fill="#ffffff" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="317" y="76.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">-</text>
+  <rect x="332" y="56" width="26" height="30" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="345" y="76.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0</text>
+  <rect x="360" y="56" width="26" height="30" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="373" y="76.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0</text>
+  <rect x="388" y="56" width="26" height="30" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="401" y="76.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0</text>
+  <rect x="416" y="56" width="26" height="30" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="429" y="76.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0</text>
+  <text xml:space="preserve" x="460" y="76" font-size="14" fill="#1F2D3D" text-anchor="start">입력 01012345678</text>
+  <text xml:space="preserve" x="460" y="100" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold">→ 표시 010-1234-5678</text>
+  <text xml:space="preserve" x="80" y="124" font-size="12" fill="#5B6B7F" text-anchor="start">0 = 숫자 필수 11자리 → 모두 입력해야 함</text>
+  <text xml:space="preserve" x="20" y="170" font-size="12" fill="#5B6B7F" text-anchor="start">마스크</text>
+  <rect x="80" y="150" width="26" height="30" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="93" y="170.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">&gt;</text>
+  <rect x="108" y="150" width="26" height="30" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="121" y="170.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">L</text>
+  <rect x="136" y="150" width="26" height="30" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="149" y="170.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">L</text>
+  <rect x="164" y="150" width="26" height="30" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="177" y="170.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0</text>
+  <rect x="192" y="150" width="26" height="30" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="205" y="170.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0</text>
+  <text xml:space="preserve" x="236" y="170" font-size="14" fill="#1F2D3D" text-anchor="start">입력 ab12</text>
+  <text xml:space="preserve" x="236" y="194" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold">→ 표시 AB12</text>
+  <text xml:space="preserve" x="80" y="218" font-size="12" fill="#5B6B7F" text-anchor="start">&gt; = 대문자로, L = 영문자 필수, 0 = 숫자 필수</text>
+  <text xml:space="preserve" x="20" y="252" font-size="12" fill="#5B6B7F" text-anchor="start">자리에 맞지 않는 글자(0 자리에 문자, L 자리에 숫자)는 입력이 거부된다</text>
+</svg>

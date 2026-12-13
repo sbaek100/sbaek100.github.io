@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" width="680" height="320" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">C언어: B 언어를 개량해 UNIX를 만든 중급 언어</text>
+  <rect x="14" y="44" width="370" height="260" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="199" y="68" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">탄생</text>
+  <rect x="40" y="92" width="130" height="54" rx="4" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="105" y="114" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold">B 언어</text>
+  <text xml:space="preserve" x="105" y="134" font-size="13" fill="#5B6B7F" text-anchor="middle">켄 톰슨</text>
+  <line x1="172" y1="119" x2="222" y2="119" stroke="#244F83" stroke-width="2.2" marker-end="url(#ahb)"/>
+  <text xml:space="preserve" x="197" y="110" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">개량</text>
+  <rect x="224" y="84" width="140" height="70" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="2"/>
+  <text xml:space="preserve" x="294" y="108" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">C언어</text>
+  <text xml:space="preserve" x="294" y="128" font-size="12" fill="#1F2D3D" text-anchor="middle">1972년 벨 연구소</text>
+  <text xml:space="preserve" x="294" y="145" font-size="12" fill="#1F2D3D" text-anchor="middle">데니스 리치</text>
+  <line x1="294" y1="156" x2="294" y2="196" stroke="#244F83" stroke-width="2.2" marker-end="url(#ahb)"/>
+  <text xml:space="preserve" x="300" y="182" font-size="12" fill="#244F83" text-anchor="start" font-weight="bold">작성</text>
+  <rect x="224" y="198" width="140" height="40" rx="4" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="294" y="223.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">UNIX 운영체제</text>
+  <text xml:space="preserve" x="199" y="266" font-size="13" fill="#5B6B7F" text-anchor="middle">컴파일러 방식 · 포인터 · 높은 이식성</text>
+  <text xml:space="preserve" x="199" y="288" font-size="13" fill="#5B6B7F" text-anchor="middle">함수 단위 구조적 프로그래밍</text>
+  <rect x="396" y="44" width="270" height="260" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="531" y="68" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">언어 수준</text>
+  <rect x="420" y="84" width="222" height="44" rx="4" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="531" y="104" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">고급 언어</text>
+  <text xml:space="preserve" x="531" y="121" font-size="12" fill="#5B6B7F" text-anchor="middle">Java, Python</text>
+  <rect x="420" y="136" width="222" height="44" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="2"/>
+  <text xml:space="preserve" x="531" y="156" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">중급 언어: C</text>
+  <text xml:space="preserve" x="531" y="173" font-size="12" fill="#5B6B7F" text-anchor="middle">고급 + 하드웨어 직접 제어</text>
+  <rect x="420" y="188" width="222" height="44" rx="4" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="531" y="208" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">어셈블리어</text>
+  <text xml:space="preserve" x="531" y="225" font-size="12" fill="#5B6B7F" text-anchor="middle">저급 언어</text>
+  <rect x="420" y="240" width="222" height="44" rx="4" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="531" y="260" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">기계어</text>
+  <text xml:space="preserve" x="531" y="277" font-size="12" fill="#5B6B7F" text-anchor="middle">0과 1</text>
+  <text xml:space="preserve" x="410" y="96" font-size="11" fill="#9BAABD" text-anchor="end">사람</text>
+  <text xml:space="preserve" x="410" y="280" font-size="11" fill="#9BAABD" text-anchor="end">기계</text>
+</svg>

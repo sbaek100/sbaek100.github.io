@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 360" width="680" height="360" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">c = a++ + --b; 와 c = a-- - b++; 추적 (a = 5, b = 3)</text>
+  <rect x="14" y="50" width="652" height="140" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <circle cx="38" cy="75" r="12" fill="#244F83"/>
+  <text xml:space="preserve" x="38" y="80.04" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
+  <text xml:space="preserve" x="58" y="80" font-size="16" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">c = a++ + --b;</text>
+  <text xml:space="preserve" x="58" y="108" font-size="13" fill="#5B6B7F" text-anchor="start">식에 쓰는 값: a++ → 5(지금 값), --b → 2(먼저 감소)</text>
+  <text xml:space="preserve" x="58" y="134" font-size="15" text-anchor="start"><tspan fill="#1F2D3D" font-family="'Consolas','D2Coding',monospace">c = </tspan><tspan fill="#e03131" font-weight="bold" font-family="'Consolas','D2Coding',monospace">5 + 2 = 7</tspan></text>
+  <text xml:space="preserve" x="58" y="162" font-size="12" fill="#9BAABD" text-anchor="start">문장이 끝난 뒤 증감이 반영됨</text>
+  <rect x="430" y="106" width="64" height="40" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="447.28" y="132.12" font-size="14" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">5</text>
+  <line x1="441.43" y1="127.64" x2="453.13" y2="127.64" stroke="#8A96A6" stroke-width="1.6"/>
+  <text xml:space="preserve" x="474.8" y="132.12" font-size="17" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">6</text>
+  <text xml:space="preserve" x="462" y="99" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a</text>
+  <rect x="506" y="106" width="64" height="40" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="523.28" y="132.12" font-size="14" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">3</text>
+  <line x1="517.43" y1="127.64" x2="529.13" y2="127.64" stroke="#8A96A6" stroke-width="1.6"/>
+  <text xml:space="preserve" x="550.8" y="132.12" font-size="17" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">2</text>
+  <text xml:space="preserve" x="538" y="99" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">b</text>
+  <rect x="582" y="106" width="64" height="40" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="599.28" y="132.12" font-size="14" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">?</text>
+  <line x1="593.43" y1="127.64" x2="605.13" y2="127.64" stroke="#8A96A6" stroke-width="1.6"/>
+  <text xml:space="preserve" x="626.8" y="132.12" font-size="17" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">7</text>
+  <text xml:space="preserve" x="614" y="99" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">c</text>
+  <text xml:space="preserve" x="544" y="174" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">출력 6 2 7</text>
+  <rect x="14" y="200" width="652" height="140" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <circle cx="38" cy="225" r="12" fill="#244F83"/>
+  <text xml:space="preserve" x="38" y="230.04" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+  <text xml:space="preserve" x="58" y="230" font-size="16" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">c = a-- - b++;</text>
+  <text xml:space="preserve" x="58" y="258" font-size="13" fill="#5B6B7F" text-anchor="start">식에 쓰는 값: a-- → 6(지금 값), b++ → 2(지금 값)</text>
+  <text xml:space="preserve" x="58" y="284" font-size="15" text-anchor="start"><tspan fill="#1F2D3D" font-family="'Consolas','D2Coding',monospace">c = </tspan><tspan fill="#e03131" font-weight="bold" font-family="'Consolas','D2Coding',monospace">6 - 2 = 4</tspan></text>
+  <text xml:space="preserve" x="58" y="312" font-size="12" fill="#9BAABD" text-anchor="start">문장이 끝난 뒤 증감이 반영됨</text>
+  <rect x="430" y="256" width="64" height="40" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="447.28" y="282.12" font-size="14" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">6</text>
+  <line x1="441.43" y1="277.64" x2="453.13" y2="277.64" stroke="#8A96A6" stroke-width="1.6"/>
+  <text xml:space="preserve" x="474.8" y="282.12" font-size="17" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">5</text>
+  <text xml:space="preserve" x="462" y="249" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a</text>
+  <rect x="506" y="256" width="64" height="40" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="523.28" y="282.12" font-size="14" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">2</text>
+  <line x1="517.43" y1="277.64" x2="529.13" y2="277.64" stroke="#8A96A6" stroke-width="1.6"/>
+  <text xml:space="preserve" x="550.8" y="282.12" font-size="17" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">3</text>
+  <text xml:space="preserve" x="538" y="249" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">b</text>
+  <rect x="582" y="256" width="64" height="40" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="599.28" y="282.12" font-size="14" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">7</text>
+  <line x1="593.43" y1="277.64" x2="605.13" y2="277.64" stroke="#8A96A6" stroke-width="1.6"/>
+  <text xml:space="preserve" x="626.8" y="282.12" font-size="17" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">4</text>
+  <text xml:space="preserve" x="614" y="249" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">c</text>
+  <text xml:space="preserve" x="544" y="324" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">출력 5 3 4</text>
+</svg>

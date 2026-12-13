@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 390" width="680" height="390" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">순환 복잡도: 흐름 그래프의 노드 7개, 화살표 8개</text>
+  <line x1="200" y1="81" x2="200" y2="105" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <circle cx="214" cy="94" r="9" fill="#FFFFFF" stroke="#B77A3E" stroke-width="1.2"/>
+  <text xml:space="preserve" x="214" y="98" font-size="11" fill="#B77A3E" text-anchor="middle" font-weight="bold">1</text>
+  <line x1="200" y1="141" x2="110" y2="169" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <circle cx="141" cy="156" r="9" fill="#FFFFFF" stroke="#B77A3E" stroke-width="1.2"/>
+  <text xml:space="preserve" x="141" y="160" font-size="11" fill="#B77A3E" text-anchor="middle" font-weight="bold">2</text>
+  <line x1="200" y1="141" x2="290" y2="169" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <circle cx="259" cy="156" r="9" fill="#FFFFFF" stroke="#B77A3E" stroke-width="1.2"/>
+  <text xml:space="preserve" x="259" y="160" font-size="11" fill="#B77A3E" text-anchor="middle" font-weight="bold">3</text>
+  <line x1="110" y1="205" x2="200" y2="233" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <circle cx="141" cy="220" r="9" fill="#FFFFFF" stroke="#B77A3E" stroke-width="1.2"/>
+  <text xml:space="preserve" x="141" y="224" font-size="11" fill="#B77A3E" text-anchor="middle" font-weight="bold">4</text>
+  <line x1="290" y1="205" x2="200" y2="233" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <circle cx="259" cy="220" r="9" fill="#FFFFFF" stroke="#B77A3E" stroke-width="1.2"/>
+  <text xml:space="preserve" x="259" y="224" font-size="11" fill="#B77A3E" text-anchor="middle" font-weight="bold">5</text>
+  <path d="M262,258 C320,264 330,270 360,283" fill="none" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <circle cx="330" cy="264" r="9" fill="#FFFFFF" stroke="#B77A3E" stroke-width="1.2"/>
+  <text xml:space="preserve" x="330" y="268" font-size="11" fill="#B77A3E" text-anchor="middle" font-weight="bold">6</text>
+  <path d="M400,283 C410,240 320,212 264,246" fill="none" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <circle cx="392" cy="232" r="9" fill="#FFFFFF" stroke="#B77A3E" stroke-width="1.2"/>
+  <text xml:space="preserve" x="392" y="236" font-size="11" fill="#B77A3E" text-anchor="middle" font-weight="bold">7</text>
+  <line x1="200" y1="269" x2="200" y2="333" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <circle cx="214" cy="302" r="9" fill="#FFFFFF" stroke="#B77A3E" stroke-width="1.2"/>
+  <text xml:space="preserve" x="214" y="306" font-size="11" fill="#B77A3E" text-anchor="middle" font-weight="bold">8</text>
+  <rect x="168.75" y="48" width="62.5" height="32" rx="16" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="200" y="69.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">x = 5</text>
+  <rect x="157.2" y="108" width="85.6" height="32" rx="16" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="200" y="129.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">if x &gt; 0</text>
+  <rect x="78.75" y="172" width="62.5" height="32" rx="16" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="110" y="193.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">y = 1</text>
+  <rect x="258.75" y="172" width="62.5" height="32" rx="16" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="290" y="193.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">y = 2</text>
+  <rect x="141.8" y="236" width="116.4" height="32" rx="16" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="200" y="257.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">while y &lt; 10</text>
+  <rect x="323.35" y="284" width="93.3" height="32" rx="16" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="370" y="305.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">y = y * 2</text>
+  <rect x="157.2" y="336" width="85.6" height="32" rx="16" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="200" y="357.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">print(y)</text>
+  <rect x="440" y="60" width="225" height="190" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="552" y="88" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">노드 N = 7</text>
+  <text xml:space="preserve" x="552" y="112" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">화살표 E = 8 (주황 번호)</text>
+  <text xml:space="preserve" x="552" y="146" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold">V(G) = E − N + 2</text>
+  <text xml:space="preserve" x="552" y="168" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold">= 8 − 7 + 2 = 3</text>
+  <text xml:space="preserve" x="552" y="202" font-size="14" fill="#1F2D3D" text-anchor="middle">조건(if, while) 2개 + 1</text>
+  <text xml:space="preserve" x="552" y="226" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold">= 3</text>
+  <text xml:space="preserve" x="552" y="290" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">독립 경로 3개를 테스트</text>
+  <text xml:space="preserve" x="552" y="318" font-size="13" fill="#5B6B7F" text-anchor="middle">주황 칸 = 조건(판단) 노드</text>
+</svg>

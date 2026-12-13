@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" width="600" height="200" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="300" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">F4 키를 누를 때마다 바뀌는 참조 형식</text>
+  <rect x="20" y="62" width="110" height="56" rx="6" fill="#F4F6F8" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="75" y="85.36" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold">A1</text>
+  <text xml:space="preserve" x="75" y="106.16" font-size="12" fill="#5B6B7F" text-anchor="middle">상대</text>
+  <line x1="132" y1="90" x2="163" y2="90" stroke="#B77A3E" stroke-width="2" marker-end="url(#ao)"/>
+  <text xml:space="preserve" x="147" y="82" font-size="11" fill="#B77A3E" text-anchor="middle" font-weight="bold">F4</text>
+  <rect x="165" y="62" width="110" height="56" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="220" y="85.36" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">$A$1</text>
+  <text xml:space="preserve" x="220" y="106.16" font-size="12" fill="#5B6B7F" text-anchor="middle">절대</text>
+  <line x1="277" y1="90" x2="308" y2="90" stroke="#B77A3E" stroke-width="2" marker-end="url(#ao)"/>
+  <text xml:space="preserve" x="292" y="82" font-size="11" fill="#B77A3E" text-anchor="middle" font-weight="bold">F4</text>
+  <rect x="310" y="62" width="110" height="56" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="365" y="85.36" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">A$1</text>
+  <text xml:space="preserve" x="365" y="106.16" font-size="12" fill="#5B6B7F" text-anchor="middle">행만 고정</text>
+  <line x1="422" y1="90" x2="453" y2="90" stroke="#B77A3E" stroke-width="2" marker-end="url(#ao)"/>
+  <text xml:space="preserve" x="437" y="82" font-size="11" fill="#B77A3E" text-anchor="middle" font-weight="bold">F4</text>
+  <rect x="455" y="62" width="110" height="56" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="510" y="85.36" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">$A1</text>
+  <text xml:space="preserve" x="510" y="106.16" font-size="12" fill="#5B6B7F" text-anchor="middle">열만 고정</text>
+  <path d="M520,120 C520,158 75,158 75,122" fill="none" stroke="#B77A3E" stroke-width="2" marker-end="url(#ao)"/>
+  <text xml:space="preserve" x="300" y="186" font-size="12" fill="#B77A3E" text-anchor="middle" font-weight="bold">F4 → 처음(A1)으로 돌아옴</text>
+</svg>

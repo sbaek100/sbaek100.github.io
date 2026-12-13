@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 380" width="660" height="380" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="330" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">sum_to(0)이 실행되는 순간의 스택(위가 가장 최근)</text>
+  <rect x="60" y="56" width="330" height="50" rx="3" fill="#FCE8D8" stroke="#e03131" stroke-width="2.2"/>
+  <text xml:space="preserve" x="74" y="78" font-size="15" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">sum_to(0)</text>
+  <text xml:space="preserve" x="74" y="98" font-size="12" fill="#5B6B7F" text-anchor="start">복귀: sum_to(1)로</text>
+  <text xml:space="preserve" x="260" y="78" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">n = 0</text>
+  <text xml:space="preserve" x="404" y="86" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold">0을 반환</text>
+  <rect x="60" y="110" width="330" height="50" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="74" y="132" font-size="15" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">sum_to(1)</text>
+  <text xml:space="preserve" x="74" y="152" font-size="12" fill="#5B6B7F" text-anchor="start">복귀: sum_to(2)로</text>
+  <text xml:space="preserve" x="260" y="132" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">n = 1</text>
+  <text xml:space="preserve" x="404" y="140" font-size="14" fill="#5B6B7F" text-anchor="start">1 + ? 대기</text>
+  <rect x="60" y="164" width="330" height="50" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="74" y="186" font-size="15" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">sum_to(2)</text>
+  <text xml:space="preserve" x="74" y="206" font-size="12" fill="#5B6B7F" text-anchor="start">복귀: sum_to(3)로</text>
+  <text xml:space="preserve" x="260" y="186" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">n = 2</text>
+  <text xml:space="preserve" x="404" y="194" font-size="14" fill="#5B6B7F" text-anchor="start">2 + ? 대기</text>
+  <rect x="60" y="218" width="330" height="50" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="74" y="240" font-size="15" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">sum_to(3)</text>
+  <text xml:space="preserve" x="74" y="260" font-size="12" fill="#5B6B7F" text-anchor="start">복귀: main으로</text>
+  <text xml:space="preserve" x="260" y="240" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">n = 3</text>
+  <text xml:space="preserve" x="404" y="248" font-size="14" fill="#5B6B7F" text-anchor="start">3 + ? 대기</text>
+  <rect x="60" y="272" width="330" height="40" rx="3" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="225" y="298" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">main</text>
+  <text xml:space="preserve" x="52" y="86" font-size="13" fill="#e03131" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">top</text>
+  <path d="M510,96 C540,104 540,116 512,124" fill="none" stroke="#244F83" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahb)"/>
+  <text xml:space="preserve" x="544" y="115" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0</text>
+  <path d="M510,150 C540,158 540,170 512,178" fill="none" stroke="#244F83" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahb)"/>
+  <text xml:space="preserve" x="544" y="169" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">1</text>
+  <path d="M510,204 C540,212 540,224 512,232" fill="none" stroke="#244F83" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahb)"/>
+  <text xml:space="preserve" x="544" y="223" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">3</text>
+  <path d="M510,258 C540,266 540,288 512,296" fill="none" stroke="#244F83" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahb)"/>
+  <text xml:space="preserve" x="544" y="284" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">6</text>
+  <text xml:space="preserve" x="330" y="340" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">복귀할 때 위에서부터 하나씩 사라지며 0 → 1 → 3 → 6을 돌려준다</text>
+  <text xml:space="preserve" x="330" y="364" font-size="13" fill="#5B6B7F" text-anchor="middle">같은 함수라도 호출마다 자기만의 n을 가진 레코드가 따로 생긴다</text>
+</svg>

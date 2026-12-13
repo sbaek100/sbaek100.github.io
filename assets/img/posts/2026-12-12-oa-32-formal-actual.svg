@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="320" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">실매개변수와 형식 매개변수는 순서대로 짝지어진다</text>
+  <text xml:space="preserve" x="60" y="80" font-size="14" fill="#5B6B7F" text-anchor="start" font-weight="bold">호출하는 곳</text>
+  <text xml:space="preserve" x="60" y="110" font-size="20" text-anchor="start"><tspan fill="#1F2D3D" font-family="'Consolas','D2Coding',monospace">total = add(</tspan><tspan fill="#e03131" font-weight="bold" font-family="'Consolas','D2Coding',monospace">x</tspan><tspan fill="#1F2D3D" font-family="'Consolas','D2Coding',monospace">, </tspan><tspan fill="#e03131" font-weight="bold" font-family="'Consolas','D2Coding',monospace">5</tspan><tspan fill="#1F2D3D" font-family="'Consolas','D2Coding',monospace">);</tspan></text>
+  <text xml:space="preserve" x="60" y="168" font-size="14" fill="#5B6B7F" text-anchor="start" font-weight="bold">정의하는 곳</text>
+  <text xml:space="preserve" x="60" y="198" font-size="20" text-anchor="start"><tspan fill="#1F2D3D" font-family="'Consolas','D2Coding',monospace">int add(int </tspan><tspan fill="#244F83" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a</tspan><tspan fill="#1F2D3D" font-family="'Consolas','D2Coding',monospace">, int </tspan><tspan fill="#244F83" font-weight="bold" font-family="'Consolas','D2Coding',monospace">b</tspan><tspan fill="#1F2D3D" font-family="'Consolas','D2Coding',monospace">)</tspan></text>
+  <path d="M197.5,116 C197.5,150 197.5,150 197.5,180" fill="none" stroke="#B77A3E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+  <path d="M230.5,116 C230.5,150 274.5,150 274.5,180" fill="none" stroke="#B77A3E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+  <text xml:space="preserve" x="420" y="100" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold">실매개변수(Actual)</text>
+  <text xml:space="preserve" x="420" y="120" font-size="13" fill="#5B6B7F" text-anchor="start">실제로 넘겨주는 값·변수</text>
+  <text xml:space="preserve" x="420" y="188" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">형식 매개변수(Formal)</text>
+  <text xml:space="preserve" x="420" y="208" font-size="13" fill="#5B6B7F" text-anchor="start">값을 받을 자리(이름)</text>
+  <text xml:space="preserve" x="320" y="238" font-size="13" fill="#5B6B7F" text-anchor="middle">첫째는 첫째끼리, 둘째는 둘째끼리. 어떻게 연결하느냐가 매개변수 전달 방식(3절)</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 250" width="680" height="250" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">CREATE TABLE STUDENT 실행 결과 — 데이터 없는 빈 틀과 제약 조건</text>
+  <rect x="30" y="70" width="110" height="32" rx="0" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="85.0" y="91.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">sno</text>
+  <rect x="140" y="70" width="110" height="32" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="195.0" y="91.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">name</text>
+  <rect x="250" y="70" width="110" height="32" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="305.0" y="91.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">year</text>
+  <rect x="360" y="70" width="110" height="32" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="415.0" y="91.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">dept</text>
+  <rect x="30" y="102" width="110" height="32" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="85.0" y="123.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace"></text>
+  <rect x="140" y="102" width="110" height="32" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="195.0" y="123.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace"></text>
+  <rect x="250" y="102" width="110" height="32" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="305.0" y="123.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace"></text>
+  <rect x="360" y="102" width="110" height="32" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="415.0" y="123.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace"></text>
+  <rect x="34" y="150" width="102" height="24" rx="12" fill="#ffffff" stroke="#e03131" stroke-width="1.5"/>
+  <text xml:space="preserve" x="85.0" y="166.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">PRIMARY KEY</text>
+  <rect x="34" y="180" width="102" height="24" rx="12" fill="#ffffff" stroke="#e03131" stroke-width="1.5"/>
+  <text xml:space="preserve" x="85.0" y="196.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">NOT NULL</text>
+  <rect x="144" y="150" width="102" height="24" rx="12" fill="#ffffff" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="195.0" y="166.32" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">NOT NULL</text>
+  <rect x="254" y="150" width="102" height="24" rx="12" fill="#ffffff" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="305.0" y="166.32" font-size="12" fill="#B77A3E" text-anchor="middle" font-weight="bold">DEFAULT 1</text>
+  <rect x="254" y="180" width="102" height="24" rx="12" fill="#ffffff" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="305.0" y="196.32" font-size="12" fill="#B77A3E" text-anchor="middle" font-weight="bold">CHECK 1~4</text>
+  <rect x="364" y="150" width="102" height="24" rx="12" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="415.0" y="166.32" font-size="12" fill="#5B6B7F" text-anchor="middle" font-weight="bold">NULL 허용</text>
+  <text xml:space="preserve" x="500" y="90" font-size="12" fill="#5B6B7F" text-anchor="start">INT</text>
+  <text xml:space="preserve" x="500" y="110" font-size="12" fill="#5B6B7F" text-anchor="start">VARCHAR(20)</text>
+  <text xml:space="preserve" x="490" y="82" font-size="12" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="490" y="64" width="180" height="120" rx="8" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="502" y="86" font-size="12" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">sno   INT</text>
+  <text xml:space="preserve" x="502" y="108" font-size="12" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">name  VARCHAR(20)</text>
+  <text xml:space="preserve" x="502" y="130" font-size="12" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">year  INT</text>
+  <text xml:space="preserve" x="502" y="152" font-size="12" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">dept  VARCHAR(10)</text>
+  <text xml:space="preserve" x="580" y="176" font-size="12" fill="#5B6B7F" text-anchor="middle">자료형</text>
+  <text xml:space="preserve" x="340" y="236" font-size="13" fill="#5B6B7F" text-anchor="middle">학번 = 기본키, 이름 = 필수, 학년 = 기본값 1·1~4만, 학과 = 비워도 됨</text>
+</svg>

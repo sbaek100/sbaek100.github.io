@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" width="640" height="200" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="320" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">a = 3, b = 10: 참 쪽을 고른 뒤 %x로 출력</text>
+  <path d="M110,75 L175,100 L110,125 L45,100 Z" fill="#FFF6EC" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="110" y="105.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">b &gt; 5 ?</text>
+  <text xml:space="preserve" x="110" y="146" font-size="13" fill="#2B8A3E" text-anchor="middle" font-weight="bold">10 &gt; 5 참</text>
+  <rect x="220" y="62" width="120" height="36" rx="4" fill="#EAF6EC" stroke="#2B8A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="280" y="85.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a + b = 13</text>
+  <rect x="220" y="112" width="120" height="36" rx="4" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.5"/>
+  <text xml:space="preserve" x="280" y="135.04" font-size="14" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">b - a = 7</text>
+  <path d="M175,92 L200,80 L218,80" fill="none" stroke="#2B8A3E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahn)"/>
+  <path d="M175,108 L200,130 L218,130" fill="none" stroke="#9BAABD" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahg)"/>
+  <line x1="342" y1="80" x2="392" y2="80" stroke="#2B8A3E" stroke-width="2.2" marker-end="url(#ahn)"/>
+  <rect x="396" y="62" width="90" height="36" rx="4" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="441" y="85.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">%x</text>
+  <line x1="488" y1="80" x2="530" y2="80" stroke="#e03131" stroke-width="2.2" marker-end="url(#ahr)"/>
+  <text xml:space="preserve" x="560" y="87" font-size="22" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">d</text>
+  <text xml:space="preserve" x="441" y="124" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">13 = 16진수 d</text>
+  <text xml:space="preserve" x="320" y="186" font-size="13" fill="#5B6B7F" text-anchor="middle">b가 4라면 거짓 → b - a = 1 → 1 출력</text>
+</svg>

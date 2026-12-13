@@ -22,7 +22,7 @@ mermaid: false
 | 3. 일반 집합 연산자 | 합집합·교집합·차집합·교차곱의 결과와 차수·카디널리티는 어떻게 되는가 |
 | 4. 관계 해석 | 관계 해석은 관계 대수와 무엇이 다른가 |
 
-> <b style="color:#e03131">붉은 글씨</b>는 2026년 1·2회 필기 기출에 나온 키워드입니다. 시험 직전에는 붉은 글씨부터 외웁니다.
+> <b style="color:#e03131">붉은 글씨</b>는 2026년 필기 기출(1·2회 문제지)과 2026년 1~3회 응시 후기에서 확인한 키워드입니다. 시험 직전에는 붉은 글씨부터 외웁니다.
 {: .prompt-danger }
 
 
@@ -49,6 +49,8 @@ mermaid: false
 | 일반 집합 연산자 | **Intersection**(교집합) | **∩** | 양쪽에 **모두 있는** 튜플 |
 | 일반 집합 연산자 | **Difference**(차집합) | **−** | 한쪽에만 있는 튜플 |
 | 일반 집합 연산자 | **Cartesian Product**(교차곱) | **×** | 두 릴레이션 튜플의 **모든 조합(순서쌍)** |
+
+![관계 대수 연산자 여덟 가지: 순수 관계 연산자 σ·π·⋈·÷와 일반 집합 연산자 ∪·∩·−·×](/assets/img/posts/2026-12-12-oa-19-operator-tree.svg){: width="700" height="270" }
 
 > 순수 관계 연산자는 **"S·P·J·D"** (Select, Project, Join, Division) 네 가지뿐입니다. **Cartesian Product(×)는 일반 집합 연산자**이므로 "순수 관계 연산자가 아닌 것"으로 자주 출제됩니다.
 {: .prompt-tip }
@@ -121,12 +123,16 @@ pi <attribute list> (R)      e.g.  π name, dept (STUDENT)
 | 전자과 |
 | 영문과 |
 
+![π 학과 (학생)에서 전자과가 두 번 나오므로 하나만 남아 튜플이 4개에서 3개가 된다](/assets/img/posts/2026-12-12-oa-19-project-dedup.svg){: width="620" height="220" }
+
 **예 3 — 연산 이어 붙이기** — π 이름 (σ 학과='전자과' (학생)) : 먼저 σ로 전자과 학생을 고른 뒤(2.1절 예 1), 그 결과에서 이름 열만 뽑습니다. 괄호 안쪽부터 계산합니다.
 
 | 이름 |
 |---|
 | 이두리 |
 | 박세찬 |
+
+![π 이름 (σ 학과='전자과' (학생))은 먼저 σ로 전자과 두 행을 고르고, 그 결과 릴레이션에서 π로 이름 열을 뽑는다](/assets/img/posts/2026-12-12-oa-19-chain.svg){: width="700" height="260" }
 
 > **σ는 행(가로, 수평), π는 열(세로, 수직)** 입니다. SQL로 바꾸면 σ의 조건은 `WHERE` 절, π의 속성 목록은 `SELECT` 다음에 쓰는 열 이름에 해당합니다.
 {: .prompt-tip }
@@ -181,7 +187,11 @@ SELECT DISTINCT name FROM student WHERE dept = 'EE';
 | **동등 조인(Equi Join)** | 세타 조인 중 **=** 조건으로 연결. 공통 속성이 두 번 나옴 |
 | **자연 조인(Natural Join)** | 동등 조인에서 **중복된 공통 속성을 하나 제거** |
 
+![동등 조인은 학생.학과와 학과.학과를 모두 남겨 차수가 6이고, 자연 조인은 공통 속성을 하나 제거해 차수가 5이다. 자연 조인 ⊂ 동등 조인 ⊂ 세타 조인](/assets/img/posts/2026-12-12-oa-19-equi-vs-natural.svg){: width="700" height="300" }
+
 **[참고] 외부 조인(Outer Join)** — 위 예에서 짝이 없어 빠진 s104 최네모처럼, 조인 조건에 맞지 않는 튜플도 결과에 남기고 빈 칸을 널(Null)로 채우는 조인입니다. SQL의 `LEFT OUTER JOIN` 등이 여기에 해당하며 21번에서 다룹니다.
+
+![학생 LEFT OUTER JOIN 학과: 짝이 없는 s104 최네모도 남고 건물 칸은 널로 채워진다](/assets/img/posts/2026-12-12-oa-19-outer-join.svg){: width="680" height="250" }
 
 ## 2.4 Division
 
@@ -220,6 +230,8 @@ SELECT DISTINCT name FROM student WHERE dept = 'EE';
 | {DB} | s101, s102, s103 | 세 학생 모두 DB를 수강 |
 | {DB, OS, NW} | s101 | 세 과목을 모두 들은 학생은 s101뿐 |
 
+![수강 ÷ 필수1({DB, OS}): DB와 OS를 모두 수강한 s101·s103만 남고 과목 속성은 빠지며, 나누는 릴레이션이 바뀌면 결과도 달라진다](/assets/img/posts/2026-12-12-oa-19-division.svg){: width="700" height="330" }
+
 > Division의 결과에는 **나누는 릴레이션의 속성이 빠진** 나머지 속성만 남습니다. "R ÷ S의 결과 속성 = R의 속성 − S의 속성"입니다.
 {: .prompt-tip }
 
@@ -236,6 +248,8 @@ SELECT DISTINCT name FROM student WHERE dept = 'EE';
 | <b style="color:#e03131">교차곱(Cartesian Product)</b> | × | 두 릴레이션의 튜플들의 교차곱(순서쌍) |
 
 **[참고] 합병 가능(Union Compatible)** — 합집합·교집합·차집합은 두 릴레이션의 **차수(속성 수)가 같고, 대응하는 속성의 도메인이 같아야** 계산할 수 있습니다. 교차곱(×)에는 이 조건이 필요 없습니다.
+
+![합병 가능 조건: 차수와 대응 속성의 도메인이 같은 R과 S는 합집합·교집합·차집합이 가능하고, 차수가 다른 T(예시)와는 불가능하다](/assets/img/posts/2026-12-12-oa-19-union-compatible.svg){: width="680" height="230" }
 
 ## 3.1 합집합·교집합·차집합
 
@@ -327,6 +341,8 @@ SELECT DISTINCT name FROM student WHERE dept = 'EE';
 | s102 | 이두리 | OS | 운영체제 |
 | s102 | 이두리 | NW | 네트워크 |
 
+![R의 두 튜플이 S의 세 튜플과 하나씩 모두 짝지어져 R × S는 차수 4, 카디널리티 6이 된다](/assets/img/posts/2026-12-12-oa-19-cartesian.svg){: width="700" height="330" }
+
 **예 2 — 숫자로 계산하기**
 
 > 릴레이션 R은 차수가 3, 카디널리티가 4이고, 릴레이션 S는 차수가 5, 카디널리티가 6이다. R × S의 차수와 카디널리티는?
@@ -336,6 +352,8 @@ SELECT DISTINCT name FROM student WHERE dept = 'EE';
 
 > 교차곱은 **"속성은 더하고, 튜플은 곱한다"** 입니다. 반대로(속성을 곱하고 튜플을 더하는) 계산하는 실수가 많습니다. 참고로 **조인은 교차곱에서 조건에 맞는 튜플만 고른 것**(σ 조건 (R × S))과 같습니다.
 {: .prompt-tip }
+
+![학생 × 학과의 12개 조합 중 학과 값이 같은 3개만 고르면 조인 결과가 된다](/assets/img/posts/2026-12-12-oa-19-join-as-product.svg){: width="700" height="250" }
 
 
 # 4. 관계 해석
@@ -373,6 +391,8 @@ Domain calculus: { (s, n, d, y) | (s, n, d, y) ∈ STUDENT ∧ d = 'EE' }
 ```
 
 튜플 관계 해석은 **튜플 변수**(t)를, 도메인 관계 해석은 **도메인 변수**(s, n, d, y 각각 속성값)를 사용한다는 점이 다릅니다. 같은 질의를 관계 대수로는 σ 학과='전자과' (학생)이라는 **연산**으로 씁니다.
+
+![같은 질의를 관계 대수는 연산 순서(σ 학과='전자과' (학생))로, 관계 해석은 원하는 조건(STUDENT에 속하고 dept가 'EE'인 튜플 t)으로 쓴다](/assets/img/posts/2026-12-12-oa-19-algebra-vs-calculus.svg){: width="700" height="270" }
 
 
 # 5. 확인 문제

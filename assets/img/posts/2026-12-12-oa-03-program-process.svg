@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 250" width="660" height="250" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="330" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">프로그램(디스크, 정적)이 주기억장치에 올라와 CPU를 받으면 프로세스(동적)</text>
+  <rect x="20" y="60" width="170" height="130" rx="8" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="105" y="82" font-size="13" fill="#5B6B7F" text-anchor="middle" font-weight="bold">디스크</text>
+  <rect x="40" y="98" width="130" height="70" rx="6" fill="#ffffff" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="105" y="128.32" font-size="12" fill="#1F2D3D" text-anchor="middle">editor.exe</text>
+  <text xml:space="preserve" x="105" y="146.32" font-size="12" fill="#1F2D3D" text-anchor="middle">(프로그램)</text>
+  <line x1="192" y1="133" x2="250" y2="133" stroke="#B77A3E" stroke-width="2" marker-end="url(#ao)"/>
+  <text xml:space="preserve" x="221" y="122" font-size="11" fill="#B77A3E" text-anchor="middle" font-weight="bold">적재</text>
+  <rect x="254" y="50" width="230" height="160" rx="8" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="369" y="72" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">주기억장치</text>
+  <rect x="272" y="86" width="120" height="100" rx="6" fill="#ffffff" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="332" y="120.32" font-size="12" fill="#1F2D3D" text-anchor="middle">프로세스</text>
+  <text xml:space="preserve" x="332" y="140.32" font-size="12" fill="#1F2D3D" text-anchor="middle">실행 중</text>
+  <text xml:space="preserve" x="332" y="160.32" font-size="12" fill="#1F2D3D" text-anchor="middle">(코드·데이터)</text>
+  <rect x="402" y="100" width="70" height="72" rx="6" fill="#FFE8CC" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="437" y="121.96" font-size="11" fill="#1F2D3D" text-anchor="middle">PCB</text>
+  <text xml:space="preserve" x="437" y="139.96" font-size="11" fill="#1F2D3D" text-anchor="middle">PID</text>
+  <text xml:space="preserve" x="437" y="157.96" font-size="11" fill="#1F2D3D" text-anchor="middle">상태…</text>
+  <line x1="486" y1="133" x2="546" y2="133" stroke="#244F83" stroke-width="1.8" marker-end="url(#ab)" marker-start="url(#ab)"/>
+  <rect x="550" y="103" width="90" height="60" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="595" y="138.4" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold">CPU</text>
+  <text xml:space="preserve" x="105" y="216" font-size="12" fill="#5B6B7F" text-anchor="middle">레시피(요리책)</text>
+  <text xml:space="preserve" x="369" y="230" font-size="12" fill="#5B6B7F" text-anchor="middle">레시피대로 지금 요리하는 과정</text>
+</svg>

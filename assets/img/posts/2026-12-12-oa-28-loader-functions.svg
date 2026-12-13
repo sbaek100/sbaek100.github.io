@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" width="680" height="330" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">로더의 네 가지 기능: 할·연·재·적 (주소는 예시)</text>
+  <circle cx="29" cy="60" r="11" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="29" y="64.32" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
+  <text xml:space="preserve" x="47" y="65" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold">할당</text>
+  <text xml:space="preserve" x="90" y="88" font-size="12" fill="#5B6B7F" text-anchor="middle">공간 확보</text>
+  <rect x="45" y="100" width="90" height="200" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="41" y="112" font-size="10" fill="#5B6B7F" text-anchor="end">주기억</text>
+  <rect x="45" y="150" width="90" height="100" rx="0" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.8" stroke-dasharray="5 4"/>
+  <text xml:space="preserve" x="90" y="204" font-size="12" fill="#B77A3E" text-anchor="middle" font-weight="bold">빈 공간</text>
+  <text xml:space="preserve" x="41" y="162" font-size="11" fill="#5B6B7F" text-anchor="end" font-family="'Consolas','D2Coding',monospace">3000</text>
+  <line x1="167" y1="200" x2="179" y2="200" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <circle cx="195" cy="60" r="11" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="195" y="64.32" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+  <text xml:space="preserve" x="213" y="65" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold">연결</text>
+  <text xml:space="preserve" x="256" y="88" font-size="12" fill="#5B6B7F" text-anchor="middle">외부 참조 → 실제 주소</text>
+  <rect x="211" y="100" width="90" height="200" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="207" y="112" font-size="10" fill="#5B6B7F" text-anchor="end">주기억</text>
+  <rect x="211" y="150" width="90" height="100" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+  <text xml:space="preserve" x="207" y="162" font-size="11" fill="#5B6B7F" text-anchor="end" font-family="'Consolas','D2Coding',monospace">3000</text>
+  <text xml:space="preserve" x="256" y="186" font-size="12" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">call printf</text>
+  <text xml:space="preserve" x="256" y="208" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">call 5000</text>
+  <text xml:space="preserve" x="256" y="232" font-size="10" fill="#5B6B7F" text-anchor="middle">(printf 주소)</text>
+  <line x1="333" y1="200" x2="345" y2="200" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <circle cx="361" cy="60" r="11" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="361" y="64.32" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <text xml:space="preserve" x="379" y="65" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold">재배치</text>
+  <text xml:space="preserve" x="422" y="88" font-size="12" fill="#5B6B7F" text-anchor="middle">주소를 3000 기준으로</text>
+  <rect x="377" y="100" width="90" height="200" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="373" y="112" font-size="10" fill="#5B6B7F" text-anchor="end">주기억</text>
+  <rect x="377" y="150" width="90" height="100" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+  <text xml:space="preserve" x="373" y="162" font-size="11" fill="#5B6B7F" text-anchor="end" font-family="'Consolas','D2Coding',monospace">3000</text>
+  <text xml:space="preserve" x="422" y="186" font-size="12" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">0012</text>
+  <text xml:space="preserve" x="422" y="208" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">3012</text>
+  <text xml:space="preserve" x="422" y="232" font-size="11" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">+3000</text>
+  <line x1="499" y1="200" x2="511" y2="200" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <circle cx="527" cy="60" r="11" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="527" y="64.32" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">4</text>
+  <text xml:space="preserve" x="545" y="65" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold">적재</text>
+  <text xml:space="preserve" x="588" y="88" font-size="12" fill="#5B6B7F" text-anchor="middle">실제로 배치</text>
+  <rect x="543" y="100" width="90" height="200" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="539" y="112" font-size="10" fill="#5B6B7F" text-anchor="end">주기억</text>
+  <rect x="543" y="150" width="90" height="100" rx="0" fill="#D3E3F7" stroke="#244F83" stroke-width="1.6"/>
+  <text xml:space="preserve" x="539" y="162" font-size="11" fill="#5B6B7F" text-anchor="end" font-family="'Consolas','D2Coding',monospace">3000</text>
+  <text xml:space="preserve" x="588" y="186" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold">명령</text>
+  <text xml:space="preserve" x="588" y="208" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold">자료</text>
+  <text xml:space="preserve" x="588" y="232" font-size="11" fill="#2B8A3E" text-anchor="middle" font-weight="bold">배치 완료</text>
+  <text xml:space="preserve" x="340" y="322" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">"번역(Compile)"은 로더의 기능이 아니라 컴파일러의 일</text>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 360" width="680" height="360" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">날짜는 일련번호(1900-01-01 = 1)로 저장되어 빼고 더할 수 있다</text>
+  <line x1="30" y1="92" x2="650" y2="92" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <circle cx="50" cy="92" r="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="50" y="76" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold">1900-01-01</text>
+  <text xml:space="preserve" x="50" y="118" font-size="13" fill="#244F83" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">1</text>
+  <circle cx="330" cy="92" r="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="330" y="76" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold">2026-12-12 (A1)</text>
+  <text xml:space="preserve" x="330" y="118" font-size="13" fill="#244F83" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">46368</text>
+  <circle cx="470" cy="92" r="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="470" y="76" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold">2026-12-25</text>
+  <text xml:space="preserve" x="470" y="118" font-size="13" fill="#244F83" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">46381</text>
+  <circle cx="610" cy="92" r="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="610" y="76" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold">2027-03-22</text>
+  <text xml:space="preserve" x="610" y="118" font-size="13" fill="#244F83" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">46468</text>
+  <text xml:space="preserve" x="190" y="96" font-size="16" fill="#5B6B7F" text-anchor="middle">· · ·</text>
+  <path d="M330,130 C360,156 440,156 470,130" fill="none" stroke="#e03131" stroke-width="1.6" marker-end="url(#ar)"/>
+  <text xml:space="preserve" x="400" y="168" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">46381 − 46368 = 13일</text>
+  <path d="M324,130 C250,262 600,252 608,130" fill="none" stroke="#B77A3E" stroke-width="1.6" stroke-dasharray="5 3" marker-end="url(#ao)"/>
+  <text xml:space="preserve" x="590" y="230" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">=A1+100 (100일 뒤)</text>
+  <text xml:space="preserve" x="20" y="252" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold">WEEKDAY(A1) — A1 = 2026-12-12(토)</text>
+  <rect x="150" y="264" width="60" height="26" rx="3" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="180" y="281.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">일</text>
+  <text xml:space="preserve" x="180" y="310" font-size="14" fill="#244F83" text-anchor="middle">1</text>
+  <text xml:space="preserve" x="180" y="336" font-size="14" fill="#B77A3E" text-anchor="middle">7</text>
+  <rect x="220" y="264" width="60" height="26" rx="3" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="250" y="281.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">월</text>
+  <text xml:space="preserve" x="250" y="310" font-size="14" fill="#244F83" text-anchor="middle">2</text>
+  <text xml:space="preserve" x="250" y="336" font-size="14" fill="#B77A3E" text-anchor="middle">1</text>
+  <rect x="290" y="264" width="60" height="26" rx="3" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="320" y="281.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">화</text>
+  <text xml:space="preserve" x="320" y="310" font-size="14" fill="#244F83" text-anchor="middle">3</text>
+  <text xml:space="preserve" x="320" y="336" font-size="14" fill="#B77A3E" text-anchor="middle">2</text>
+  <rect x="360" y="264" width="60" height="26" rx="3" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="390" y="281.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">수</text>
+  <text xml:space="preserve" x="390" y="310" font-size="14" fill="#244F83" text-anchor="middle">4</text>
+  <text xml:space="preserve" x="390" y="336" font-size="14" fill="#B77A3E" text-anchor="middle">3</text>
+  <rect x="430" y="264" width="60" height="26" rx="3" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="460" y="281.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">목</text>
+  <text xml:space="preserve" x="460" y="310" font-size="14" fill="#244F83" text-anchor="middle">5</text>
+  <text xml:space="preserve" x="460" y="336" font-size="14" fill="#B77A3E" text-anchor="middle">4</text>
+  <rect x="500" y="264" width="60" height="26" rx="3" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="530" y="281.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">금</text>
+  <text xml:space="preserve" x="530" y="310" font-size="14" fill="#244F83" text-anchor="middle">6</text>
+  <text xml:space="preserve" x="530" y="336" font-size="14" fill="#B77A3E" text-anchor="middle">5</text>
+  <rect x="570" y="264" width="60" height="26" rx="3" fill="#FFE8CC" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="600" y="281.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">토</text>
+  <text xml:space="preserve" x="600" y="310" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">7</text>
+  <text xml:space="preserve" x="600" y="336" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">6</text>
+  <text xml:space="preserve" x="20" y="310" font-size="13" fill="#244F83" text-anchor="start">기본(1): 일=1</text>
+  <text xml:space="preserve" x="20" y="336" font-size="13" fill="#B77A3E" text-anchor="start">인수 2: 월=1</text>
+</svg>

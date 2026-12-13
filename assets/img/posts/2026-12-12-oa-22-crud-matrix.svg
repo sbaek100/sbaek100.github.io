@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" width="640" height="290" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="320.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">CRUD 매트릭스 — 빈 C 칸으로 빠진 프로세스를 찾는다</text>
+  <rect x="150" y="60" width="110" height="34" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="205.0" y="82" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">MEMBER</text>
+  <rect x="260" y="60" width="110" height="34" rx="0" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="315.0" y="82" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">PRODUCT</text>
+  <rect x="370" y="60" width="110" height="34" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="425.0" y="82" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">ORDERS</text>
+  <rect x="40" y="94" width="110" height="34" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="95" y="116" font-size="13" fill="#1F2D3D" text-anchor="middle">회원 가입</text>
+  <rect x="150" y="94" width="110" height="34" rx="0" fill="#E6F4EA" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="205.0" y="116" font-size="15" fill="#2F7D4F" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">C</text>
+  <rect x="260" y="94" width="110" height="34" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="370" y="94" width="110" height="34" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="40" y="128" width="110" height="34" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="95" y="150" font-size="13" fill="#1F2D3D" text-anchor="middle">상품 조회</text>
+  <rect x="150" y="128" width="110" height="34" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="260" y="128" width="110" height="34" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="315.0" y="150" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">R</text>
+  <rect x="370" y="128" width="110" height="34" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="40" y="162" width="110" height="34" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="95" y="184" font-size="13" fill="#1F2D3D" text-anchor="middle">주문하기</text>
+  <rect x="150" y="162" width="110" height="34" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="205.0" y="184" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">R</text>
+  <rect x="260" y="162" width="110" height="34" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="315.0" y="184" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">R, U</text>
+  <rect x="370" y="162" width="110" height="34" rx="0" fill="#E6F4EA" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="425.0" y="184" font-size="15" fill="#2F7D4F" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">C</text>
+  <rect x="40" y="196" width="110" height="34" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="95" y="218" font-size="13" fill="#1F2D3D" text-anchor="middle">주문 취소</text>
+  <rect x="150" y="196" width="110" height="34" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="260" y="196" width="110" height="34" rx="0" fill="#FCE8D8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="315.0" y="218" font-size="15" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">U</text>
+  <rect x="370" y="196" width="110" height="34" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="425.0" y="218" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">D</text>
+  <rect x="40" y="230" width="110" height="34" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="95" y="252" font-size="13" fill="#1F2D3D" text-anchor="middle">회원 탈퇴</text>
+  <rect x="150" y="230" width="110" height="34" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="205.0" y="252" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">D</text>
+  <rect x="260" y="230" width="110" height="34" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="370" y="230" width="110" height="34" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="425.0" y="252" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">R</text>
+  <rect x="260" y="60" width="110" height="204" rx="0" fill="none" stroke="#e03131" stroke-width="2.4"/>
+  <text xml:space="preserve" x="315.0" y="286" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">C 없음 → '상품 등록' 누락</text>
+  <text xml:space="preserve" x="560" y="120" font-size="13" fill="#2F7D4F" text-anchor="middle" font-weight="bold">C 생성</text>
+  <text xml:space="preserve" x="560" y="144" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">R 읽기</text>
+  <text xml:space="preserve" x="560" y="168" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">U 갱신</text>
+  <text xml:space="preserve" x="560" y="192" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">D 삭제</text>
+</svg>

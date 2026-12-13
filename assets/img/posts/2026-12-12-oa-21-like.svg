@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" width="700" height="330" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="350.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">LIKE 패턴 — % 는 0개 이상, _ 는 정확히 1글자</text>
+  <text xml:space="preserve" x="80" y="66" font-size="13" fill="#5B6B7F" text-anchor="middle" font-weight="bold">패턴</text>
+  <text xml:space="preserve" x="200" y="66" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">Kim</text>
+  <text xml:space="preserve" x="282" y="66" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">Lee</text>
+  <text xml:space="preserve" x="364" y="66" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">Park</text>
+  <text xml:space="preserve" x="446" y="66" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">Choi</text>
+  <text xml:space="preserve" x="528" y="66" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">Jung</text>
+  <text xml:space="preserve" x="610" y="66" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">Han</text>
+  <rect x="30" y="78" width="110" height="34" rx="6" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="85.0" y="100.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">'K%'</text>
+  <rect x="164" y="80" width="72" height="30" rx="4" fill="#E6F4EA" stroke="#2F7D4F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="187.0" y="101" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">K</text>
+  <text xml:space="preserve" x="200.0" y="101" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">i</text>
+  <text xml:space="preserve" x="213.0" y="101" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">m</text>
+  <rect x="246" y="80" width="72" height="30" rx="4" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="282" y="101" font-size="12" fill="#9BAABD" text-anchor="middle">—</text>
+  <rect x="328" y="80" width="72" height="30" rx="4" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="364" y="101" font-size="12" fill="#9BAABD" text-anchor="middle">—</text>
+  <rect x="410" y="80" width="72" height="30" rx="4" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="446" y="101" font-size="12" fill="#9BAABD" text-anchor="middle">—</text>
+  <rect x="492" y="80" width="72" height="30" rx="4" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="528" y="101" font-size="12" fill="#9BAABD" text-anchor="middle">—</text>
+  <rect x="574" y="80" width="72" height="30" rx="4" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="610" y="101" font-size="12" fill="#9BAABD" text-anchor="middle">—</text>
+  <rect x="30" y="122" width="110" height="34" rx="6" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="85.0" y="144.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">'%n'</text>
+  <rect x="164" y="124" width="72" height="30" rx="4" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="200" y="145" font-size="12" fill="#9BAABD" text-anchor="middle">—</text>
+  <rect x="246" y="124" width="72" height="30" rx="4" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="282" y="145" font-size="12" fill="#9BAABD" text-anchor="middle">—</text>
+  <rect x="328" y="124" width="72" height="30" rx="4" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="364" y="145" font-size="12" fill="#9BAABD" text-anchor="middle">—</text>
+  <rect x="410" y="124" width="72" height="30" rx="4" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="446" y="145" font-size="12" fill="#9BAABD" text-anchor="middle">—</text>
+  <rect x="492" y="124" width="72" height="30" rx="4" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="528" y="145" font-size="12" fill="#9BAABD" text-anchor="middle">—</text>
+  <rect x="574" y="124" width="72" height="30" rx="4" fill="#E6F4EA" stroke="#2F7D4F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="597.0" y="145" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">H</text>
+  <text xml:space="preserve" x="610.0" y="145" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">a</text>
+  <text xml:space="preserve" x="623.0" y="145" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">n</text>
+  <rect x="30" y="166" width="110" height="34" rx="6" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="85.0" y="188.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">'%o%'</text>
+  <rect x="164" y="168" width="72" height="30" rx="4" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="200" y="189" font-size="12" fill="#9BAABD" text-anchor="middle">—</text>
+  <rect x="246" y="168" width="72" height="30" rx="4" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="282" y="189" font-size="12" fill="#9BAABD" text-anchor="middle">—</text>
+  <rect x="328" y="168" width="72" height="30" rx="4" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="364" y="189" font-size="12" fill="#9BAABD" text-anchor="middle">—</text>
+  <rect x="410" y="168" width="72" height="30" rx="4" fill="#E6F4EA" stroke="#2F7D4F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="426.5" y="189" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">C</text>
+  <text xml:space="preserve" x="439.5" y="189" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">h</text>
+  <text xml:space="preserve" x="452.5" y="189" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">o</text>
+  <text xml:space="preserve" x="465.5" y="189" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">i</text>
+  <rect x="492" y="168" width="72" height="30" rx="4" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="528" y="189" font-size="12" fill="#9BAABD" text-anchor="middle">—</text>
+  <rect x="574" y="168" width="72" height="30" rx="4" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="610" y="189" font-size="12" fill="#9BAABD" text-anchor="middle">—</text>
+  <rect x="30" y="210" width="110" height="34" rx="6" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="85.0" y="232.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">'_a%'</text>
+  <rect x="164" y="212" width="72" height="30" rx="4" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="200" y="233" font-size="12" fill="#9BAABD" text-anchor="middle">—</text>
+  <rect x="246" y="212" width="72" height="30" rx="4" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="282" y="233" font-size="12" fill="#9BAABD" text-anchor="middle">—</text>
+  <rect x="328" y="212" width="72" height="30" rx="4" fill="#E6F4EA" stroke="#2F7D4F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="344.5" y="233" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">P</text>
+  <text xml:space="preserve" x="357.5" y="233" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a</text>
+  <text xml:space="preserve" x="370.5" y="233" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">r</text>
+  <text xml:space="preserve" x="383.5" y="233" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">k</text>
+  <rect x="410" y="212" width="72" height="30" rx="4" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="446" y="233" font-size="12" fill="#9BAABD" text-anchor="middle">—</text>
+  <rect x="492" y="212" width="72" height="30" rx="4" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="528" y="233" font-size="12" fill="#9BAABD" text-anchor="middle">—</text>
+  <rect x="574" y="212" width="72" height="30" rx="4" fill="#E6F4EA" stroke="#2F7D4F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="597.0" y="233" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">H</text>
+  <text xml:space="preserve" x="610.0" y="233" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a</text>
+  <text xml:space="preserve" x="623.0" y="233" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">n</text>
+  <rect x="30" y="254" width="110" height="34" rx="6" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="85.0" y="276.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">'____'</text>
+  <rect x="164" y="256" width="72" height="30" rx="4" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="200" y="277" font-size="12" fill="#9BAABD" text-anchor="middle">—</text>
+  <rect x="246" y="256" width="72" height="30" rx="4" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="282" y="277" font-size="12" fill="#9BAABD" text-anchor="middle">—</text>
+  <rect x="328" y="256" width="72" height="30" rx="4" fill="#E6F4EA" stroke="#2F7D4F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="344.5" y="277" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">P</text>
+  <text xml:space="preserve" x="357.5" y="277" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a</text>
+  <text xml:space="preserve" x="370.5" y="277" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">r</text>
+  <text xml:space="preserve" x="383.5" y="277" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">k</text>
+  <rect x="410" y="256" width="72" height="30" rx="4" fill="#E6F4EA" stroke="#2F7D4F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="426.5" y="277" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">C</text>
+  <text xml:space="preserve" x="439.5" y="277" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">h</text>
+  <text xml:space="preserve" x="452.5" y="277" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">o</text>
+  <text xml:space="preserve" x="465.5" y="277" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">i</text>
+  <rect x="492" y="256" width="72" height="30" rx="4" fill="#E6F4EA" stroke="#2F7D4F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="508.5" y="277" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">J</text>
+  <text xml:space="preserve" x="521.5" y="277" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">u</text>
+  <text xml:space="preserve" x="534.5" y="277" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">n</text>
+  <text xml:space="preserve" x="547.5" y="277" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">g</text>
+  <rect x="574" y="256" width="72" height="30" rx="4" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="610" y="277" font-size="12" fill="#9BAABD" text-anchor="middle">—</text>
+  <text xml:space="preserve" x="350" y="312" font-size="13" fill="#5B6B7F" text-anchor="middle">한글: 성이 홍 → '홍%',  홍으로 시작하는 세 글자 → '홍__'</text>
+</svg>

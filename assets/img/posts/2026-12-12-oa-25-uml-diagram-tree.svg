@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 392" width="700" height="392" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="350" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">UML 다이어그램의 분류</text>
+  <rect x="270" y="44" width="160" height="36" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="350" y="67.4" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">UML 다이어그램</text>
+  <path d="M350,80 V96 H135 V108" fill="none" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <path d="M350,80 V96 H435 V108" fill="none" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <rect x="35" y="110" width="200" height="34" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="135" y="132.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">구조적(정적) 다이어그램</text>
+  <rect x="335" y="110" width="200" height="34" rx="6" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="435" y="132.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">행위(동적) 다이어그램</text>
+  <path d="M55,144 V173 H75" fill="none" stroke="#9BAABD" stroke-width="1.2"/>
+  <rect x="75" y="160" width="150" height="26" rx="6" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="150" y="177.68" font-size="13" fill="#1F2D3D" text-anchor="middle">클래스</text>
+  <path d="M55,144 V207 H75" fill="none" stroke="#9BAABD" stroke-width="1.2"/>
+  <rect x="75" y="194" width="150" height="26" rx="6" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="150" y="211.68" font-size="13" fill="#1F2D3D" text-anchor="middle">객체</text>
+  <path d="M55,144 V241 H75" fill="none" stroke="#9BAABD" stroke-width="1.2"/>
+  <rect x="75" y="228" width="150" height="26" rx="6" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="150" y="245.68" font-size="13" fill="#1F2D3D" text-anchor="middle">복합체 구조</text>
+  <path d="M55,144 V275 H75" fill="none" stroke="#9BAABD" stroke-width="1.2"/>
+  <rect x="75" y="262" width="150" height="26" rx="6" fill="#FFFFFF" stroke="#e03131" stroke-width="1.8"/>
+  <text xml:space="preserve" x="150" y="279.68" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">배치</text>
+  <path d="M55,144 V309 H75" fill="none" stroke="#9BAABD" stroke-width="1.2"/>
+  <rect x="75" y="296" width="150" height="26" rx="6" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="150" y="313.68" font-size="13" fill="#1F2D3D" text-anchor="middle">컴포넌트</text>
+  <path d="M55,144 V343 H75" fill="none" stroke="#9BAABD" stroke-width="1.2"/>
+  <rect x="75" y="330" width="150" height="26" rx="6" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="150" y="347.68" font-size="13" fill="#1F2D3D" text-anchor="middle">패키지</text>
+  <path d="M355,144 V173 H375" fill="none" stroke="#9BAABD" stroke-width="1.2"/>
+  <rect x="375" y="160" width="130" height="26" rx="6" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="440" y="177.68" font-size="13" fill="#1F2D3D" text-anchor="middle">유스케이스</text>
+  <path d="M355,144 V207 H375" fill="none" stroke="#9BAABD" stroke-width="1.2"/>
+  <rect x="375" y="194" width="130" height="26" rx="6" fill="#FFFFFF" stroke="#e03131" stroke-width="1.8"/>
+  <text xml:space="preserve" x="440" y="211.68" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">활동</text>
+  <path d="M355,144 V241 H375" fill="none" stroke="#9BAABD" stroke-width="1.2"/>
+  <rect x="375" y="228" width="130" height="26" rx="6" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="440" y="245.68" font-size="13" fill="#1F2D3D" text-anchor="middle">상태 머신</text>
+  <path d="M355,144 V275 H375" fill="none" stroke="#9BAABD" stroke-width="1.2"/>
+  <rect x="375" y="262" width="130" height="26" rx="6" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="440" y="279.68" font-size="13" fill="#1F2D3D" text-anchor="middle">컬레보레이션</text>
+  <path d="M355,144 V309 H375" fill="none" stroke="#9BAABD" stroke-width="1.2"/>
+  <rect x="375" y="296" width="130" height="26" rx="6" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="440" y="313.68" font-size="13" fill="#1F2D3D" text-anchor="middle">상호작용</text>
+  <path d="M505,309 H525 V240 H540" fill="none" stroke="#9BAABD" stroke-width="1.2"/>
+  <rect x="540" y="228" width="130" height="24" rx="6" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="605" y="244.68" font-size="13" fill="#1F2D3D" text-anchor="middle">순차</text>
+  <path d="M505,309 H525 V272 H540" fill="none" stroke="#9BAABD" stroke-width="1.2"/>
+  <rect x="540" y="260" width="130" height="24" rx="6" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="605" y="276.68" font-size="13" fill="#1F2D3D" text-anchor="middle">상호작용 개요</text>
+  <path d="M505,309 H525 V304 H540" fill="none" stroke="#9BAABD" stroke-width="1.2"/>
+  <rect x="540" y="292" width="130" height="24" rx="6" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="605" y="308.68" font-size="13" fill="#1F2D3D" text-anchor="middle">통신</text>
+  <path d="M505,309 H525 V336 H540" fill="none" stroke="#9BAABD" stroke-width="1.2"/>
+  <rect x="540" y="324" width="130" height="24" rx="6" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="605" y="340.68" font-size="13" fill="#1F2D3D" text-anchor="middle">타이밍</text>
+  <text xml:space="preserve" x="605" y="214" font-size="12" fill="#5B6B7F" text-anchor="middle">상호작용 다이어그램</text>
+  <text xml:space="preserve" x="350" y="382" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">붉은 칸: 배치는 구조적, 활동은 행위(자주 출제)</text>
+</svg>

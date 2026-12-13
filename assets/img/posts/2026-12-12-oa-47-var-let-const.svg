@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 270" width="660" height="270" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="330.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">var는 함수 단위, let·const는 블록 { } 단위로 보인다 (예시)</text>
+  <rect x="20" y="56" width="400" height="196" rx="6" fill="#FBFCFD" stroke="#9BAABD" stroke-width="1.2"/>
+  <path d="M20,76 V62 Q20,56 26,56 H164.90000000000003 V76 Z" fill="#244F83"/>
+  <text xml:space="preserve" x="92.45000000000002" y="71" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">function test() {</text>
+  <text xml:space="preserve" x="44" y="100" font-size="14" fill="#B77A3E" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">var a = 1;</text>
+  <rect x="44" y="116" width="250" height="80" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text xml:space="preserve" x="56" y="136" font-size="12" fill="#5B6B7F" text-anchor="start" font-family="'Consolas','D2Coding',monospace">if (true) {</text>
+  <text xml:space="preserve" x="68" y="158" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">let b = 2;</text>
+  <text xml:space="preserve" x="68" y="182" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">const c = 3;</text>
+  <text xml:space="preserve" x="44" y="228" font-size="12" fill="#e03131" text-anchor="start" font-weight="bold">b, c는 여기서 ReferenceError</text>
+  <text xml:space="preserve" x="310" y="160" font-size="12" fill="#244F83" text-anchor="start" font-weight="bold">블록 범위</text>
+  <text xml:space="preserve" x="310" y="100" font-size="12" fill="#B77A3E" text-anchor="start" font-weight="bold">a는 함수 안</text>
+  <text xml:space="preserve" x="310" y="116" font-size="12" fill="#B77A3E" text-anchor="start">어디서나 보임</text>
+  <text xml:space="preserve" x="444" y="76" font-size="12" fill="#5B6B7F" text-anchor="start" font-weight="bold">키워드</text>
+  <text xml:space="preserve" x="530" y="76" font-size="12" fill="#5B6B7F" text-anchor="start" font-weight="bold">재대입</text>
+  <text xml:space="preserve" x="596" y="76" font-size="12" fill="#5B6B7F" text-anchor="start" font-weight="bold">범위</text>
+  <text xml:space="preserve" x="444" y="104" font-size="15" fill="#B77A3E" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">var</text>
+  <text xml:space="preserve" x="546" y="104" font-size="15" fill="#2F7D4F" text-anchor="middle" font-weight="bold">O</text>
+  <text xml:space="preserve" x="596" y="104" font-size="13" fill="#1F2D3D" text-anchor="start">함수</text>
+  <text xml:space="preserve" x="444" y="138" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">let</text>
+  <text xml:space="preserve" x="546" y="138" font-size="15" fill="#2F7D4F" text-anchor="middle" font-weight="bold">O</text>
+  <text xml:space="preserve" x="596" y="138" font-size="13" fill="#1F2D3D" text-anchor="start">블록</text>
+  <text xml:space="preserve" x="444" y="172" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">const</text>
+  <text xml:space="preserve" x="546" y="172" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold">X</text>
+  <text xml:space="preserve" x="596" y="172" font-size="13" fill="#1F2D3D" text-anchor="start">블록</text>
+  <text xml:space="preserve" x="444" y="220" font-size="12" fill="#5B6B7F" text-anchor="start">var는 선언 전 사용 시 undefined</text>
+  <text xml:space="preserve" x="444" y="240" font-size="12" fill="#5B6B7F" text-anchor="start">let·const는 ReferenceError</text>
+</svg>

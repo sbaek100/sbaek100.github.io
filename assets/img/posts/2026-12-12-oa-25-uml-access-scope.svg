@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">UML 접근 제어자가 허용하는 범위</text>
+  <rect x="170" y="50" width="100" height="200" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="220" y="72" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">해당 클래스</text>
+  <rect x="270" y="50" width="110" height="200" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="325" y="72" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">같은 패키지</text>
+  <text xml:space="preserve" x="325" y="90" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">의 클래스</text>
+  <rect x="380" y="50" width="140" height="200" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="450" y="72" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">다른 패키지의</text>
+  <text xml:space="preserve" x="450" y="90" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">하위 클래스</text>
+  <rect x="520" y="50" width="140" height="200" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="590" y="72" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">그 밖의 모든</text>
+  <text xml:space="preserve" x="590" y="90" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">클래스</text>
+  <text xml:space="preserve" x="30" y="132" font-size="20" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">-</text>
+  <text xml:space="preserve" x="54" y="131" font-size="15" fill="#9BAABD" text-anchor="start" font-weight="bold">private</text>
+  <rect x="176" y="116" width="88" height="24" rx="12" fill="#9BAABD" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="256" y="133" font-size="12" fill="#FFFFFF" text-anchor="end" font-weight="bold">접근 가능</text>
+  <text xml:space="preserve" x="30" y="170" font-size="20" fill="#7F9CC0" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">~</text>
+  <text xml:space="preserve" x="54" y="169" font-size="15" fill="#7F9CC0" text-anchor="start" font-weight="bold">package</text>
+  <rect x="176" y="154" width="198" height="24" rx="12" fill="#7F9CC0" stroke="#7F9CC0" stroke-width="1"/>
+  <text xml:space="preserve" x="366" y="171" font-size="12" fill="#FFFFFF" text-anchor="end" font-weight="bold">접근 가능</text>
+  <text xml:space="preserve" x="30" y="208" font-size="20" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">#</text>
+  <text xml:space="preserve" x="54" y="207" font-size="15" fill="#B77A3E" text-anchor="start" font-weight="bold">protected</text>
+  <rect x="176" y="192" width="338" height="24" rx="12" fill="#B77A3E" stroke="#B77A3E" stroke-width="1"/>
+  <text xml:space="preserve" x="506" y="209" font-size="12" fill="#FFFFFF" text-anchor="end" font-weight="bold">접근 가능</text>
+  <text xml:space="preserve" x="30" y="246" font-size="20" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">+</text>
+  <text xml:space="preserve" x="54" y="245" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold">public</text>
+  <rect x="176" y="230" width="478" height="24" rx="12" fill="#244F83" stroke="#244F83" stroke-width="1"/>
+  <text xml:space="preserve" x="646" y="247" font-size="12" fill="#FFFFFF" text-anchor="end" font-weight="bold">접근 가능</text>
+  <text xml:space="preserve" x="340" y="284" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">아래로 갈수록 넓어진다:  -  &lt;  ~  &lt;  #  &lt;  +</text>
+</svg>

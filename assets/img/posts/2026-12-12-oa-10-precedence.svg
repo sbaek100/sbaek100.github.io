@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 280" width="680" height="280" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">연산 순서: 괄호 → 지수 → 곱셈·나눗셈 → 덧셈·뺄셈 → 연결 → 비교</text>
+  <rect x="20" y="46" width="98" height="46" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="69" y="65.23" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">( )</text>
+  <text xml:space="preserve" x="69" y="82.13" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">괄호</text>
+  <line x1="118" y1="69" x2="128" y2="69" stroke="#5B6B7F" stroke-width="1.4"/>
+  <rect x="128" y="46" width="98" height="46" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="177" y="65.23" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">^</text>
+  <text xml:space="preserve" x="177" y="82.13" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">지수</text>
+  <line x1="226" y1="69" x2="236" y2="69" stroke="#5B6B7F" stroke-width="1.4"/>
+  <rect x="236" y="46" width="98" height="46" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="285" y="65.23" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">* /</text>
+  <text xml:space="preserve" x="285" y="82.13" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">곱·나눗</text>
+  <line x1="334" y1="69" x2="344" y2="69" stroke="#5B6B7F" stroke-width="1.4"/>
+  <rect x="344" y="46" width="98" height="46" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="393" y="65.23" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">+ -</text>
+  <text xml:space="preserve" x="393" y="82.13" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">덧·뺄</text>
+  <line x1="442" y1="69" x2="452" y2="69" stroke="#5B6B7F" stroke-width="1.4"/>
+  <rect x="452" y="46" width="98" height="46" rx="6" fill="#5B7BA6" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="501" y="65.23" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">&amp;</text>
+  <text xml:space="preserve" x="501" y="82.13" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">연결</text>
+  <line x1="550" y1="69" x2="560" y2="69" stroke="#5B6B7F" stroke-width="1.4"/>
+  <rect x="560" y="46" width="98" height="46" rx="6" fill="#5B7BA6" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="609" y="65.23" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">= &lt; &gt;</text>
+  <text xml:space="preserve" x="609" y="82.13" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">비교</text>
+  <text xml:space="preserve" x="20" y="128" font-size="16" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">=2+3*4^2</text>
+  <circle cx="160" cy="123" r="11" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="160" y="127.32" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">①</text>
+  <text xml:space="preserve" x="176" y="128" font-size="14" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">4^2 = 16</text>
+  <text xml:space="preserve" x="176" y="148" font-size="12" fill="#5B6B7F" text-anchor="start">지수 먼저</text>
+  <circle cx="335" cy="123" r="11" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="335" y="127.32" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">②</text>
+  <text xml:space="preserve" x="351" y="128" font-size="14" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">3*16 = 48</text>
+  <text xml:space="preserve" x="351" y="148" font-size="12" fill="#5B6B7F" text-anchor="start">곱셈</text>
+  <circle cx="510" cy="123" r="11" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="510" y="127.32" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">③</text>
+  <text xml:space="preserve" x="526" y="128" font-size="14" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">2+48 = 50</text>
+  <text xml:space="preserve" x="526" y="148" font-size="12" fill="#5B6B7F" text-anchor="start">덧셈 → 결과 50</text>
+  <text xml:space="preserve" x="20" y="190" font-size="16" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">=10-4/2*3</text>
+  <circle cx="160" cy="185" r="11" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="160" y="189.32" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">①</text>
+  <text xml:space="preserve" x="176" y="190" font-size="14" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">4/2 = 2</text>
+  <text xml:space="preserve" x="176" y="210" font-size="12" fill="#5B6B7F" text-anchor="start">같은 순위는 왼쪽부터</text>
+  <circle cx="335" cy="185" r="11" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="335" y="189.32" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">②</text>
+  <text xml:space="preserve" x="351" y="190" font-size="14" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">2*3 = 6</text>
+  <text xml:space="preserve" x="351" y="210" font-size="12" fill="#5B6B7F" text-anchor="start">곱셈</text>
+  <circle cx="510" cy="185" r="11" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="510" y="189.32" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">③</text>
+  <text xml:space="preserve" x="526" y="190" font-size="14" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">10-6 = 4</text>
+  <text xml:space="preserve" x="526" y="210" font-size="12" fill="#5B6B7F" text-anchor="start">뺄셈 → 결과 4</text>
+  <text xml:space="preserve" x="20" y="252" font-size="16" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">=1+2&amp;"3"</text>
+  <text xml:space="preserve" x="150" y="252" font-size="14" fill="#1F2D3D" text-anchor="start">① 1+2 = 3 (덧셈이 연결보다 먼저)   ② 3 &amp; "3" → 33</text>
+</svg>

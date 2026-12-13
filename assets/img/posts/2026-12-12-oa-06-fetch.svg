@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 250" width="660" height="250" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="330" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">반입 전략: 요구할 때 가져오기(요구 반입)와 미리 가져오기(예상 반입)</text>
+  <text xml:space="preserve" x="20" y="86" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">요구 반입</text>
+  <rect x="130" y="60" width="160" height="50" rx="6" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="210" y="78" font-size="11" fill="#5B6B7F" text-anchor="middle">보조기억장치</text>
+  <rect x="140" y="84" width="32" height="20" rx="2" fill="#ffffff" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="156" y="97.6" font-size="10" fill="#1F2D3D" text-anchor="middle">P1</text>
+  <rect x="176" y="84" width="32" height="20" rx="2" fill="#ffffff" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="192" y="97.6" font-size="10" fill="#1F2D3D" text-anchor="middle">P2</text>
+  <rect x="212" y="84" width="32" height="20" rx="2" fill="#ffffff" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="228" y="97.6" font-size="10" fill="#1F2D3D" text-anchor="middle">P3</text>
+  <rect x="248" y="84" width="32" height="20" rx="2" fill="#ffffff" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="264" y="97.6" font-size="10" fill="#1F2D3D" text-anchor="middle">P4</text>
+  <rect x="430" y="60" width="200" height="50" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="530" y="78" font-size="11" fill="#244F83" text-anchor="middle">주기억장치</text>
+  <rect x="440" y="84" width="32" height="20" rx="2" fill="#ffffff" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="456" y="97.6" font-size="10" fill="#1F2D3D" text-anchor="middle" font-weight="bold">P1</text>
+  <line x1="292" y1="94" x2="428" y2="94" stroke="#244F83" stroke-width="1.8" marker-end="url(#ab)"/>
+  <text xml:space="preserve" x="360" y="86" font-size="11" fill="#244F83" text-anchor="middle">P1 참조 → 그때 반입</text>
+  <text xml:space="preserve" x="530" y="128" font-size="11" fill="#5B6B7F" text-anchor="middle">참조할 때 비로소 가져옴</text>
+  <text xml:space="preserve" x="20" y="176" font-size="14" fill="#B77A3E" text-anchor="start" font-weight="bold">예상 반입</text>
+  <rect x="130" y="150" width="160" height="50" rx="6" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="210" y="168" font-size="11" fill="#5B6B7F" text-anchor="middle">보조기억장치</text>
+  <rect x="140" y="174" width="32" height="20" rx="2" fill="#ffffff" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="156" y="187.6" font-size="10" fill="#1F2D3D" text-anchor="middle">P1</text>
+  <rect x="176" y="174" width="32" height="20" rx="2" fill="#ffffff" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="192" y="187.6" font-size="10" fill="#1F2D3D" text-anchor="middle">P2</text>
+  <rect x="212" y="174" width="32" height="20" rx="2" fill="#ffffff" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="228" y="187.6" font-size="10" fill="#1F2D3D" text-anchor="middle">P3</text>
+  <rect x="248" y="174" width="32" height="20" rx="2" fill="#ffffff" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="264" y="187.6" font-size="10" fill="#1F2D3D" text-anchor="middle">P4</text>
+  <rect x="430" y="150" width="200" height="50" rx="6" fill="#FFF4E6" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="530" y="168" font-size="11" fill="#B77A3E" text-anchor="middle">주기억장치</text>
+  <rect x="440" y="174" width="32" height="20" rx="2" fill="#ffffff" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="456" y="187.6" font-size="10" fill="#1F2D3D" text-anchor="middle" font-weight="bold">P1</text>
+  <rect x="476" y="174" width="32" height="20" rx="2" fill="#ffffff" stroke="#B77A3E" stroke-width="1.4" stroke-dasharray="3 2"/>
+  <text xml:space="preserve" x="492" y="187.6" font-size="10" fill="#1F2D3D" text-anchor="middle">P2</text>
+  <rect x="512" y="174" width="32" height="20" rx="2" fill="#ffffff" stroke="#B77A3E" stroke-width="1.4" stroke-dasharray="3 2"/>
+  <text xml:space="preserve" x="528" y="187.6" font-size="10" fill="#1F2D3D" text-anchor="middle">P3</text>
+  <line x1="292" y1="184" x2="428" y2="184" stroke="#B77A3E" stroke-width="1.8" marker-end="url(#ao)"/>
+  <text xml:space="preserve" x="360" y="176" font-size="11" fill="#B77A3E" text-anchor="middle">P1과 함께 P2·P3도</text>
+  <text xml:space="preserve" x="530" y="218" font-size="11" fill="#5B6B7F" text-anchor="middle">필요할 것으로 예상되면 미리</text>
+</svg>

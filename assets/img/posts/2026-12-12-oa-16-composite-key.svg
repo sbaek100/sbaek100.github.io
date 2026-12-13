@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 260" width="660" height="260" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="330.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">수강 릴레이션의 복합키 {학번, 과목코드}</text>
+  <rect x="40" y="70" width="70" height="30" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="75.0" y="90.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">학번</text>
+  <rect x="110" y="70" width="90" height="30" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="155.0" y="90.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">과목코드</text>
+  <rect x="200" y="70" width="70" height="30" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="235.0" y="90.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">성적</text>
+  <rect x="40" y="100" width="70" height="30" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="75.0" y="120.04" font-size="14" fill="#e03131" text-anchor="middle">1</text>
+  <rect x="110" y="100" width="90" height="30" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="155.0" y="120.04" font-size="14" fill="#e03131" text-anchor="middle">DB01</text>
+  <rect x="200" y="100" width="70" height="30" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="235.0" y="120.04" font-size="14" fill="#1F2D3D" text-anchor="middle">A</text>
+  <rect x="40" y="130" width="70" height="30" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="75.0" y="150.04" font-size="14" fill="#e03131" text-anchor="middle">1</text>
+  <rect x="110" y="130" width="90" height="30" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="155.0" y="150.04" font-size="14" fill="#1F2D3D" text-anchor="middle">OS02</text>
+  <rect x="200" y="130" width="70" height="30" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="235.0" y="150.04" font-size="14" fill="#1F2D3D" text-anchor="middle">B</text>
+  <rect x="40" y="160" width="70" height="30" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="75.0" y="180.04" font-size="14" fill="#1F2D3D" text-anchor="middle">3</text>
+  <rect x="110" y="160" width="90" height="30" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="155.0" y="180.04" font-size="14" fill="#e03131" text-anchor="middle">DB01</text>
+  <rect x="200" y="160" width="70" height="30" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="235.0" y="180.04" font-size="14" fill="#1F2D3D" text-anchor="middle">B</text>
+  <text xml:space="preserve" x="75" y="214" font-size="13" fill="#e03131" text-anchor="middle">1이 두 번</text>
+  <text xml:space="preserve" x="165" y="214" font-size="13" fill="#e03131" text-anchor="middle">DB01이 두 번</text>
+  <text xml:space="preserve" x="150" y="238" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">하나만으로는 구별 불가</text>
+  <line x1="290" y1="130" x2="340" y2="130" stroke="#5B6B7F" stroke-width="2" marker-end="url(#ad)"/>
+  <rect x="360" y="70" width="160" height="30" rx="0" fill="#2F7D4F" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="440.0" y="90.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">(학번, 과목코드)</text>
+  <rect x="360" y="100" width="160" height="30" rx="0" fill="#E6F4EA" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="440.0" y="120.04" font-size="14" fill="#1F2D3D" text-anchor="middle">(1, DB01)</text>
+  <rect x="360" y="130" width="160" height="30" rx="0" fill="#E6F4EA" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="440.0" y="150.04" font-size="14" fill="#1F2D3D" text-anchor="middle">(1, OS02)</text>
+  <rect x="360" y="160" width="160" height="30" rx="0" fill="#E6F4EA" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="440.0" y="180.04" font-size="14" fill="#1F2D3D" text-anchor="middle">(3, DB01)</text>
+  <text xml:space="preserve" x="440" y="214" font-size="13" fill="#2F7D4F" text-anchor="middle" font-weight="bold">짝으로 보면 모두 다름</text>
+  <text xml:space="preserve" x="440" y="238" font-size="13" fill="#2F7D4F" text-anchor="middle">→ 두 속성을 묶은 기본키(복합키)</text>
+</svg>

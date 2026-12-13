@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 260" width="690" height="260" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="345" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">선형(PowerPoint 등)과 비선형(Prezi) 프레젠테이션</text>
+  <text xml:space="preserve" x="170" y="56" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">선형: 슬라이드를 차례로 넘김</text>
+  <rect x="20" y="80" width="66" height="48" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+  <text xml:space="preserve" x="53" y="109" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">1</text>
+  <line x1="87" y1="104" x2="99" y2="104" stroke="#244F83" stroke-width="1.6" marker-end="url(#ab)"/>
+  <rect x="100" y="80" width="66" height="48" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+  <text xml:space="preserve" x="133" y="109" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">2</text>
+  <line x1="167" y1="104" x2="179" y2="104" stroke="#244F83" stroke-width="1.6" marker-end="url(#ab)"/>
+  <rect x="180" y="80" width="66" height="48" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+  <text xml:space="preserve" x="213" y="109" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">3</text>
+  <line x1="247" y1="104" x2="259" y2="104" stroke="#244F83" stroke-width="1.6" marker-end="url(#ab)"/>
+  <rect x="260" y="80" width="66" height="48" rx="2" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+  <text xml:space="preserve" x="293" y="109" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">4</text>
+  <text xml:space="preserve" x="170" y="160" font-size="13" fill="#5B6B7F" text-anchor="middle">1 → 2 → 3 → 4</text>
+  <text xml:space="preserve" x="520" y="56" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">비선형(Prezi): 큰 캔버스를 줌으로 오감</text>
+  <rect x="380" y="70" width="290" height="150" rx="8" fill="#FFF8F0" stroke="#B77A3E" stroke-width="1.4"/>
+  <rect x="420" y="96" width="40" height="28" rx="2" fill="#ffffff" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="440" y="115" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">A</text>
+  <rect x="560" y="90" width="40" height="28" rx="2" fill="#ffffff" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="580" y="109" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">B</text>
+  <rect x="470" y="170" width="40" height="28" rx="2" fill="#ffffff" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="490" y="189" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">C</text>
+  <rect x="620" y="170" width="40" height="28" rx="2" fill="#ffffff" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="640" y="189" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">D</text>
+  <path d="M460,108 C500,80 520,80 558,100" fill="none" stroke="#B77A3E" stroke-width="1.6" marker-end="url(#ao)"/>
+  <path d="M578,120 C560,160 530,170 512,180" fill="none" stroke="#B77A3E" stroke-width="1.6" marker-end="url(#ao)"/>
+  <path d="M512,190 C560,210 590,205 618,188" fill="none" stroke="#B77A3E" stroke-width="1.6" marker-end="url(#ao)"/>
+  <circle cx="580" cy="104" r="26" fill="none" stroke="#e03131" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <text xml:space="preserve" x="625" y="140" font-size="11" fill="#e03131" text-anchor="middle" font-weight="bold">줌인</text>
+  <text xml:space="preserve" x="345" y="248" font-size="11" fill="#5B6B7F" text-anchor="middle">PowerPoint: VBA·슬라이드 마스터·3D · Google Slides: 실시간 협업·자동 저장 · Keynote: iCloud · Canva: 브랜드 키트</text>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 280" width="680" height="280" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">C 코드 한 줄을 구문 요소별로 색칠하면</text>
+  <rect x="59" y="82" width="30.05" height="4" rx="1" fill="#244F83" stroke="#244F83" stroke-width="0"/>
+  <text xml:space="preserve" x="60" y="76" font-size="17" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int</text>
+  <rect x="96.4" y="82" width="30.05" height="4" rx="1" fill="#2B8A3E" stroke="#2B8A3E" stroke-width="0"/>
+  <text xml:space="preserve" x="97.4" y="76" font-size="17" fill="#2B8A3E" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">sum</text>
+  <rect x="133.8" y="82" width="11.35" height="4" rx="1" fill="#e03131" stroke="#e03131" stroke-width="0"/>
+  <text xml:space="preserve" x="134.8" y="76" font-size="17" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">=</text>
+  <rect x="152.5" y="82" width="11.35" height="4" rx="1" fill="#B77A3E" stroke="#B77A3E" stroke-width="0"/>
+  <text xml:space="preserve" x="153.5" y="76" font-size="17" fill="#B77A3E" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0</text>
+  <rect x="161.85" y="82" width="11.35" height="4" rx="1" fill="#7048E8" stroke="#7048E8" stroke-width="0"/>
+  <text xml:space="preserve" x="162.85" y="76" font-size="17" fill="#7048E8" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">;</text>
+  <rect x="208.6" y="82" width="170.3" height="4" rx="1" fill="#868E96" stroke="#868E96" stroke-width="0"/>
+  <text xml:space="preserve" x="209.6" y="76" font-size="17" fill="#868E96" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">// identifier: sum</text>
+  <rect x="59" y="124" width="48.75" height="4" rx="1" fill="#244F83" stroke="#244F83" stroke-width="0"/>
+  <text xml:space="preserve" x="60" y="118" font-size="17" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">const</text>
+  <rect x="115.1" y="124" width="58.1" height="4" rx="1" fill="#244F83" stroke="#244F83" stroke-width="0"/>
+  <text xml:space="preserve" x="116.1" y="118" font-size="17" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">double</text>
+  <rect x="180.55" y="124" width="20.7" height="4" rx="1" fill="#2B8A3E" stroke="#2B8A3E" stroke-width="0"/>
+  <text xml:space="preserve" x="181.55" y="118" font-size="17" fill="#2B8A3E" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">PI</text>
+  <rect x="208.6" y="124" width="11.35" height="4" rx="1" fill="#e03131" stroke="#e03131" stroke-width="0"/>
+  <text xml:space="preserve" x="209.6" y="118" font-size="17" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">=</text>
+  <rect x="227.3" y="124" width="39.4" height="4" rx="1" fill="#B77A3E" stroke="#B77A3E" stroke-width="0"/>
+  <text xml:space="preserve" x="228.3" y="118" font-size="17" fill="#B77A3E" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">3.14</text>
+  <rect x="264.7" y="124" width="11.35" height="4" rx="1" fill="#7048E8" stroke="#7048E8" stroke-width="0"/>
+  <text xml:space="preserve" x="265.7" y="118" font-size="17" fill="#7048E8" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">;</text>
+  <rect x="59" y="166" width="39.4" height="4" rx="1" fill="#244F83" stroke="#244F83" stroke-width="0"/>
+  <text xml:space="preserve" x="60" y="160" font-size="17" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">char</text>
+  <rect x="105.75" y="166" width="48.75" height="4" rx="1" fill="#2B8A3E" stroke="#2B8A3E" stroke-width="0"/>
+  <text xml:space="preserve" x="106.75" y="160" font-size="17" fill="#2B8A3E" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">grade</text>
+  <rect x="161.85" y="166" width="11.35" height="4" rx="1" fill="#e03131" stroke="#e03131" stroke-width="0"/>
+  <text xml:space="preserve" x="162.85" y="160" font-size="17" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">=</text>
+  <rect x="180.55" y="166" width="30.05" height="4" rx="1" fill="#B77A3E" stroke="#B77A3E" stroke-width="0"/>
+  <text xml:space="preserve" x="181.55" y="160" font-size="17" fill="#B77A3E" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">'A'</text>
+  <rect x="208.6" y="166" width="11.35" height="4" rx="1" fill="#7048E8" stroke="#7048E8" stroke-width="0"/>
+  <text xml:space="preserve" x="209.6" y="160" font-size="17" fill="#7048E8" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">;</text>
+  <rect x="59" y="208" width="30.05" height="4" rx="1" fill="#2B8A3E" stroke="#2B8A3E" stroke-width="0"/>
+  <text xml:space="preserve" x="60" y="202" font-size="17" fill="#2B8A3E" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">sum</text>
+  <rect x="96.4" y="208" width="11.35" height="4" rx="1" fill="#e03131" stroke="#e03131" stroke-width="0"/>
+  <text xml:space="preserve" x="97.4" y="202" font-size="17" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">=</text>
+  <rect x="115.1" y="208" width="58.1" height="4" rx="1" fill="#2B8A3E" stroke="#2B8A3E" stroke-width="0"/>
+  <text xml:space="preserve" x="116.1" y="202" font-size="17" fill="#2B8A3E" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">total2</text>
+  <rect x="180.55" y="208" width="11.35" height="4" rx="1" fill="#e03131" stroke="#e03131" stroke-width="0"/>
+  <text xml:space="preserve" x="181.55" y="202" font-size="17" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">+</text>
+  <rect x="199.25" y="208" width="58.1" height="4" rx="1" fill="#2B8A3E" stroke="#2B8A3E" stroke-width="0"/>
+  <text xml:space="preserve" x="200.25" y="202" font-size="17" fill="#2B8A3E" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">_count</text>
+  <rect x="264.7" y="208" width="11.35" height="4" rx="1" fill="#e03131" stroke="#e03131" stroke-width="0"/>
+  <text xml:space="preserve" x="265.7" y="202" font-size="17" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">*</text>
+  <rect x="283.4" y="208" width="11.35" height="4" rx="1" fill="#B77A3E" stroke="#B77A3E" stroke-width="0"/>
+  <text xml:space="preserve" x="284.4" y="202" font-size="17" fill="#B77A3E" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">2</text>
+  <rect x="292.75" y="208" width="11.35" height="4" rx="1" fill="#7048E8" stroke="#7048E8" stroke-width="0"/>
+  <text xml:space="preserve" x="293.75" y="202" font-size="17" fill="#7048E8" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">;</text>
+  <rect x="40" y="246" width="14" height="14" rx="2" fill="#244F83" stroke="#244F83" stroke-width="0"/>
+  <text xml:space="preserve" x="60" y="258" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">예약어</text>
+  <rect x="145" y="246" width="14" height="14" rx="2" fill="#2B8A3E" stroke="#2B8A3E" stroke-width="0"/>
+  <text xml:space="preserve" x="165" y="258" font-size="13" fill="#2B8A3E" text-anchor="start" font-weight="bold">식별자</text>
+  <rect x="250" y="246" width="14" height="14" rx="2" fill="#B77A3E" stroke="#B77A3E" stroke-width="0"/>
+  <text xml:space="preserve" x="270" y="258" font-size="13" fill="#B77A3E" text-anchor="start" font-weight="bold">리터럴</text>
+  <rect x="355" y="246" width="14" height="14" rx="2" fill="#e03131" stroke="#e03131" stroke-width="0"/>
+  <text xml:space="preserve" x="375" y="258" font-size="13" fill="#e03131" text-anchor="start" font-weight="bold">연산자</text>
+  <rect x="460" y="246" width="14" height="14" rx="2" fill="#7048E8" stroke="#7048E8" stroke-width="0"/>
+  <text xml:space="preserve" x="480" y="258" font-size="13" fill="#7048E8" text-anchor="start" font-weight="bold">구분 문자</text>
+  <rect x="565" y="246" width="14" height="14" rx="2" fill="#868E96" stroke="#868E96" stroke-width="0"/>
+  <text xml:space="preserve" x="585" y="258" font-size="13" fill="#868E96" text-anchor="start" font-weight="bold">주석</text>
+</svg>

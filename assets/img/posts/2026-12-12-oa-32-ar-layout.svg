@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 340" width="660" height="340" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="330" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">활성화 레코드 하나의 구성과 두 링크</text>
+  <rect x="40" y="56" width="230" height="26" rx="0" fill="#244F83" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="155" y="74" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">inner() — 지금 실행 중</text>
+  <rect x="40" y="82" width="230" height="26" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="155" y="100" font-size="13" fill="#1F2D3D" text-anchor="middle">매개변수</text>
+  <rect x="40" y="108" width="230" height="26" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="155" y="126" font-size="13" fill="#1F2D3D" text-anchor="middle">지역 변수</text>
+  <rect x="40" y="134" width="230" height="26" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="155" y="152" font-size="13" fill="#1F2D3D" text-anchor="middle">복귀 주소</text>
+  <rect x="40" y="160" width="230" height="26" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="155" y="178" font-size="13" fill="#1F2D3D" text-anchor="middle">반환값</text>
+  <rect x="40" y="186" width="230" height="26" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="155" y="204" font-size="13" fill="#1F2D3D" text-anchor="middle">동적 링크(제어 링크)</text>
+  <rect x="40" y="212" width="230" height="26" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="155" y="230" font-size="13" fill="#1F2D3D" text-anchor="middle">정적 링크(접근 링크)</text>
+  <rect x="40" y="238" width="230" height="26" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="155" y="256" font-size="13" fill="#1F2D3D" text-anchor="middle">저장된 레지스터</text>
+  <text xml:space="preserve" x="155" y="286" font-size="12" fill="#5B6B7F" text-anchor="middle">호출될 때마다 스택에 새로 만들어짐</text>
+  <text xml:space="preserve" x="155" y="304" font-size="12" fill="#5B6B7F" text-anchor="middle">끝나면 스택에서 제거</text>
+  <rect x="420" y="56" width="210" height="26" rx="0" fill="#244F83" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="525" y="74" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">caller() — 호출한 쪽</text>
+  <rect x="420" y="82" width="210" height="26" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="525" y="100" font-size="13" fill="#1F2D3D" text-anchor="middle">…</text>
+  <rect x="420" y="190" width="210" height="26" rx="0" fill="#244F83" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="525" y="208" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">outer() — 감싸는 쪽</text>
+  <rect x="420" y="216" width="210" height="26" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="525" y="234" font-size="13" fill="#1F2D3D" text-anchor="middle">…</text>
+  <path d="M270,199 C340,199 360,70 418,70" fill="none" stroke="#B77A3E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+  <path d="M270,225 C350,225 360,204 418,204" fill="none" stroke="#244F83" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahb)"/>
+  <text xml:space="preserve" x="420" y="134" font-size="13" fill="#B77A3E" text-anchor="start" font-weight="bold">동적 링크: 나를 호출한 쪽</text>
+  <text xml:space="preserve" x="420" y="154" font-size="12" fill="#5B6B7F" text-anchor="start">(끝나면 이쪽으로 돌아감)</text>
+  <text xml:space="preserve" x="420" y="268" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">정적 링크: 소스에서 나를 감싸는 쪽</text>
+  <text xml:space="preserve" x="420" y="288" font-size="12" fill="#5B6B7F" text-anchor="start">(비지역 변수를 찾을 때 사용)</text>
+  <text xml:space="preserve" x="330" y="326" font-size="13" fill="#5B6B7F" text-anchor="middle">주황 칸 = 다른 곳을 가리키는 정보(복귀 주소·링크)</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 250" width="690" height="250" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="345" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">시나리오: 여러 입력값 조합을 이름 붙여 저장하고 결과를 비교</text>
+  <rect x="20" y="52" width="130" height="40" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="85" y="68.32" font-size="12" fill="#1F2D3D" text-anchor="middle">낙관</text>
+  <text xml:space="preserve" x="85" y="84.32" font-size="12" fill="#1F2D3D" text-anchor="middle">임금 인상률 3%</text>
+  <line x1="152" y1="72" x2="228" y2="124" stroke="#244F83" stroke-width="1.4" marker-end="url(#ab)"/>
+  <rect x="20" y="104" width="130" height="40" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="85" y="120.32" font-size="12" fill="#1F2D3D" text-anchor="middle">보통</text>
+  <text xml:space="preserve" x="85" y="136.32" font-size="12" fill="#1F2D3D" text-anchor="middle">임금 인상률 5%</text>
+  <line x1="152" y1="124" x2="228" y2="124" stroke="#244F83" stroke-width="1.4" marker-end="url(#ab)"/>
+  <rect x="20" y="156" width="130" height="40" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="85" y="172.32" font-size="12" fill="#1F2D3D" text-anchor="middle">비관</text>
+  <text xml:space="preserve" x="85" y="188.32" font-size="12" fill="#1F2D3D" text-anchor="middle">임금 인상률 7%</text>
+  <line x1="152" y1="176" x2="228" y2="124" stroke="#244F83" stroke-width="1.4" marker-end="url(#ab)"/>
+  <rect x="232" y="100" width="120" height="48" rx="6" fill="#FFE8CC" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="292" y="120.18" font-size="13" fill="#1F2D3D" text-anchor="middle">변경 셀</text>
+  <text xml:space="preserve" x="292" y="137.18" font-size="13" fill="#1F2D3D" text-anchor="middle">(최대 32개)</text>
+  <line x1="354" y1="124" x2="392" y2="124" stroke="#B77A3E" stroke-width="1.8" marker-end="url(#ao)"/>
+  <rect x="396" y="100" width="110" height="48" rx="6" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="451" y="120.18" font-size="13" fill="#1F2D3D" text-anchor="middle">결과 셀</text>
+  <text xml:space="preserve" x="451" y="137.18" font-size="13" fill="#1F2D3D" text-anchor="middle">총인건비</text>
+  <line x1="508" y1="124" x2="540" y2="124" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#ad)"/>
+  <rect x="544" y="60" width="130" height="128" rx="4" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="609" y="80" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">시나리오 요약</text>
+  <text xml:space="preserve" x="609" y="96" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">보고서(새 시트)</text>
+  <text xml:space="preserve" x="556" y="124" font-size="12" fill="#1F2D3D" text-anchor="start">낙관</text>
+  <text xml:space="preserve" x="662" y="124" font-size="12" fill="#5B6B7F" text-anchor="end">결과</text>
+  <text xml:space="preserve" x="556" y="146" font-size="12" fill="#1F2D3D" text-anchor="start">보통</text>
+  <text xml:space="preserve" x="662" y="146" font-size="12" fill="#5B6B7F" text-anchor="end">결과</text>
+  <text xml:space="preserve" x="556" y="168" font-size="12" fill="#1F2D3D" text-anchor="start">비관</text>
+  <text xml:space="preserve" x="662" y="168" font-size="12" fill="#5B6B7F" text-anchor="end">결과</text>
+  <text xml:space="preserve" x="345" y="222" font-size="12" fill="#5B6B7F" text-anchor="middle">목표값 찾기 = 결과에 맞는 입력값 하나를 찾음 · 시나리오 = 여러 조합의 결과를 비교</text>
+</svg>

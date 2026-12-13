@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 360" width="680" height="360" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">순서 제어의 세 단계: 부프로그램 사이 → 문장 사이 → 식 안</text>
+  <rect x="16" y="44" width="648" height="300" rx="8" fill="#FBFCFD" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="30" y="66" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold">부프로그램 단계</text>
+  <text xml:space="preserve" x="156" y="66" font-size="14" fill="#5B6B7F" text-anchor="start">함수와 함수 사이: 호출과 복귀, 재귀, 코루틴 (4절)</text>
+  <rect x="30" y="80" width="400" height="250" rx="6" fill="#FBFCFD" stroke="#9BAABD" stroke-width="1.2"/>
+  <path d="M30,100 V86 Q30,80 36,80 H76.8 V100 Z" fill="#244F83"/>
+  <text xml:space="preserve" x="53.4" y="95" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">main</text>
+  <rect x="480" y="80" width="170" height="140" rx="6" fill="#FBFCFD" stroke="#9BAABD" stroke-width="1.2"/>
+  <path d="M480,100 V86 Q480,80 486,80 H519.1 V100 Z" fill="#244F83"/>
+  <text xml:space="preserve" x="499.55" y="95" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">f()</text>
+  <text xml:space="preserve" x="44" y="120" font-size="15" fill="#B77A3E" text-anchor="start" font-weight="bold">문장 단계</text>
+  <text xml:space="preserve" x="124" y="120" font-size="14" fill="#5B6B7F" text-anchor="start">문장과 문장 사이 (3절)</text>
+  <rect x="50" y="134" width="200" height="34" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="150" y="156.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">x = a + b * c;</text>
+  <rect x="50" y="186" width="200" height="34" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="150" y="208.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">if (x &gt; 0) ...</text>
+  <rect x="50" y="238" width="200" height="34" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="150" y="260.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">f();</text>
+  <rect x="50" y="290" width="200" height="34" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="150" y="312.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">print(x);</text>
+  <line x1="150" y1="168" x2="150" y2="185" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ahd)"/>
+  <line x1="150" y1="220" x2="150" y2="237" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ahd)"/>
+  <line x1="150" y1="272" x2="150" y2="289" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ahd)"/>
+  <rect x="270" y="128" width="150" height="92" rx="6" fill="#FFFFFF" stroke="#e03131" stroke-width="1.4" stroke-dasharray="5 3"/>
+  <line x1="250" y1="151" x2="270" y2="151" stroke="#e03131" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text xml:space="preserve" x="345" y="148" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">식 단계 (2절)</text>
+  <text xml:space="preserve" x="345" y="172" font-size="13" fill="#5B6B7F" text-anchor="middle">한 식 안의 연산 순서</text>
+  <text xml:space="preserve" x="345" y="196" font-size="14" text-anchor="middle"><tspan fill="#e03131" font-weight="bold">① </tspan><tspan fill="#1F2D3D" font-weight="bold" font-family="'Consolas','D2Coding',monospace">b * c</tspan></text>
+  <text xml:space="preserve" x="345" y="214" font-size="13" text-anchor="middle"><tspan fill="#e03131" font-weight="bold">② </tspan><tspan fill="#1F2D3D" font-weight="bold">a + (①의 결과)</tspan></text>
+  <rect x="510" y="120" width="110" height="26" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="565" y="137.68" font-size="13" fill="#1F2D3D" text-anchor="middle">문장 1</text>
+  <rect x="510" y="152" width="110" height="26" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="565" y="169.68" font-size="13" fill="#1F2D3D" text-anchor="middle">문장 2</text>
+  <rect x="510" y="184" width="110" height="26" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="565" y="201.68" font-size="13" fill="#1F2D3D" text-anchor="middle">return</text>
+  <line x1="565" y1="146" x2="565" y2="151" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ahd)"/>
+  <line x1="565" y1="178" x2="565" y2="183" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ahd)"/>
+  <path d="M250,255 L455,255 L455,133 L506,133" fill="none" stroke="#B77A3E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+  <text xml:space="preserve" x="460" y="246" font-size="13" fill="#B77A3E" text-anchor="start" font-weight="bold">호출</text>
+  <path d="M620,197 L640,197 L640,300 L254,300" fill="none" stroke="#244F83" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahb)"/>
+  <text xml:space="preserve" x="470" y="294" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">복귀(다음 문장으로)</text>
+</svg>

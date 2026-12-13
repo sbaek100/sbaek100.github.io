@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 360" width="660" height="360" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="330.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">extends로 상속: 물려받는 것과 못 물려받는 것</text>
+  <rect x="40" y="50" width="170" height="65" rx="4" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.5"/>
+  <rect x="40" y="50" width="170" height="28" rx="4" fill="#244F83" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="125.0" y="69" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">java.lang.Object</text>
+  <line x1="40" y1="86" x2="210" y2="86" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="50" y="105.75" font-size="13" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">toString() …</text>
+  <rect x="40" y="140" width="170" height="86" rx="4" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.5"/>
+  <rect x="40" y="140" width="170" height="28" rx="4" fill="#244F83" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="125.0" y="159" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">Parent</text>
+  <line x1="40" y1="197" x2="210" y2="197" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="50" y="187.75" font-size="13" fill="#1F2D3D" text-anchor="start">필드</text>
+  <text xml:space="preserve" x="50" y="216.75" font-size="13" fill="#1F2D3D" text-anchor="start">메소드()</text>
+  <rect x="40" y="256" width="170" height="86" rx="4" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.5"/>
+  <rect x="40" y="256" width="170" height="28" rx="4" fill="#244F83" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="125.0" y="275" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">Child</text>
+  <line x1="40" y1="313" x2="210" y2="313" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="50" y="303.75" font-size="13" fill="#9BAABD" text-anchor="start">(물려받은 필드)</text>
+  <text xml:space="preserve" x="50" y="332.75" font-size="13" fill="#9BAABD" text-anchor="start">(물려받은 메소드())</text>
+  <line x1="125" y1="256" x2="125" y2="228" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#tri)"/>
+  <line x1="125" y1="140" x2="125" y2="117" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#tri)"/>
+  <text xml:space="preserve" x="140" y="134" font-size="11" fill="#5B6B7F" text-anchor="start">extends 생략해도 자동 상속</text>
+  <text xml:space="preserve" x="140" y="250" font-size="12" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">class Child extends Parent</text>
+  <rect x="396" y="50" width="256" height="112" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="410" y="74" font-size="14" fill="#2F7D4F" text-anchor="start" font-weight="bold">물려받는 것</text>
+  <text xml:space="preserve" x="418" y="100" font-size="13" fill="#1F2D3D" text-anchor="start">✓ 부모의 필드</text>
+  <text xml:space="preserve" x="418" y="124" font-size="13" fill="#1F2D3D" text-anchor="start">✓ 부모의 메소드 (따로 선언 없이 사용)</text>
+  <text xml:space="preserve" x="418" y="148" font-size="12" fill="#5B6B7F" text-anchor="start">  상위·슈퍼·기반 → 하위·서브·파생</text>
+  <rect x="396" y="172" width="256" height="80" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="410" y="196" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold">못 물려받는 것</text>
+  <text xml:space="preserve" x="418" y="220" font-size="13" fill="#1F2D3D" text-anchor="start">✕ 생성자 (super()로 호출만)</text>
+  <text xml:space="preserve" x="418" y="242" font-size="13" fill="#1F2D3D" text-anchor="start">✕ private 멤버</text>
+  <text xml:space="preserve" x="396" y="296" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">class C extends A, B</text>
+  <text xml:space="preserve" x="396" y="318" font-size="12" fill="#e03131" text-anchor="start">✕ 컴파일 오류 — 클래스는 부모 하나(단일 상속)</text>
+</svg>

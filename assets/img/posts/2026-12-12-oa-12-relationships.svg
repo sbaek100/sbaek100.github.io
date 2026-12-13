@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 300" width="690" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="345" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">관계: 1:다가 가장 일반적, 다:다는 연결 테이블로 1:다 두 개로 나눈다</text>
+  <rect x="30" y="60" width="120" height="70" rx="4" fill="#ffffff" stroke="#244F83" stroke-width="1.4"/>
+  <rect x="30" y="60" width="120" height="26" rx="4" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="90" y="78" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">학생</text>
+  <text xml:space="preserve" x="40" y="104" font-size="12" fill="#B77A3E" text-anchor="start" font-weight="bold">학번 (PK)</text>
+  <text xml:space="preserve" x="40" y="126" font-size="12" fill="#1F2D3D" text-anchor="start">이름</text>
+  <rect x="285" y="60" width="130" height="92" rx="4" fill="#ffffff" stroke="#244F83" stroke-width="1.4"/>
+  <rect x="285" y="60" width="130" height="26" rx="4" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="350" y="78" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">수강(연결 테이블)</text>
+  <text xml:space="preserve" x="295" y="104" font-size="12" fill="#1F2D3D" text-anchor="start">학번</text>
+  <text xml:space="preserve" x="295" y="126" font-size="12" fill="#1F2D3D" text-anchor="start">과목코드</text>
+  <text xml:space="preserve" x="295" y="148" font-size="12" fill="#1F2D3D" text-anchor="start">성적</text>
+  <rect x="540" y="60" width="120" height="70" rx="4" fill="#ffffff" stroke="#244F83" stroke-width="1.4"/>
+  <rect x="540" y="60" width="120" height="26" rx="4" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="600" y="78" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">과목</text>
+  <text xml:space="preserve" x="550" y="104" font-size="12" fill="#B77A3E" text-anchor="start" font-weight="bold">과목코드 (PK)</text>
+  <text xml:space="preserve" x="550" y="126" font-size="12" fill="#1F2D3D" text-anchor="start">과목명</text>
+  <line x1="150" y1="99" x2="285" y2="99" stroke="#1F2D3D" stroke-width="1.8"/>
+  <text xml:space="preserve" x="160" y="93" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold">1</text>
+  <text xml:space="preserve" x="268" y="93" font-size="17" fill="#e03131" text-anchor="middle" font-weight="bold">∞</text>
+  <line x1="415" y1="121" x2="540" y2="99" stroke="#1F2D3D" stroke-width="1.8"/>
+  <text xml:space="preserve" x="430" y="115" font-size="17" fill="#e03131" text-anchor="middle" font-weight="bold">∞</text>
+  <text xml:space="preserve" x="528" y="93" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold">1</text>
+  <text xml:space="preserve" x="345" y="190" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">학생 ↔ 과목 (다:다)  =  학생 1 : 수강 N  +  과목 1 : 수강 N</text>
+  <rect x="30" y="210" width="630" height="76" rx="6" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="46" y="234" font-size="13" fill="#1F2D3D" text-anchor="start">1:1   사원 ↔ 사원 상세 정보 (한 레코드와만)</text>
+  <text xml:space="preserve" x="46" y="256" font-size="13" fill="#e03131" text-anchor="start">1:N   고객 1명 ↔ 주문 여러 건 (가장 일반적)</text>
+  <text xml:space="preserve" x="46" y="278" font-size="13" fill="#1F2D3D" text-anchor="start">N:M   학생 ↔ 과목 → 중간(연결) 테이블을 두어 간접 연결</text>
+  <text xml:space="preserve" x="420" y="256" font-size="12" fill="#5B6B7F" text-anchor="start">기본 키를 외래 키로 끌어다 놓아 설정</text>
+</svg>

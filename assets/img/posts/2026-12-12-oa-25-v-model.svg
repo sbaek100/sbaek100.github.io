@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 370" width="680" height="370" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">V 모델: 개발 단계마다 짝이 되는 테스트 단계</text>
+  <rect x="30" y="70" width="150" height="42" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="105" y="96.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">사용자 요구</text>
+  <rect x="500" y="70" width="150" height="42" rx="6" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="575" y="96.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">인수 테스트</text>
+  <line x1="105" y1="112" x2="150" y2="138" stroke="#244F83" stroke-width="1.8" marker-end="url(#ab)"/>
+  <line x1="530" y1="140" x2="575" y2="114" stroke="#B77A3E" stroke-width="1.8" marker-end="url(#ao)"/>
+  <line x1="186" y1="91" x2="494" y2="91" stroke="#9BAABD" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#ag)" marker-start="url(#ag)"/>
+  <rect x="75" y="140" width="150" height="42" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="150" y="166.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">요구사항 분석</text>
+  <rect x="455" y="140" width="150" height="42" rx="6" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="530" y="166.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">시스템 테스트</text>
+  <line x1="150" y1="182" x2="195" y2="208" stroke="#244F83" stroke-width="1.8" marker-end="url(#ab)"/>
+  <line x1="485" y1="210" x2="530" y2="184" stroke="#B77A3E" stroke-width="1.8" marker-end="url(#ao)"/>
+  <line x1="231" y1="161" x2="449" y2="161" stroke="#9BAABD" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#ag)" marker-start="url(#ag)"/>
+  <rect x="120" y="210" width="150" height="42" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="195" y="236.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">구조 설계</text>
+  <rect x="410" y="210" width="150" height="42" rx="6" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="485" y="236.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">통합 테스트</text>
+  <line x1="195" y1="252" x2="240" y2="278" stroke="#244F83" stroke-width="1.8" marker-end="url(#ab)"/>
+  <line x1="440" y1="280" x2="485" y2="254" stroke="#B77A3E" stroke-width="1.8" marker-end="url(#ao)"/>
+  <line x1="276" y1="231" x2="404" y2="231" stroke="#9BAABD" stroke-width="1.4" stroke-dasharray="6 4" marker-end="url(#ag)" marker-start="url(#ag)"/>
+  <rect x="165" y="280" width="150" height="42" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="240" y="306.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">상세 설계·구현</text>
+  <rect x="365" y="280" width="150" height="42" rx="6" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="440" y="306.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">단위 테스트</text>
+  <line x1="315" y1="301" x2="363" y2="301" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#ad)"/>
+  <text xml:space="preserve" x="105" y="58" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">개발 (내려가며)</text>
+  <text xml:space="preserve" x="575" y="58" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">테스트 (올라가며)</text>
+  <text xml:space="preserve" x="340" y="352" font-size="14" fill="#1F2D3D" text-anchor="middle">작은 단위(단위)부터 전체(인수)로 넓혀 가며 테스트</text>
+</svg>

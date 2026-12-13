@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 260" width="680" height="260" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">참조 연산자  :  ,  공백 — 겹치지 않는 교집합은 #NULL!</text>
+  <text xml:space="preserve" x="120" y="62" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">A1:A3</text>
+  <text xml:space="preserve" x="120" y="82" font-size="13" fill="#5B6B7F" text-anchor="middle">콜론: 범위(연속)</text>
+  <rect x="35" y="96" width="26" height="24" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="61" y="96" width="52" height="24" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="87" y="112.68" font-size="12" fill="#5B6B7F" text-anchor="middle">A</text>
+  <rect x="113" y="96" width="52" height="24" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="139" y="112.68" font-size="12" fill="#5B6B7F" text-anchor="middle">B</text>
+  <rect x="165" y="96" width="52" height="24" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="191" y="112.68" font-size="12" fill="#5B6B7F" text-anchor="middle">C</text>
+  <rect x="35" y="120" width="26" height="30" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="48" y="139.68" font-size="12" fill="#5B6B7F" text-anchor="middle">1</text>
+  <rect x="61" y="120" width="52" height="30" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="87" y="139.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="113" y="120" width="52" height="30" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="139" y="139.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="165" y="120" width="52" height="30" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="191" y="139.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="35" y="150" width="26" height="30" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="48" y="169.68" font-size="12" fill="#5B6B7F" text-anchor="middle">2</text>
+  <rect x="61" y="150" width="52" height="30" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="87" y="169.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="113" y="150" width="52" height="30" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="139" y="169.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="165" y="150" width="52" height="30" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="191" y="169.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="35" y="180" width="26" height="30" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="48" y="199.68" font-size="12" fill="#5B6B7F" text-anchor="middle">3</text>
+  <rect x="61" y="180" width="52" height="30" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="87" y="199.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="113" y="180" width="52" height="30" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="139" y="199.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="165" y="180" width="52" height="30" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="191" y="199.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <text xml:space="preserve" x="120" y="230" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">3칸</text>
+  <text xml:space="preserve" x="345" y="62" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">A1:A3,C1</text>
+  <text xml:space="preserve" x="345" y="82" font-size="13" fill="#5B6B7F" text-anchor="middle">쉼표: 합집합</text>
+  <rect x="260" y="96" width="26" height="24" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="286" y="96" width="52" height="24" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="312" y="112.68" font-size="12" fill="#5B6B7F" text-anchor="middle">A</text>
+  <rect x="338" y="96" width="52" height="24" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="364" y="112.68" font-size="12" fill="#5B6B7F" text-anchor="middle">B</text>
+  <rect x="390" y="96" width="52" height="24" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="416" y="112.68" font-size="12" fill="#5B6B7F" text-anchor="middle">C</text>
+  <rect x="260" y="120" width="26" height="30" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="273" y="139.68" font-size="12" fill="#5B6B7F" text-anchor="middle">1</text>
+  <rect x="286" y="120" width="52" height="30" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="312" y="139.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="338" y="120" width="52" height="30" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="364" y="139.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="390" y="120" width="52" height="30" fill="#FFE8CC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="416" y="139.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="260" y="150" width="26" height="30" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="273" y="169.68" font-size="12" fill="#5B6B7F" text-anchor="middle">2</text>
+  <rect x="286" y="150" width="52" height="30" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="312" y="169.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="338" y="150" width="52" height="30" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="364" y="169.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="390" y="150" width="52" height="30" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="416" y="169.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="260" y="180" width="26" height="30" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="273" y="199.68" font-size="12" fill="#5B6B7F" text-anchor="middle">3</text>
+  <rect x="286" y="180" width="52" height="30" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="312" y="199.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="338" y="180" width="52" height="30" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="364" y="199.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="390" y="180" width="52" height="30" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="416" y="199.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <text xml:space="preserve" x="345" y="230" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">4칸</text>
+  <text xml:space="preserve" x="570" y="62" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">A1:A3 C1:C3</text>
+  <text xml:space="preserve" x="570" y="82" font-size="13" fill="#5B6B7F" text-anchor="middle">공백: 교집합</text>
+  <rect x="485" y="96" width="26" height="24" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="511" y="96" width="52" height="24" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="537" y="112.68" font-size="12" fill="#5B6B7F" text-anchor="middle">A</text>
+  <rect x="563" y="96" width="52" height="24" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="589" y="112.68" font-size="12" fill="#5B6B7F" text-anchor="middle">B</text>
+  <rect x="615" y="96" width="52" height="24" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="641" y="112.68" font-size="12" fill="#5B6B7F" text-anchor="middle">C</text>
+  <rect x="485" y="120" width="26" height="30" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="498" y="139.68" font-size="12" fill="#5B6B7F" text-anchor="middle">1</text>
+  <rect x="511" y="120" width="52" height="30" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="537" y="139.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="563" y="120" width="52" height="30" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="589" y="139.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="615" y="120" width="52" height="30" fill="#FFE8CC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="641" y="139.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="485" y="150" width="26" height="30" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="498" y="169.68" font-size="12" fill="#5B6B7F" text-anchor="middle">2</text>
+  <rect x="511" y="150" width="52" height="30" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="537" y="169.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="563" y="150" width="52" height="30" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="589" y="169.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="615" y="150" width="52" height="30" fill="#FFE8CC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="641" y="169.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="485" y="180" width="26" height="30" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="498" y="199.68" font-size="12" fill="#5B6B7F" text-anchor="middle">3</text>
+  <rect x="511" y="180" width="52" height="30" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="537" y="199.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="563" y="180" width="52" height="30" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="589" y="199.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="615" y="180" width="52" height="30" fill="#FFE8CC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="641" y="199.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <text xml:space="preserve" x="570" y="230" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">겹치는 칸 없음</text>
+  <text xml:space="preserve" x="555" y="250" font-size="13" fill="#e03131" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">=SUM(A1:A3 C1:C3) → #NULL!</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="330" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">ROUND의 자릿수 인수: 어느 자리에서 잘라 반올림하는가 (3456.789)</text>
+  <rect x="153" y="60" width="44" height="44" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="175" y="89.2" font-size="20" fill="#1F2D3D" text-anchor="middle" font-weight="bold">3</text>
+  <text xml:space="preserve" x="175" y="120" font-size="11" fill="#5B6B7F" text-anchor="middle">천</text>
+  <rect x="203" y="60" width="44" height="44" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="225" y="89.2" font-size="20" fill="#1F2D3D" text-anchor="middle" font-weight="bold">4</text>
+  <text xml:space="preserve" x="225" y="120" font-size="11" fill="#5B6B7F" text-anchor="middle">백</text>
+  <rect x="253" y="60" width="44" height="44" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="275" y="89.2" font-size="20" fill="#1F2D3D" text-anchor="middle" font-weight="bold">5</text>
+  <text xml:space="preserve" x="275" y="120" font-size="11" fill="#5B6B7F" text-anchor="middle">십</text>
+  <rect x="303" y="60" width="44" height="44" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="325" y="89.2" font-size="20" fill="#1F2D3D" text-anchor="middle" font-weight="bold">6</text>
+  <text xml:space="preserve" x="325" y="120" font-size="11" fill="#5B6B7F" text-anchor="middle">일</text>
+  <text xml:space="preserve" x="375" y="92" font-size="26" fill="#1F2D3D" text-anchor="middle" font-weight="bold">.</text>
+  <rect x="403" y="60" width="44" height="44" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="425" y="89.2" font-size="20" fill="#1F2D3D" text-anchor="middle" font-weight="bold">7</text>
+  <text xml:space="preserve" x="425" y="120" font-size="11" fill="#5B6B7F" text-anchor="middle">0.1</text>
+  <rect x="453" y="60" width="44" height="44" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="475" y="89.2" font-size="20" fill="#1F2D3D" text-anchor="middle" font-weight="bold">8</text>
+  <text xml:space="preserve" x="475" y="120" font-size="11" fill="#5B6B7F" text-anchor="middle">0.01</text>
+  <rect x="503" y="60" width="44" height="44" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="525" y="89.2" font-size="20" fill="#1F2D3D" text-anchor="middle" font-weight="bold">9</text>
+  <text xml:space="preserve" x="525" y="120" font-size="11" fill="#5B6B7F" text-anchor="middle">0.001</text>
+  <line x1="500" y1="54" x2="500" y2="140" stroke="#e03131" stroke-width="2" stroke-dasharray="5 3"/>
+  <text xml:space="preserve" x="508" y="136" font-size="12" fill="#1F2D3D" text-anchor="middle"></text>
+  <text xml:space="preserve" x="20" y="142" font-size="14" text-anchor="start"><tspan fill="#e03131" font-weight="bold">자릿수 2</tspan></text>
+  <line x1="118" y1="137" x2="496" y2="137" stroke="#e03131" stroke-width="1" stroke-dasharray="2 3"/>
+  <text xml:space="preserve" x="566" y="142" font-size="15" text-anchor="start"><tspan fill="#e03131" font-weight="bold">→ 3456.79</tspan></text>
+  <line x1="350" y1="54" x2="350" y2="176" stroke="#244F83" stroke-width="2" stroke-dasharray="5 3"/>
+  <text xml:space="preserve" x="358" y="172" font-size="12" fill="#1F2D3D" text-anchor="middle"></text>
+  <text xml:space="preserve" x="20" y="178" font-size="14" text-anchor="start"><tspan fill="#244F83" font-weight="bold">자릿수 0</tspan></text>
+  <line x1="118" y1="173" x2="346" y2="173" stroke="#244F83" stroke-width="1" stroke-dasharray="2 3"/>
+  <text xml:space="preserve" x="566" y="178" font-size="15" text-anchor="start"><tspan fill="#244F83" font-weight="bold">→ 3457</tspan></text>
+  <line x1="300" y1="54" x2="300" y2="212" stroke="#B77A3E" stroke-width="2" stroke-dasharray="5 3"/>
+  <text xml:space="preserve" x="308" y="208" font-size="12" fill="#1F2D3D" text-anchor="middle"></text>
+  <text xml:space="preserve" x="20" y="214" font-size="14" text-anchor="start"><tspan fill="#B77A3E" font-weight="bold">자릿수 -1</tspan></text>
+  <line x1="118" y1="209" x2="296" y2="209" stroke="#B77A3E" stroke-width="1" stroke-dasharray="2 3"/>
+  <text xml:space="preserve" x="566" y="214" font-size="15" text-anchor="start"><tspan fill="#B77A3E" font-weight="bold">→ 3460</tspan></text>
+  <line x1="250" y1="54" x2="250" y2="248" stroke="#2B8A3E" stroke-width="2" stroke-dasharray="5 3"/>
+  <text xml:space="preserve" x="258" y="244" font-size="12" fill="#1F2D3D" text-anchor="middle"></text>
+  <text xml:space="preserve" x="20" y="250" font-size="14" text-anchor="start"><tspan fill="#2B8A3E" font-weight="bold">자릿수 -2</tspan></text>
+  <line x1="118" y1="245" x2="246" y2="245" stroke="#2B8A3E" stroke-width="1" stroke-dasharray="2 3"/>
+  <text xml:space="preserve" x="566" y="250" font-size="15" text-anchor="start"><tspan fill="#2B8A3E" font-weight="bold">→ 3500</tspan></text>
+  <text xml:space="preserve" x="20" y="292" font-size="12" fill="#5B6B7F" text-anchor="start">점선 오른쪽(첫 자리)을 보고 반올림한다. 0이면 정수, 음수면 정수 부분(일·십의 자리)에서 반올림</text>
+</svg>

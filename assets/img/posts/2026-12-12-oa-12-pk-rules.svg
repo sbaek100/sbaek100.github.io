@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 260" width="690" height="260" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="345" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">기본 키 조건: 중복 불가 · Null 불가</text>
+  <rect x="30" y="60" width="110" height="34" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="85" y="82.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">학번(PK)</text>
+  <rect x="140" y="60" width="90" height="34" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="185" y="82.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">이름</text>
+  <rect x="30" y="94" width="110" height="34" fill="#FFE8CC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="85" y="116.04" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">20261001</text>
+  <rect x="140" y="94" width="90" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="185" y="116.04" font-size="14" fill="#1F2D3D" text-anchor="middle">Kim</text>
+  <rect x="30" y="128" width="110" height="34" fill="#FFE8CC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="85" y="150.04" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">20261002</text>
+  <rect x="140" y="128" width="90" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="185" y="150.04" font-size="14" fill="#1F2D3D" text-anchor="middle">Lee</text>
+  <text xml:space="preserve" x="130" y="52" font-size="1" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="300" y="70" width="110" height="34" rx="0" fill="#ffffff" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="355" y="91.68" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">20261001</text>
+  <rect x="410" y="70" width="80" height="34" rx="0" fill="#ffffff" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="450" y="91.68" font-size="13" fill="#1F2D3D" text-anchor="middle">Park</text>
+  <line x1="296" y1="87" x2="246" y2="120" stroke="#e03131" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#ar)"/>
+  <text xml:space="preserve" x="504" y="92" font-size="13" fill="#e03131" text-anchor="start" font-weight="bold">중복 → 거부</text>
+  <rect x="300" y="122" width="110" height="34" rx="0" fill="#ffffff" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="355" y="143.68" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">(빈 값)</text>
+  <rect x="410" y="122" width="80" height="34" rx="0" fill="#ffffff" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="450" y="143.68" font-size="13" fill="#1F2D3D" text-anchor="middle">Choi</text>
+  <line x1="296" y1="139" x2="246" y2="120" stroke="#e03131" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#ar)"/>
+  <text xml:space="preserve" x="504" y="144" font-size="13" fill="#e03131" text-anchor="start" font-weight="bold">Null → 거부</text>
+  <rect x="300" y="174" width="110" height="34" rx="0" fill="#ffffff" stroke="#2B8A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="355" y="195.68" font-size="13" fill="#2B8A3E" text-anchor="middle" font-weight="bold">20261003</text>
+  <rect x="410" y="174" width="80" height="34" rx="0" fill="#ffffff" stroke="#2B8A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="450" y="195.68" font-size="13" fill="#1F2D3D" text-anchor="middle">Jung</text>
+  <line x1="296" y1="191" x2="246" y2="120" stroke="#2B8A3E" stroke-width="1.4" marker-end="url(#aG)"/>
+  <text xml:space="preserve" x="504" y="196" font-size="13" fill="#2B8A3E" text-anchor="start" font-weight="bold">→ 저장</text>
+  <text xml:space="preserve" x="345" y="240" font-size="12" fill="#5B6B7F" text-anchor="middle">기본 키로 알맞은 필드: 학번·사원번호·주문번호 / 알맞지 않은 필드: 이름(동명이인)·학과·주소</text>
+</svg>

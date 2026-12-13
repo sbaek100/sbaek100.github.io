@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">구글 시트: 클라우드에 저장하고 여러 사람이 동시에 편집</text>
+  <ellipse cx="200" cy="150" rx="130" ry="62" fill="#EAF1FB" stroke="#244F83" stroke-width="2"/>
+  <text xml:space="preserve" x="200" y="140" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">클라우드(구글 드라이브)</text>
+  <rect x="140" y="152" width="120" height="30" rx="6" fill="#ffffff" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="200" y="171.68" font-size="13" fill="#1F2D3D" text-anchor="middle">시트 파일 1개</text>
+  <rect x="2" y="234" width="96" height="32" rx="6" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="50" y="254.68" font-size="13" fill="#1F2D3D" text-anchor="middle">사용자 A</text>
+  <line x1="50" y1="232" x2="132.5" y2="210" stroke="#244F83" stroke-width="1.6" marker-end="url(#ab)" marker-start="url(#ab)"/>
+  <rect x="152" y="246" width="96" height="32" rx="6" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="200" y="266.68" font-size="13" fill="#1F2D3D" text-anchor="middle">사용자 B</text>
+  <line x1="200" y1="244" x2="200" y2="210" stroke="#244F83" stroke-width="1.6" marker-end="url(#ab)" marker-start="url(#ab)"/>
+  <rect x="302" y="234" width="96" height="32" rx="6" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="350" y="254.68" font-size="13" fill="#1F2D3D" text-anchor="middle">사용자 C</text>
+  <line x1="350" y1="232" x2="267.5" y2="210" stroke="#244F83" stroke-width="1.6" marker-end="url(#ab)" marker-start="url(#ab)"/>
+  <text xml:space="preserve" x="200" y="76" font-size="13" fill="#5B6B7F" text-anchor="middle">동시 편집 · 댓글 · 어디서든 접속</text>
+  <rect x="500" y="70" width="150" height="50" rx="6" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="575" y="91.23" font-size="13" fill="#1F2D3D" text-anchor="middle">Microsoft Excel</text>
+  <text xml:space="preserve" x="575" y="108.13" font-size="13" fill="#1F2D3D" text-anchor="middle">.xlsx 파일</text>
+  <line x1="495" y1="108" x2="335" y2="135" stroke="#B77A3E" stroke-width="1.8" marker-end="url(#ao)"/>
+  <text xml:space="preserve" x="420" y="112" font-size="13" fill="#B77A3E" text-anchor="middle">열기·편집</text>
+  <line x1="335" y1="160" x2="495" y2="112" stroke="#B77A3E" stroke-width="1.8" stroke-dasharray="5 3" marker-end="url(#ao)"/>
+  <text xml:space="preserve" x="440" y="158" font-size="13" fill="#B77A3E" text-anchor="middle">Excel 형식으로</text>
+  <text xml:space="preserve" x="440" y="175" font-size="13" fill="#B77A3E" text-anchor="middle">다운로드</text>
+  <rect x="470" y="210" width="190" height="58" rx="6" fill="#FDECEC" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="565" y="227.32" font-size="12" fill="#1F2D3D" text-anchor="middle">기본 기능: 대부분 호환</text>
+  <text xml:space="preserve" x="565" y="243.32" font-size="12" fill="#1F2D3D" text-anchor="middle">VBA 매크로·복잡한 서식:</text>
+  <text xml:space="preserve" x="565" y="259.32" font-size="12" fill="#1F2D3D" text-anchor="middle">완벽하지 않을 수 있음</text>
+</svg>

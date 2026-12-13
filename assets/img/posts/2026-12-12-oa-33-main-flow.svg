@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" width="640" height="200" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="320" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">운영체제가 main을 부르고, main이 끝나면 프로그램도 끝난다</text>
+  <rect x="20" y="80" width="110" height="50" rx="4" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="75" y="110.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold">운영체제</text>
+  <rect x="510" y="80" width="110" height="50" rx="4" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="565" y="110.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold">운영체제</text>
+  <rect x="180" y="60" width="280" height="90" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+  <text xml:space="preserve" x="194" y="80" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int main(void)</text>
+  <rect x="194" y="94" width="76" height="40" rx="4" fill="#FFFFFF" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="232" y="118.68" font-size="13" fill="#1F2D3D" text-anchor="middle">첫 문장</text>
+  <rect x="282" y="94" width="76" height="40" rx="4" fill="#FFFFFF" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="320" y="118.68" font-size="13" fill="#1F2D3D" text-anchor="middle">…</text>
+  <rect x="370" y="94" width="76" height="40" rx="4" fill="#FFFFFF" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="408" y="118.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">return 0;</text>
+  <line x1="270" y1="114" x2="280" y2="114" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ahd)"/>
+  <line x1="358" y1="114" x2="368" y2="114" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ahd)"/>
+  <line x1="132" y1="105" x2="190" y2="112" stroke="#B77A3E" stroke-width="2.2" marker-end="url(#ah)"/>
+  <text xml:space="preserve" x="160" y="96" font-size="12" fill="#B77A3E" text-anchor="middle" font-weight="bold">호출</text>
+  <line x1="446" y1="112" x2="506" y2="105" stroke="#244F83" stroke-width="2.2" marker-end="url(#ahb)"/>
+  <text xml:space="preserve" x="478" y="134" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">0 반환</text>
+  <text xml:space="preserve" x="320" y="180" font-size="13" fill="#5B6B7F" text-anchor="middle">0 = "정상적으로 끝났다"는 뜻</text>
+</svg>

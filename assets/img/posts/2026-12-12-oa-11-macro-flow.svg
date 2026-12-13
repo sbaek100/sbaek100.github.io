@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 300" width="690" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="345" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">매크로: 작업을 기록하면 VBA 코드가 되고, 키 하나로 다시 실행한다</text>
+  <rect x="20" y="54" width="120" height="60" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="80" y="79.18" font-size="13" fill="#1F2D3D" text-anchor="middle">매크로 기록</text>
+  <text xml:space="preserve" x="80" y="98.18" font-size="13" fill="#1F2D3D" text-anchor="middle">[개발 도구]</text>
+  <circle cx="32" cy="54" r="11" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="32" y="58.32" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">①</text>
+  <line x1="141" y1="84" x2="153" y2="84" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <rect x="154" y="54" width="120" height="60" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="214" y="79.18" font-size="13" fill="#1F2D3D" text-anchor="middle">이름·바로 가기 키</text>
+  <text xml:space="preserve" x="214" y="98.18" font-size="13" fill="#1F2D3D" text-anchor="middle">저장 위치 지정</text>
+  <circle cx="166" cy="54" r="11" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="166" y="58.32" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">②</text>
+  <line x1="275" y1="84" x2="287" y2="84" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <rect x="288" y="54" width="120" height="60" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="348" y="79.18" font-size="13" fill="#1F2D3D" text-anchor="middle">작업 수행</text>
+  <text xml:space="preserve" x="348" y="98.18" font-size="13" fill="#1F2D3D" text-anchor="middle">VBA로 기록됨</text>
+  <circle cx="300" cy="54" r="11" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="300" y="58.32" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">③</text>
+  <line x1="409" y1="84" x2="421" y2="84" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <rect x="422" y="54" width="120" height="60" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="482" y="88.68" font-size="13" fill="#1F2D3D" text-anchor="middle">기록 중지</text>
+  <circle cx="434" cy="54" r="11" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="434" y="58.32" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">④</text>
+  <line x1="543" y1="84" x2="555" y2="84" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <rect x="556" y="54" width="120" height="60" rx="6" fill="#FFE8CC" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="616" y="79.18" font-size="13" fill="#1F2D3D" text-anchor="middle">실행</text>
+  <text xml:space="preserve" x="616" y="98.18" font-size="13" fill="#1F2D3D" text-anchor="middle">Alt+F8 / Ctrl+키</text>
+  <circle cx="568" cy="54" r="11" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="568" y="58.32" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">⑤</text>
+  <rect x="20" y="140" width="330" height="120" rx="6" fill="#F8F9FA" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="32" y="160" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">Alt + F11 → VBA 편집기</text>
+  <text xml:space="preserve" x="36" y="186" font-size="12" fill="#244F83" text-anchor="start" font-family="'Consolas','D2Coding',monospace">Sub FillTitle()</text>
+  <text xml:space="preserve" x="36" y="206" font-size="12" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">    Range("A1").Value = "Monthly Report"</text>
+  <text xml:space="preserve" x="36" y="226" font-size="12" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">    Range("A1").Font.Bold = True</text>
+  <text xml:space="preserve" x="36" y="246" font-size="12" fill="#244F83" text-anchor="start" font-family="'Consolas','D2Coding',monospace">End Sub</text>
+  <text xml:space="preserve" x="372" y="160" font-size="13" fill="#1F2D3D" text-anchor="start" font-weight="bold">이름 규칙</text>
+  <text xml:space="preserve" x="372" y="180" font-size="12" fill="#1F2D3D" text-anchor="start">첫 글자는 문자, 공백 불가(_ 가능)</text>
+  <text xml:space="preserve" x="372" y="208" font-size="13" fill="#1F2D3D" text-anchor="start" font-weight="bold">바로 가기 키</text>
+  <text xml:space="preserve" x="372" y="228" font-size="12" fill="#1F2D3D" text-anchor="start">Ctrl + 영문자 (대문자면 Ctrl+Shift)</text>
+  <text xml:space="preserve" x="372" y="256" font-size="12" fill="#e03131" text-anchor="start" font-weight="bold">저장: .xlsm / 모든 문서용: PERSONAL.XLSB</text>
+  <text xml:space="preserve" x="345" y="290" font-size="12" fill="#5B6B7F" text-anchor="middle">신뢰할 수 있는 파일의 매크로만 실행 (매크로 보안 경고)</text>
+</svg>

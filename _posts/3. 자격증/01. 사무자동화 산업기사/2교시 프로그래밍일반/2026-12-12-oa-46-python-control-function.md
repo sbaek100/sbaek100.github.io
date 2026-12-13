@@ -46,6 +46,8 @@ B
 
 85는 첫 조건(90 이상)이 거짓이고 두 번째 조건(80 이상)이 참이므로 `B`가 되며, **참인 조건을 하나 만나면 나머지 elif·else는 검사하지 않습니다**.
 
+![score = 85가 score >= 90에서 거짓, score >= 80에서 참이 되어 grade = "B"를 실행하고 나머지 조건은 검사하지 않는 흐름](/assets/img/posts/2026-12-12-oa-46-if-elif-flow.svg){: width="680" height="250" }
+
 | 형태 | 뜻 |
 |---|---|
 | `if 조건:` | 조건이 참이면 실행 |
@@ -64,6 +66,8 @@ odd
 ```
 
 `n % 2`가 1(참)이므로 `"odd"`입니다. C·Java의 `조건 ? 값1 : 값2`와 순서가 다르다는 점에 주의합니다.
+
+!["odd" if n % 2 else "even"에서 참일 때 값, 조건, 거짓일 때 값의 자리와 C·Java의 조건 ? 값1 : 값2 순서 비교](/assets/img/posts/2026-12-12-oa-46-ternary.svg){: width="640" height="200" }
 
 **참과 거짓의 판단** — 조건 자리에는 True/False뿐 아니라 어떤 값이든 올 수 있습니다. 다음 값들만 **거짓**으로 보고, 나머지는 모두 참입니다.
 
@@ -105,6 +109,8 @@ ABC
 | 딕셔너리 | **키** 하나씩(45번) |
 | `range()` | 정수 하나씩 |
 | `enumerate(리스트)` | (인덱스, 원소) 쌍 |
+
+![for ch in "abc"에서 ch가 'a', 'b', 'c'로 바뀌고, enumerate가 (0, 'x'), (1, 'y') 쌍을 i, v에 나눠 넣는 모습](/assets/img/posts/2026-12-12-oa-46-for-iter.svg){: width="640" height="220" }
 
 **range()** 는 정해진 범위의 정수를 차례로 만들어 줍니다. 슬라이싱과 마찬가지로 **끝 값은 포함하지 않습니다**.
 
@@ -157,6 +163,8 @@ print(total)
 
 i는 2, 4, 6, 8, 10으로 바뀌고, total은 2 → 6 → 12 → 20 → **30**이 됩니다.
 
+![range(2, 11, 2)의 i = 2, 4, 6, 8, 10을 더해 total이 2, 6, 12, 20, 30으로 바뀌는 과정](/assets/img/posts/2026-12-12-oa-46-sum-even-trace.svg){: width="640" height="200" }
+
 **중첩 for 문** — 바깥 반복이 한 번 돌 때마다 안쪽 반복이 처음부터 끝까지 돕니다.
 
 ```python
@@ -177,6 +185,8 @@ for i in range(1, 4):
 | 1 | `range(1, 2)` → j = 1 | `*` |
 | 2 | `range(1, 3)` → j = 1, 2 | `**` |
 | 3 | `range(1, 4)` → j = 1, 2, 3 | `***` |
+
+![i = 1, 2, 3마다 안쪽 j가 1번, 2번, 3번 돌아 *, **, ***가 출력되는 중첩 반복](/assets/img/posts/2026-12-12-oa-46-nested-star.svg){: width="600" height="220" }
 
 ## 2.2 while
 
@@ -202,6 +212,8 @@ print(n, cnt)
 | 3회 | 2 > 1 참 | 1 | 3 |
 | 끝 | 1 > 1 거짓 → 종료 | 1 | 3 |
 
+![n이 10 → 5 → 2 → 1로 줄고 cnt가 3이 된 뒤 1 > 1이 거짓이 되어 끝나는 while 반복](/assets/img/posts/2026-12-12-oa-46-while-halve.svg){: width="660" height="200" }
+
 두 번째 예로 1, 3, 9, 27, 81처럼 3배씩 커지는 수를 100 이하까지 더해 봅니다.
 
 ```python
@@ -217,6 +229,8 @@ print(s, x)
 ```
 
 s = 1 + 3 + 9 + 27 + 81 = **121**이고, x가 243이 되었을 때 조건 `243 <= 100`이 거짓이라 끝납니다.
+
+![x가 1, 3, 9, 27, 81일 때 s에 더해 121이 되고 x = 243에서 조건이 거짓이라 끝나는 과정](/assets/img/posts/2026-12-12-oa-46-while-triple.svg){: width="660" height="200" }
 
 > Python에는 **do-while 문이 없습니다**. "최소 한 번 실행"이 필요하면 `while True:`로 무한 반복을 만들고 안에서 조건을 검사해 `break`로 빠져나옵니다. do-while은 47번 자바스크립트에 있습니다.
 {: .prompt-tip }
@@ -243,6 +257,8 @@ for i in range(10):
 ```
 
 i가 0, 3, 6일 때는 continue로 출력을 건너뛰고, i가 8일 때 break로 반복이 끝납니다(9는 보지도 않음).
+
+![i = 0~9 가운데 0, 3, 6은 continue로 건너뛰고 1, 2, 4, 5, 7을 출력하며 8에서 break로 끝나 9는 보지 않는 모습](/assets/img/posts/2026-12-12-oa-46-break-continue.svg){: width="660" height="210" }
 
 ```python
 k = 0
@@ -302,6 +318,8 @@ print(noret())
 None
 ```
 
+![calc(7, 3)이 튜플 (10, 4)를 돌려주어 r에 통째로 받거나 p, m으로 나눠 받고, return이 없는 noret()은 None을 돌려주는 그림](/assets/img/posts/2026-12-12-oa-46-return-tuple.svg){: width="660" height="236" }
+
 ## 3.2 매개변수
 
 **매개변수(Parameter)** 는 함수 정의의 괄호 안 변수이고, **인수(Argument)** 는 호출할 때 넘기는 실제 값입니다.
@@ -344,6 +362,8 @@ Kim/20/Seoul Lee/30/Seoul Park/20/Busan
 | `info("Lee", 30)` | name="Lee", age=30, city 기본값 | `Lee/30/Seoul` |
 | `info("Park", city="Busan")` | age는 기본값 20 | `Park/20/Busan` |
 
+![info("Lee", 30)과 info("Park", city="Busan")에서 각 매개변수가 위치 인수·키워드 인수·기본값 중 무엇으로 채워지는지 나타낸 그림](/assets/img/posts/2026-12-12-oa-46-params-binding.svg){: width="660" height="250" }
+
 > **기본값이 있는 매개변수는 기본값이 없는 매개변수보다 뒤에** 와야 합니다. `def f(a=1, b):`는 `SyntaxError`입니다. `def f(a, b=1):`로 써야 합니다.
 {: .prompt-tip }
 
@@ -363,6 +383,8 @@ print(f(2))
 ```
 
 두 번째 호출에서 `[2]`가 아니라 `[1, 2]`가 나옵니다. 매번 새 리스트를 쓰려면 기본값을 `None`으로 두고 함수 안에서 `if L is None: L = []`로 만듭니다.
+
+![기본값 리스트 L=[]가 정의할 때 하나만 만들어져 f(1)과 f(2)가 같은 리스트에 append하므로 두 번째 출력이 [1, 2]가 되는 모습](/assets/img/posts/2026-12-12-oa-46-mutable-default.svg){: width="640" height="232" }
 
 ## 3.3 lambda
 
@@ -391,6 +413,8 @@ print(sorted([("kim", 90), ("lee", 70)], key=lambda t: t[1]))
 
 map과 filter의 결과는 바로 리스트가 아니므로 `list()`로 감싸서 출력합니다.
 
+![map(lambda x: x * 2, [1, 2, 3])은 모든 원소를 바꿔 [2, 4, 6], filter(lambda x: x % 2 == 0, range(1, 7))는 짝수만 골라 [2, 4, 6]이 되는 비교](/assets/img/posts/2026-12-12-oa-46-map-filter.svg){: width="660" height="220" }
+
 ## 3.4 지역 변수와 전역 변수
 
 함수 **안에서** 대입한 변수는 **지역 변수**로, 함수가 끝나면 사라지고 바깥의 같은 이름 변수에 영향을 주지 않습니다. 함수 안에서 바깥(전역) 변수의 값을 바꾸려면 **`global`** 로 선언해야 합니다.
@@ -415,6 +439,8 @@ print(cnt)
 ```
 
 h() 안의 y = 5는 지역 변수라서 바깥 y는 10 그대로입니다. inc()는 global로 전역 cnt를 바꾸므로 두 번 호출하면 2입니다.
+
+![전역 y = 10과 h() 안의 지역 y = 5는 서로 다른 변수이고, inc()의 global cnt는 전역 cnt를 바꿔 2가 되는 그림](/assets/img/posts/2026-12-12-oa-46-scope-global.svg){: width="660" height="260" }
 
 > 함수에 **리스트**를 넘기고 함수 안에서 `append`로 고치면 바깥 리스트도 바뀝니다(같은 리스트를 가리킴, 45번 6절). 반면 **숫자**를 넘겨 함수 안에서 `num += 1`을 해도 바깥 변수는 그대로입니다.
 {: .prompt-info }
@@ -471,6 +497,8 @@ print(fact(5))
 | `fact(1)` | 1 (멈춤) |
 | 되돌아오며 | 2 → 6 → 24 → **120** |
 
+![fact(5)가 fact(4), fact(3), fact(2), fact(1)을 차례로 호출하고 1, 2, 6, 24, 120을 돌려주며 올라오는 재귀](/assets/img/posts/2026-12-12-oa-46-fact-recursion.svg){: width="660" height="270" }
+
 **예 3** — 재귀로 각 자리 숫자의 합
 
 ```python
@@ -486,6 +514,8 @@ print(h(1234))
 ```
 
 h(1234) = 4 + h(123) = 4 + 3 + h(12) = 4 + 3 + 2 + h(1) = 4 + 3 + 2 + 1 + h(0) = **10**입니다. `% 10`은 일의 자리, `// 10`은 일의 자리를 떼어 낸 나머지 수입니다.
+
+![h(1234) → h(123) → h(12) → h(1) → h(0)으로 넘어가며 일의 자리 4, 3, 2, 1을 더해 10이 되는 재귀](/assets/img/posts/2026-12-12-oa-46-digit-sum.svg){: width="660" height="196" }
 
 **예 4** — 중첩 반복으로 문자열 만들기
 

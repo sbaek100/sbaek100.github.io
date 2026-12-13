@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 280" width="680" height="280" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">VLOOKUP 유사 일치(TRUE): 찾을 값 이하 중 가장 큰 기준값의 행</text>
+  <line x1="35" y1="150" x2="650" y2="150" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <rect x="40" y="110" width="360" height="36" rx="0" fill="#F1F3F5" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="220" y="134" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold">F</text>
+  <line x1="40" y1="146" x2="40" y2="156" stroke="#1F2D3D" stroke-width="1.6"/>
+  <text xml:space="preserve" x="40" y="174" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">0</text>
+  <rect x="400" y="110" width="60" height="36" rx="0" fill="#E6F4EA" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="430" y="134" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold">D</text>
+  <line x1="400" y1="146" x2="400" y2="156" stroke="#1F2D3D" stroke-width="1.6"/>
+  <text xml:space="preserve" x="400" y="174" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">60</text>
+  <rect x="460" y="110" width="60" height="36" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="490" y="134" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold">C</text>
+  <line x1="460" y1="146" x2="460" y2="156" stroke="#1F2D3D" stroke-width="1.6"/>
+  <text xml:space="preserve" x="460" y="174" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">70</text>
+  <rect x="520" y="110" width="60" height="36" rx="0" fill="#FFE8CC" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="550" y="134" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold">B</text>
+  <line x1="520" y1="146" x2="520" y2="156" stroke="#1F2D3D" stroke-width="1.6"/>
+  <text xml:space="preserve" x="520" y="174" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">80</text>
+  <rect x="580" y="110" width="60" height="36" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="610" y="134" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold">A</text>
+  <line x1="580" y1="146" x2="580" y2="156" stroke="#1F2D3D" stroke-width="1.6"/>
+  <text xml:space="preserve" x="580" y="174" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">90</text>
+  <text xml:space="preserve" x="644" y="134" font-size="14" fill="#1F2D3D" text-anchor="start">…</text>
+  <line x1="394" y1="76" x2="394" y2="106" stroke="#5B6B7F" stroke-width="2" marker-end="url(#ad)"/>
+  <text xml:space="preserve" x="402" y="70" font-size="14" fill="#5B6B7F" text-anchor="end" font-weight="bold">59 → F</text>
+  <line x1="550" y1="76" x2="550" y2="106" stroke="#e03131" stroke-width="2" marker-end="url(#ar)"/>
+  <text xml:space="preserve" x="558" y="70" font-size="14" fill="#e03131" text-anchor="end" font-weight="bold">85 → B</text>
+  <line x1="580" y1="76" x2="580" y2="106" stroke="#e03131" stroke-width="2" marker-end="url(#ar)"/>
+  <text xml:space="preserve" x="572" y="70" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold">90 → A</text>
+  <text xml:space="preserve" x="20" y="214" font-size="13" fill="#1F2D3D" text-anchor="start">85: 85 이하 중 가장 큰 값 80 → B     59: 59 이하 중 가장 큰 값 0 → F     90: 정확히 일치 → A</text>
+  <text xml:space="preserve" x="20" y="240" font-size="12" fill="#5B6B7F" text-anchor="start">E열 기준값(0·60·70·80·90)은 오름차순 정렬되어 있어야 한다</text>
+  <text xml:space="preserve" x="20" y="264" font-size="12" fill="#5B6B7F" text-anchor="start">FALSE(0)이면 정확히 일치하는 값만 찾고, 없으면 #N/A</text>
+</svg>

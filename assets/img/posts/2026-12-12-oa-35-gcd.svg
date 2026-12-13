@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 240" width="660" height="240" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="330" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">유클리드 호제법: (a, b)를 (b, a % b)로 바꾸며 b가 0이 될 때까지</text>
+  <rect x="30" y="70" width="54" height="38" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="57" y="94.76" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">48</text>
+  <text xml:space="preserve" x="57" y="63" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a</text>
+  <rect x="88" y="70" width="54" height="38" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="115" y="94.76" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">18</text>
+  <text xml:space="preserve" x="115" y="63" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">b</text>
+  <text xml:space="preserve" x="86" y="138" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">48 % 18 = 12</text>
+  <line x1="146" y1="89" x2="186" y2="89" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ahd)"/>
+  <rect x="190" y="70" width="54" height="38" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="217" y="94.76" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">18</text>
+  <text xml:space="preserve" x="217" y="63" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a</text>
+  <rect x="248" y="70" width="54" height="38" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="275" y="94.76" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">12</text>
+  <text xml:space="preserve" x="275" y="63" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">b</text>
+  <text xml:space="preserve" x="246" y="138" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">18 % 12 = 6</text>
+  <line x1="306" y1="89" x2="346" y2="89" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ahd)"/>
+  <rect x="350" y="70" width="54" height="38" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="377" y="94.76" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">12</text>
+  <text xml:space="preserve" x="377" y="63" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a</text>
+  <rect x="408" y="70" width="54" height="38" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="435" y="94.76" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">6</text>
+  <text xml:space="preserve" x="435" y="63" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">b</text>
+  <text xml:space="preserve" x="406" y="138" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">12 % 6 = 0</text>
+  <line x1="466" y1="89" x2="506" y2="89" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ahd)"/>
+  <rect x="510" y="70" width="54" height="38" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="537" y="94.76" font-size="16" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">6</text>
+  <text xml:space="preserve" x="537" y="63" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a</text>
+  <rect x="568" y="70" width="54" height="38" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="595" y="94.76" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0</text>
+  <text xml:space="preserve" x="595" y="63" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">b</text>
+  <text xml:space="preserve" x="55" y="196" font-size="1" fill="#1F2D3D" text-anchor="middle"></text>
+  <text xml:space="preserve" x="530" y="140" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">b = 0 → 종료</text>
+  <text xml:space="preserve" x="330" y="200" font-size="15" text-anchor="middle"><tspan fill="#1F2D3D">최대공약수 = 마지막 a = </tspan><tspan fill="#e03131" font-weight="bold" font-family="'Consolas','D2Coding',monospace">6</tspan></text>
+  <text xml:space="preserve" x="330" y="226" font-size="13" fill="#5B6B7F" text-anchor="middle">다음 a에는 지금 b, 다음 b에는 나머지 r이 들어간다</text>
+</svg>

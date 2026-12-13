@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="330" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">A+B*C의 식 트리를 어느 순서로 읽느냐가 곧 표기법이다</text>
+  <line x1="137.979" y1="102.021" x2="102.021" y2="137.979" stroke="#5B6B7F" stroke-width="1.5"/>
+  <line x1="162.021" y1="102.021" x2="197.979" y2="137.979" stroke="#5B6B7F" stroke-width="1.5"/>
+  <line x1="200.57" y1="164.145" x2="179.43" y2="195.855" stroke="#5B6B7F" stroke-width="1.5"/>
+  <line x1="219.43" y1="164.145" x2="240.57" y2="195.855" stroke="#5B6B7F" stroke-width="1.5"/>
+  <circle cx="150" cy="90" r="17" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="150" y="95.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">+</text>
+  <circle cx="90" cy="150" r="17" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="90" y="155.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">A</text>
+  <circle cx="210" cy="150" r="17" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="210" y="155.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">*</text>
+  <circle cx="170" cy="210" r="17" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="170" y="215.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">B</text>
+  <circle cx="250" cy="210" r="17" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="250" y="215.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">C</text>
+  <text xml:space="preserve" x="150" y="258" font-size="13" fill="#5B6B7F" text-anchor="middle">연산자 = 가지 끝(부모), 피연산자 = 잎</text>
+  <rect x="310" y="64" width="330" height="60" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="324" y="88" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold">중위(Infix)</text>
+  <text xml:space="preserve" x="324" y="110" font-size="13" fill="#5B6B7F" text-anchor="start">왼쪽 → 연산자 → 오른쪽</text>
+  <text xml:space="preserve" x="626" y="94" font-size="19" fill="#e03131" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">A+B*C</text>
+  <text xml:space="preserve" x="626" y="114" font-size="13" fill="#5B6B7F" text-anchor="end">사이에</text>
+  <rect x="310" y="136" width="330" height="60" rx="6" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="324" y="160" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold">전위(Prefix)</text>
+  <text xml:space="preserve" x="324" y="182" font-size="13" fill="#5B6B7F" text-anchor="start">연산자 → 왼쪽 → 오른쪽</text>
+  <text xml:space="preserve" x="626" y="166" font-size="19" fill="#e03131" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">+A*BC</text>
+  <text xml:space="preserve" x="626" y="186" font-size="13" fill="#5B6B7F" text-anchor="end">앞에</text>
+  <rect x="310" y="208" width="330" height="60" rx="6" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="324" y="232" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold">후위(Postfix)</text>
+  <text xml:space="preserve" x="324" y="254" font-size="13" fill="#5B6B7F" text-anchor="start">왼쪽 → 오른쪽 → 연산자</text>
+  <text xml:space="preserve" x="626" y="238" font-size="19" fill="#e03131" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">ABC*+</text>
+  <text xml:space="preserve" x="626" y="258" font-size="13" fill="#5B6B7F" text-anchor="end">뒤에</text>
+  <text xml:space="preserve" x="475" y="286" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">전위·후위는 괄호 없이도 계산 순서가 하나로 정해진다</text>
+</svg>

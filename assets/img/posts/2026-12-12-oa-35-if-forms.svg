@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 360" width="690" height="360" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="345" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">if 문의 세 가지 형태: 참이면 실행, 거짓이면 다른 길</text>
+  <rect x="10" y="44" width="216" height="304" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="118" y="68" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">단순 if</text>
+  <rect x="236" y="44" width="216" height="304" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="344" y="68" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">if-else</text>
+  <rect x="462" y="44" width="216" height="304" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="570" y="68" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">다중 if</text>
+  <path d="M118,87 L173,112 L118,137 L63,112 Z" fill="#FFF6EC" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="118" y="117.04" font-size="14" fill="#1F2D3D" text-anchor="middle">조건</text>
+  <line x1="118" y1="137" x2="118" y2="170" stroke="#2B8A3E" stroke-width="1.6" marker-end="url(#ahn)"/>
+  <text xml:space="preserve" x="128" y="158" font-size="13" fill="#2B8A3E" text-anchor="start" font-weight="bold">참</text>
+  <rect x="68" y="172" width="100" height="36" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="118" y="195.04" font-size="14" fill="#1F2D3D" text-anchor="middle">문장</text>
+  <line x1="118" y1="208" x2="118" y2="290" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ahd)"/>
+  <path d="M173,112 L203,112 L203,250 L122,250" fill="none" stroke="#e03131" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahr)"/>
+  <text xml:space="preserve" x="208" y="104" font-size="13" fill="#e03131" text-anchor="start" font-weight="bold">거짓</text>
+  <rect x="73" y="291" width="90" height="30" rx="15.0" fill="#FFFFFF" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="118" y="310.68" font-size="13" fill="#1F2D3D" text-anchor="middle">다음 문장</text>
+  <path d="M344,87 L399,112 L344,137 L289,112 Z" fill="#FFF6EC" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="344" y="117.04" font-size="14" fill="#1F2D3D" text-anchor="middle">조건</text>
+  <path d="M289,112 L274,112 L274,172" fill="none" stroke="#2B8A3E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahn)"/>
+  <text xml:space="preserve" x="278" y="104" font-size="13" fill="#2B8A3E" text-anchor="end" font-weight="bold">참</text>
+  <path d="M399,112 L414,112 L414,172" fill="none" stroke="#e03131" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahr)"/>
+  <text xml:space="preserve" x="410" y="104" font-size="13" fill="#e03131" text-anchor="start" font-weight="bold">거짓</text>
+  <rect x="239" y="174" width="70" height="36" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="274" y="197.04" font-size="14" fill="#1F2D3D" text-anchor="middle">문장1</text>
+  <rect x="379" y="174" width="70" height="36" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="414" y="197.04" font-size="14" fill="#1F2D3D" text-anchor="middle">문장2</text>
+  <path d="M274,210 L274,250 L344,250 L344,288" fill="none" stroke="#5B6B7F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahd)"/>
+  <path d="M414,210 L414,250 L344,250" fill="none" stroke="#5B6B7F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahd)"/>
+  <rect x="299" y="291" width="90" height="30" rx="15.0" fill="#FFFFFF" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="344" y="310.68" font-size="13" fill="#1F2D3D" text-anchor="middle">다음 문장</text>
+  <path d="M520,86 L566,108 L520,130 L474,108 Z" fill="#FFF6EC" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="520" y="112.68" font-size="13" fill="#1F2D3D" text-anchor="middle">조건1</text>
+  <line x1="566" y1="108" x2="594" y2="108" stroke="#2B8A3E" stroke-width="1.6" marker-end="url(#ahn)"/>
+  <rect x="596" y="92" width="62" height="32" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="627" y="112.68" font-size="13" fill="#1F2D3D" text-anchor="middle">문장1</text>
+  <line x1="520" y1="130" x2="520" y2="160" stroke="#e03131" stroke-width="1.6" marker-end="url(#ahr)"/>
+  <path d="M520,162 L566,184 L520,206 L474,184 Z" fill="#FFF6EC" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="520" y="188.68" font-size="13" fill="#1F2D3D" text-anchor="middle">조건2</text>
+  <line x1="566" y1="184" x2="594" y2="184" stroke="#2B8A3E" stroke-width="1.6" marker-end="url(#ahn)"/>
+  <rect x="596" y="168" width="62" height="32" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="627" y="188.68" font-size="13" fill="#1F2D3D" text-anchor="middle">문장2</text>
+  <line x1="520" y1="206" x2="520" y2="236" stroke="#e03131" stroke-width="1.6" marker-end="url(#ahr)"/>
+  <rect x="484" y="238" width="72" height="32" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="520" y="258.68" font-size="13" fill="#1F2D3D" text-anchor="middle">문장3</text>
+  <text xml:space="preserve" x="514" y="154" font-size="12" fill="#e03131" text-anchor="end" font-weight="bold">거짓</text>
+  <text xml:space="preserve" x="514" y="230" font-size="12" fill="#e03131" text-anchor="end" font-weight="bold">거짓</text>
+  <text xml:space="preserve" x="580" y="98" font-size="12" fill="#2B8A3E" text-anchor="middle" font-weight="bold">참</text>
+  <text xml:space="preserve" x="580" y="174" font-size="12" fill="#2B8A3E" text-anchor="middle" font-weight="bold">참</text>
+  <text xml:space="preserve" x="590" y="262" font-size="12" fill="#244F83" text-anchor="start" font-weight="bold">처음 참인 곳</text>
+  <text xml:space="preserve" x="590" y="278" font-size="12" fill="#244F83" text-anchor="start" font-weight="bold">하나만 실행</text>
+  <line x1="520" y1="270" x2="520" y2="290" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ahd)"/>
+  <rect x="475" y="291" width="90" height="30" rx="15.0" fill="#FFFFFF" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="520" y="310.68" font-size="13" fill="#1F2D3D" text-anchor="middle">다음 문장</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 260" width="660" height="260" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="330" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">umask 022: 최대 기본 권한에서 빼 줄 권한</text>
+  <text xml:space="preserve" x="20" y="96" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">일반 파일</text>
+  <rect x="120" y="70" width="110" height="44" rx="6" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="175" y="97.04" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold">최대 666</text>
+  <text xml:space="preserve" x="252" y="98" font-size="22" fill="#e03131" text-anchor="middle" font-weight="bold">−</text>
+  <rect x="272" y="70" width="110" height="44" rx="6" fill="#FDECEC" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="327" y="97.04" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">umask 022</text>
+  <text xml:space="preserve" x="404" y="98" font-size="22" fill="#1F2D3D" text-anchor="middle" font-weight="bold">=</text>
+  <rect x="424" y="70" width="110" height="44" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="479" y="97.04" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">644</text>
+  <text xml:space="preserve" x="546" y="97" font-size="13" fill="#244F83" text-anchor="start" font-family="'Consolas','D2Coding',monospace">rw-r--r--</text>
+  <text xml:space="preserve" x="20" y="176" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">디렉터리</text>
+  <rect x="120" y="150" width="110" height="44" rx="6" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="175" y="177.04" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold">최대 777</text>
+  <text xml:space="preserve" x="252" y="178" font-size="22" fill="#e03131" text-anchor="middle" font-weight="bold">−</text>
+  <rect x="272" y="150" width="110" height="44" rx="6" fill="#FDECEC" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="327" y="177.04" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">umask 022</text>
+  <text xml:space="preserve" x="404" y="178" font-size="22" fill="#1F2D3D" text-anchor="middle" font-weight="bold">=</text>
+  <rect x="424" y="150" width="110" height="44" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="479" y="177.04" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">755</text>
+  <text xml:space="preserve" x="546" y="177" font-size="13" fill="#244F83" text-anchor="start" font-family="'Consolas','D2Coding',monospace">rwxr-xr-x</text>
+  <text xml:space="preserve" x="330" y="236" font-size="13" fill="#1F2D3D" text-anchor="middle">거꾸로: 파일 권한 640을 원하면 umask = 666 − 640 = 026</text>
+</svg>

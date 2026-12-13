@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="320" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">후위 AB*CD*+ → 중위: "피연산자 두 개 + 연산자"를 왼쪽부터 묶는다</text>
+  <rect x="149" y="56" width="42" height="40" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="170" y="82.84" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">A</text>
+  <rect x="199" y="56" width="42" height="40" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="220" y="82.84" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">B</text>
+  <rect x="249" y="56" width="42" height="40" rx="4" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="270" y="82.84" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">*</text>
+  <rect x="299" y="56" width="42" height="40" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="320" y="82.84" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">C</text>
+  <rect x="349" y="56" width="42" height="40" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="370" y="82.84" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">D</text>
+  <rect x="399" y="56" width="42" height="40" rx="4" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="420" y="82.84" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">*</text>
+  <rect x="449" y="56" width="42" height="40" rx="4" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="470" y="82.84" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">+</text>
+  <path d="M151,104 v10 H289 v-10" fill="none" stroke="#244F83" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text xml:space="preserve" x="220" y="136" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">(A*B)</text>
+  <path d="M301,104 v10 H439 v-10" fill="none" stroke="#244F83" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text xml:space="preserve" x="370" y="136" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">(C*D)</text>
+  <text xml:space="preserve" x="60" y="136" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">①</text>
+  <path d="M151,164 v10 H489 v-10" fill="none" stroke="#e03131" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text xml:space="preserve" x="320" y="196" font-size="16" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">((A*B)+(C*D))</text>
+  <text xml:space="preserve" x="60" y="196" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold">②</text>
+  <text xml:space="preserve" x="320" y="230" font-size="14" fill="#5B6B7F" text-anchor="middle">묶은 덩어리는 피연산자 하나로 보고, 마지막 +가 두 덩어리를 묶는다</text>
+  <line x1="320" y1="242" x2="320" y2="264" stroke="#244F83" stroke-width="1.6" marker-end="url(#ahb)"/>
+  <text xml:space="preserve" x="320" y="296" font-size="17" text-anchor="middle"><tspan fill="#1F2D3D">③ 필요 없는 괄호를 없애면  </tspan><tspan fill="#e03131" font-weight="bold" font-family="'Consolas','D2Coding',monospace">A*B+C*D</tspan></text>
+</svg>

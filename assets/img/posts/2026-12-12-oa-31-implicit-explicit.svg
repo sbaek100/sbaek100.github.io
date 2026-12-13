@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 320" width="660" height="320" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="330" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">같은 a, b, c라도 순서를 누가 정하느냐에 따라 계산이 달라진다</text>
+  <rect x="20" y="44" width="300" height="262" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="170" y="70" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">묵시적 순서 제어</text>
+  <text xml:space="preserve" x="170" y="96" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a + b * c</text>
+  <text xml:space="preserve" x="170" y="294" font-size="14" fill="#5B6B7F" text-anchor="middle">언어 규칙(우선순위)이 순서를 정함</text>
+  <text xml:space="preserve" x="170" y="272" font-size="14" text-anchor="middle"><tspan fill="#e03131" font-weight="bold">1</tspan><tspan fill="#1F2D3D" font-family="'Consolas','D2Coding',monospace"> b * c  →  </tspan><tspan fill="#e03131" font-weight="bold">2</tspan><tspan fill="#1F2D3D" font-family="'Consolas','D2Coding',monospace"> a + (결과)</tspan></text>
+  <line x1="156.94" y1="140.883" x2="123.06" y2="169.117" stroke="#5B6B7F" stroke-width="1.5"/>
+  <line x1="183.06" y1="140.883" x2="216.94" y2="169.117" stroke="#5B6B7F" stroke-width="1.5"/>
+  <line x1="219.38" y1="193.275" x2="200.62" y2="216.725" stroke="#5B6B7F" stroke-width="1.5"/>
+  <line x1="240.62" y1="193.275" x2="259.38" y2="216.725" stroke="#5B6B7F" stroke-width="1.5"/>
+  <circle cx="170" cy="130" r="17" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="170" y="135.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">+</text>
+  <circle cx="110" cy="180" r="17" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="110" y="185.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a</text>
+  <circle cx="230" cy="180" r="17" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="230" y="185.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">*</text>
+  <circle cx="190" cy="230" r="17" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="190" y="235.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">b</text>
+  <circle cx="270" cy="230" r="17" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="270" y="235.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">c</text>
+  <circle cx="254" cy="166" r="10" fill="#e03131"/>
+  <text xml:space="preserve" x="254" y="170.32" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
+  <circle cx="194" cy="114" r="10" fill="#e03131"/>
+  <text xml:space="preserve" x="194" y="118.32" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+  <rect x="340" y="44" width="300" height="262" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="490" y="70" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">명시적 순서 제어</text>
+  <text xml:space="preserve" x="490" y="96" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">(a + b) * c</text>
+  <text xml:space="preserve" x="490" y="294" font-size="14" fill="#5B6B7F" text-anchor="middle">프로그래머가 괄호로 순서를 지시</text>
+  <text xml:space="preserve" x="490" y="272" font-size="14" text-anchor="middle"><tspan fill="#e03131" font-weight="bold">1</tspan><tspan fill="#1F2D3D" font-family="'Consolas','D2Coding',monospace"> a + b  →  </tspan><tspan fill="#e03131" font-weight="bold">2</tspan><tspan fill="#1F2D3D" font-family="'Consolas','D2Coding',monospace"> (결과) * c</tspan></text>
+  <line x1="476.94" y1="140.883" x2="443.06" y2="169.117" stroke="#5B6B7F" stroke-width="1.5"/>
+  <line x1="503.06" y1="140.883" x2="536.94" y2="169.117" stroke="#5B6B7F" stroke-width="1.5"/>
+  <line x1="419.38" y1="193.275" x2="400.62" y2="216.725" stroke="#5B6B7F" stroke-width="1.5"/>
+  <line x1="440.62" y1="193.275" x2="459.38" y2="216.725" stroke="#5B6B7F" stroke-width="1.5"/>
+  <circle cx="490" cy="130" r="17" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="490" y="135.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">*</text>
+  <circle cx="430" cy="180" r="17" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="430" y="185.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">+</text>
+  <circle cx="550" cy="180" r="17" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="550" y="185.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">c</text>
+  <circle cx="390" cy="230" r="17" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="390" y="235.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a</text>
+  <circle cx="470" cy="230" r="17" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="470" y="235.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">b</text>
+  <circle cx="406" cy="166" r="10" fill="#e03131"/>
+  <text xml:space="preserve" x="406" y="170.32" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
+  <circle cx="514" cy="114" r="10" fill="#e03131"/>
+  <text xml:space="preserve" x="514" y="118.32" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+</svg>

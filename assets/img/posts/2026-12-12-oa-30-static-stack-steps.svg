@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" width="680" height="320" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">count()를 세 번 부를 때 a(스택)와 s(정적)의 변화</text>
+  <circle cx="34" cy="62" r="11" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="34" y="66.32" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
+  <text xml:space="preserve" x="52" y="67" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold">1번째 count()</text>
+  <rect x="20" y="82" width="200" height="100" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="120" y="102" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">스택: 이번 호출의 공간</text>
+  <rect x="40" y="116" width="50" height="30" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="65" y="136.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a</text>
+  <rect x="90" y="116" width="100" height="30" rx="0" fill="#FFFFFF" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="120" y="137" font-size="15" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">0</text>
+  <text xml:space="preserve" x="160" y="137" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">1</text>
+  <text xml:space="preserve" x="120" y="170" font-size="11.5" fill="#5B6B7F" text-anchor="middle">함수가 끝나면 사라짐</text>
+  <rect x="20" y="196" width="200" height="70" rx="6" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="120" y="214" font-size="12" fill="#B77A3E" text-anchor="middle" font-weight="bold">정적 영역: 계속 남음</text>
+  <rect x="40" y="224" width="50" height="30" rx="6" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="65" y="244.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">s</text>
+  <rect x="90" y="224" width="100" height="30" rx="0" fill="#FFFFFF" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="120" y="245" font-size="15" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">0</text>
+  <text xml:space="preserve" x="160" y="245" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">1</text>
+  <text xml:space="preserve" x="120" y="292" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a=1 s=1</text>
+  <line x1="180" y1="238" x2="258" y2="238" stroke="#B77A3E" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#ao)"/>
+  <circle cx="254" cy="62" r="11" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="254" y="66.32" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+  <text xml:space="preserve" x="272" y="67" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold">2번째 count()</text>
+  <rect x="240" y="82" width="200" height="100" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="340" y="102" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">스택: 이번 호출의 공간</text>
+  <rect x="260" y="116" width="50" height="30" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="285" y="136.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a</text>
+  <rect x="310" y="116" width="100" height="30" rx="0" fill="#FFFFFF" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="340" y="137" font-size="15" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">0</text>
+  <text xml:space="preserve" x="380" y="137" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">1</text>
+  <text xml:space="preserve" x="340" y="170" font-size="11.5" fill="#5B6B7F" text-anchor="middle">함수가 끝나면 사라짐</text>
+  <rect x="240" y="196" width="200" height="70" rx="6" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="340" y="214" font-size="12" fill="#B77A3E" text-anchor="middle" font-weight="bold">정적 영역: 계속 남음</text>
+  <rect x="260" y="224" width="50" height="30" rx="6" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="285" y="244.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">s</text>
+  <rect x="310" y="224" width="100" height="30" rx="0" fill="#FFFFFF" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="340" y="245" font-size="15" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">1</text>
+  <text xml:space="preserve" x="380" y="245" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">2</text>
+  <text xml:space="preserve" x="340" y="292" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a=1 s=2</text>
+  <line x1="400" y1="238" x2="478" y2="238" stroke="#B77A3E" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#ao)"/>
+  <circle cx="474" cy="62" r="11" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="474" y="66.32" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <text xml:space="preserve" x="492" y="67" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold">3번째 count()</text>
+  <rect x="460" y="82" width="200" height="100" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="560" y="102" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">스택: 이번 호출의 공간</text>
+  <rect x="480" y="116" width="50" height="30" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="505" y="136.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a</text>
+  <rect x="530" y="116" width="100" height="30" rx="0" fill="#FFFFFF" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="560" y="137" font-size="15" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">0</text>
+  <text xml:space="preserve" x="600" y="137" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">1</text>
+  <text xml:space="preserve" x="560" y="170" font-size="11.5" fill="#5B6B7F" text-anchor="middle">함수가 끝나면 사라짐</text>
+  <rect x="460" y="196" width="200" height="70" rx="6" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="560" y="214" font-size="12" fill="#B77A3E" text-anchor="middle" font-weight="bold">정적 영역: 계속 남음</text>
+  <rect x="480" y="224" width="50" height="30" rx="6" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="505" y="244.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">s</text>
+  <rect x="530" y="224" width="100" height="30" rx="0" fill="#FFFFFF" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="560" y="245" font-size="15" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">2</text>
+  <text xml:space="preserve" x="600" y="245" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">3</text>
+  <text xml:space="preserve" x="560" y="292" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a=1 s=3</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 210" width="690" height="210" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="345" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">오디오 [백그라운드에서 재생]: 슬라이드가 넘어가도 음악이 계속된다</text>
+  <rect x="60" y="56" width="130" height="60" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="125" y="92" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">슬라이드 1</text>
+  <rect x="210" y="56" width="130" height="60" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="275" y="92" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">슬라이드 2</text>
+  <rect x="360" y="56" width="130" height="60" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="425" y="92" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">슬라이드 3</text>
+  <rect x="510" y="56" width="130" height="60" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="575" y="92" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">슬라이드 4</text>
+  <text xml:space="preserve" x="28" y="150" font-size="12" fill="#5B6B7F" text-anchor="middle">기본</text>
+  <rect x="60" y="140" width="130" height="16" rx="8" fill="#C9DAF2" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="260" y="153" font-size="12" fill="#5B6B7F" text-anchor="start">← 다음 슬라이드로 넘어가면 멈춤</text>
+  <text xml:space="preserve" x="28" y="182" font-size="12" fill="#B77A3E" text-anchor="middle" font-weight="bold">배경</text>
+  <rect x="60" y="172" width="580" height="16" rx="8" fill="#FFE8CC" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="350" y="185" font-size="11" fill="#B77A3E" text-anchor="middle" font-weight="bold">♪ 배경음악 계속 재생</text>
+</svg>

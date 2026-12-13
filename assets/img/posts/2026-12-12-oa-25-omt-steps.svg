@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 260" width="680" height="260" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">럼바우 OMT의 분석 순서: 객체 → 동적 → 기능</text>
+  <circle cx="34" cy="62" r="12" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="34" y="67.04" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
+  <rect x="50" y="46" width="170" height="34" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="135" y="68.4" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">객체 모델링</text>
+  <text xml:space="preserve" x="135" y="100" font-size="13" fill="#5B6B7F" text-anchor="middle">(정보 모델링)</text>
+  <rect x="50" y="112" width="170" height="94" rx="6" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="97" y="122" width="76" height="22" rx="0" fill="#FFFFFF" stroke="#1F2D3D" stroke-width="1.2"/>
+  <text xml:space="preserve" x="135" y="138" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold">학생</text>
+  <rect x="97" y="144" width="76" height="18" rx="0" fill="#FFFFFF" stroke="#1F2D3D" stroke-width="1.2"/>
+  <text xml:space="preserve" x="135" y="157" font-size="11" fill="#5B6B7F" text-anchor="middle">학번, 이름</text>
+  <rect x="97" y="162" width="76" height="18" rx="0" fill="#FFFFFF" stroke="#1F2D3D" stroke-width="1.2"/>
+  <text xml:space="preserve" x="135" y="175" font-size="11" fill="#5B6B7F" text-anchor="middle">수강신청()</text>
+  <text xml:space="preserve" x="135" y="198" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">객체 다이어그램</text>
+  <line x1="222" y1="63" x2="260" y2="63" stroke="#5B6B7F" stroke-width="2" marker-end="url(#ad)"/>
+  <circle cx="259" cy="62" r="12" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="259" y="67.04" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+  <rect x="275" y="46" width="170" height="34" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="360" y="68.4" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">동적 모델링</text>
+  <text xml:space="preserve" x="360" y="100" font-size="13" fill="#5B6B7F" text-anchor="middle">시간 흐름의 상태</text>
+  <rect x="275" y="112" width="170" height="94" rx="6" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="290" y="136" width="52" height="30" rx="12" fill="#FFFFFF" stroke="#1F2D3D" stroke-width="1.4"/>
+  <text xml:space="preserve" x="316" y="155.32" font-size="12" fill="#1F2D3D" text-anchor="middle">대기</text>
+  <rect x="378" y="136" width="52" height="30" rx="12" fill="#FFFFFF" stroke="#1F2D3D" stroke-width="1.4"/>
+  <text xml:space="preserve" x="404" y="155.32" font-size="12" fill="#1F2D3D" text-anchor="middle">실행</text>
+  <path d="M342,144 C354,130 366,130 378,144" fill="none" stroke="#1F2D3D" stroke-width="1.2" marker-end="url(#ak)"/>
+  <path d="M378,160 C366,174 354,174 342,160" fill="none" stroke="#1F2D3D" stroke-width="1.2" marker-end="url(#ak)"/>
+  <text xml:space="preserve" x="360" y="198" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">상태 다이어그램</text>
+  <line x1="447" y1="63" x2="485" y2="63" stroke="#5B6B7F" stroke-width="2" marker-end="url(#ad)"/>
+  <circle cx="484" cy="62" r="12" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="484" y="67.04" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <rect x="500" y="46" width="170" height="34" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="585" y="68.4" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold">기능 모델링</text>
+  <text xml:space="preserve" x="585" y="100" font-size="13" fill="#5B6B7F" text-anchor="middle">자료 흐름</text>
+  <rect x="500" y="112" width="170" height="94" rx="6" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <circle cx="585" cy="152" r="24" fill="#FFFFFF" stroke="#1F2D3D" stroke-width="1.2"/>
+  <text xml:space="preserve" x="585" y="156" font-size="12" fill="#1F2D3D" text-anchor="middle">처리</text>
+  <line x1="515" y1="152" x2="559" y2="152" stroke="#1F2D3D" stroke-width="1.2" marker-end="url(#ak)"/>
+  <line x1="609" y1="152" x2="653" y2="152" stroke="#1F2D3D" stroke-width="1.2" marker-end="url(#ak)"/>
+  <text xml:space="preserve" x="585" y="198" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">자료 흐름도(DFD)</text>
+  <text xml:space="preserve" x="340" y="238" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">"객·동·기" 순서. 각 단계에서 쓰는 그림을 짝지어 기억</text>
+</svg>

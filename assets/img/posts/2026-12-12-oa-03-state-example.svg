@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 210" width="690" height="210" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="345" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">예: 문서 편집 프로그램이 파일을 저장할 때의 상태 변화</text>
+  <rect x="30" y="70" width="100" height="50" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="80" y="100.4" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold">실행</text>
+  <rect x="210" y="70" width="100" height="50" rx="6" fill="#868E96" stroke="#868E96" stroke-width="1.4"/>
+  <text xml:space="preserve" x="260" y="100.4" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold">대기</text>
+  <rect x="390" y="70" width="100" height="50" rx="6" fill="#2B8A3E" stroke="#2B8A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="440" y="100.4" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold">준비</text>
+  <rect x="570" y="70" width="100" height="50" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="620" y="100.4" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold">실행</text>
+  <line x1="132" y1="95" x2="208" y2="95" stroke="#e03131" stroke-width="2" marker-end="url(#ar)"/>
+  <text xml:space="preserve" x="170" y="86" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">블록</text>
+  <text xml:space="preserve" x="170" y="140" font-size="11" fill="#5B6B7F" text-anchor="middle">디스크 쓰기 요청</text>
+  <line x1="312" y1="95" x2="388" y2="95" stroke="#e03131" stroke-width="2" marker-end="url(#ar)"/>
+  <text xml:space="preserve" x="350" y="86" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">웨이크 업</text>
+  <text xml:space="preserve" x="350" y="140" font-size="11" fill="#5B6B7F" text-anchor="middle">저장 끝</text>
+  <line x1="492" y1="95" x2="568" y2="95" stroke="#e03131" stroke-width="2" marker-end="url(#ar)"/>
+  <text xml:space="preserve" x="530" y="86" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">디스패치</text>
+  <text xml:space="preserve" x="530" y="140" font-size="11" fill="#5B6B7F" text-anchor="middle">차례가 옴</text>
+  <text xml:space="preserve" x="345" y="186" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">대기에서 바로 실행으로 가지 않고 반드시 준비를 거친다</text>
+</svg>

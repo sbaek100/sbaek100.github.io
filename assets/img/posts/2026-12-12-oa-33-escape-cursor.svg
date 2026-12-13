@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 372" width="680" height="372" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">이스케이프 시퀀스는 커서(다음 글자가 찍힐 자리)를 움직인다</text>
+  <rect x="12" y="48" width="316" height="140" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="20" y="70" font-size="20" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">\n</text>
+  <text xml:space="preserve" x="64" y="70" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold">다음 줄 처음으로</text>
+  <rect x="40" y="90" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="66" y="90" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="92" y="90" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="118" y="90" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="144" y="90" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="170" y="90" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="196" y="90" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="222" y="90" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="248" y="90" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="274" y="90" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="40" y="120" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="66" y="120" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="92" y="120" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="118" y="120" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="144" y="120" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="170" y="120" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="196" y="120" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="222" y="120" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="248" y="120" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="274" y="120" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="53" y="111" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">A</text>
+  <text xml:space="preserve" x="79" y="111" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">B</text>
+  <rect x="94" y="93" width="3" height="24" rx="0" fill="#9BAABD" stroke="#9BAABD" stroke-width="0"/>
+  <rect x="42" y="123" width="3" height="24" rx="0" fill="#e03131" stroke="#e03131" stroke-width="0"/>
+  <path d="M96,118 C96,134 74,124 52,135" fill="none" stroke="#e03131" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahr)"/>
+  <text xml:space="preserve" x="170" y="174" font-size="11" fill="#9BAABD" text-anchor="middle">회색 = 이동 전 커서, 빨강 = 이동 후</text>
+  <rect x="352" y="48" width="316" height="140" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="360" y="70" font-size="20" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">\r</text>
+  <text xml:space="preserve" x="404" y="70" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold">현재 줄 처음으로</text>
+  <rect x="380" y="90" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="406" y="90" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="432" y="90" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="458" y="90" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="484" y="90" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="510" y="90" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="536" y="90" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="562" y="90" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="588" y="90" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="614" y="90" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="380" y="120" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="406" y="120" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="432" y="120" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="458" y="120" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="484" y="120" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="510" y="120" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="536" y="120" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="562" y="120" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="588" y="120" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="614" y="120" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="393" y="111" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">A</text>
+  <text xml:space="preserve" x="419" y="111" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">B</text>
+  <rect x="434" y="93" width="3" height="24" rx="0" fill="#9BAABD" stroke="#9BAABD" stroke-width="0"/>
+  <rect x="382" y="93" width="3" height="24" rx="0" fill="#e03131" stroke="#e03131" stroke-width="0"/>
+  <path d="M436,88 C426,76 394,76 386,88" fill="none" stroke="#e03131" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahr)"/>
+  <text xml:space="preserve" x="510" y="174" font-size="11" fill="#9BAABD" text-anchor="middle">회색 = 이동 전 커서, 빨강 = 이동 후</text>
+  <rect x="12" y="198" width="316" height="140" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="20" y="220" font-size="20" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">\t</text>
+  <text xml:space="preserve" x="64" y="220" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold">탭 위치까지 띄움</text>
+  <rect x="40" y="240" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="66" y="240" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="92" y="240" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="118" y="240" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="144" y="240" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="170" y="240" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="196" y="240" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="222" y="240" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="248" y="240" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="274" y="240" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="40" y="270" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="66" y="270" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="92" y="270" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="118" y="270" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="144" y="270" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="170" y="270" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="196" y="270" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="222" y="270" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="248" y="270" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="274" y="270" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="53" y="261" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">A</text>
+  <rect x="68" y="243" width="3" height="24" rx="0" fill="#9BAABD" stroke="#9BAABD" stroke-width="0"/>
+  <rect x="250" y="243" width="3" height="24" rx="0" fill="#e03131" stroke="#e03131" stroke-width="0"/>
+  <path d="M70,238 C110,226 212,226 252,238" fill="none" stroke="#e03131" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahr)"/>
+  <text xml:space="preserve" x="170" y="324" font-size="11" fill="#9BAABD" text-anchor="middle">회색 = 이동 전 커서, 빨강 = 이동 후</text>
+  <rect x="352" y="198" width="316" height="140" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="360" y="220" font-size="20" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">\b</text>
+  <text xml:space="preserve" x="404" y="220" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold">뒤로 한 칸</text>
+  <rect x="380" y="240" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="406" y="240" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="432" y="240" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="458" y="240" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="484" y="240" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="510" y="240" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="536" y="240" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="562" y="240" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="588" y="240" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="614" y="240" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="380" y="270" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="406" y="270" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="432" y="270" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="458" y="270" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="484" y="270" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="510" y="270" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="536" y="270" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="562" y="270" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="588" y="270" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="614" y="270" width="26" height="30" rx="0" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="393" y="261" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">A</text>
+  <text xml:space="preserve" x="419" y="261" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">B</text>
+  <rect x="434" y="243" width="3" height="24" rx="0" fill="#9BAABD" stroke="#9BAABD" stroke-width="0"/>
+  <rect x="408" y="243" width="3" height="24" rx="0" fill="#e03131" stroke="#e03131" stroke-width="0"/>
+  <path d="M436,238 C426,226 420,226 412,238" fill="none" stroke="#e03131" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahr)"/>
+  <text xml:space="preserve" x="510" y="324" font-size="11" fill="#9BAABD" text-anchor="middle">회색 = 이동 전 커서, 빨강 = 이동 후</text>
+  <text xml:space="preserve" x="340" y="362" font-size="13" text-anchor="middle"><tspan fill="#e03131" font-weight="bold" font-family="'Consolas','D2Coding',monospace">\f</tspan><tspan fill="#5B6B7F">는 프린터에서 한 페이지 넘김, </tspan><tspan fill="#e03131" font-weight="bold" font-family="'Consolas','D2Coding',monospace">\a</tspan><tspan fill="#5B6B7F">는 경고음, </tspan><tspan fill="#e03131" font-weight="bold" font-family="'Consolas','D2Coding',monospace">\0</tspan><tspan fill="#5B6B7F">은 문자열의 끝(널 문자)</tspan></text>
+</svg>

@@ -24,7 +24,7 @@ mermaid: false
 | 5. 형 변환 | `int()`, `float()`, `str()`, `bool()`은 어떤 결과를 내는가 |
 | 6. 코드 추적 | 인덱싱·슬라이싱·형 변환이 섞인 코드의 결과는 무엇인가 |
 
-> <b style="color:#e03131">붉은 글씨</b>는 2026년 1·2회 필기 기출에 나온 키워드입니다. 시험 직전에는 붉은 글씨부터 외웁니다.
+> <b style="color:#e03131">붉은 글씨</b>는 2026년 필기 기출(1·2회 문제지)과 2026년 1~3회 응시 후기에서 확인한 키워드입니다. 시험 직전에는 붉은 글씨부터 외웁니다.
 {: .prompt-danger }
 
 
@@ -37,7 +37,9 @@ Python의 자료형은 `type()` 함수로 확인합니다. 숫자를 나타내�
 | `int` | 정수형 | `10`, `-3`, `0` | **크기 제한이 없음**(아주 큰 수도 정확히 계산) |
 | `float` | 실수형 | `3.14`, `1e3`(=1000.0) | 소수점이 있는 수. 근사값이라 오차가 생길 수 있음 |
 | `complex` | 복소수형 | `2+3j` | 허수 단위로 `i`가 아니라 **`j`** 를 씀 |
-| `bool` | 불(논리)형 | `True`, `False` | 첫 글자는 **대문자**. 계산에 쓰면 True = 1, False = 0 |
+| `bool` | 불(논리)형 | `True`, `False` | 첫 글자는 **대문자**. 계산에 쓰면 <b style="color:#e03131">True = 1, False = 0</b> |
+
+![Python 자료형을 숫자형(int, float, complex, bool), 시퀀스형(str, list, tuple), 매핑형(dict), 집합형(set), None으로 나누고 변경 가능 여부를 표시한 그림](/assets/img/posts/2026-12-12-oa-44-type-tree.svg){: width="680" height="316" }
 
 ```python
 print(type(10), type(3.14), type(2+3j), type(True), type("a"), type(None))
@@ -61,6 +63,8 @@ print(0b1010, 0o17, 0xFF)
 | `0.1 + 0.2`가 0.3이 아님 | 실수는 2진수로 정확히 나타낼 수 없어 아주 작은 오차가 생김 |
 | `True + 1`이 2 | bool은 int의 한 종류로, True는 1로 계산됨 |
 | `0b1010`, `0o17`, `0xFF` | 2진수(`0b`), 8진수(`0o`), 16진수(`0x`) 표기 → 10, 15, 255 |
+
+![0b1010 = 10, 0o17 = 15, 0xFF = 255를 자리값을 곱해 더하는 계산](/assets/img/posts/2026-12-12-oa-44-base-prefix.svg){: width="660" height="210" }
 
 `None`은 "값이 없음"을 나타내는 특별한 값이며 자료형은 `NoneType`입니다. return이 없는 함수가 돌려주는 값이 None입니다(46번).
 
@@ -93,7 +97,7 @@ print(0b1010, 0o17, 0xFF)
 
 | 연산 | 예 | 결과 |
 |---|---|---|
-| `+` 이어 붙이기 | `"ab" + "cd"` | `'abcd'` |
+| <code style="color:#e03131">+</code> <b style="color:#e03131">이어 붙이기</b> | `"ab" + "cd"` | `'abcd'` |
 | `*` 반복 | `"ab" * 3` | `'ababab'` |
 | `len()` 길이 | `len("hello")` | `5` |
 | `in` 포함 여부 | `"th" in "Python"` | `True` |
@@ -111,6 +115,8 @@ TypeError: 'str' object does not support item assignment
 ```
 
 `'J' + s[1:]`처럼 슬라이싱(4절)으로 새 문자열 `'Jello'`를 만들어 다시 대입하면 됩니다.
+
+![s[0] = 'J'는 TypeError이고, 'J' + s[1:]로 새 문자열 'Jello'를 만드는 모습](/assets/img/posts/2026-12-12-oa-44-immutable-str.svg){: width="660" height="250" }
 
 ## 2.3 문자열 메서드
 
@@ -133,12 +139,14 @@ TypeError: 'str' object does not support item assignment
 > `split()`은 **문자열 → 리스트**, `join()`은 **리스트 → 문자열**입니다. `join`은 `리스트.join("-")`이 아니라 **`"-".join(리스트)`** 처럼 구분자 쪽에 붙인다는 점이 자주 틀리는 부분입니다.
 {: .prompt-tip }
 
+!["Hello, World".split(", ")이 ['Hello', 'World']를, "-".join(['a', 'b', 'c'])가 'a-b-c'를 만드는 방향](/assets/img/posts/2026-12-12-oa-44-split-join.svg){: width="660" height="236" }
+
 **[참고] input()과 split()을 함께 쓰기** — input()은 한 줄 전체를 **문자열 하나**로 받습니다. 한 줄에 공백으로 띄어 입력한 값 여러 개를 따로 받으려면 <code style="color:#e03131">x, y = input().split()</code>처럼 <b style="color:#e03131">split()으로 나눈 뒤</b> 변수 여러 개에 차례로 넣습니다. `5 10`을 입력하면 x = `'5'`, y = `'10'`이 되며, 나뉜 값은 문자열이므로 계산하려면 int()로 바꿉니다(43번 4절). slice·map·list 같은 이름은 문자열을 공백으로 나누는 메서드가 아닙니다.
 
 
 # 3. 인덱싱
 
-**인덱싱(Indexing)** 은 `문자열[번호]`로 **글자 하나**를 꺼내는 것입니다. 번호(인덱스)는 다음 두 가지로 셉니다.
+**인덱싱(Indexing)** 은 `문자열[번호]`로 <b style="color:#e03131">글자 하나</b>를 꺼내는 것입니다. 번호(인덱스)는 다음 두 가지로 셉니다.
 
 - **양수 인덱스**: 왼쪽 첫 글자가 **0**, 오른쪽으로 1씩 증가
 - **음수 인덱스**: 오른쪽 마지막 글자가 **-1**, 왼쪽으로 1씩 감소
@@ -185,6 +193,8 @@ n
 | 음수 인덱스 | -8 | -7 | -6 | -5 | -4 | -3 | -2 | -1 |
 
 `s[2]`는 **M**, `s[-3]`은 8 - 3 = 5번이므로 **T**입니다.
+
+!["COMPUTER"의 양수·음수 인덱스와 s[2] = 'M', s[-3] = s[5] = 'T'](/assets/img/posts/2026-12-12-oa-44-computer-index.svg){: width="560" height="170" }
 
 
 # 4. 슬라이싱
@@ -290,6 +300,8 @@ o o
 | `string[8:2:-2]` | 8, 6, 4 (2는 제외) | `o`, 공백, `o` → `o o` |
 | `string[-1:-4]` | 스텝이 +1인데 시작(-1=10)이 끝(-4=7)보다 오른쪽 | **빈 문자열** `''` |
 
+!['Python Good'에서 [::-1]과 [-1:-4:-1]은 오른쪽에서 왼쪽으로 꺼내고, [-1:-4]는 방향이 맞지 않아 빈 문자열이 되는 비교](/assets/img/posts/2026-12-12-oa-44-reverse-empty.svg){: width="660" height="300" }
+
 > `string[-1:-4]`를 `Good`이나 `doo`로 착각하기 쉽습니다. 스텝을 생략하면 **+1(왼쪽→오른쪽)** 이므로, 시작이 끝보다 오른쪽에 있으면 꺼낼 글자가 없어 **빈 문자열**이 됩니다. 거꾸로 꺼내려면 `[-1:-4:-1]`처럼 스텝을 -1로 줘야 하고, 뒤의 네 글자 `Good`을 얻으려면 `[-4:]`로 씁니다.
 {: .prompt-tip }
 
@@ -337,6 +349,8 @@ print(a[7:2:-1])
 
 `a[:7:2]`는 인덱스 0, 2, 4, 6의 값 `[0, 20, 40, 60]`입니다. 인덱스와 값이 헷갈리지 않도록, 이 리스트는 **값 = 인덱스 × 10**이라는 점을 이용해 검산하면 편합니다.
 
+![리스트 a = [0, 10, …, 90]에서 a[:7:2], a[-3:], a[::-2], a[7:2:-1]이 꺼내는 칸](/assets/img/posts/2026-12-12-oa-44-list-slicing.svg){: width="660" height="288" }
+
 
 # 5. 형 변환
 
@@ -354,6 +368,8 @@ print(a[7:2:-1])
 | `bool()` | `bool("0")`, `bool(" ")`, `bool(-1)` | 모두 `True` | 글자가 있는 문자열은 "0"이라도 True |
 | `list()` / `tuple()` | `list("abc")` | `['a', 'b', 'c']` | 글자 하나씩 나눔 |
 | `ord()` / `chr()` | `ord("A")`, `chr(97)` | `65`, `'a'` | 문자 ↔ 코드 번호 |
+
+![bool()이 False가 되는 값(0, 0.0, 빈 문자열, 빈 리스트·튜플·딕셔너리, None)과 True가 되는 값("0", 공백 문자열, -1 등)](/assets/img/posts/2026-12-12-oa-44-bool-falsy.svg){: width="660" height="210" }
 
 ```python
 print(int("10") + 5, int(3.9), int(-3.9), float("2.5"), float(3), str(10) + "5")
@@ -394,6 +410,8 @@ World HELLO Worl dlroW 12
 | `t[-5:-1]` | 길이 12이므로 -5 = 7, -1 = 11 → 7~10 → `Worl` |
 | `t[::-1][:5]` | 전체를 뒤집은 `dlroW ,olleH`의 앞 5글자 → `dlroW` |
 | `len(t)` | 쉼표·공백 포함 12 |
+
+!["Hello, World"의 인덱스 위에 t[7:] = World, t[:5].upper() = HELLO, t[-5:-1] = Worl이 잘라 내는 범위](/assets/img/posts/2026-12-12-oa-44-hello-world-trace.svg){: width="680" height="240" }
 
 **예 2** — 스텝 슬라이싱
 

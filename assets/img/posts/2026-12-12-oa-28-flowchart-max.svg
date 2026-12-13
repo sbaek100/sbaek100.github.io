@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" width="640" height="560" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="320" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">세 수 A=7, B=12, C=9 중 가장 큰 수의 순서도</text>
+  <rect x="140" y="42" width="120" height="36" rx="18" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="200" y="65.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">START</text>
+  <line x1="200" y1="78" x2="200" y2="102" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#ad)"/>
+  <rect x="125" y="104" width="150" height="36" rx="6" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="200" y="127.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">MAX = A</text>
+  <line x1="200" y1="140" x2="200" y2="164" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#ad)"/>
+  <polygon points="200,166 285,196 200,226 115,196" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="200" y="201.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">B &gt; MAX ?</text>
+  <text xml:space="preserve" x="208" y="244" font-size="12" fill="#B77A3E" text-anchor="start" font-weight="bold">예</text>
+  <line x1="200" y1="226" x2="200" y2="252" stroke="#B77A3E" stroke-width="1.8" marker-end="url(#ao)"/>
+  <rect x="125" y="254" width="150" height="36" rx="6" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="200" y="277.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">MAX = B</text>
+  <line x1="200" y1="290" x2="200" y2="314" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#ad)"/>
+  <polygon points="200,316 285,346 200,376 115,346" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="200" y="351.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">C &gt; MAX ?</text>
+  <text xml:space="preserve" x="208" y="394" font-size="12" fill="#5B6B7F" text-anchor="start" font-weight="bold">예</text>
+  <line x1="200" y1="376" x2="200" y2="402" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#ad)"/>
+  <rect x="125" y="404" width="150" height="36" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="200" y="427.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">MAX = C</text>
+  <line x1="200" y1="440" x2="200" y2="464" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#ad)"/>
+  <polygon points="140,466 280,466 260,500 120,500" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+  <text xml:space="preserve" x="200" y="488" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">PRINT MAX</text>
+  <line x1="200" y1="500" x2="200" y2="516" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#ad)"/>
+  <rect x="140" y="516" width="120" height="36" rx="18" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="200" y="539.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">END</text>
+  <path d="M285,196 H330 V302 H202" fill="none" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <text xml:space="preserve" x="292" y="188" font-size="12" fill="#5B6B7F" text-anchor="start">아니오</text>
+  <path d="M285,346 H330 V452 H202" fill="none" stroke="#B77A3E" stroke-width="2" marker-end="url(#ao)"/>
+  <text xml:space="preserve" x="292" y="338" font-size="12" fill="#B77A3E" text-anchor="start" font-weight="bold">아니오</text>
+  <rect x="390" y="96" width="236" height="330" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="508" y="120" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">A=7, B=12, C=9 따라가기</text>
+  <text xml:space="preserve" x="400" y="150" font-size="13" fill="#1F2D3D" text-anchor="start">MAX = A</text>
+  <text xml:space="preserve" x="616" y="150" font-size="14" fill="#e03131" text-anchor="end" font-weight="bold">MAX = 7</text>
+  <text xml:space="preserve" x="400" y="210" font-size="13" fill="#1F2D3D" text-anchor="start">12 &gt; 7 ? 참</text>
+  <text xml:space="preserve" x="616" y="210" font-size="14" fill="#e03131" text-anchor="end" font-weight="bold">→ MAX = B</text>
+  <text xml:space="preserve" x="400" y="240" font-size="13" fill="#1F2D3D" text-anchor="start"></text>
+  <text xml:space="preserve" x="616" y="240" font-size="14" fill="#e03131" text-anchor="end" font-weight="bold">MAX = 12</text>
+  <text xml:space="preserve" x="400" y="330" font-size="13" fill="#1F2D3D" text-anchor="start">9 &gt; 12 ? 거짓</text>
+  <text xml:space="preserve" x="616" y="330" font-size="14" fill="#5B6B7F" text-anchor="end" font-weight="bold">→ 그대로</text>
+  <text xml:space="preserve" x="400" y="360" font-size="13" fill="#1F2D3D" text-anchor="start"></text>
+  <text xml:space="preserve" x="616" y="360" font-size="14" fill="#e03131" text-anchor="end" font-weight="bold">MAX = 12</text>
+  <text xml:space="preserve" x="400" y="410" font-size="13" fill="#1F2D3D" text-anchor="start">출력</text>
+  <text xml:space="preserve" x="616" y="410" font-size="14" fill="#e03131" text-anchor="end" font-weight="bold">12</text>
+  <text xml:space="preserve" x="508" y="452" font-size="12" fill="#B77A3E" text-anchor="middle">주황 = 이 값으로 실제로 지나간 길</text>
+</svg>
