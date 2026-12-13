@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 370" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="370" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">검증에서 찾은 문제: 가상 서버에 적은 TLS 설정이 실제로는 쓰이지 않는다 (실측)</text>
+  <rect x="40" y="56" width="360" height="150" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="220.0" y="100.8" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">0.0.0.0:443을 함께 쓰는 두 가상 서버</text>
+  <text x="220.0" y="122.5" text-anchor="middle" font-size="12" font-weight="normal" fill="#1e3a8a">pqc.lab (기본 서버)  TLSv1.3</text>
+  <text x="220.0" y="139.9" text-anchor="middle" font-size="12" font-weight="normal" fill="#1e3a8a" font-family="Consolas,'D2Coding',monospace">  X25519MLKEM768:X25519</text>
+  <text x="220.0" y="157.3" text-anchor="middle" font-size="12" font-weight="normal" fill="#1e3a8a" font-family="Consolas,'D2Coding',monospace">legacy.lab  TLSv1.2 TLSv1.3</text>
+  <text x="220.0" y="174.7" text-anchor="middle" font-size="12" font-weight="normal" fill="#1e3a8a" font-family="Consolas,'D2Coding',monospace">  X25519MLKEM768:X25519:prime256v1</text>
+  <rect x="460" y="56" width="360" height="150" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="640.0" y="92.1" text-anchor="middle" font-size="15" font-weight="700" fill="#7f1d1d">9443 포트 격리 시험 (iso9443.sh)</text>
+  <text x="640.0" y="113.8" text-anchor="middle" font-size="12" font-weight="normal" fill="#7f1d1d">A 기본=X25519, 이름 서버=MLKEM → X25519</text>
+  <text x="640.0" y="131.2" text-anchor="middle" font-size="12" font-weight="normal" fill="#7f1d1d">B 기본=MLKEM, 이름 서버=X25519 → MLKEM</text>
+  <text x="640.0" y="148.6" text-anchor="middle" font-size="12" font-weight="normal" fill="#7f1d1d">C 기본=1.3, 이름 서버=1.2+1.3 → 1.2 거부</text>
+  <text x="640.0" y="166.0" text-anchor="middle" font-size="12" font-weight="normal" fill="#7f1d1d">D 기본=1.2+1.3, 이름 서버=1.3 → 1.2 성립</text>
+  <text x="640.0" y="183.4" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">버전과 그룹은 SNI 처리 전에 기본 서버 설정으로 정해진다</text>
+  <line x1="402" y1="130" x2="458" y2="130" stroke="#475569" stroke-width="2" marker-end="url(#a_gray)"/>
+  <rect x="40" y="222" width="780" height="130" rx="10" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="430.0" y="256.8" text-anchor="middle" font-size="15" font-weight="700" fill="#713f12">대응 선택지와 이 실습의 결정</text>
+  <text x="430.0" y="278.5" text-anchor="middle" font-size="12" font-weight="normal" fill="#713f12">(1) 프런트에 전용 주소·포트를 주어 기본 서버를 분리  (2) 기본 서버(pqc.lab)의 허용 범위 확대  (3) TLS 1.2 제공 중단을 정책으로 결정</text>
+  <text x="430.0" y="295.9" text-anchor="middle" font-size="12" font-weight="normal" fill="#713f12">→ (3): TLS 1.2에서는 하이브리드 그룹을 쓸 수 없어 어차피 양자 취약 경로이다. 설정을 실제 동작(TLSv1.3, X25519MLKEM768:X25519)과 일치시킨다</text>
+  <text x="430.0" y="313.3" text-anchor="middle" font-size="12" font-weight="700" fill="#ca8a04">남는 결합: 프런트의 정책은 여전히 pqc.lab을 따른다 → 운영에서는 (1)로 분리하는 것이 바람직하다</text>
+  <text x="430.0" y="330.7" text-anchor="middle" font-size="12" font-weight="normal" fill="#475569">교훈: 설정 파일이 아니라 '실제 협상 결과'를 시험하고, 발견 → 원인 분석 → 결정 → 재검증을 기록으로 남긴다</text>
+</svg>

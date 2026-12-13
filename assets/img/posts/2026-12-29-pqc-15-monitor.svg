@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="330" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">전환 후 확인: 실제 협상 비율과 성능 (실측)</text>
+  <text x="60" y="66" text-anchor="start" font-size="13" font-weight="700" fill="#1e293b">접속 로그의 $ssl_curve 집계 (컷오버 후 22건)</text>
+  <rect x="60" y="80" width="490.90909090909093" height="34" rx="3" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="305.4545454545455" y="102" text-anchor="middle" font-size="12.5" font-weight="700" fill="#059669">X25519MLKEM768  18건</text>
+  <rect x="552.909090909091" y="80" width="107.0909090909091" height="34" rx="3" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="558.909090909091" y="102" text-anchor="start" font-size="12" font-weight="700" fill="#dc2626">X25519 4건</text>
+  <line x1="630.0" y1="72" x2="630.0" y2="124" stroke="#475569" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="630.0" y="140" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">KPI 목표 95%</text>
+  <text x="690" y="102" text-anchor="start" font-size="15" font-weight="700" fill="#059669">PQ 하이브리드 82%</text>
+  <text x="60" y="176" text-anchor="start" font-size="13" font-weight="700" fill="#1e293b">새 연결 100회 평균 (단일 호스트 실습 환경의 상대 비교)</text>
+  <text x="200" y="211" text-anchor="end" font-size="12.5" font-weight="700" fill="#1e293b">직접 (.30)</text>
+  <rect x="210" y="194" width="237.6" height="26" rx="3" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="214" y="212" text-anchor="start" font-size="11.5" font-weight="700" fill="#475569">TLS 수립 1.98 ms</text>
+  <rect x="449.6" y="194" width="25.199999999999996" height="26" rx="3" fill="#f8fafc" stroke="#475569" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="482.8" y="212" text-anchor="start" font-size="12" font-weight="700" fill="#334155">전체 2.19 ms</text>
+  <text x="200" y="255" text-anchor="end" font-size="12.5" font-weight="700" fill="#1e293b">프런트 경유 (.31)</text>
+  <rect x="210" y="238" width="267.6" height="26" rx="3" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="214" y="256" text-anchor="start" font-size="11.5" font-weight="700" fill="#059669">TLS 수립 2.23 ms</text>
+  <rect x="479.6" y="238" width="139.20000000000002" height="26" rx="3" fill="#f8fafc" stroke="#475569" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="626.8" y="256" text-anchor="start" font-size="12" font-weight="700" fill="#334155">전체 3.39 ms</text>
+  <text x="430" y="296" text-anchor="middle" font-size="12" font-weight="normal" fill="#334155">TLS 수립 시간 증가는 작고(+0.25 ms), 전체 시간 증가(+1.2 ms)는 대부분 프런트 → 레거시 추가 연결 때문이다</text>
+  <text x="430" y="316" text-anchor="middle" font-size="12" font-weight="normal" fill="#475569">운영 환경에서는 피크 시간대 동시 접속으로 다시 측정한다(단건 측정은 과소 평가) · 허용 기준은 기관의 SLA로 정한다</text>
+</svg>

@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="400" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">공공 가이드북의 우선순위 점수: 9개 기준, 총점 5~23점, 4개 순위</text>
+  <text x="190" y="71" text-anchor="end" font-size="12.5" font-weight="700" fill="#2563eb">① 데이터 중요도</text>
+  <rect x="205" y="58" width="36" height="20" rx="3" fill="#f8fafc" stroke="#475569" stroke-width="1" stroke-dasharray="7 5"/>
+  <text x="223.0" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#94a3b8">0</text>
+  <rect x="245" y="58" width="36" height="20" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+  <text x="263.0" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">1</text>
+  <rect x="285" y="58" width="36" height="20" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+  <text x="303.0" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">2</text>
+  <rect x="325" y="58" width="36" height="20" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+  <text x="343.0" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">3</text>
+  <text x="190" y="99" text-anchor="end" font-size="12.5" font-weight="700" fill="#2563eb">② 데이터 보호 기간</text>
+  <rect x="205" y="86" width="36" height="20" rx="3" fill="#f8fafc" stroke="#475569" stroke-width="1" stroke-dasharray="7 5"/>
+  <text x="223.0" y="100" text-anchor="middle" font-size="11" font-weight="700" fill="#94a3b8">0</text>
+  <rect x="245" y="86" width="36" height="20" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+  <text x="263.0" y="100" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">1</text>
+  <rect x="285" y="86" width="36" height="20" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+  <text x="303.0" y="100" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">2</text>
+  <rect x="325" y="86" width="36" height="20" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+  <text x="343.0" y="100" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">3</text>
+  <text x="190" y="127" text-anchor="end" font-size="12.5" font-weight="700" fill="#2563eb">③ 외부 노출 수준</text>
+  <rect x="205" y="114" width="36" height="20" rx="3" fill="#f8fafc" stroke="#475569" stroke-width="1" stroke-dasharray="7 5"/>
+  <text x="223.0" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="#94a3b8">0</text>
+  <rect x="245" y="114" width="36" height="20" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+  <text x="263.0" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">1</text>
+  <rect x="285" y="114" width="36" height="20" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+  <text x="303.0" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">2</text>
+  <rect x="325" y="114" width="36" height="20" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+  <text x="343.0" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="#2563eb">3</text>
+  <text x="190" y="155" text-anchor="end" font-size="12.5" font-weight="700" fill="#7c3aed">④ 파급력</text>
+  <rect x="205" y="142" width="36" height="20" rx="3" fill="#f8fafc" stroke="#475569" stroke-width="1" stroke-dasharray="7 5"/>
+  <text x="223.0" y="156" text-anchor="middle" font-size="11" font-weight="700" fill="#94a3b8">0</text>
+  <rect x="245" y="142" width="36" height="20" rx="3" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1"/>
+  <text x="263.0" y="156" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed">1</text>
+  <rect x="285" y="142" width="36" height="20" rx="3" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1"/>
+  <text x="303.0" y="156" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed">2</text>
+  <rect x="325" y="142" width="36" height="20" rx="3" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1"/>
+  <text x="343.0" y="156" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed">3</text>
+  <text x="190" y="183" text-anchor="end" font-size="12.5" font-weight="700" fill="#7c3aed">⑤ 기관 간 연계</text>
+  <rect x="205" y="170" width="36" height="20" rx="3" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1"/>
+  <text x="223.0" y="184" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed">0</text>
+  <rect x="245" y="170" width="36" height="20" rx="3" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1"/>
+  <text x="263.0" y="184" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed">1</text>
+  <rect x="285" y="170" width="36" height="20" rx="3" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1"/>
+  <text x="303.0" y="184" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed">2</text>
+  <text x="190" y="211" text-anchor="end" font-size="12.5" font-weight="700" fill="#7c3aed">⑥ 공급업체 의존성</text>
+  <rect x="205" y="198" width="36" height="20" rx="3" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1"/>
+  <text x="223.0" y="212" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed">0</text>
+  <rect x="245" y="198" width="36" height="20" rx="3" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1"/>
+  <text x="263.0" y="212" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed">1</text>
+  <rect x="285" y="198" width="36" height="20" rx="3" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1"/>
+  <text x="303.0" y="212" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed">2</text>
+  <text x="190" y="239" text-anchor="end" font-size="12.5" font-weight="700" fill="#7c3aed">⑦ 핵심 신뢰 인프라</text>
+  <rect x="205" y="226" width="36" height="20" rx="3" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1"/>
+  <text x="223.0" y="240" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed">0</text>
+  <rect x="245" y="226" width="36" height="20" rx="3" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1"/>
+  <text x="263.0" y="240" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed">1</text>
+  <rect x="285" y="226" width="36" height="20" rx="3" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1"/>
+  <text x="303.0" y="240" text-anchor="middle" font-size="11" font-weight="700" fill="#7c3aed">2</text>
+  <text x="190" y="267" text-anchor="end" font-size="12.5" font-weight="700" fill="#ca8a04">⑧ 시스템 교체 계획</text>
+  <rect x="205" y="254" width="36" height="20" rx="3" fill="#f8fafc" stroke="#475569" stroke-width="1" stroke-dasharray="7 5"/>
+  <text x="223.0" y="268" text-anchor="middle" font-size="11" font-weight="700" fill="#94a3b8">0</text>
+  <rect x="245" y="254" width="36" height="20" rx="3" fill="#fefce8" stroke="#ca8a04" stroke-width="1"/>
+  <text x="263.0" y="268" text-anchor="middle" font-size="11" font-weight="700" fill="#ca8a04">1</text>
+  <rect x="285" y="254" width="36" height="20" rx="3" fill="#fefce8" stroke="#ca8a04" stroke-width="1"/>
+  <text x="303.0" y="268" text-anchor="middle" font-size="11" font-weight="700" fill="#ca8a04">2</text>
+  <rect x="325" y="254" width="36" height="20" rx="3" fill="#fefce8" stroke="#ca8a04" stroke-width="1"/>
+  <text x="343.0" y="268" text-anchor="middle" font-size="11" font-weight="700" fill="#ca8a04">3</text>
+  <text x="190" y="295" text-anchor="end" font-size="12.5" font-weight="700" fill="#ca8a04">⑨ 전환 난이도</text>
+  <rect x="205" y="282" width="36" height="20" rx="3" fill="#fefce8" stroke="#ca8a04" stroke-width="1"/>
+  <text x="223.0" y="296" text-anchor="middle" font-size="11" font-weight="700" fill="#ca8a04">0</text>
+  <rect x="245" y="282" width="36" height="20" rx="3" fill="#fefce8" stroke="#ca8a04" stroke-width="1"/>
+  <text x="263.0" y="296" text-anchor="middle" font-size="11" font-weight="700" fill="#ca8a04">1</text>
+  <rect x="285" y="282" width="36" height="20" rx="3" fill="#fefce8" stroke="#ca8a04" stroke-width="1"/>
+  <text x="303.0" y="296" text-anchor="middle" font-size="11" font-weight="700" fill="#ca8a04">2</text>
+  <text x="500" y="72" text-anchor="start" font-size="12.5" font-weight="700" fill="#1e293b">묶음(가이드북)</text>
+  <text x="500" y="94" text-anchor="start" font-size="12" font-weight="700" fill="#2563eb">①~③ 보호 필요성·외부 노출</text>
+  <text x="500" y="114" text-anchor="start" font-size="12" font-weight="700" fill="#7c3aed">④~⑦ 영향·의존 관계</text>
+  <text x="500" y="134" text-anchor="start" font-size="12" font-weight="700" fill="#ca8a04">⑧~⑨ 전환 여건(시점·준비 기간)</text>
+  <text x="500" y="162" text-anchor="start" font-size="12" font-weight="normal" fill="#334155">② 10년 이상 = 3점 (HNDL의 핵심 기준)</text>
+  <text x="500" y="182" text-anchor="start" font-size="12" font-weight="normal" fill="#334155">⑧ 3년 이내 교체 예정 = 3점 (지금 반영할 기회)</text>
+  <text x="500" y="202" text-anchor="start" font-size="12" font-weight="normal" fill="#334155">⑨ 수년 걸림 = 2점 (어려울수록 일찍 착수)</text>
+  <text x="500" y="222" text-anchor="start" font-size="12" font-weight="normal" fill="#475569">⑤⑥⑦은 0점 = 해당 없음, ⑨는 0점 = 즉시 적용 가능</text>
+  <rect x="60" y="320" width="121" height="30" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="121.5" y="340" text-anchor="middle" font-size="12" font-weight="700" fill="#059669">4순위 모니터링 (5~7)</text>
+  <rect x="183" y="320" width="244" height="30" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="306.0" y="340" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">3순위 계획 포함 (8~13)</text>
+  <rect x="429" y="320" width="203" height="30" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="531.5" y="340" text-anchor="middle" font-size="12" font-weight="700" fill="#ca8a04">2순위 우선 전환 (14~18)</text>
+  <rect x="634" y="320" width="203" height="30" rx="4" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="736.5" y="340" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">1순위 즉시 전환 (19~23)</text>
+  <text x="80" y="368" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#475569">5</text>
+  <text x="203" y="368" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#475569">8</text>
+  <text x="449" y="368" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#475569">14</text>
+  <text x="654" y="368" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#475569">19</text>
+  <text x="818" y="368" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#475569">23</text>
+  <text x="430" y="392" text-anchor="middle" font-size="12" font-weight="normal" fill="#475569">1순위만 '2031년까지 전환 목표'가 붙는다 · 점수는 현재 시점의 판단이므로 최소 연 1회 재평가한다</text>
+</svg>

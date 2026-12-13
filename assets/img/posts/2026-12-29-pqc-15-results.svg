@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="330" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">실습 기관 6개 시스템: 두 방법의 결과 비교 (priority.py 실측)</text>
+  <text x="60" y="64" text-anchor="start" font-size="13" font-weight="700" fill="#1e293b">시스템</text>
+  <text x="300" y="64" text-anchor="start" font-size="13" font-weight="700" fill="#1e293b">총점</text>
+  <text x="420" y="64" text-anchor="start" font-size="13" font-weight="700" fill="#1e293b">공공 순위</text>
+  <text x="600" y="64" text-anchor="start" font-size="13" font-weight="700" fill="#1e293b">민간 매트릭스</text>
+  <rect x="50" y="78" width="770" height="26" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="1"/>
+  <text x="60" y="96" text-anchor="start" font-size="12.5" font-weight="700" fill="#ca8a04" font-family="Consolas,'D2Coding',monospace">firmware</text>
+  <text x="300" y="96" text-anchor="start" font-size="12.5" font-weight="700" fill="#ca8a04">17</text>
+  <text x="420" y="96" text-anchor="start" font-size="12.5" font-weight="normal" fill="#ca8a04">2순위</text>
+  <text x="600" y="96" text-anchor="start" font-size="12.5" font-weight="700" fill="#ca8a04">높음·곤란 → 순위 유지+완화</text>
+  <rect x="50" y="108" width="770" height="26" rx="4" fill="#fef2f2" stroke="#dc2626" stroke-width="1"/>
+  <text x="60" y="126" text-anchor="start" font-size="12.5" font-weight="700" fill="#dc2626" font-family="Consolas,'D2Coding',monospace">web-legacy ★</text>
+  <text x="300" y="126" text-anchor="start" font-size="12.5" font-weight="700" fill="#dc2626">16</text>
+  <text x="420" y="126" text-anchor="start" font-size="12.5" font-weight="normal" fill="#dc2626">2순위</text>
+  <text x="600" y="126" text-anchor="start" font-size="12.5" font-weight="700" fill="#dc2626">높음·가능 → 우선 전환</text>
+  <rect x="50" y="138" width="770" height="26" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="1"/>
+  <text x="60" y="156" text-anchor="start" font-size="12.5" font-weight="700" fill="#ca8a04" font-family="Consolas,'D2Coding',monospace">backup ★</text>
+  <text x="300" y="156" text-anchor="start" font-size="12.5" font-weight="700" fill="#ca8a04">14</text>
+  <text x="420" y="156" text-anchor="start" font-size="12.5" font-weight="normal" fill="#ca8a04">2순위</text>
+  <text x="600" y="156" text-anchor="start" font-size="12.5" font-weight="700" fill="#ca8a04">높음·곤란 → 순위 유지+완화</text>
+  <rect x="50" y="168" width="770" height="26" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+  <text x="60" y="186" text-anchor="start" font-size="12.5" font-weight="700" fill="#2563eb" font-family="Consolas,'D2Coding',monospace">hr-app</text>
+  <text x="300" y="186" text-anchor="start" font-size="12.5" font-weight="700" fill="#2563eb">13</text>
+  <text x="420" y="186" text-anchor="start" font-size="12.5" font-weight="normal" fill="#2563eb">3순위</text>
+  <text x="600" y="186" text-anchor="start" font-size="12.5" font-weight="700" fill="#2563eb">보통·가능 → 단계적</text>
+  <rect x="50" y="198" width="770" height="26" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+  <text x="60" y="216" text-anchor="start" font-size="12.5" font-weight="700" fill="#2563eb" font-family="Consolas,'D2Coding',monospace">web-pqc</text>
+  <text x="300" y="216" text-anchor="start" font-size="12.5" font-weight="700" fill="#2563eb">11</text>
+  <text x="420" y="216" text-anchor="start" font-size="12.5" font-weight="normal" fill="#2563eb">3순위</text>
+  <text x="600" y="216" text-anchor="start" font-size="12.5" font-weight="700" fill="#2563eb">보통·가능 → 단계적</text>
+  <rect x="50" y="228" width="770" height="26" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="1"/>
+  <text x="60" y="246" text-anchor="start" font-size="12.5" font-weight="700" fill="#059669" font-family="Consolas,'D2Coding',monospace">ssh-legacy</text>
+  <text x="300" y="246" text-anchor="start" font-size="12.5" font-weight="700" fill="#059669">9</text>
+  <text x="420" y="246" text-anchor="start" font-size="12.5" font-weight="normal" fill="#059669">3순위</text>
+  <text x="600" y="246" text-anchor="start" font-size="12.5" font-weight="700" fill="#059669">낮음 → 중장기</text>
+  <text x="430" y="278" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">★ ①=②=3 (고객 정보 10년 보호): 공공 점수로는 1순위(19점)에 못 미쳐 '별도 검토' 대상, 민간 매트릭스로는 최상위</text>
+  <text x="430" y="300" text-anchor="middle" font-size="12" font-weight="normal" fill="#334155">공공 점수에서 ⑨ 전환 난이도는 순위를 올리고(일찍 착수), 민간 매트릭스에서 전환 여건은 순위를 바꾸지 않고 대응 방식을 바꾼다</text>
+  <text x="430" y="320" text-anchor="middle" font-size="12" font-weight="normal" fill="#475569">첫 시범 대상은 순위만으로 고르지 않는다: web-legacy는 독립·무중단 전환·사전 검증·이름 하나로 롤백이 가능하다</text>
+</svg>

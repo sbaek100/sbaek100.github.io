@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="330" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">국가·공공기관 전환 로드맵(가이드북 초안 표 12)과 검증제도 일정</text>
+  <line x1="70" y1="150" x2="820" y2="150" stroke="#475569" stroke-width="2"/>
+  <line x1="70.0" y1="144" x2="70.0" y2="156" stroke="#475569" stroke-width="1.5"/>
+  <text x="70.0" y="174" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#475569">2026</text>
+  <line x1="145.0" y1="144" x2="145.0" y2="156" stroke="#475569" stroke-width="1.5"/>
+  <text x="145.0" y="174" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#475569">2027</text>
+  <line x1="220.0" y1="144" x2="220.0" y2="156" stroke="#475569" stroke-width="1.5"/>
+  <text x="220.0" y="174" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#475569">2028</text>
+  <line x1="295.0" y1="144" x2="295.0" y2="156" stroke="#475569" stroke-width="1.5"/>
+  <text x="295.0" y="174" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#475569">2029</text>
+  <line x1="370.0" y1="144" x2="370.0" y2="156" stroke="#475569" stroke-width="1.5"/>
+  <text x="370.0" y="174" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#475569">2030</text>
+  <line x1="445.0" y1="144" x2="445.0" y2="156" stroke="#475569" stroke-width="1.5"/>
+  <text x="445.0" y="174" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#475569">2031</text>
+  <line x1="520.0" y1="144" x2="520.0" y2="156" stroke="#475569" stroke-width="1.5"/>
+  <text x="520.0" y="174" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#475569">2032</text>
+  <line x1="595.0" y1="144" x2="595.0" y2="156" stroke="#475569" stroke-width="1.5"/>
+  <text x="595.0" y="174" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#475569">2033</text>
+  <line x1="670.0" y1="144" x2="670.0" y2="156" stroke="#475569" stroke-width="1.5"/>
+  <text x="670.0" y="174" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#475569">2034</text>
+  <line x1="745.0" y1="144" x2="745.0" y2="156" stroke="#475569" stroke-width="1.5"/>
+  <text x="745.0" y="174" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#475569">2035</text>
+  <line x1="820.0" y1="144" x2="820.0" y2="156" stroke="#475569" stroke-width="1.5"/>
+  <text x="820.0" y="174" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#475569">2036</text>
+  <circle cx="145.0" cy="150" r="6" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <line x1="145.0" y1="144" x2="145.0" y2="90" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="6 5"/>
+  <text x="145.0" y="60" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2563eb">~2027</text>
+  <text x="145.0" y="78" text-anchor="middle" font-size="12" font-weight="normal" fill="#2563eb">전환 시행 체계 수립</text>
+  <circle cx="220.0" cy="150" r="6" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <line x1="220.0" y1="144" x2="220.0" y2="130" stroke="#2563eb" stroke-width="1.2" stroke-dasharray="6 5"/>
+  <text x="220.0" y="100" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2563eb">~2028</text>
+  <text x="220.0" y="118" text-anchor="middle" font-size="12" font-weight="normal" fill="#2563eb">인벤토리·우선순위</text>
+  <circle cx="445.0" cy="150" r="6" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <line x1="445.0" y1="144" x2="445.0" y2="90" stroke="#dc2626" stroke-width="1.2" stroke-dasharray="6 5"/>
+  <text x="445.0" y="60" text-anchor="middle" font-size="12.5" font-weight="700" fill="#dc2626">~2031</text>
+  <text x="445.0" y="78" text-anchor="middle" font-size="12" font-weight="normal" fill="#dc2626">고위험 영역 우선 전환</text>
+  <circle cx="670.0" cy="150" r="6" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <line x1="670.0" y1="144" x2="670.0" y2="130" stroke="#ca8a04" stroke-width="1.2" stroke-dasharray="6 5"/>
+  <text x="670.0" y="100" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ca8a04">~2034</text>
+  <text x="670.0" y="118" text-anchor="middle" font-size="12" font-weight="normal" fill="#ca8a04">전 영역 확대 전환</text>
+  <circle cx="745.0" cy="150" r="6" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <line x1="745.0" y1="144" x2="745.0" y2="90" stroke="#059669" stroke-width="1.2" stroke-dasharray="6 5"/>
+  <text x="745.0" y="60" text-anchor="middle" font-size="12.5" font-weight="700" fill="#059669">2035</text>
+  <text x="745.0" y="78" text-anchor="middle" font-size="12" font-weight="normal" fill="#059669">전환 완료·지속 관리</text>
+  <text x="430" y="212" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">검증제도(KCMVP) 예정: 2027.1 KEM 검증대상 선정 → 2028.1 검증 시행(하이브리드 필수 구현) → 2029.1 KEM 분야 모듈에 PQC KEM 탑재 의무화</text>
+  <rect x="70" y="232" width="750" height="74" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="445.0" y="256.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">우선순위 1순위(19~23점)는 '2031년까지 전환' 목표 — 그 밖의 순위에는 연도가 명시되지 않는다</text>
+  <text x="445.0" y="278.2" text-anchor="middle" font-size="12" font-weight="normal" fill="#1e293b">민간 가이드: 2035년 전체 전환, 주요정보통신기반시설 등 중요 시스템은 2031년 선제 전환 필요</text>
+  <text x="445.0" y="295.6" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#475569">국가 공통 마일스톤은 권고 일정이며 기관 특성·예산에 따라 조정할 수 있다</text>
+</svg>

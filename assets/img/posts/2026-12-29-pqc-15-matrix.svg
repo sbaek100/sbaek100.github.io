@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 350" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="350" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">민간 가이드의 우선순위: 보안 위험도와 전환 여건을 섞지 않는다</text>
+  <text x="250" y="66" text-anchor="middle" font-size="13.5" font-weight="700" fill="#059669">전환 가능</text>
+  <text x="560" y="66" text-anchor="middle" font-size="13.5" font-weight="700" fill="#dc2626">전환 곤란</text>
+  <text x="85" y="116" text-anchor="middle" font-size="13.5" font-weight="700" fill="#dc2626">위험도 높음</text>
+  <rect x="140" y="80" width="220" height="56" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="250.0" y="112.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7f1d1d">우선 전환 대상으로 선정</text>
+  <rect x="400" y="80" width="320" height="56" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="560.0" y="112.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7f1d1d">높은 순위 유지 + 대체안·완화 조치</text>
+  <text x="85" y="182" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ca8a04">위험도 보통</text>
+  <rect x="140" y="146" width="220" height="56" rx="10" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="250.0" y="178.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#713f12">추진 일정·자원에 맞춰 단계적 전환</text>
+  <rect x="400" y="146" width="320" height="56" rx="10" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="560.0" y="178.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#713f12">여건 개선·교체 일정과 연계</text>
+  <text x="85" y="248" text-anchor="middle" font-size="13.5" font-weight="700" fill="#059669">위험도 낮음</text>
+  <rect x="140" y="212" width="220" height="56" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="250.0" y="244.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#064e3b">중장기 검토</text>
+  <rect x="400" y="212" width="320" height="56" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="560.0" y="244.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#064e3b">중장기 검토</text>
+  <text x="430" y="297" text-anchor="middle" font-size="12" font-weight="normal" fill="#334155">위험도 = 정보 중요도 · 보호 필요기간 · 외부 노출·연계 · 사용 목적(키 설정 → HNDL / 서명 → 위조)</text>
+  <text x="430" y="317" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">장기 보호 정보·장기 신뢰 기반(루트 CA, 펌웨어 서명)은 다른 요소가 낮아도 '높음' · 어렵다고 순위를 낮추지 않는다</text>
+  <text x="430" y="337" text-anchor="middle" font-size="12" font-weight="normal" fill="#475569">전환 곤란한 고위험 대상의 완화 조치: 외부 접근 제한, 구간 분리, PQC 지원 VPN·프록시로 통신 구간 보호</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="330" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">성질 15.1: 합산 점수에서는 위험 점수가 높은 시스템이 뒤로 밀릴 수 있다 (가이드북 예시)</text>
+  <text x="40" y="64" text-anchor="start" font-size="13" font-weight="700" fill="#1e293b">records-archive (공공기록물 보관)</text>
+  <rect x="40" y="70" width="132" height="34" rx="3" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="106.0" y="92" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">①+② = 6</text>
+  <rect x="174" y="70" width="132" height="34" rx="3" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="240.0" y="92" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">③~⑨ = 6</text>
+  <text x="318" y="92" text-anchor="start" font-size="13" font-weight="700" fill="#1e293b">총점 12 → 3순위</text>
+  <text x="40" y="154" text-anchor="start" font-size="13" font-weight="700" fill="#1e293b">civil-portal (민원포털)</text>
+  <rect x="40" y="160" width="88" height="34" rx="3" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="84.0" y="182" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">①+② = 4</text>
+  <rect x="130" y="160" width="220" height="34" rx="3" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="240.0" y="182" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">③~⑨ = 10</text>
+  <text x="362" y="182" text-anchor="start" font-size="13" font-weight="700" fill="#1e293b">총점 14 → 2순위</text>
+  <rect x="40" y="250" width="780" height="64" rx="10" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="430.0" y="277.9" text-anchor="middle" font-size="15" font-weight="700" fill="#713f12">HNDL의 핵심인 ①+②는 기록물이 6, 민원포털이 4인데, 나머지 기준의 합 때문에 총점 순위가 뒤집힌다</text>
+  <text x="430.0" y="299.6" text-anchor="middle" font-size="12" font-weight="normal" fill="#713f12">가이드북: '총점이 낮아도 특정 기준이 극단적으로 높으면 별도 검토' · 민간 가이드: 위험도와 여건을 분리하여 이 역전을 막는다</text>
+</svg>
