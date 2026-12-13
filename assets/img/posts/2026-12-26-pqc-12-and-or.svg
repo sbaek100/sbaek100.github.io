@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="330" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">Hybrid-AND와 Hybrid-OR</text>
+  <rect x="30" y="50" width="390" height="250" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="225" y="75" text-anchor="middle" font-size="15" font-weight="700" fill="#064e3b">Hybrid-AND (결합)</text>
+  <rect x="55" y="95" width="150" height="50" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="130.0" y="115.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">X25519</text>
+  <text x="130.0" y="137.6" text-anchor="middle" font-size="12" font-weight="normal" fill="#1e293b">공유 비밀 32 B</text>
+  <rect x="245" y="95" width="150" height="50" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="320.0" y="115.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">ML-KEM-768</text>
+  <text x="320.0" y="137.6" text-anchor="middle" font-size="12" font-weight="normal" fill="#1e3a8a">공유 비밀 32 B</text>
+  <line x1="130" y1="147" x2="205" y2="178" stroke="#475569" stroke-width="2" marker-end="url(#a_gray)"/>
+  <line x1="320" y1="147" x2="245" y2="178" stroke="#2563eb" stroke-width="2" marker-end="url(#a_blue)"/>
+  <rect x="140" y="180" width="170" height="40" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="225.0" y="204.9" text-anchor="middle" font-size="14" font-weight="700" fill="#064e3b">결합기(KDF)</text>
+  <line x1="225" y1="222" x2="225" y2="245" stroke="#059669" stroke-width="2" marker-end="url(#a_green)"/>
+  <text x="225" y="262" text-anchor="middle" font-size="14" font-weight="700" fill="#064e3b">세션 키</text>
+  <text x="225" y="288" text-anchor="middle" font-size="12.5" font-weight="700" fill="#064e3b">둘 다 수행, 하나만 안전해도 안전</text>
+  <rect x="440" y="50" width="390" height="250" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="635" y="75" text-anchor="middle" font-size="15" font-weight="700" fill="#7f1d1d">Hybrid-OR (선택)</text>
+  <rect x="465" y="95" width="150" height="50" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="540.0" y="115.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">X25519</text>
+  <text x="540.0" y="137.6" text-anchor="middle" font-size="12" font-weight="normal" fill="#1e293b">공유 비밀</text>
+  <rect x="655" y="95" width="150" height="50" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="730.0" y="115.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">ML-KEM-768</text>
+  <text x="730.0" y="137.6" text-anchor="middle" font-size="12" font-weight="normal" fill="#1e3a8a">공유 비밀</text>
+  <rect x="545" y="180" width="180" height="40" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="635.0" y="204.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#7f1d1d">협상으로 하나만 선택</text>
+  <line x1="540" y1="147" x2="600" y2="178" stroke="#475569" stroke-width="2" marker-end="url(#a_gray)"/>
+  <line x1="730" y1="147" x2="670" y2="178" stroke="#2563eb" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#a_blue)"/>
+  <line x1="635" y1="222" x2="635" y2="245" stroke="#dc2626" stroke-width="2" marker-end="url(#a_red)"/>
+  <text x="635" y="262" text-anchor="middle" font-size="14" font-weight="700" fill="#7f1d1d">세션 키</text>
+  <text x="635" y="288" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7f1d1d">안전성 = 실제로 선택된 쪽의 안전성</text>
+  <text x="430" y="322" text-anchor="middle" font-size="12.5" font-weight="700" fill="#334155">TLS 1.3의 X25519MLKEM768과 SSH의 mlkem768x25519-sha256은 Hybrid-AND이다</text>
+</svg>

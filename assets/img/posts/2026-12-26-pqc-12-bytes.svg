@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="330" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">핸드셰이크 바이트 실측 (openssl s_client의 read / written)</text>
+  <text x="200" y="90" text-anchor="end" font-size="13" font-weight="700" fill="#1e293b">Kali, 하이브리드</text>
+  <rect x="215" y="68" width="486.6" height="20" rx="2" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="707.6" y="83" text-anchor="start" font-size="12" font-weight="700" fill="#2563eb">보냄(written) 1,738</text>
+  <rect x="215" y="94" width="515.2" height="20" rx="2" fill="#ecfdf5" stroke="#059669" stroke-width="1.2"/>
+  <text x="736.2" y="109" text-anchor="start" font-size="12" font-weight="700" fill="#059669">받음(read) 1,840</text>
+  <text x="200" y="166" text-anchor="end" font-size="13" font-weight="700" fill="#1e293b">Kali, X25519 만</text>
+  <rect x="215" y="144" width="141.1" height="20" rx="2" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="362.1" y="159" text-anchor="start" font-size="12" font-weight="700" fill="#2563eb">보냄(written) 504</text>
+  <rect x="215" y="170" width="213.1" height="20" rx="2" fill="#ecfdf5" stroke="#059669" stroke-width="1.2"/>
+  <text x="434.1" y="185" text-anchor="start" font-size="12" font-weight="700" fill="#059669">받음(read) 761</text>
+  <text x="200" y="242" text-anchor="end" font-size="13" font-weight="700" fill="#1e293b">24.04 (OpenSSL 3.0)</text>
+  <rect x="215" y="220" width="104.4" height="20" rx="2" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="325.4" y="235" text-anchor="start" font-size="12" font-weight="700" fill="#2563eb">보냄(written) 373</text>
+  <rect x="215" y="246" width="213.6" height="20" rx="2" fill="#ecfdf5" stroke="#059669" stroke-width="1.2"/>
+  <text x="434.6" y="261" text-anchor="start" font-size="12" font-weight="700" fill="#059669">받음(read) 763</text>
+  <text x="430" y="300" text-anchor="middle" font-size="12.5" font-weight="700" fill="#334155">하이브리드는 보낼 때 약 +1.2 KB(1,216 B key_share), 받을 때 약 +1.1 KB(1,120 B)가 늘어난다</text>
+  <text x="430" y="320" text-anchor="middle" font-size="12" font-weight="normal" fill="#475569">X25519 만 보내는 두 경우(504 B와 373 B)의 차이는 key_share가 아니라 ClientHello의 암호 스위트 목록과 다른 확장의 크기 차이다</text>
+</svg>

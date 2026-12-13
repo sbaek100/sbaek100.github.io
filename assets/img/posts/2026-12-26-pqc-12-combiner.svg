@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 360" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="360" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">X25519MLKEM768의 결합: 이어 붙인 뒤 TLS 1.3 키 스케줄에 넣는다</text>
+  <rect x="40" y="60" width="230" height="58" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="155.0" y="84.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">ML-KEM-768 공유 비밀</text>
+  <text x="155.0" y="106.6" text-anchor="middle" font-size="12" font-weight="normal" fill="#1e3a8a">32 B (캡슐화·역캡슐화 결과)</text>
+  <rect x="290" y="60" width="230" height="58" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="405.0" y="84.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">X25519 공유 비밀</text>
+  <text x="405.0" y="106.6" text-anchor="middle" font-size="12" font-weight="normal" fill="#1e293b">32 B (ECDH 결과)</text>
+  <rect x="150" y="150" width="260" height="34" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <rect x="410" y="150" width="130" height="34" rx="3" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+  <text x="280" y="172" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">ML-KEM 32 B</text>
+  <text x="475" y="172" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">X25519 32 B</text>
+  <text x="345" y="202" text-anchor="middle" font-size="12.5" font-weight="700" fill="#334155">이어 붙인 64 B = (EC)DHE 입력 (ML-KEM이 앞)</text>
+  <line x1="155" y1="120" x2="240" y2="148" stroke="#2563eb" stroke-width="2" marker-end="url(#a_blue)"/>
+  <line x1="405" y1="120" x2="470" y2="148" stroke="#475569" stroke-width="2" marker-end="url(#a_gray)"/>
+  <rect x="600" y="60" width="230" height="58" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="715.0" y="76.2" text-anchor="middle" font-size="15" font-weight="700" fill="#4c1d95">전사본 해시</text>
+  <text x="715.0" y="97.9" text-anchor="middle" font-size="12" font-weight="normal" fill="#4c1d95">ClientHello·ServerHello 전체</text>
+  <text x="715.0" y="115.3" text-anchor="middle" font-size="12" font-weight="normal" fill="#4c1d95">(두 key_share 포함)</text>
+  <rect x="170" y="225" width="350" height="50" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="345.0" y="245.9" text-anchor="middle" font-size="15" font-weight="700" fill="#064e3b">HKDF-Extract → 핸드셰이크 비밀</text>
+  <text x="345.0" y="267.6" text-anchor="middle" font-size="12" font-weight="normal" fill="#064e3b">RFC 8446 7.1절의 키 스케줄</text>
+  <line x1="345" y1="208" x2="345" y2="223" stroke="#059669" stroke-width="2" marker-end="url(#a_green)"/>
+  <rect x="170" y="295" width="350" height="45" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="345.0" y="321.7" text-anchor="middle" font-size="12" font-weight="700" fill="#064e3b">Derive-Secret(…, 전사본 해시) → 트래픽 비밀 → 트래픽 키</text>
+  <line x1="345" y1="277" x2="345" y2="293" stroke="#059669" stroke-width="2" marker-end="url(#a_green)"/>
+  <path d="M715,120 L715,317 L522,317" fill="none" stroke="#7c3aed" stroke-width="2" marker-end="url(#a_purple)"/>
+  <text x="780" y="230" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">키 유도에</text>
+  <text x="780" y="246" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">전사본을</text>
+  <text x="780" y="262" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">함께 넣음</text>
+</svg>
