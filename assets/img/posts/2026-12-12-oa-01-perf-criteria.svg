@@ -15,7 +15,7 @@
   <text xml:space="preserve" x="93" y="108.04" font-size="11" fill="#5B6B7F" text-anchor="middle">Throughput</text>
   <text xml:space="preserve" x="93" y="160" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">↑ 클수록</text>
   <rect x="178" y="56" width="146" height="72" rx="6" fill="#FDECEC" stroke="#e03131" stroke-width="1.4"/>
-  <text xml:space="preserve" x="251" y="86.04" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">반환(응답) 시간</text>
+  <text xml:space="preserve" x="251" y="86.04" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">반환 시간</text>
   <text xml:space="preserve" x="251" y="108.04" font-size="11" fill="#5B6B7F" text-anchor="middle">Turnaround</text>
   <text xml:space="preserve" x="251" y="160" font-size="16" fill="#e03131" text-anchor="middle" font-weight="bold">↓ 짧을수록</text>
   <rect x="336" y="56" width="146" height="72" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
