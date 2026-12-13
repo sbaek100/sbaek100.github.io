@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="330" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">ML-KEM의 세 파라미터 집합 (FIPS 203)</text>
+  <text x="110" y="70" text-anchor="middle" font-size="13.5" font-weight="700" fill="#475569"></text>
+  <text x="245" y="70" text-anchor="middle" font-size="13.5" font-weight="700" fill="#475569">k</text>
+  <text x="325" y="70" text-anchor="middle" font-size="13.5" font-weight="700" fill="#475569">η₁</text>
+  <text x="425" y="70" text-anchor="middle" font-size="13.5" font-weight="700" fill="#475569">du / dv</text>
+  <text x="545" y="70" text-anchor="middle" font-size="13.5" font-weight="700" fill="#475569">공개키</text>
+  <text x="665" y="70" text-anchor="middle" font-size="13.5" font-weight="700" fill="#475569">암호문</text>
+  <text x="775" y="70" text-anchor="middle" font-size="13.5" font-weight="700" fill="#475569">보안 범주</text>
+  <rect x="30" y="85" width="800" height="50" rx="6" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="110" y="116" text-anchor="middle" font-size="14" font-weight="700" fill="#2563eb">ML-KEM-512</text>
+  <text x="245" y="116" text-anchor="middle" font-size="14" font-weight="700" fill="#2563eb" font-family="Consolas,'D2Coding',monospace">2</text>
+  <text x="325" y="116" text-anchor="middle" font-size="14" font-weight="700" fill="#2563eb" font-family="Consolas,'D2Coding',monospace">3</text>
+  <text x="425" y="116" text-anchor="middle" font-size="14" font-weight="700" fill="#2563eb" font-family="Consolas,'D2Coding',monospace">10 / 4</text>
+  <text x="545" y="116" text-anchor="middle" font-size="14" font-weight="700" fill="#2563eb" font-family="Consolas,'D2Coding',monospace">800 B</text>
+  <text x="665" y="116" text-anchor="middle" font-size="14" font-weight="700" fill="#2563eb" font-family="Consolas,'D2Coding',monospace">768 B</text>
+  <text x="775" y="116" text-anchor="middle" font-size="14" font-weight="700" fill="#2563eb" font-family="Consolas,'D2Coding',monospace">1</text>
+  <rect x="30" y="147" width="800" height="50" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="110" y="178" text-anchor="middle" font-size="14" font-weight="700" fill="#059669">ML-KEM-768</text>
+  <text x="245" y="178" text-anchor="middle" font-size="14" font-weight="700" fill="#059669" font-family="Consolas,'D2Coding',monospace">3</text>
+  <text x="325" y="178" text-anchor="middle" font-size="14" font-weight="700" fill="#059669" font-family="Consolas,'D2Coding',monospace">2</text>
+  <text x="425" y="178" text-anchor="middle" font-size="14" font-weight="700" fill="#059669" font-family="Consolas,'D2Coding',monospace">10 / 4</text>
+  <text x="545" y="178" text-anchor="middle" font-size="14" font-weight="700" fill="#059669" font-family="Consolas,'D2Coding',monospace">1,184 B</text>
+  <text x="665" y="178" text-anchor="middle" font-size="14" font-weight="700" fill="#059669" font-family="Consolas,'D2Coding',monospace">1,088 B</text>
+  <text x="775" y="178" text-anchor="middle" font-size="14" font-weight="700" fill="#059669" font-family="Consolas,'D2Coding',monospace">3</text>
+  <rect x="30" y="209" width="800" height="50" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="110" y="240" text-anchor="middle" font-size="14" font-weight="700" fill="#7c3aed">ML-KEM-1024</text>
+  <text x="245" y="240" text-anchor="middle" font-size="14" font-weight="700" fill="#7c3aed" font-family="Consolas,'D2Coding',monospace">4</text>
+  <text x="325" y="240" text-anchor="middle" font-size="14" font-weight="700" fill="#7c3aed" font-family="Consolas,'D2Coding',monospace">2</text>
+  <text x="425" y="240" text-anchor="middle" font-size="14" font-weight="700" fill="#7c3aed" font-family="Consolas,'D2Coding',monospace">11 / 5</text>
+  <text x="545" y="240" text-anchor="middle" font-size="14" font-weight="700" fill="#7c3aed" font-family="Consolas,'D2Coding',monospace">1,568 B</text>
+  <text x="665" y="240" text-anchor="middle" font-size="14" font-weight="700" fill="#7c3aed" font-family="Consolas,'D2Coding',monospace">1,568 B</text>
+  <text x="775" y="240" text-anchor="middle" font-size="14" font-weight="700" fill="#7c3aed" font-family="Consolas,'D2Coding',monospace">5</text>
+  <text x="430" y="290" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">공통: n = 256, q = 3329, η₂ = 2, 공유 비밀 32 B. 권장 기본값은 ML-KEM-768</text>
+  <text x="430" y="314" text-anchor="middle" font-size="12" font-weight="normal" fill="#475569">η: 비밀·오차 계수의 크기 범위(−η ~ η), du·dv: 암호문 압축 비트 수</text>
+</svg>
