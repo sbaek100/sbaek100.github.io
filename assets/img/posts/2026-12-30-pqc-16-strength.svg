@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 380" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="380" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">하이브리드의 보안 강도는 '그 시기의 주된 위협을 막는 성분'으로 판정한다</text>
+  <rect x="40" y="56" width="370" height="150" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="225.0" y="99.4" text-anchor="middle" font-size="15" font-weight="700" fill="#064e3b">PQ/T 하이브리드-AND  예: X25519MLKEM768</text>
+  <text x="225.0" y="121.2" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#064e3b">성분 T: X25519 (고전 128비트)</text>
+  <text x="225.0" y="139.3" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#064e3b">성분 PQ: ML-KEM-768 (범주 C3)</text>
+  <text x="225.0" y="157.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2563eb">~2035: T의 강도로 판정 → 128비트</text>
+  <text x="225.0" y="175.6" text-anchor="middle" font-size="12.5" font-weight="700" fill="#059669">2036~: PQ의 범주로 판정 → C3</text>
+  <rect x="450" y="56" width="370" height="150" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="635.0" y="99.9" text-anchor="middle" font-size="15" font-weight="700" fill="#7f1d1d">하이브리드-OR</text>
+  <text x="635.0" y="121.7" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#7f1d1d">협상 결과 둘 중 하나만 쓰인다</text>
+  <text x="635.0" y="139.8" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#7f1d1d">공격자는 약한 쪽만 공격하면 된다</text>
+  <text x="635.0" y="157.9" text-anchor="middle" font-size="12.5" font-weight="700" fill="#dc2626">→ 기준 초안은 '단독 사용'으로 간주</text>
+  <text x="635.0" y="176.1" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#475569">(각주 8, 책 18쪽·47쪽)</text>
+  <rect x="40" y="222" width="780" height="140" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="430.0" y="260.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">[참고] 성질 16.1: 판정값은 실제 안전성의 하한이다</text>
+  <text x="430.0" y="282.7" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e3a8a">정리 12.1: AND 결합 키는 두 성분 중 하나라도 안전하면 안전 → 실제 강도 ≥ max(T, PQ)</text>
+  <text x="430.0" y="300.8" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e3a8a">기준의 판정값 = 그 시기에 하나의 성분만 본 값 ≤ max(T, PQ)  → 보수적인(안전한 쪽) 판정</text>
+  <text x="430.0" y="318.9" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e3a8a">하이브리드-OR는 능동 공격자 앞에서 min(T, PQ)까지 떨어질 수 있다 → '단독'과 같이 취급하는 것이 정확하다 (키 설정 기준)</text>
+  <text x="430.0" y="337.1" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#475569">결합 방식(KDF·결합기)은 기준 초안에 명시되어 있지 않다 — 12편의 결합기 조건이 성립해야 이 판정이 의미를 가진다</text>
+</svg>

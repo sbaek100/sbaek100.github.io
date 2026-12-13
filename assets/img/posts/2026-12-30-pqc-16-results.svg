@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 520" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="520" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">실습 기관 인벤토리 17행의 정책 판정 (policy.py 실측)</text>
+  <text x="345" y="58" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b">KR ~2030</text>
+  <text x="445" y="58" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b">KR 2031~</text>
+  <text x="545" y="58" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b">KR 2036~</text>
+  <text x="665" y="58" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b">US 2031~</text>
+  <text x="775" y="58" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b">US 2036~</text>
+  <text x="36" y="84" text-anchor="start" font-size="11.5" font-weight="700" fill="#475569">T1</text>
+  <text x="68" y="84" text-anchor="start" font-size="11" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">web-pqc  X25519MLKEM768</text>
+  <rect x="300" y="68" width="90" height="21" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="345" y="83" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">허용◈</text>
+  <rect x="400" y="68" width="90" height="21" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="445" y="83" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">허용◈</text>
+  <rect x="500" y="68" width="90" height="21" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="545" y="83" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ca8a04">한시적</text>
+  <rect x="620" y="68" width="90" height="21" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="665" y="83" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">acceptable</text>
+  <rect x="730" y="68" width="90" height="21" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="775" y="83" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">acceptable</text>
+  <text x="36" y="109" text-anchor="start" font-size="11.5" font-weight="700" fill="#475569">T2</text>
+  <text x="68" y="109" text-anchor="start" font-size="11" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">web-pqc  ECDSA P-256</text>
+  <rect x="300" y="93" width="90" height="21" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="345" y="108" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">허용</text>
+  <rect x="400" y="93" width="90" height="21" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="445" y="108" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ca8a04">한시적</text>
+  <rect x="500" y="93" width="90" height="21" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="545" y="108" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">금지</text>
+  <rect x="620" y="93" width="90" height="21" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="665" y="108" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ca8a04">deprecated</text>
+  <rect x="730" y="93" width="90" height="21" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="775" y="108" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">disallowed</text>
+  <text x="36" y="134" text-anchor="start" font-size="11.5" font-weight="700" fill="#475569">T3</text>
+  <text x="68" y="134" text-anchor="start" font-size="11" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">web-pqc  AES-256-GCM</text>
+  <rect x="300" y="118" width="90" height="21" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="345" y="133" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">허용◈</text>
+  <rect x="400" y="118" width="90" height="21" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="445" y="133" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">허용◈</text>
+  <rect x="500" y="118" width="90" height="21" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="545" y="133" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">허용◈</text>
+  <rect x="620" y="118" width="90" height="21" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="665" y="133" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">acceptable</text>
+  <rect x="730" y="118" width="90" height="21" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="775" y="133" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">acceptable</text>
+  <text x="36" y="159" text-anchor="start" font-size="11.5" font-weight="700" fill="#475569">T4</text>
+  <text x="68" y="159" text-anchor="start" font-size="11" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">web-legacy  X25519</text>
+  <rect x="300" y="143" width="90" height="21" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="345" y="158" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">허용</text>
+  <rect x="400" y="143" width="90" height="21" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="445" y="158" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ca8a04">한시적</text>
+  <rect x="500" y="143" width="90" height="21" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="545" y="158" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">금지</text>
+  <rect x="620" y="143" width="90" height="21" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="665" y="158" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ca8a04">deprecated</text>
+  <rect x="730" y="143" width="90" height="21" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="775" y="158" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">disallowed</text>
+  <text x="36" y="184" text-anchor="start" font-size="11.5" font-weight="700" fill="#475569">T5</text>
+  <text x="68" y="184" text-anchor="start" font-size="11" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">web-legacy  ECDHE P-256</text>
+  <rect x="300" y="168" width="90" height="21" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="345" y="183" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">허용</text>
+  <rect x="400" y="168" width="90" height="21" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="445" y="183" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ca8a04">한시적</text>
+  <rect x="500" y="168" width="90" height="21" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="545" y="183" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">금지</text>
+  <rect x="620" y="168" width="90" height="21" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="665" y="183" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ca8a04">deprecated</text>
+  <rect x="730" y="168" width="90" height="21" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="775" y="183" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">disallowed</text>
+  <text x="36" y="209" text-anchor="start" font-size="11.5" font-weight="700" fill="#475569">T6</text>
+  <text x="68" y="209" text-anchor="start" font-size="11" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">web-legacy  RSA-2048</text>
+  <rect x="300" y="193" width="90" height="21" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="345" y="208" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">허용</text>
+  <rect x="400" y="193" width="90" height="21" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="445" y="208" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ca8a04">한시적</text>
+  <rect x="500" y="193" width="90" height="21" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="545" y="208" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">금지</text>
+  <rect x="620" y="193" width="90" height="21" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="665" y="208" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ca8a04">deprecated</text>
+  <rect x="730" y="193" width="90" height="21" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="775" y="208" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">disallowed</text>
+  <text x="36" y="234" text-anchor="start" font-size="11.5" font-weight="700" fill="#475569">S1</text>
+  <text x="68" y="234" text-anchor="start" font-size="11" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">ssh-pqc  mlkem768x25519-sha256</text>
+  <rect x="300" y="218" width="90" height="21" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="345" y="233" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">허용◈</text>
+  <rect x="400" y="218" width="90" height="21" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="445" y="233" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">허용◈</text>
+  <rect x="500" y="218" width="90" height="21" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="545" y="233" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ca8a04">한시적</text>
+  <rect x="620" y="218" width="90" height="21" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="665" y="233" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">acceptable</text>
+  <rect x="730" y="218" width="90" height="21" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="775" y="233" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">acceptable</text>
+  <text x="36" y="259" text-anchor="start" font-size="11.5" font-weight="700" fill="#475569">S2</text>
+  <text x="68" y="259" text-anchor="start" font-size="11" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">ssh-pqc  Ed25519</text>
+  <rect x="300" y="243" width="90" height="21" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="345" y="258" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">허용</text>
+  <rect x="400" y="243" width="90" height="21" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="445" y="258" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ca8a04">한시적</text>
+  <rect x="500" y="243" width="90" height="21" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="545" y="258" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">금지</text>
+  <rect x="620" y="243" width="90" height="21" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="665" y="258" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ca8a04">deprecated</text>
+  <rect x="730" y="243" width="90" height="21" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="775" y="258" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">disallowed</text>
+  <text x="36" y="284" text-anchor="start" font-size="11.5" font-weight="700" fill="#475569">S3</text>
+  <text x="68" y="284" text-anchor="start" font-size="11" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">ssh-legacy  sntrup761x25519-sha512</text>
+  <rect x="300" y="268" width="90" height="21" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="345" y="283" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">허용</text>
+  <rect x="400" y="268" width="90" height="21" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="445" y="283" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ca8a04">한시적</text>
+  <rect x="500" y="268" width="90" height="21" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="545" y="283" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">금지</text>
+  <rect x="620" y="268" width="90" height="21" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="665" y="283" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ca8a04">deprecated</text>
+  <rect x="730" y="268" width="90" height="21" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="775" y="283" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">disallowed</text>
+  <text x="36" y="309" text-anchor="start" font-size="11.5" font-weight="700" fill="#475569">S4</text>
+  <text x="68" y="309" text-anchor="start" font-size="11" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">ssh-legacy  Ed25519</text>
+  <rect x="300" y="293" width="90" height="21" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="345" y="308" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">허용</text>
+  <rect x="400" y="293" width="90" height="21" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="445" y="308" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ca8a04">한시적</text>
+  <rect x="500" y="293" width="90" height="21" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="545" y="308" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">금지</text>
+  <rect x="620" y="293" width="90" height="21" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="665" y="308" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ca8a04">deprecated</text>
+  <rect x="730" y="293" width="90" height="21" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="775" y="308" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">disallowed</text>
+  <text x="36" y="334" text-anchor="start" font-size="11.5" font-weight="700" fill="#475569">B1</text>
+  <text x="68" y="334" text-anchor="start" font-size="11" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">backup  RSA-1024</text>
+  <rect x="300" y="318" width="90" height="21" rx="4" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="345" y="333" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">기준 미달</text>
+  <rect x="400" y="318" width="90" height="21" rx="4" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="445" y="333" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">기준 미달</text>
+  <rect x="500" y="318" width="90" height="21" rx="4" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="545" y="333" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">기준 미달</text>
+  <rect x="620" y="318" width="90" height="21" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="665" y="333" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">disallowed</text>
+  <rect x="730" y="318" width="90" height="21" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="775" y="333" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">disallowed</text>
+  <text x="36" y="359" text-anchor="start" font-size="11.5" font-weight="700" fill="#475569">B2</text>
+  <text x="68" y="359" text-anchor="start" font-size="11" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">backup  AES-128-CBC</text>
+  <rect x="300" y="343" width="90" height="21" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="345" y="358" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">허용◈</text>
+  <rect x="400" y="343" width="90" height="21" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="445" y="358" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">허용</text>
+  <rect x="500" y="343" width="90" height="21" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="545" y="358" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">허용</text>
+  <rect x="620" y="343" width="90" height="21" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="665" y="358" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">acceptable</text>
+  <rect x="730" y="343" width="90" height="21" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="775" y="358" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">acceptable</text>
+  <text x="36" y="384" text-anchor="start" font-size="11.5" font-weight="700" fill="#475569">F1</text>
+  <text x="68" y="384" text-anchor="start" font-size="11" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">firmware  RSA-2048</text>
+  <rect x="300" y="368" width="90" height="21" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="345" y="383" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">허용</text>
+  <rect x="400" y="368" width="90" height="21" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="445" y="383" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ca8a04">한시적</text>
+  <rect x="500" y="368" width="90" height="21" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="545" y="383" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">금지</text>
+  <rect x="620" y="368" width="90" height="21" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="665" y="383" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ca8a04">deprecated</text>
+  <rect x="730" y="368" width="90" height="21" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="775" y="383" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">disallowed</text>
+  <text x="36" y="409" text-anchor="start" font-size="11.5" font-weight="700" fill="#475569">A1</text>
+  <text x="68" y="409" text-anchor="start" font-size="11" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">hr-app  RS256</text>
+  <rect x="300" y="393" width="90" height="21" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="345" y="408" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">허용</text>
+  <rect x="400" y="393" width="90" height="21" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="445" y="408" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ca8a04">한시적</text>
+  <rect x="500" y="393" width="90" height="21" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="545" y="408" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">금지</text>
+  <rect x="620" y="393" width="90" height="21" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="665" y="408" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ca8a04">deprecated</text>
+  <rect x="730" y="393" width="90" height="21" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="775" y="408" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">disallowed</text>
+  <text x="36" y="434" text-anchor="start" font-size="11.5" font-weight="700" fill="#475569">P1</text>
+  <text x="68" y="434" text-anchor="start" font-size="11" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">proxy-legacy  X25519MLKEM768</text>
+  <rect x="300" y="418" width="90" height="21" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="345" y="433" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">허용◈</text>
+  <rect x="400" y="418" width="90" height="21" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="445" y="433" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">허용◈</text>
+  <rect x="500" y="418" width="90" height="21" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="545" y="433" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ca8a04">한시적</text>
+  <rect x="620" y="418" width="90" height="21" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="665" y="433" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">acceptable</text>
+  <rect x="730" y="418" width="90" height="21" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="775" y="433" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">acceptable</text>
+  <text x="36" y="459" text-anchor="start" font-size="11.5" font-weight="700" fill="#475569">P2</text>
+  <text x="68" y="459" text-anchor="start" font-size="11" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">proxy-legacy  X25519</text>
+  <rect x="300" y="443" width="90" height="21" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="345" y="458" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">허용</text>
+  <rect x="400" y="443" width="90" height="21" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="445" y="458" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ca8a04">한시적</text>
+  <rect x="500" y="443" width="90" height="21" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="545" y="458" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">금지</text>
+  <rect x="620" y="443" width="90" height="21" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="665" y="458" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ca8a04">deprecated</text>
+  <rect x="730" y="443" width="90" height="21" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="775" y="458" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">disallowed</text>
+  <text x="36" y="484" text-anchor="start" font-size="11.5" font-weight="700" fill="#475569">P3</text>
+  <text x="68" y="484" text-anchor="start" font-size="11" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">proxy-legacy  RSA-2048</text>
+  <rect x="300" y="468" width="90" height="21" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="345" y="483" text-anchor="middle" font-size="10.5" font-weight="700" fill="#059669">허용</text>
+  <rect x="400" y="468" width="90" height="21" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="445" y="483" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ca8a04">한시적</text>
+  <rect x="500" y="468" width="90" height="21" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="545" y="483" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">금지</text>
+  <rect x="620" y="468" width="90" height="21" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="665" y="483" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ca8a04">deprecated</text>
+  <rect x="730" y="468" width="90" height="21" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="775" y="483" text-anchor="middle" font-size="10.5" font-weight="700" fill="#475569">disallowed</text>
+  <text x="430" y="506" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">2036년에 남아서는 안 되는 행 12개 · 지금도 기준 미달 1개(B1 RSA-1024) · sntrup761 하이브리드(S3)는 표준에 없는 성분이라 X25519로 판정</text>
+</svg>

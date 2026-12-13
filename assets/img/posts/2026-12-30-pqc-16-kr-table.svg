@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 470" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="470" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">암호 안전성 기준 초안 표 5의 요약 (구간별 상태)</text>
+  <text x="430" y="62" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">~2030.12</text>
+  <text x="580" y="62" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">2031.1~</text>
+  <text x="730" y="62" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">2036.1~</text>
+  <text x="340" y="93" text-anchor="end" font-size="12.5" font-weight="700" fill="#1e293b">대칭 키 112비트(해시 계열만)</text>
+  <rect x="360" y="74" width="140" height="26" rx="5" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="430" y="92" text-anchor="middle" font-size="12" font-weight="700" fill="#ca8a04">한시적 허용</text>
+  <rect x="510" y="74" width="140" height="26" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="580" y="92" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">제한</text>
+  <rect x="660" y="74" width="140" height="26" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="730" y="92" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">제한</text>
+  <text x="340" y="124" text-anchor="end" font-size="12.5" font-weight="700" fill="#1e293b">대칭 키 128비트</text>
+  <rect x="360" y="105" width="140" height="26" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="430" y="123" text-anchor="middle" font-size="12" font-weight="700" fill="#059669">허용◈</text>
+  <rect x="510" y="105" width="140" height="26" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="580" y="123" text-anchor="middle" font-size="12" font-weight="700" fill="#059669">허용</text>
+  <rect x="660" y="105" width="140" height="26" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="730" y="123" text-anchor="middle" font-size="12" font-weight="700" fill="#059669">허용</text>
+  <text x="340" y="155" text-anchor="end" font-size="12.5" font-weight="700" fill="#1e293b">대칭 키 192·256비트</text>
+  <rect x="360" y="136" width="140" height="26" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="430" y="154" text-anchor="middle" font-size="12" font-weight="700" fill="#059669">허용◈</text>
+  <rect x="510" y="136" width="140" height="26" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="580" y="154" text-anchor="middle" font-size="12" font-weight="700" fill="#059669">허용◈</text>
+  <rect x="660" y="136" width="140" height="26" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="730" y="154" text-anchor="middle" font-size="12" font-weight="700" fill="#059669">허용◈</text>
+  <text x="340" y="186" text-anchor="end" font-size="12.5" font-weight="700" fill="#1e293b">기존 공개키 단독 112비트 이상</text>
+  <rect x="360" y="167" width="140" height="26" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="430" y="185" text-anchor="middle" font-size="12" font-weight="700" fill="#059669">허용</text>
+  <rect x="510" y="167" width="140" height="26" rx="5" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="580" y="185" text-anchor="middle" font-size="12" font-weight="700" fill="#ca8a04">한시적 허용</text>
+  <rect x="660" y="167" width="140" height="26" rx="5" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="730" y="185" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">금지</text>
+  <text x="340" y="217" text-anchor="end" font-size="12.5" font-weight="700" fill="#1e293b">양자내성 단독 C1·C2</text>
+  <rect x="360" y="198" width="140" height="26" rx="5" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="430" y="216" text-anchor="middle" font-size="12" font-weight="700" fill="#4f46e5">※</text>
+  <rect x="510" y="198" width="140" height="26" rx="5" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="580" y="216" text-anchor="middle" font-size="12" font-weight="700" fill="#ca8a04">한시적 허용</text>
+  <rect x="660" y="198" width="140" height="26" rx="5" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="730" y="216" text-anchor="middle" font-size="12" font-weight="700" fill="#ca8a04">한시적 허용</text>
+  <text x="340" y="248" text-anchor="end" font-size="12.5" font-weight="700" fill="#1e293b">양자내성 단독 C3~C5</text>
+  <rect x="360" y="229" width="140" height="26" rx="5" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="430" y="247" text-anchor="middle" font-size="12" font-weight="700" fill="#4f46e5">※</text>
+  <rect x="510" y="229" width="140" height="26" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="580" y="247" text-anchor="middle" font-size="12" font-weight="700" fill="#059669">허용</text>
+  <rect x="660" y="229" width="140" height="26" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="730" y="247" text-anchor="middle" font-size="12" font-weight="700" fill="#059669">허용</text>
+  <text x="340" y="279" text-anchor="end" font-size="12.5" font-weight="700" fill="#1e293b">PQ/T  C1·C2 + 112비트 이상</text>
+  <rect x="360" y="260" width="140" height="26" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="430" y="278" text-anchor="middle" font-size="12" font-weight="700" fill="#059669">허용</text>
+  <rect x="510" y="260" width="140" height="26" rx="5" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="580" y="278" text-anchor="middle" font-size="12" font-weight="700" fill="#ca8a04">한시적 허용</text>
+  <rect x="660" y="260" width="140" height="26" rx="5" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="730" y="278" text-anchor="middle" font-size="12" font-weight="700" fill="#ca8a04">한시적 허용</text>
+  <text x="340" y="310" text-anchor="end" font-size="12.5" font-weight="700" fill="#1e293b">PQ/T  C3~C5 + 112비트</text>
+  <rect x="360" y="291" width="140" height="26" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="430" y="309" text-anchor="middle" font-size="12" font-weight="700" fill="#059669">허용</text>
+  <rect x="510" y="291" width="140" height="26" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="580" y="309" text-anchor="middle" font-size="12" font-weight="700" fill="#059669">허용</text>
+  <rect x="660" y="291" width="140" height="26" rx="5" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="730" y="309" text-anchor="middle" font-size="12" font-weight="700" fill="#ca8a04">한시적 허용</text>
+  <text x="340" y="341" text-anchor="end" font-size="12.5" font-weight="700" fill="#1e293b">PQ/T  C3~C5 + 128비트 이상</text>
+  <rect x="360" y="322" width="140" height="26" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="430" y="340" text-anchor="middle" font-size="12" font-weight="700" fill="#059669">허용◈</text>
+  <rect x="510" y="322" width="140" height="26" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="580" y="340" text-anchor="middle" font-size="12" font-weight="700" fill="#059669">허용◈</text>
+  <rect x="660" y="322" width="140" height="26" rx="5" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="730" y="340" text-anchor="middle" font-size="12" font-weight="700" fill="#ca8a04">한시적 허용</text>
+  <text x="340" y="372" text-anchor="end" font-size="12.5" font-weight="700" fill="#1e293b">PQ/PQ  C1·C2</text>
+  <rect x="360" y="353" width="140" height="26" rx="5" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="430" y="371" text-anchor="middle" font-size="12" font-weight="700" fill="#4f46e5">※</text>
+  <rect x="510" y="353" width="140" height="26" rx="5" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="580" y="371" text-anchor="middle" font-size="12" font-weight="700" fill="#ca8a04">한시적 허용</text>
+  <rect x="660" y="353" width="140" height="26" rx="5" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="730" y="371" text-anchor="middle" font-size="12" font-weight="700" fill="#ca8a04">한시적 허용</text>
+  <text x="340" y="403" text-anchor="end" font-size="12.5" font-weight="700" fill="#1e293b">PQ/PQ  C3~C5</text>
+  <rect x="360" y="384" width="140" height="26" rx="5" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+  <text x="430" y="402" text-anchor="middle" font-size="12" font-weight="700" fill="#4f46e5">※</text>
+  <rect x="510" y="384" width="140" height="26" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="580" y="402" text-anchor="middle" font-size="12" font-weight="700" fill="#059669">허용</text>
+  <rect x="660" y="384" width="140" height="26" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="730" y="402" text-anchor="middle" font-size="12" font-weight="700" fill="#059669">허용</text>
+  <text x="430" y="432" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#475569">◈ 장기 보호를 위해 제약이 없으면 우선 적용 권장 · ※ 별도 정책 없음(다른 선택지 우선 권장) · 기존 공개키 2036 금지는 '제한' 단계 없이</text>
+  <text x="430" y="454" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#475569">해시·HMAC·KDF·블록암호 세부표는 2041년 1월에 112비트 해시와 HIGHT를 금지, 난수발생기 해당 행은 2031년부터 금지</text>
+</svg>

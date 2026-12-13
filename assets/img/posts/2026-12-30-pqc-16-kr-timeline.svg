@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 492" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="492" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">대한민국 양자내성암호 정책의 흐름 (2023~2036)</text>
+  <line x1="150" y1="50" x2="150" y2="442" stroke="#475569" stroke-width="2"/>
+  <text x="132" y="67" text-anchor="end" font-size="12.5" font-weight="700" fill="#2563eb">2023-07</text>
+  <circle cx="150" cy="62" r="6" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="168" y="67" text-anchor="start" font-size="12.5" font-weight="700" fill="#1e293b">범국가 양자내성암호 전환 마스터플랜</text>
+  <text x="830" y="67" text-anchor="end" font-size="11.5" font-weight="normal" fill="#475569">국정원·과기정통부 등 관계부처 합동, 2035년 전환 완료 목표</text>
+  <text x="132" y="95" text-anchor="end" font-size="12.5" font-weight="700" fill="#7c3aed">2025-01</text>
+  <circle cx="150" cy="90" r="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="168" y="95" text-anchor="start" font-size="12.5" font-weight="700" fill="#1e293b">KpqC 공모 최종 4종</text>
+  <text x="830" y="95" text-anchor="end" font-size="11.5" font-weight="normal" fill="#475569">서명 HAETAE·AIMer, KEM SMAUG-T·NTRU+</text>
+  <text x="132" y="123" text-anchor="end" font-size="12.5" font-weight="700" fill="#059669">2025-07</text>
+  <circle cx="150" cy="118" r="6" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="168" y="123" text-anchor="start" font-size="12.5" font-weight="700" fill="#1e293b">KCMVP 하이브리드 방식 검증 시작</text>
+  <text x="830" y="123" text-anchor="end" font-size="11.5" font-weight="normal" fill="#475569">기존 공개키 + 양자내성암호 결합 모듈</text>
+  <text x="132" y="151" text-anchor="end" font-size="12.5" font-weight="700" fill="#2563eb">2025-09</text>
+  <circle cx="150" cy="146" r="6" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="168" y="151" text-anchor="start" font-size="12.5" font-weight="700" fill="#1e293b">범국가 양자내성 암호체계 전환 종합 추진계획</text>
+  <text x="830" y="151" text-anchor="end" font-size="11.5" font-weight="normal" fill="#475569">관계부처 합동</text>
+  <text x="132" y="179" text-anchor="end" font-size="12.5" font-weight="700" fill="#059669">2026-07</text>
+  <circle cx="150" cy="174" r="6" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="168" y="179" text-anchor="start" font-size="12.5" font-weight="700" fill="#1e293b">하이브리드 방식 첫 검증필 모듈</text>
+  <text x="830" y="179" text-anchor="end" font-size="11.5" font-weight="normal" fill="#475569">보도</text>
+  <text x="132" y="207" text-anchor="end" font-size="12.5" font-weight="700" fill="#059669">2026-09</text>
+  <circle cx="150" cy="202" r="6" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="168" y="207" text-anchor="start" font-size="12.5" font-weight="700" fill="#1e293b">KCMVP 양자내성암호 검증 정책 공개</text>
+  <text x="830" y="207" text-anchor="end" font-size="11.5" font-weight="normal" fill="#475569">후보 KEM 3종·서명 4종</text>
+  <text x="132" y="235" text-anchor="end" font-size="12.5" font-weight="700" fill="#dc2626">2026-11</text>
+  <circle cx="150" cy="230" r="6" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="168" y="235" text-anchor="start" font-size="12.5" font-weight="700" fill="#1e293b">국정원·국보연 초안 2종</text>
+  <text x="830" y="235" text-anchor="end" font-size="11.5" font-weight="normal" fill="#475569">「암호 안전성 기준」, 「양자내성암호 전환 가이드북」</text>
+  <text x="132" y="263" text-anchor="end" font-size="12.5" font-weight="700" fill="#dc2626">2026-12</text>
+  <circle cx="150" cy="258" r="6" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="168" y="263" text-anchor="start" font-size="12.5" font-weight="700" fill="#1e293b">민간 양자내성암호 전환 가이드(초안)</text>
+  <text x="830" y="263" text-anchor="end" font-size="11.5" font-weight="normal" fill="#475569">과기정통부·KISA</text>
+  <text x="132" y="291" text-anchor="end" font-size="12.5" font-weight="700" fill="#ca8a04">2027-01</text>
+  <circle cx="150" cy="286" r="6" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="168" y="291" text-anchor="start" font-size="12.5" font-weight="700" fill="#1e293b">KEM 검증대상 알고리즘 선정(예정)</text>
+  <text x="132" y="319" text-anchor="end" font-size="12.5" font-weight="700" fill="#ca8a04">2028-01</text>
+  <circle cx="150" cy="314" r="6" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="168" y="319" text-anchor="start" font-size="12.5" font-weight="700" fill="#1e293b">KEM 검증 시행(예정)</text>
+  <text x="830" y="319" text-anchor="end" font-size="11.5" font-weight="normal" fill="#475569">하이브리드 방식 필수 구현 · 서명 검증대상 선정(예정)</text>
+  <text x="132" y="347" text-anchor="end" font-size="12.5" font-weight="700" fill="#ca8a04">2029-01</text>
+  <circle cx="150" cy="342" r="6" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="168" y="347" text-anchor="start" font-size="12.5" font-weight="700" fill="#1e293b">KEM 탑재 의무화(예정)</text>
+  <text x="830" y="347" text-anchor="end" font-size="11.5" font-weight="normal" fill="#475569">KEM 기능을 가진 암호모듈</text>
+  <text x="132" y="375" text-anchor="end" font-size="12.5" font-weight="700" fill="#dc2626">2031-01</text>
+  <circle cx="150" cy="370" r="6" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="168" y="375" text-anchor="start" font-size="12.5" font-weight="700" fill="#1e293b">중요 시스템 전환 목표 · 기존 공개키 '한시적 허용'</text>
+  <text x="830" y="375" text-anchor="end" font-size="11.5" font-weight="normal" fill="#475569">민간 가이드: 주요정보통신기반시설 등도 2031년 선제 전환</text>
+  <text x="132" y="403" text-anchor="end" font-size="12.5" font-weight="700" fill="#dc2626">2035</text>
+  <circle cx="150" cy="398" r="6" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="168" y="403" text-anchor="start" font-size="12.5" font-weight="700" fill="#1e293b">전체 전환 목표</text>
+  <text x="132" y="431" text-anchor="end" font-size="12.5" font-weight="700" fill="#dc2626">2036-01</text>
+  <circle cx="150" cy="426" r="6" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="168" y="431" text-anchor="start" font-size="12.5" font-weight="700" fill="#1e293b">기존 공개키 단독 사용 '금지'</text>
+  <text x="430" y="478" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#475569">파랑: 국가 계획 · 보라: 국산 알고리즘 · 초록: 암호모듈 검증 · 주황: 검증 예정 일정 · 빨강: 기준·목표 시점(초안)</text>
+</svg>
