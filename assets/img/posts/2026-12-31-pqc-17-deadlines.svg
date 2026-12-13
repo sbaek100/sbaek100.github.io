@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 380" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="380" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">성질 17.1: 키 설정은 Q − X까지, 실시간 인증은 Q까지 바꾸어야 한다</text>
+  <line x1="60" y1="170" x2="820" y2="170" stroke="#475569" stroke-width="2"/>
+  <line x1="90" y1="162" x2="90" y2="178" stroke="#475569" stroke-width="2"/>
+  <text x="90" y="196" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">오늘</text>
+  <line x1="360" y1="162" x2="360" y2="178" stroke="#475569" stroke-width="2"/>
+  <text x="360" y="196" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">Q − X</text>
+  <line x1="640" y1="162" x2="640" y2="178" stroke="#475569" stroke-width="2"/>
+  <text x="640" y="196" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">Q (CRQC)</text>
+  <rect x="90" y="64" width="270" height="30" rx="5" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="225.0" y="84" text-anchor="middle" font-size="12.5" font-weight="700" fill="#059669">키 설정: 이 구간 안에 하이브리드로</text>
+  <rect x="360" y="104" width="380" height="26" rx="5" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="550.0" y="122" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">Q − X 이후에 보호한 통신은 보호 필요기간 안에 해독됨(HNDL)</text>
+  <rect x="90" y="136" width="550" height="24" rx="5" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="365.0" y="153" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">실시간 인증(TLS 서명): Q 전까지 고전 서명 수락을 끝내면 됨</text>
+  <line x1="640" y1="56" x2="640" y2="200" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 5"/>
+  <rect x="40" y="222" width="380" height="140" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="230.0" y="261.1" text-anchor="middle" font-size="15" font-weight="700" fill="#064e3b">키 설정(기밀성)</text>
+  <text x="230.0" y="282.8" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#064e3b">지금 기록 → 나중에 해독(HNDL)</text>
+  <text x="230.0" y="300.9" text-anchor="middle" font-size="12.5" font-weight="700" fill="#064e3b">기한 = Q − X (보호 필요기간만큼 앞당김)</text>
+  <text x="230.0" y="319.1" text-anchor="middle" font-size="12" font-weight="normal" fill="#064e3b">EO 14412: 고가치 시스템 2030-12-31</text>
+  <text x="230.0" y="336.4" text-anchor="middle" font-size="12" font-weight="normal" fill="#064e3b">BSI: 고전 단독 키 설정은 2031까지만</text>
+  <rect x="440" y="222" width="380" height="140" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="630.0" y="261.1" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">서명(인증)</text>
+  <text x="630.0" y="282.8" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e3a8a">위조는 CRQC가 생긴 뒤에야 가능</text>
+  <text x="630.0" y="300.9" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a8a">기한 = Q (단, 검증자 쪽 수락 중단까지)</text>
+  <text x="630.0" y="319.1" text-anchor="middle" font-size="12" font-weight="normal" fill="#1e3a8a">EO 14412: 고가치 시스템 2031-12-31</text>
+  <text x="630.0" y="336.4" text-anchor="middle" font-size="12" font-weight="normal" fill="#1e3a8a">BSI: 기존 서명 2035까지 · 장기 서명 객체는 재서명</text>
+</svg>
