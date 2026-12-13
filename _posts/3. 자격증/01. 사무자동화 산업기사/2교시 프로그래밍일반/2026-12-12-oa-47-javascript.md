@@ -679,12 +679,16 @@ document.getElementById("btn").addEventListener("click", function () {
 > **1.** 문서 객체 모델(DOM)을 이용하여 웹 페이지 안의 요소를 제어하고, 다양한 대화형(인터랙티브) 기능을 구현하는 클라이언트 측 스크립트 언어는? (단답형)
 {: .prompt-tip }
 
+**정답과 해설:** **자바스크립트(JavaScript)** 브라우저가 만든 DOM 트리에서 요소를 찾아 내용·스타일을 바꾸고 이벤트를 처리한다(6.1절).
+
 > **2.** HTML 문서에서 외부 자바스크립트 파일 `app.js`를 연결하는 올바른 방법은?  
 >    ① `<javascript src="app.js"></javascript>`  
 >    ② `<script src="app.js"></script>`  
 >    ③ `<script href="app.js"></script>`  
 >    ④ `<scripting file="app.js"></scripting>`
 {: .prompt-tip }
+
+**정답과 해설:** **②** 자바스크립트는 `<script>` 태그로 넣고, 외부 파일은 `src` 속성으로 연결한다. `<javascript>`, `<scripting>` 태그는 없고, `href`는 CSS 연결에 쓰는 속성이다(2절).
 
 > **3.** id가 `demo`인 HTML 요소의 내용을 "Hi"로 바꾸는 자바스크립트 문장으로 옳은 것은?  
 >    ① `getId("demo").innerText = "Hi";`  
@@ -693,12 +697,16 @@ document.getElementById("btn").addEventListener("click", function () {
 >    ④ `getElementId("demo").HTML = "Hi";`
 {: .prompt-tip }
 
+**정답과 해설:** **③** `document.getElementById()`로 요소를 찾고 `innerHTML`에 대입한다. 나머지는 존재하지 않는 메서드나 속성이다(6.1절).
+
 > **4.** 자바스크립트 변수의 특징으로 가장 옳은 것은?  
 >    ① 모든 변수는 반드시 자료형을 지정하여 선언해야 한다.  
 >    ② 변수를 선언할 때 자료형을 지정하지 않아도 된다.  
 >    ③ 변수는 사용하기 전에 반드시 초기화해야 한다.  
 >    ④ 변수 선언에는 let만 사용할 수 있다.
 {: .prompt-tip }
+
+**정답과 해설:** **②** 자바스크립트는 값을 보고 자료형을 자동으로 판단하므로 자료형을 쓰지 않는다. 초기화하지 않은 변수는 undefined가 되고, var·let·const 모두 쓸 수 있으며 선언 없이 대입해도 된다(3.1절).
 
 > **5.** while 문과 do~while 문의 차이로 옳은 것은?  
 >    ① while 문은 본문을 먼저 실행한 뒤 조건을 검사한다.  
@@ -707,12 +715,16 @@ document.getElementById("btn").addEventListener("click", function () {
 >    ④ while 문은 반복 횟수를 미리 지정해야만 실행된다.
 {: .prompt-tip }
 
+**정답과 해설:** **②** do~while은 실행 후 검사이므로 최소 한 번 실행되고, while은 검사 후 실행이므로 조건이 처음부터 거짓이면 한 번도 실행되지 않는다(4.1절).
+
 > **6.** typeof와 instanceof에 대한 설명으로 옳은 것은?  
 >    ① typeof는 생성자 일치 여부를 true/false로 돌려준다.  
 >    ② typeof는 값의 자료형을 문자열로 돌려주고, instanceof는 객체가 특정 생성자의 인스턴스인지 검사한다.  
 >    ③ 두 연산자는 같은 기능을 한다.  
 >    ④ instanceof는 원시값만, typeof는 객체만 판별할 수 있다.
 {: .prompt-tip }
+
+**정답과 해설:** **②** typeof는 `"number"`, `"string"` 같은 자료형 이름 문자열을, instanceof는 true/false를 돌려준다(5.1절).
 
 > **7.** 다음 자바스크립트 코드의 실행 결과는?
 >
@@ -726,6 +738,8 @@ document.getElementById("btn").addEventListener("click", function () {
 >    ④ `object array object`
 {: .prompt-tip }
 
+**정답과 해설:** **②** typeof null은 역사적 이유로 `"object"`, 배열도 객체라서 `"object"`, 값이 없는 undefined는 `"undefined"`이다(3.3절).
+
 > **8.** 다음 자바스크립트 코드의 실행 결과는?
 >
 >    ```javascript
@@ -737,6 +751,8 @@ document.getElementById("btn").addEventListener("click", function () {
 >    ③ `false false 53 53`  
 >    ④ `true false 8 2`
 {: .prompt-tip }
+
+**정답과 해설:** **②** `==`는 형 변환 후 비교라 true, `===`는 자료형까지 비교라 false이다. `+`는 문자열이 있으면 연결("53"), `-`는 숫자로 바꿔 계산(2)한다(3.5절).
 
 > **9.** 다음 자바스크립트 코드의 실행 결과는?
 >
@@ -754,6 +770,8 @@ document.getElementById("btn").addEventListener("click", function () {
 >    ④ 7
 {: .prompt-tip }
 
+**정답과 해설:** **③** 길이는 4 → push(15)로 5 → pop()으로 4 → push(18, 21)로 6이 된다. const 배열도 원소 추가·삭제는 가능하다(5.3절, 3.1절).
+
 > **10.** 배열의 **맨 앞** 원소를 제거하고 그 값을 반환하는 메서드는?  
 >     ① `pop()`  
 >     ② `unshift()`  
@@ -761,12 +779,16 @@ document.getElementById("btn").addEventListener("click", function () {
 >     ④ `slice()`
 {: .prompt-tip }
 
+**정답과 해설:** **③** shift()는 맨 앞 원소를 꺼내 반환한다. pop()은 맨 끝 원소를 꺼내고, unshift()는 맨 앞에 원소를 추가하며, slice()는 범위를 복사한 새 배열을 돌려줄 뿐 원본을 바꾸지 않는다(5.3절).
+
 > **11.** 배열 메서드 sort()와 reverse()의 차이로 옳은 것은?  
 >     ① sort()는 항상 내림차순, reverse()는 항상 오름차순으로 정렬한다.  
 >     ② sort()는 원본을 바꾸지 않고, reverse()는 원본을 바꾼다.  
 >     ③ sort()는 정렬 기준을 비교 함수로 지정할 수 있고, reverse()는 순서를 단순히 뒤집는다.  
 >     ④ 두 메서드 모두 원본은 그대로 두고 새 배열을 반환한다.
 {: .prompt-tip }
+
+**정답과 해설:** **③** sort()는 비교 함수로 기준을 정할 수 있고(없으면 문자열 사전 순), reverse()는 정렬 없이 현재 순서만 뒤집는다. 둘 다 원본 배열을 바꾼다(5.3절).
 
 > **12.** 다음 자바스크립트 코드의 실행 결과는?
 >
@@ -783,6 +805,8 @@ document.getElementById("btn").addEventListener("click", function () {
 >     ④ `[2, 3] [2, 3, 4] [1, 5]`
 {: .prompt-tip }
 
+**정답과 해설:** **①** slice(1, 3)은 1~2번을 복사해 `[2, 3]`을 만들고 원본은 그대로 둔다. splice(1, 2)는 1번부터 **2개**를 잘라 내 `[2, 3]`을 반환하고, 원본 p는 `[1, 4, 5]`가 된다(5.3절).
+
 **▶ 2026년 1·2회 기출 변형 문제**
 
 > **13.** (2026-1회 기출 변형) HTML 문서에 자바스크립트를 넣는 방법으로 옳지 **않은** 것은?  
@@ -791,6 +815,8 @@ document.getElementById("btn").addEventListener("click", function () {
 >    ③ `<body>` 끝에 `<script>`와 `</script>`로 감싼 코드를 쓴다.  
 >    ④ `<button onclick="show()">`처럼 태그의 이벤트 속성에 쓴다.
 {: .prompt-tip }
+
+**정답과 해설:** **②** 자바스크립트를 넣는 태그는 `<script>` 하나뿐이다. 외부 파일 연결(src 속성), 문서 안 직접 작성, 이벤트 속성 작성은 모두 올바른 방법이다(2절).
 
 > **14.** (2026-2회 기출 변형) 다음 코드를 실행한 뒤의 설명으로 옳지 **않은** 것은?
 >
@@ -807,34 +833,4 @@ document.getElementById("btn").addEventListener("click", function () {
 >    ④ `arr.length`는 4이다.
 {: .prompt-tip }
 
-## 정답과 해설
-
-**1.** **자바스크립트(JavaScript)** 브라우저가 만든 DOM 트리에서 요소를 찾아 내용·스타일을 바꾸고 이벤트를 처리한다(6.1절).
-
-**2.** **②** 자바스크립트는 `<script>` 태그로 넣고, 외부 파일은 `src` 속성으로 연결한다. `<javascript>`, `<scripting>` 태그는 없고, `href`는 CSS 연결에 쓰는 속성이다(2절).
-
-**3.** **③** `document.getElementById()`로 요소를 찾고 `innerHTML`에 대입한다. 나머지는 존재하지 않는 메서드나 속성이다(6.1절).
-
-**4.** **②** 자바스크립트는 값을 보고 자료형을 자동으로 판단하므로 자료형을 쓰지 않는다. 초기화하지 않은 변수는 undefined가 되고, var·let·const 모두 쓸 수 있으며 선언 없이 대입해도 된다(3.1절).
-
-**5.** **②** do~while은 실행 후 검사이므로 최소 한 번 실행되고, while은 검사 후 실행이므로 조건이 처음부터 거짓이면 한 번도 실행되지 않는다(4.1절).
-
-**6.** **②** typeof는 `"number"`, `"string"` 같은 자료형 이름 문자열을, instanceof는 true/false를 돌려준다(5.1절).
-
-**7.** **②** typeof null은 역사적 이유로 `"object"`, 배열도 객체라서 `"object"`, 값이 없는 undefined는 `"undefined"`이다(3.3절).
-
-**8.** **②** `==`는 형 변환 후 비교라 true, `===`는 자료형까지 비교라 false이다. `+`는 문자열이 있으면 연결("53"), `-`는 숫자로 바꿔 계산(2)한다(3.5절).
-
-**9.** **③** 길이는 4 → push(15)로 5 → pop()으로 4 → push(18, 21)로 6이 된다. const 배열도 원소 추가·삭제는 가능하다(5.3절, 3.1절).
-
-**10.** **③** shift()는 맨 앞 원소를 꺼내 반환한다. pop()은 맨 끝 원소를 꺼내고, unshift()는 맨 앞에 원소를 추가하며, slice()는 범위를 복사한 새 배열을 돌려줄 뿐 원본을 바꾸지 않는다(5.3절).
-
-**11.** **③** sort()는 비교 함수로 기준을 정할 수 있고(없으면 문자열 사전 순), reverse()는 정렬 없이 현재 순서만 뒤집는다. 둘 다 원본 배열을 바꾼다(5.3절).
-
-**12.** **①** slice(1, 3)은 1~2번을 복사해 `[2, 3]`을 만들고 원본은 그대로 둔다. splice(1, 2)는 1번부터 **2개**를 잘라 내 `[2, 3]`을 반환하고, 원본 p는 `[1, 4, 5]`가 된다(5.3절).
-
-**▶ 2026년 1·2회 기출 변형 문제**
-
-**13.** **②** 자바스크립트를 넣는 태그는 `<script>` 하나뿐이다. 외부 파일 연결(src 속성), 문서 안 직접 작성, 이벤트 속성 작성은 모두 올바른 방법이다(2절).
-
-**14.** **④** pop()으로 25가 빠져 `[5, 10, 15, 20]`이 되고, splice(1, 2)가 10과 15를 삭제하므로 arr는 `[5, 20]`이다. 따라서 length는 2이다. 실행 결과는 `25 [ 10, 15 ] 5-20 2`이다(5.2절, 5.3절).
+**정답과 해설:** **④** pop()으로 25가 빠져 `[5, 10, 15, 20]`이 되고, splice(1, 2)가 10과 15를 삭제하므로 arr는 `[5, 20]`이다. 따라서 length는 2이다. 실행 결과는 `25 [ 10, 15 ] 5-20 2`이다(5.2절, 5.3절).
