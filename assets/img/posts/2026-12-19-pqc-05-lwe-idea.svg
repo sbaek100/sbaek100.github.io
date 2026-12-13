@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 360" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="360" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">오류 있는 학습(LWE): 작은 오차가 섞인 연립방정식</text>
+  <rect x="30" y="55" width="380" height="160" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="220.0" y="110.1" text-anchor="middle" font-size="15" font-weight="700" fill="#064e3b">오차가 없으면: 쉬운 문제</text>
+  <text x="220.0" y="131.8" text-anchor="middle" font-size="14" font-weight="normal" fill="#064e3b" font-family="Consolas,'D2Coding',monospace">3s₁ + 5s₂ ≡ 4 (mod 17)</text>
+  <text x="220.0" y="152.1" text-anchor="middle" font-size="14" font-weight="normal" fill="#064e3b" font-family="Consolas,'D2Coding',monospace">7s₁ + 2s₂ ≡ 9 (mod 17)</text>
+  <text x="220.0" y="172.4" text-anchor="middle" font-size="13" font-weight="700" fill="#064e3b">→ 가우스 소거법으로 바로 풀린다</text>
+  <rect x="450" y="55" width="380" height="160" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="640.0" y="110.1" text-anchor="middle" font-size="15" font-weight="700" fill="#7f1d1d">작은 오차를 더하면: 어려운 문제</text>
+  <text x="640.0" y="131.8" text-anchor="middle" font-size="14" font-weight="normal" fill="#7f1d1d" font-family="Consolas,'D2Coding',monospace">3s₁ + 5s₂ + e₁ ≡ 4 (mod 17)</text>
+  <text x="640.0" y="152.1" text-anchor="middle" font-size="14" font-weight="normal" fill="#7f1d1d" font-family="Consolas,'D2Coding',monospace">7s₁ + 2s₂ + e₂ ≡ 9 (mod 17)</text>
+  <text x="640.0" y="172.4" text-anchor="middle" font-size="13" font-weight="700" fill="#7f1d1d">eᵢ ∈ {−1, 0, 1}: 오차는 비밀</text>
+  <rect x="30" y="240" width="800" height="95" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="430.0" y="273.4" text-anchor="middle" font-size="15" font-weight="700" fill="#4c1d95">행렬로 쓰면  b = A·s + e  (mod q)</text>
+  <text x="430.0" y="295.2" text-anchor="middle" font-size="13" font-weight="normal" fill="#4c1d95">A와 b는 공개, 비밀 벡터 s와 작은 오차 e는 비공개</text>
+  <text x="430.0" y="314.1" text-anchor="middle" font-size="13" font-weight="normal" fill="#4c1d95">A와 b만 보고 s를 찾는 문제 = LWE (Regev, 2005). 격자의 최근접 벡터 문제와 같은 성격이다</text>
+</svg>

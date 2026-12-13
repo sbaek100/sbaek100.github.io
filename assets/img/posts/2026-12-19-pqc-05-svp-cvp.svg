@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 360" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="360" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">격자의 두 가지 어려운 문제</text>
+  <rect x="30" y="45" width="380" height="290" rx="8" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+  <clipPath id="cp4"><rect x="30" y="45" width="380" height="290" rx="8"/></clipPath><g clip-path="url(#cp4)">
+  <circle cx="52.0" cy="336.0" r="2.4" fill="#64748b"/>
+  <circle cx="36.0" cy="288.0" r="2.4" fill="#64748b"/>
+  <circle cx="20.0" cy="240.0" r="2.4" fill="#64748b"/>
+  <circle cx="92.0" cy="328.0" r="2.4" fill="#64748b"/>
+  <circle cx="76.0" cy="280.0" r="2.4" fill="#64748b"/>
+  <circle cx="60.0" cy="232.0" r="2.4" fill="#64748b"/>
+  <circle cx="44.0" cy="184.0" r="2.4" fill="#64748b"/>
+  <circle cx="28.0" cy="136.0" r="2.4" fill="#64748b"/>
+  <circle cx="132.0" cy="320.0" r="2.4" fill="#64748b"/>
+  <circle cx="116.0" cy="272.0" r="2.4" fill="#64748b"/>
+  <circle cx="100.0" cy="224.0" r="2.4" fill="#64748b"/>
+  <circle cx="84.0" cy="176.0" r="2.4" fill="#64748b"/>
+  <circle cx="68.0" cy="128.0" r="2.4" fill="#64748b"/>
+  <circle cx="52.0" cy="80.0" r="2.4" fill="#64748b"/>
+  <circle cx="188.0" cy="360.0" r="2.4" fill="#64748b"/>
+  <circle cx="172.0" cy="312.0" r="2.4" fill="#64748b"/>
+  <circle cx="156.0" cy="264.0" r="2.4" fill="#64748b"/>
+  <circle cx="140.0" cy="216.0" r="2.4" fill="#64748b"/>
+  <circle cx="124.0" cy="168.0" r="2.4" fill="#64748b"/>
+  <circle cx="108.0" cy="120.0" r="2.4" fill="#64748b"/>
+  <circle cx="92.0" cy="72.0" r="2.4" fill="#64748b"/>
+  <circle cx="228.0" cy="352.0" r="2.4" fill="#64748b"/>
+  <circle cx="212.0" cy="304.0" r="2.4" fill="#64748b"/>
+  <circle cx="196.0" cy="256.0" r="2.4" fill="#64748b"/>
+  <circle cx="180.0" cy="208.0" r="2.4" fill="#64748b"/>
+  <circle cx="164.0" cy="160.0" r="2.4" fill="#64748b"/>
+  <circle cx="148.0" cy="112.0" r="2.4" fill="#64748b"/>
+  <circle cx="132.0" cy="64.0" r="2.4" fill="#64748b"/>
+  <circle cx="268.0" cy="344.0" r="2.4" fill="#64748b"/>
+  <circle cx="252.0" cy="296.0" r="2.4" fill="#64748b"/>
+  <circle cx="236.0" cy="248.0" r="2.4" fill="#64748b"/>
+  <circle cx="220.0" cy="200.0" r="2.4" fill="#64748b"/>
+  <circle cx="204.0" cy="152.0" r="2.4" fill="#64748b"/>
+  <circle cx="188.0" cy="104.0" r="2.4" fill="#64748b"/>
+  <circle cx="172.0" cy="56.0" r="2.4" fill="#64748b"/>
+  <circle cx="308.0" cy="336.0" r="2.4" fill="#64748b"/>
+  <circle cx="292.0" cy="288.0" r="2.4" fill="#64748b"/>
+  <circle cx="276.0" cy="240.0" r="2.4" fill="#64748b"/>
+  <circle cx="260.0" cy="192.0" r="2.4" fill="#64748b"/>
+  <circle cx="244.0" cy="144.0" r="2.4" fill="#64748b"/>
+  <circle cx="228.0" cy="96.0" r="2.4" fill="#64748b"/>
+  <circle cx="212.0" cy="48.0" r="2.4" fill="#64748b"/>
+  <circle cx="348.0" cy="328.0" r="2.4" fill="#64748b"/>
+  <circle cx="332.0" cy="280.0" r="2.4" fill="#64748b"/>
+  <circle cx="316.0" cy="232.0" r="2.4" fill="#64748b"/>
+  <circle cx="300.0" cy="184.0" r="2.4" fill="#64748b"/>
+  <circle cx="284.0" cy="136.0" r="2.4" fill="#64748b"/>
+  <circle cx="268.0" cy="88.0" r="2.4" fill="#64748b"/>
+  <circle cx="252.0" cy="40.0" r="2.4" fill="#64748b"/>
+  <circle cx="388.0" cy="320.0" r="2.4" fill="#64748b"/>
+  <circle cx="372.0" cy="272.0" r="2.4" fill="#64748b"/>
+  <circle cx="356.0" cy="224.0" r="2.4" fill="#64748b"/>
+  <circle cx="340.0" cy="176.0" r="2.4" fill="#64748b"/>
+  <circle cx="324.0" cy="128.0" r="2.4" fill="#64748b"/>
+  <circle cx="308.0" cy="80.0" r="2.4" fill="#64748b"/>
+  <circle cx="412.0" cy="264.0" r="2.4" fill="#64748b"/>
+  <circle cx="396.0" cy="216.0" r="2.4" fill="#64748b"/>
+  <circle cx="380.0" cy="168.0" r="2.4" fill="#64748b"/>
+  <circle cx="364.0" cy="120.0" r="2.4" fill="#64748b"/>
+  <circle cx="348.0" cy="72.0" r="2.4" fill="#64748b"/>
+  <circle cx="420.0" cy="160.0" r="2.4" fill="#64748b"/>
+  <circle cx="404.0" cy="112.0" r="2.4" fill="#64748b"/>
+  <circle cx="388.0" cy="64.0" r="2.4" fill="#64748b"/>
+  </g>
+  <rect x="133.8" y="57.0" width="172.4" height="22.0" rx="3" fill="#ffffff" fill-opacity="0.92"/>
+  <text x="220" y="72" text-anchor="middle" font-size="15" font-weight="700" fill="#2563eb">최단 벡터 문제 (SVP)</text>
+  <rect x="102.9" y="309.5" width="234.2" height="19.5" rx="3" fill="#ffffff" fill-opacity="0.92"/>
+  <text x="220" y="322" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a8a">원점이 아닌 가장 가까운 격자점 찾기</text>
+  <circle cx="220" cy="200" r="5" fill="#0f172a" stroke="#475569" stroke-width="2"/>
+  <rect x="180.0" y="210.0" width="32.0" height="19.0" rx="3" fill="#ffffff" fill-opacity="0.92"/>
+  <text x="208" y="222" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a">원점</text>
+  <line x1="220" y1="200" x2="260" y2="192" stroke="#2563eb" stroke-width="3.5" marker-end="url(#a_blue)"/>
+  <rect x="208.9" y="165.0" width="102.1" height="20.0" rx="3" fill="#ffffff" fill-opacity="0.92"/>
+  <text x="260" y="178" text-anchor="middle" font-size="13" font-weight="700" fill="#2563eb">가장 짧은 벡터</text>
+  <rect x="450" y="45" width="380" height="290" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="2"/>
+  <clipPath id="cp5"><rect x="450" y="45" width="380" height="290" rx="8"/></clipPath><g clip-path="url(#cp5)">
+  <circle cx="472.0" cy="336.0" r="2.4" fill="#64748b"/>
+  <circle cx="456.0" cy="288.0" r="2.4" fill="#64748b"/>
+  <circle cx="440.0" cy="240.0" r="2.4" fill="#64748b"/>
+  <circle cx="512.0" cy="328.0" r="2.4" fill="#64748b"/>
+  <circle cx="496.0" cy="280.0" r="2.4" fill="#64748b"/>
+  <circle cx="480.0" cy="232.0" r="2.4" fill="#64748b"/>
+  <circle cx="464.0" cy="184.0" r="2.4" fill="#64748b"/>
+  <circle cx="448.0" cy="136.0" r="2.4" fill="#64748b"/>
+  <circle cx="552.0" cy="320.0" r="2.4" fill="#64748b"/>
+  <circle cx="536.0" cy="272.0" r="2.4" fill="#64748b"/>
+  <circle cx="520.0" cy="224.0" r="2.4" fill="#64748b"/>
+  <circle cx="504.0" cy="176.0" r="2.4" fill="#64748b"/>
+  <circle cx="488.0" cy="128.0" r="2.4" fill="#64748b"/>
+  <circle cx="472.0" cy="80.0" r="2.4" fill="#64748b"/>
+  <circle cx="608.0" cy="360.0" r="2.4" fill="#64748b"/>
+  <circle cx="592.0" cy="312.0" r="2.4" fill="#64748b"/>
+  <circle cx="576.0" cy="264.0" r="2.4" fill="#64748b"/>
+  <circle cx="560.0" cy="216.0" r="2.4" fill="#64748b"/>
+  <circle cx="544.0" cy="168.0" r="2.4" fill="#64748b"/>
+  <circle cx="528.0" cy="120.0" r="2.4" fill="#64748b"/>
+  <circle cx="512.0" cy="72.0" r="2.4" fill="#64748b"/>
+  <circle cx="648.0" cy="352.0" r="2.4" fill="#64748b"/>
+  <circle cx="632.0" cy="304.0" r="2.4" fill="#64748b"/>
+  <circle cx="616.0" cy="256.0" r="2.4" fill="#64748b"/>
+  <circle cx="600.0" cy="208.0" r="2.4" fill="#64748b"/>
+  <circle cx="584.0" cy="160.0" r="2.4" fill="#64748b"/>
+  <circle cx="568.0" cy="112.0" r="2.4" fill="#64748b"/>
+  <circle cx="552.0" cy="64.0" r="2.4" fill="#64748b"/>
+  <circle cx="688.0" cy="344.0" r="2.4" fill="#64748b"/>
+  <circle cx="672.0" cy="296.0" r="2.4" fill="#64748b"/>
+  <circle cx="656.0" cy="248.0" r="2.4" fill="#64748b"/>
+  <circle cx="640.0" cy="200.0" r="2.4" fill="#64748b"/>
+  <circle cx="624.0" cy="152.0" r="2.4" fill="#64748b"/>
+  <circle cx="608.0" cy="104.0" r="2.4" fill="#64748b"/>
+  <circle cx="592.0" cy="56.0" r="2.4" fill="#64748b"/>
+  <circle cx="728.0" cy="336.0" r="2.4" fill="#64748b"/>
+  <circle cx="712.0" cy="288.0" r="2.4" fill="#64748b"/>
+  <circle cx="696.0" cy="240.0" r="2.4" fill="#64748b"/>
+  <circle cx="680.0" cy="192.0" r="2.4" fill="#64748b"/>
+  <circle cx="664.0" cy="144.0" r="2.4" fill="#64748b"/>
+  <circle cx="648.0" cy="96.0" r="2.4" fill="#64748b"/>
+  <circle cx="632.0" cy="48.0" r="2.4" fill="#64748b"/>
+  <circle cx="768.0" cy="328.0" r="2.4" fill="#64748b"/>
+  <circle cx="752.0" cy="280.0" r="2.4" fill="#64748b"/>
+  <circle cx="736.0" cy="232.0" r="2.4" fill="#64748b"/>
+  <circle cx="720.0" cy="184.0" r="2.4" fill="#64748b"/>
+  <circle cx="704.0" cy="136.0" r="2.4" fill="#64748b"/>
+  <circle cx="688.0" cy="88.0" r="2.4" fill="#64748b"/>
+  <circle cx="672.0" cy="40.0" r="2.4" fill="#64748b"/>
+  <circle cx="808.0" cy="320.0" r="2.4" fill="#64748b"/>
+  <circle cx="792.0" cy="272.0" r="2.4" fill="#64748b"/>
+  <circle cx="776.0" cy="224.0" r="2.4" fill="#64748b"/>
+  <circle cx="760.0" cy="176.0" r="2.4" fill="#64748b"/>
+  <circle cx="744.0" cy="128.0" r="2.4" fill="#64748b"/>
+  <circle cx="728.0" cy="80.0" r="2.4" fill="#64748b"/>
+  <circle cx="832.0" cy="264.0" r="2.4" fill="#64748b"/>
+  <circle cx="816.0" cy="216.0" r="2.4" fill="#64748b"/>
+  <circle cx="800.0" cy="168.0" r="2.4" fill="#64748b"/>
+  <circle cx="784.0" cy="120.0" r="2.4" fill="#64748b"/>
+  <circle cx="768.0" cy="72.0" r="2.4" fill="#64748b"/>
+  <circle cx="840.0" cy="160.0" r="2.4" fill="#64748b"/>
+  <circle cx="824.0" cy="112.0" r="2.4" fill="#64748b"/>
+  <circle cx="808.0" cy="64.0" r="2.4" fill="#64748b"/>
+  </g>
+  <rect x="546.3" y="57.0" width="187.4" height="22.0" rx="3" fill="#ffffff" fill-opacity="0.92"/>
+  <text x="640" y="72" text-anchor="middle" font-size="15" font-weight="700" fill="#7c3aed">최근접 벡터 문제 (CVP)</text>
+  <rect x="515.1" y="309.5" width="249.8" height="19.5" rx="3" fill="#ffffff" fill-opacity="0.92"/>
+  <text x="640" y="322" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4c1d95">임의의 점 t에 가장 가까운 격자점 찾기</text>
+  <line x1="692.8" y1="167.2" x2="680" y2="192" stroke="#7c3aed" stroke-width="2" stroke-dasharray="6 5"/>
+  <path d="M 686.8 161.2 L 698.8 173.2 M 686.8 173.2 L 698.8 161.2" stroke="#dc2626" stroke-width="3"/>
+  <circle cx="680" cy="192" r="6" fill="#7c3aed" stroke="#7c3aed" stroke-width="2"/>
+  <rect x="702.8" y="144.2" width="63.1" height="20.0" rx="3" fill="#ffffff" fill-opacity="0.92"/>
+  <text x="706.8" y="157.2" text-anchor="start" font-size="13" font-weight="700" fill="#dc2626">목표점 t</text>
+  <rect x="543.9" y="203.0" width="128.1" height="20.0" rx="3" fill="#ffffff" fill-opacity="0.92"/>
+  <text x="668" y="216" text-anchor="end" font-size="13" font-weight="700" fill="#7c3aed">가장 가까운 격자점</text>
+  <text x="430" y="352" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#334155">2차원에서는 눈으로 보이지만, 수백 차원에서는 효율적인 알고리즘이 알려져 있지 않다 (양자컴퓨터 포함)</text>
+</svg>

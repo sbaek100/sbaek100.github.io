@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 380" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="380" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">다항식 하나가 행렬 하나의 역할을 한다 → 키가 작아진다</text>
+  <text x="150" y="62" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">a = 3 + x + 4x² + x³ 를 곱하는 일</text>
+  <rect x="60" y="75" width="42" height="34" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="81" y="98" text-anchor="middle" font-size="14" font-weight="700" fill="#2563eb">3</text>
+  <rect x="106" y="75" width="42" height="34" rx="4" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="127" y="98" text-anchor="middle" font-size="14" font-weight="700" fill="#dc2626">16</text>
+  <rect x="152" y="75" width="42" height="34" rx="4" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="173" y="98" text-anchor="middle" font-size="14" font-weight="700" fill="#dc2626">13</text>
+  <rect x="198" y="75" width="42" height="34" rx="4" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="219" y="98" text-anchor="middle" font-size="14" font-weight="700" fill="#dc2626">16</text>
+  <rect x="60" y="115" width="42" height="34" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="81" y="138" text-anchor="middle" font-size="14" font-weight="700" fill="#2563eb">1</text>
+  <rect x="106" y="115" width="42" height="34" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="127" y="138" text-anchor="middle" font-size="14" font-weight="700" fill="#2563eb">3</text>
+  <rect x="152" y="115" width="42" height="34" rx="4" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="173" y="138" text-anchor="middle" font-size="14" font-weight="700" fill="#dc2626">16</text>
+  <rect x="198" y="115" width="42" height="34" rx="4" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="219" y="138" text-anchor="middle" font-size="14" font-weight="700" fill="#dc2626">13</text>
+  <rect x="60" y="155" width="42" height="34" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="81" y="178" text-anchor="middle" font-size="14" font-weight="700" fill="#2563eb">4</text>
+  <rect x="106" y="155" width="42" height="34" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="127" y="178" text-anchor="middle" font-size="14" font-weight="700" fill="#2563eb">1</text>
+  <rect x="152" y="155" width="42" height="34" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="173" y="178" text-anchor="middle" font-size="14" font-weight="700" fill="#2563eb">3</text>
+  <rect x="198" y="155" width="42" height="34" rx="4" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="219" y="178" text-anchor="middle" font-size="14" font-weight="700" fill="#dc2626">16</text>
+  <rect x="60" y="195" width="42" height="34" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="81" y="218" text-anchor="middle" font-size="14" font-weight="700" fill="#2563eb">1</text>
+  <rect x="106" y="195" width="42" height="34" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="127" y="218" text-anchor="middle" font-size="14" font-weight="700" fill="#2563eb">4</text>
+  <rect x="152" y="195" width="42" height="34" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="173" y="218" text-anchor="middle" font-size="14" font-weight="700" fill="#2563eb">1</text>
+  <rect x="198" y="195" width="42" height="34" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="219" y="218" text-anchor="middle" font-size="14" font-weight="700" fill="#2563eb">3</text>
+  <text x="150" y="255" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#334155">첫 열만 알면 나머지는 한 칸씩</text>
+  <text x="150" y="273" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#334155">밀고 부호를 바꾼(−a ≡ 17−a) 것</text>
+  <text x="150" y="300" text-anchor="middle" font-size="12" font-weight="normal" fill="#475569">(ring.py 실측, q = 17)</text>
+  <text x="600" y="62" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">공개 행렬 A의 저장 크기 (ML-KEM-768 규모)</text>
+  <rect x="410" y="109" width="360.0" height="30" rx="4" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="410" y="101" text-anchor="start" font-size="12.5" font-weight="700" fill="#7f1d1d">일반 LWE 768×768</text>
+  <text x="762.0" y="130" text-anchor="end" font-size="13" font-weight="700" fill="#dc2626">884,736 B</text>
+  <rect x="410" y="194" width="214.2" height="30" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="410" y="186" text-anchor="start" font-size="12.5" font-weight="700" fill="#1e3a8a">Module-LWE 3×3 다항식</text>
+  <text x="616.2" y="215" text-anchor="end" font-size="13" font-weight="700" fill="#2563eb">3,456 B</text>
+  <rect x="410" y="279" width="91.1" height="30" rx="4" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="410" y="271" text-anchor="start" font-size="12.5" font-weight="700" fill="#064e3b">ML-KEM이 실제 전송하는 시드</text>
+  <text x="509.1" y="300" text-anchor="start" font-size="13" font-weight="700" fill="#059669">32 B</text>
+  <text x="600" y="350" text-anchor="middle" font-size="12" font-weight="normal" fill="#475569">막대 길이는 로그 눈금. A는 32바이트 시드에서 SHAKE로 다시 만들어 쓴다</text>
+</svg>

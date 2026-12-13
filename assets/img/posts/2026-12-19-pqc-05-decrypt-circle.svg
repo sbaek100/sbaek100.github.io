@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 380" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="380" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">복호화는 '원 위에서 0과 q/2 중 어디에 가까운가'를 판정하는 일</text>
+  <path d="M 250 205 L 390.0 205.0 A 140 140 0 0 1 110.0 205.0 Z" fill="#fefce8" stroke="#ca8a04" stroke-width="1.5"/>
+  <path d="M 250 205 L 110.0 205.0 A 140 140 0 0 1 390.0 205.0 Z" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <circle cx="250" cy="205" r="140" fill="none" stroke="#334155" stroke-width="2"/>
+  <text x="250.0" y="50.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">0</text>
+  <text x="410.0" y="210.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">q/4</text>
+  <text x="250.0" y="370.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">q/2</text>
+  <text x="90.0" y="210.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">3q/4</text>
+  <text x="250" y="145" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2563eb">→ 0으로 판정</text>
+  <text x="250" y="275" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ca8a04">→ 1로 판정</text>
+  <circle cx="253.1" cy="77.0" r="5" fill="#2563eb" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="268.7" cy="78.4" r="5" fill="#2563eb" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="277.9" cy="80.1" r="5" fill="#2563eb" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="274.9" cy="79.4" r="5" fill="#2563eb" stroke="#2563eb" stroke-width="2"/>
+  <circle cx="248.4" cy="333.0" r="5" fill="#ca8a04" stroke="#ca8a04" stroke-width="2"/>
+  <circle cx="220.5" cy="329.6" r="5" fill="#ca8a04" stroke="#ca8a04" stroke-width="2"/>
+  <circle cx="226.7" cy="330.9" r="5" fill="#ca8a04" stroke="#ca8a04" stroke-width="2"/>
+  <rect x="450" y="70" width="380" height="120" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="640.0" y="106.8" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">실측한 d 값 (q = 257, E = 2)</text>
+  <text x="640.0" y="128.5" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e293b">비트 0 → d = 1, 6, 9, 8</text>
+  <text x="640.0" y="147.4" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e293b">비트 1 → d = 129, 138, 136, 136</text>
+  <text x="640.0" y="166.2" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e293b">모두 올바른 영역 안에 들어왔다</text>
+  <rect x="450" y="210" width="380" height="120" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="640.0" y="246.8" text-anchor="middle" font-size="15" font-weight="700" fill="#4c1d95">mod q는 시계처럼 돈다</text>
+  <text x="640.0" y="268.5" text-anchor="middle" font-size="13" font-weight="normal" fill="#4c1d95">q − 1 다음은 다시 0</text>
+  <text x="640.0" y="287.4" text-anchor="middle" font-size="13" font-weight="normal" fill="#4c1d95">그래서 256은 0에 가깝고(−1과 같다)</text>
+  <text x="640.0" y="306.2" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4c1d95">오차 합이 q/4를 넘으면 반대편으로 넘어간다</text>
+</svg>

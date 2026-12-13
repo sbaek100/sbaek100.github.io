@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="330" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">2차원에서는 기저를 쉽게 고칠 수 있지만, 고차원에서는 그렇지 않다</text>
+  <rect x="20" y="55" width="190" height="70" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="115.0" y="85.1" text-anchor="middle" font-size="13" font-weight="700" fill="#7f1d1d">나쁜 기저</text>
+  <text x="115.0" y="104.0" text-anchor="middle" font-size="13" font-weight="normal" fill="#7f1d1d" font-family="Consolas,'D2Coding',monospace">(4, 20), (5, 33)</text>
+  <line x1="212" y1="90" x2="230" y2="90" stroke="#475569" stroke-width="2" marker-end="url(#a_gray)"/>
+  <rect x="232" y="55" width="190" height="70" rx="10" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="327.0" y="85.1" text-anchor="middle" font-size="13" font-weight="700" fill="#713f12">1단계</text>
+  <text x="327.0" y="104.0" text-anchor="middle" font-size="13" font-weight="normal" fill="#713f12" font-family="Consolas,'D2Coding',monospace">(4, 20), (−3, −7)</text>
+  <line x1="424" y1="90" x2="442" y2="90" stroke="#475569" stroke-width="2" marker-end="url(#a_gray)"/>
+  <rect x="444" y="55" width="190" height="70" rx="10" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="539.0" y="85.1" text-anchor="middle" font-size="13" font-weight="700" fill="#713f12">2단계</text>
+  <text x="539.0" y="104.0" text-anchor="middle" font-size="13" font-weight="normal" fill="#713f12" font-family="Consolas,'D2Coding',monospace">(−3, −7), (−5, −1)</text>
+  <line x1="636" y1="90" x2="654" y2="90" stroke="#475569" stroke-width="2" marker-end="url(#a_gray)"/>
+  <rect x="656" y="55" width="190" height="70" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="751.0" y="85.1" text-anchor="middle" font-size="13" font-weight="700" fill="#064e3b">3단계: 좋은 기저</text>
+  <text x="751.0" y="104.0" text-anchor="middle" font-size="13" font-weight="normal" fill="#064e3b" font-family="Consolas,'D2Coding',monospace">(−5, −1), (2, −6)</text>
+  <text x="430" y="150" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#334155">라그랑주-가우스 축소: 긴 벡터에서 짧은 벡터의 정수 배를 빼는 일을 반복 (reduce2d.py 실측, 3단계)</text>
+  <rect x="30" y="175" width="380" height="130" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="220.0" y="225.9" text-anchor="middle" font-size="15" font-weight="700" fill="#064e3b">2차원</text>
+  <text x="220.0" y="247.7" text-anchor="middle" font-size="13" font-weight="normal" fill="#064e3b">단 몇 단계로 최단 벡터를 찾는다</text>
+  <text x="220.0" y="266.6" text-anchor="middle" font-size="13" font-weight="normal" fill="#064e3b">항상 정확한 답을 얻는다</text>
+  <rect x="450" y="175" width="380" height="130" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="640.0" y="216.5" text-anchor="middle" font-size="15" font-weight="700" fill="#7f1d1d">수백 차원 (ML-KEM-768 = 768차원)</text>
+  <text x="640.0" y="238.3" text-anchor="middle" font-size="13" font-weight="normal" fill="#7f1d1d">LLL 등 알려진 알고리즘은 근사해만 준다</text>
+  <text x="640.0" y="257.1" text-anchor="middle" font-size="13" font-weight="normal" fill="#7f1d1d">정확한 답에 드는 시간은 차원에 대해 지수적</text>
+  <text x="640.0" y="276.0" text-anchor="middle" font-size="13" font-weight="700" fill="#7f1d1d">양자 알고리즘도 큰 개선이 알려져 있지 않다</text>
+</svg>
