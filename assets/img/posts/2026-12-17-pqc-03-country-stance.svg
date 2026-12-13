@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 380" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="380" fill="#ffffff"/>
+  <text x="430" y="26" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">각국 보안기관과 정부의 QKD에 대한 입장</text>
+  <rect x="20" y="50" width="260" height="270" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="150" y="82" text-anchor="middle" font-size="15" font-weight="700" fill="#dc2626">권고하지 않음</text>
+  <text x="150" y="120" text-anchor="middle" font-size="13" font-weight="normal" fill="#7f1d1d">미국 NSA (국가안보시스템)</text>
+  <text x="150" y="152" text-anchor="middle" font-size="13" font-weight="normal" fill="#7f1d1d">영국 NCSC (2025-08 백서)</text>
+  <text x="150" y="184" text-anchor="middle" font-size="13" font-weight="normal" fill="#7f1d1d">호주 ASD</text>
+  <rect x="300" y="50" width="260" height="270" rx="10" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="430" y="82" text-anchor="middle" font-size="15" font-weight="700" fill="#ca8a04">틈새 용도로 제한</text>
+  <text x="430" y="120" text-anchor="middle" font-size="13" font-weight="normal" fill="#713f12">프랑스 ANSSI · 독일 BSI</text>
+  <text x="430" y="152" text-anchor="middle" font-size="13" font-weight="normal" fill="#713f12">네덜란드 NLNCSA · 스웨덴 군</text>
+  <text x="430" y="184" text-anchor="middle" font-size="13" font-weight="normal" fill="#713f12">(2024-01 공동 입장)</text>
+  <text x="430" y="216" text-anchor="middle" font-size="13" font-weight="normal" fill="#713f12">PQC가 우선</text>
+  <rect x="580" y="50" width="260" height="270" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="710" y="82" text-anchor="middle" font-size="15" font-weight="700" fill="#2563eb">QKD망 구축·투자</text>
+  <text x="710" y="120" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e3a8a">한국: 국가융합망 약 800 km (2022)</text>
+  <text x="710" y="152" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e3a8a">(정부 기조: PQC와 병행)</text>
+  <text x="710" y="184" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e3a8a">EU EuroQCI (위성 2027 예정)</text>
+  <text x="710" y="216" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e3a8a">중국 4,600 km 망 (2021)</text>
+  <text x="430" y="350" text-anchor="middle" font-size="13" font-weight="700" fill="#7c3aed">주요국 보안기관 가운데 'PQC 대신 QKD'를 권고한 곳은 없다. 쟁점은 QKD를 '추가로' 쓸지 여부이다</text>
+</svg>

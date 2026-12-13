@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 360" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="360" fill="#ffffff"/>
+  <text x="430" y="26" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">세 기술의 관계: 대체가 아니라 역할 분담</text>
+  <rect x="300" y="55" width="260" height="70" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="430.0" y="85.9" text-anchor="middle" font-size="15" font-weight="700" fill="#064e3b">QRNG</text>
+  <text x="430.0" y="107.6" text-anchor="middle" font-size="12" font-weight="normal" fill="#064e3b">좋은 엔트로피 공급</text>
+  <rect x="40" y="175" width="330" height="100" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="205.0" y="211.6" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">PQC</text>
+  <text x="205.0" y="233.3" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e3a8a">키 설정(ML-KEM) + 전자서명(ML-DSA)</text>
+  <text x="205.0" y="251.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a8a">인터넷 전체의 기본 수단</text>
+  <rect x="490" y="175" width="330" height="100" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="655.0" y="211.6" text-anchor="middle" font-size="15" font-weight="700" fill="#4c1d95">QKD</text>
+  <text x="655.0" y="233.3" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#4c1d95">일부 고정 구간의 대칭키 공급</text>
+  <text x="655.0" y="251.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4c1d95">인증은 PQC 또는 사전 공유 키</text>
+  <line x1="380" y1="125" x2="250" y2="171" stroke="#059669" stroke-width="2" marker-end="url(#a_green)"/>
+  <text x="275" y="140" text-anchor="middle" font-size="12" font-weight="normal" fill="#059669">키 생성용 난수</text>
+  <line x1="480" y1="125" x2="610" y2="171" stroke="#059669" stroke-width="2" marker-end="url(#a_green)"/>
+  <text x="600" y="140" text-anchor="middle" font-size="12" font-weight="normal" fill="#059669">기저·비트 선택</text>
+  <line x1="370" y1="225" x2="486" y2="225" stroke="#2563eb" stroke-width="2.5" marker-end="url(#a_blue)"/>
+  <text x="428" y="215" text-anchor="middle" font-size="12" font-weight="normal" fill="#2563eb">인증</text>
+  <text x="430" y="310" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e3a8a">양자컴퓨터 위협에 대한 대응의 중심은 PQC이며, QRNG와 QKD는 보완적 수단이다</text>
+  <text x="430" y="334" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#7f1d1d">QRNG는 그 자체로 RSA·ECC의 취약성을 해결하지 않는다</text>
+</svg>

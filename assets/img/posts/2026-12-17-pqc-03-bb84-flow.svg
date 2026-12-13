@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 420" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="420" fill="#ffffff"/>
+  <rect x="20" y="20" width="180" height="60" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="110.0" y="55.2" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">앨리스 (송신)</text>
+  <rect x="660" y="20" width="180" height="60" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="750.0" y="55.2" text-anchor="middle" font-size="15" font-weight="700" fill="#064e3b">밥 (수신)</text>
+  <rect x="220" y="30" width="420" height="40" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="430" y="55" text-anchor="middle" font-size="13" font-weight="700" fill="#4c1d95">양자 채널: 광섬유로 광자를 한 개씩 전송</text>
+  <rect x="220" y="92" width="420" height="32" rx="6" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+  <text x="430" y="113" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e293b">고전 채널: 인터넷 등 (공개, 단 인증 필요)</text>
+  <circle cx="60" cy="162" r="15" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="60" y="167" text-anchor="middle" font-size="14" font-weight="700" fill="#7c3aed">①</text>
+  <rect x="90" y="146" width="750" height="32" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.4"/>
+  <text x="110" y="167" text-anchor="start" font-size="13.5" font-weight="700" fill="#4c1d95">앨리스: 무작위 비트와 기저를 골라 광자 전송</text>
+  <circle cx="60" cy="206" r="15" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="60" y="211" text-anchor="middle" font-size="14" font-weight="700" fill="#7c3aed">②</text>
+  <rect x="90" y="190" width="750" height="32" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.4"/>
+  <text x="110" y="211" text-anchor="start" font-size="13.5" font-weight="700" fill="#4c1d95">밥: 광자마다 무작위 기저로 측정</text>
+  <circle cx="60" cy="250" r="15" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="60" y="255" text-anchor="middle" font-size="14" font-weight="700" fill="#475569">③</text>
+  <rect x="90" y="234" width="750" height="32" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1.4"/>
+  <text x="110" y="255" text-anchor="start" font-size="13.5" font-weight="normal" fill="#1e293b">기저 비교(sifting): 기저만 공개하고, 같은 위치만 남김 (약 50%)</text>
+  <circle cx="60" cy="294" r="15" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="60" y="299" text-anchor="middle" font-size="14" font-weight="700" fill="#475569">④</text>
+  <rect x="90" y="278" width="750" height="32" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="1.4"/>
+  <text x="110" y="299" text-anchor="start" font-size="13.5" font-weight="normal" fill="#1e293b">오류율 추정: 남은 비트 일부를 공개 비교 → QBER 계산</text>
+  <circle cx="60" cy="338" r="15" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="60" y="343" text-anchor="middle" font-size="14" font-weight="700" fill="#dc2626">⑤</text>
+  <rect x="90" y="322" width="750" height="32" rx="6" fill="#fef2f2" stroke="#dc2626" stroke-width="1.4"/>
+  <text x="110" y="343" text-anchor="start" font-size="13.5" font-weight="700" fill="#7f1d1d">QBER가 문턱값(약 11%)보다 크면 폐기, 작으면 계속</text>
+  <circle cx="60" cy="382" r="15" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="60" y="387" text-anchor="middle" font-size="14" font-weight="700" fill="#059669">⑥</text>
+  <rect x="90" y="366" width="750" height="32" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="1.4"/>
+  <text x="110" y="387" text-anchor="start" font-size="13.5" font-weight="700" fill="#064e3b">오류 정정 + 비밀성 증폭(privacy amplification) → 최종 키</text>
+  <text x="430" y="412" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7c3aed">①②만 양자 채널을 쓰고, ③~⑥은 모두 고전 채널로 대화한다</text>
+</svg>

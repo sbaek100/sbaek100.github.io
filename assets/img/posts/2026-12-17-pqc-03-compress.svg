@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 290" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="290" fill="#ffffff"/>
+  <text x="430" y="26" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">100,000바이트를 gzip -9로 압축한 결과 (Ubuntu 26.04 실측)</text>
+  <text x="248" y="86" text-anchor="end" font-size="13" font-weight="700" fill="#1e293b">text.txt (반복 문장)</text>
+  <rect x="260" y="68" width="520" height="30" rx="3" fill="#f1f5f9" stroke="#475569" stroke-width="0.8"/>
+  <rect x="260" y="68" width="2" height="30" rx="3" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="272" y="88" text-anchor="start" font-size="13" font-weight="700" fill="#7f1d1d">317 B</text>
+  <text x="248" y="150" text-anchor="end" font-size="13" font-weight="700" fill="#1e293b">rand.bin (openssl rand)</text>
+  <rect x="260" y="132" width="520" height="30" rx="3" fill="#f1f5f9" stroke="#475569" stroke-width="0.8"/>
+  <rect x="260" y="132" width="520.0" height="30" rx="3" fill="#ecfdf5" stroke="#059669" stroke-width="1.2"/>
+  <text x="770.0" y="152" text-anchor="end" font-size="13" font-weight="700" fill="#064e3b">100,047 B</text>
+  <text x="248" y="214" text-anchor="end" font-size="13" font-weight="700" fill="#1e293b">urandom.bin (/dev/urandom)</text>
+  <rect x="260" y="196" width="520" height="30" rx="3" fill="#f1f5f9" stroke="#475569" stroke-width="0.8"/>
+  <rect x="260" y="196" width="520.0" height="30" rx="3" fill="#ecfdf5" stroke="#059669" stroke-width="1.2"/>
+  <text x="770.0" y="216" text-anchor="end" font-size="13" font-weight="700" fill="#064e3b">100,050 B</text>
+  <text x="430" y="270" text-anchor="middle" font-size="13" font-weight="700" fill="#064e3b">규칙이 있는 데이터는 0.3%로 줄지만, 좋은 난수는 전혀 줄지 않는다(오히려 헤더만큼 커진다)</text>
+</svg>

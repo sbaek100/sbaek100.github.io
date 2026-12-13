@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 380" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="380" fill="#ffffff"/>
+  <text x="430" y="30" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">'양자'가 붙은 세 가지 보안 기술</text>
+  <rect x="20" y="50" width="260" height="300" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="150" y="84" text-anchor="middle" font-size="22" font-weight="700" fill="#2563eb">PQC</text>
+  <text x="150" y="108" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a8a">양자내성암호</text>
+  <line x1="50" y1="122" x2="250" y2="122" stroke="#2563eb" stroke-width="1"/>
+  <text x="150" y="150" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e3a8a">새로운 수학 문제에 기반한</text>
+  <text x="150" y="174" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e3a8a">공개키 알고리즘</text>
+  <text x="150" y="222" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e3a8a">기존 컴퓨터·소프트웨어</text>
+  <text x="150" y="246" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e3a8a">인터넷 어디서나 사용</text>
+  <text x="150" y="294" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">해결: 키 설정·전자서명</text>
+  <rect x="300" y="50" width="260" height="300" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="430" y="84" text-anchor="middle" font-size="22" font-weight="700" fill="#7c3aed">QKD</text>
+  <text x="430" y="108" text-anchor="middle" font-size="14" font-weight="700" fill="#4c1d95">양자키분배</text>
+  <line x1="330" y1="122" x2="530" y2="122" stroke="#7c3aed" stroke-width="1"/>
+  <text x="430" y="150" text-anchor="middle" font-size="13" font-weight="normal" fill="#4c1d95">광자의 양자 상태로</text>
+  <text x="430" y="174" text-anchor="middle" font-size="13" font-weight="normal" fill="#4c1d95">대칭키를 나누는 장비</text>
+  <text x="430" y="222" text-anchor="middle" font-size="13" font-weight="normal" fill="#4c1d95">전용 광섬유·광검출기</text>
+  <text x="430" y="246" text-anchor="middle" font-size="13" font-weight="normal" fill="#4c1d95">약 100 km마다 중계</text>
+  <text x="430" y="294" text-anchor="middle" font-size="13" font-weight="700" fill="#4c1d95">해결: 키 분배(일부)</text>
+  <rect x="580" y="50" width="260" height="300" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="710" y="84" text-anchor="middle" font-size="22" font-weight="700" fill="#059669">QRNG</text>
+  <text x="710" y="108" text-anchor="middle" font-size="14" font-weight="700" fill="#064e3b">양자난수발생기</text>
+  <line x1="610" y1="122" x2="810" y2="122" stroke="#059669" stroke-width="1"/>
+  <text x="710" y="150" text-anchor="middle" font-size="13" font-weight="normal" fill="#064e3b">양자 현상의 무작위성을</text>
+  <text x="710" y="174" text-anchor="middle" font-size="13" font-weight="normal" fill="#064e3b">난수의 원천으로 사용</text>
+  <text x="710" y="222" text-anchor="middle" font-size="13" font-weight="normal" fill="#064e3b">칩·카드 형태의 부품</text>
+  <text x="710" y="246" text-anchor="middle" font-size="13" font-weight="normal" fill="#064e3b">기존 시스템에 장착</text>
+  <text x="710" y="294" text-anchor="middle" font-size="13" font-weight="700" fill="#064e3b">해결: 좋은 난수 공급</text>
+  <text x="150" y="372" text-anchor="middle" font-size="12.5" font-weight="700" fill="#2563eb">양자컴퓨터에 대한 '대응'</text>
+  <text x="430" y="372" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7c3aed">양자역학을 '이용'</text>
+  <text x="710" y="372" text-anchor="middle" font-size="12.5" font-weight="700" fill="#059669">양자역학을 '이용'</text>
+</svg>

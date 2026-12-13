@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 340" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="340" fill="#ffffff"/>
+  <text x="430" y="26" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1e293b">광섬유 길이에 따라 수신자에게 도달하는 광자의 비율 (손실 0.2 dB/km 가정)</text>
+  <line x1="100" y1="280.0" x2="800" y2="280.0" stroke="#475569" stroke-width="0.5"/>
+  <text x="90" y="284.0" text-anchor="end" font-size="12" font-weight="normal" fill="#334155">10⁻¹⁰</text>
+  <line x1="100" y1="236.0" x2="800" y2="236.0" stroke="#475569" stroke-width="0.5" stroke-dasharray="6 5"/>
+  <text x="90" y="240.0" text-anchor="end" font-size="12" font-weight="normal" fill="#334155">10⁻⁸</text>
+  <line x1="100" y1="192.0" x2="800" y2="192.0" stroke="#475569" stroke-width="0.5" stroke-dasharray="6 5"/>
+  <text x="90" y="196.0" text-anchor="end" font-size="12" font-weight="normal" fill="#334155">10⁻⁶</text>
+  <line x1="100" y1="148.0" x2="800" y2="148.0" stroke="#475569" stroke-width="0.5" stroke-dasharray="6 5"/>
+  <text x="90" y="152.0" text-anchor="end" font-size="12" font-weight="normal" fill="#334155">10⁻⁴</text>
+  <line x1="100" y1="104.0" x2="800" y2="104.0" stroke="#475569" stroke-width="0.5" stroke-dasharray="6 5"/>
+  <text x="90" y="108.0" text-anchor="end" font-size="12" font-weight="normal" fill="#334155">10⁻²</text>
+  <line x1="100" y1="60.0" x2="800" y2="60.0" stroke="#475569" stroke-width="0.5" stroke-dasharray="6 5"/>
+  <text x="90" y="64.0" text-anchor="end" font-size="12" font-weight="normal" fill="#334155">1</text>
+  <text x="100.0" y="300" text-anchor="middle" font-size="12" font-weight="normal" fill="#334155">0 km</text>
+  <text x="240.0" y="300" text-anchor="middle" font-size="12" font-weight="normal" fill="#334155">100 km</text>
+  <text x="380.0" y="300" text-anchor="middle" font-size="12" font-weight="normal" fill="#334155">200 km</text>
+  <text x="520.0" y="300" text-anchor="middle" font-size="12" font-weight="normal" fill="#334155">300 km</text>
+  <text x="660.0" y="300" text-anchor="middle" font-size="12" font-weight="normal" fill="#334155">400 km</text>
+  <text x="800.0" y="300" text-anchor="middle" font-size="12" font-weight="normal" fill="#334155">500 km</text>
+  <polyline points="100.0,60.0 114.0,64.4 128.0,68.8 142.0,73.2 156.0,77.6 170.0,82.0 184.0,86.4 198.0,90.8 212.0,95.2 226.0,99.6 240.0,104.0 254.0,108.4 268.0,112.8 282.0,117.2 296.0,121.6 310.0,126.0 324.0,130.4 338.0,134.8 352.0,139.2 366.0,143.6 380.0,148.0 394.0,152.4 408.0,156.8 422.0,161.2 436.0,165.6 450.0,170.0 464.0,174.4 478.0,178.8 492.0,183.2 506.0,187.6 520.0,192.0 534.0,196.4 548.0,200.8 562.0,205.2 576.0,209.6 590.0,214.0 604.0,218.4 618.0,222.8 632.0,227.2 646.0,231.6 660.0,236.0 674.0,240.4 688.0,244.8 702.0,249.2 716.0,253.6 730.0,258.0 744.0,262.4 758.0,266.8 772.0,271.2 786.0,275.6 800.0,280.0" fill="none" stroke="#7c3aed" stroke-width="3"/>
+  <circle cx="170.0" cy="82.0" r="5.5" fill="#facc15" stroke="#ca8a04" stroke-width="2"/>
+  <text x="180.0" y="74.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#4c1d95">50 km: 10%</text>
+  <circle cx="240.0" cy="104.0" r="5.5" fill="#facc15" stroke="#ca8a04" stroke-width="2"/>
+  <text x="250.0" y="96.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#4c1d95">100 km: 1%</text>
+  <circle cx="380.0" cy="148.0" r="5.5" fill="#facc15" stroke="#ca8a04" stroke-width="2"/>
+  <text x="390.0" y="140.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#4c1d95">200 km: 0.01%</text>
+  <circle cx="660.0" cy="236.0" r="5.5" fill="#facc15" stroke="#ca8a04" stroke-width="2"/>
+  <text x="670.0" y="228.0" text-anchor="start" font-size="12.5" font-weight="700" fill="#4c1d95">400 km: 10⁻⁸</text>
+  <text x="430" y="330" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7f1d1d">광자는 복제·증폭할 수 없으므로(복제 불가 정리), 일반 통신처럼 중간에서 신호를 키울 수 없다</text>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 360" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="360" fill="#ffffff"/>
+  <text x="430" y="26" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">같은 목표(256비트 공유 비밀)를 이루는 두 방법</text>
+  <rect x="20" y="50" width="400" height="290" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <rect x="440" y="50" width="400" height="290" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="220" y="80" text-anchor="middle" font-size="18" font-weight="700" fill="#7c3aed">QKD</text>
+  <text x="640" y="80" text-anchor="middle" font-size="18" font-weight="700" fill="#2563eb">ML-KEM (PQC)</text>
+  <text x="220" y="118" text-anchor="middle" font-size="13" font-weight="normal" fill="#4c1d95">전용 광원·광섬유·광검출기</text>
+  <text x="640" y="118" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e3a8a">기존 컴퓨터의 소프트웨어</text>
+  <text x="220" y="154" text-anchor="middle" font-size="13" font-weight="normal" fill="#4c1d95">거리 약 100 km (넘으면 신뢰 노드)</text>
+  <text x="640" y="154" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e3a8a">인터넷 어디서나 사용</text>
+  <text x="220" y="190" text-anchor="middle" font-size="13" font-weight="normal" fill="#4c1d95">인증용 사전 공유 키 또는 PQC 서명</text>
+  <text x="640" y="190" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e3a8a">인증: PQC 서명(ML-DSA)</text>
+  <text x="220" y="226" text-anchor="middle" font-size="13" font-weight="normal" fill="#4c1d95">구간마다 전용 장비를 설치·운용</text>
+  <text x="640" y="226" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e3a8a">추가 비용 거의 없음</text>
+  <text x="220" y="262" text-anchor="middle" font-size="13" font-weight="normal" fill="#4c1d95">안전성: 물리 법칙 + 장비 구현</text>
+  <text x="640" y="262" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e3a8a">안전성: 격자 문제의 어려움(가정)</text>
+  <text x="220" y="298" text-anchor="middle" font-size="13" font-weight="normal" fill="#4c1d95">점대점 연결만 가능</text>
+  <text x="640" y="298" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">교환 1회 약 0.19 ms (실측)</text>
+</svg>

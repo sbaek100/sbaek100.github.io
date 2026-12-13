@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="330" fill="#ffffff"/>
+  <text x="430" y="26" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">폰 노이만 추출기: 치우친 비트에서 고른 비트 만들기</text>
+  <rect x="60" y="60" width="40" height="40" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="1.2"/>
+  <text x="80" y="86" text-anchor="middle" font-size="16" font-weight="700" fill="#713f12">1</text>
+  <rect x="106" y="60" width="40" height="40" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="1.2"/>
+  <text x="126" y="86" text-anchor="middle" font-size="16" font-weight="700" fill="#713f12">1</text>
+  <rect x="152" y="60" width="40" height="40" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="1.2"/>
+  <text x="172" y="86" text-anchor="middle" font-size="16" font-weight="700" fill="#713f12">0</text>
+  <rect x="198" y="60" width="40" height="40" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="1.2"/>
+  <text x="218" y="86" text-anchor="middle" font-size="16" font-weight="700" fill="#713f12">1</text>
+  <rect x="244" y="60" width="40" height="40" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="1.2"/>
+  <text x="264" y="86" text-anchor="middle" font-size="16" font-weight="700" fill="#713f12">1</text>
+  <rect x="290" y="60" width="40" height="40" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="1.2"/>
+  <text x="310" y="86" text-anchor="middle" font-size="16" font-weight="700" fill="#713f12">0</text>
+  <rect x="336" y="60" width="40" height="40" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="1.2"/>
+  <text x="356" y="86" text-anchor="middle" font-size="16" font-weight="700" fill="#713f12">1</text>
+  <rect x="382" y="60" width="40" height="40" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="1.2"/>
+  <text x="402" y="86" text-anchor="middle" font-size="16" font-weight="700" fill="#713f12">0</text>
+  <rect x="428" y="60" width="40" height="40" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="1.2"/>
+  <text x="448" y="86" text-anchor="middle" font-size="16" font-weight="700" fill="#713f12">0</text>
+  <rect x="474" y="60" width="40" height="40" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="1.2"/>
+  <text x="494" y="86" text-anchor="middle" font-size="16" font-weight="700" fill="#713f12">1</text>
+  <rect x="520" y="60" width="40" height="40" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="1.2"/>
+  <text x="540" y="86" text-anchor="middle" font-size="16" font-weight="700" fill="#713f12">1</text>
+  <rect x="566" y="60" width="40" height="40" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="1.2"/>
+  <text x="586" y="86" text-anchor="middle" font-size="16" font-weight="700" fill="#713f12">1</text>
+  <rect x="612" y="60" width="40" height="40" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="1.2"/>
+  <text x="632" y="86" text-anchor="middle" font-size="16" font-weight="700" fill="#713f12">0</text>
+  <rect x="658" y="60" width="40" height="40" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="1.2"/>
+  <text x="678" y="86" text-anchor="middle" font-size="16" font-weight="700" fill="#713f12">1</text>
+  <rect x="704" y="60" width="40" height="40" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="1.2"/>
+  <text x="724" y="86" text-anchor="middle" font-size="16" font-weight="700" fill="#713f12">1</text>
+  <rect x="750" y="60" width="40" height="40" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="1.2"/>
+  <text x="770" y="86" text-anchor="middle" font-size="16" font-weight="700" fill="#713f12">0</text>
+  <path d="M 60 108 L 60 116 L 146 116 L 146 108" fill="none" stroke="#475569" stroke-width="1.2"/>
+  <text x="103" y="165" text-anchor="middle" font-size="12.5" font-weight="700" fill="#94a3b8">버림</text>
+  <path d="M 152 108 L 152 116 L 238 116 L 238 108" fill="none" stroke="#475569" stroke-width="1.2"/>
+  <rect x="170" y="140" width="50" height="40" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="195.0" y="165.6" text-anchor="middle" font-size="16" font-weight="700" fill="#064e3b">0</text>
+  <line x1="195" y1="118" x2="195" y2="137" stroke="#059669" stroke-width="1.5" marker-end="url(#a_green)"/>
+  <path d="M 244 108 L 244 116 L 330 116 L 330 108" fill="none" stroke="#475569" stroke-width="1.2"/>
+  <rect x="262" y="140" width="50" height="40" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="287.0" y="165.6" text-anchor="middle" font-size="16" font-weight="700" fill="#064e3b">1</text>
+  <line x1="287" y1="118" x2="287" y2="137" stroke="#059669" stroke-width="1.5" marker-end="url(#a_green)"/>
+  <path d="M 336 108 L 336 116 L 422 116 L 422 108" fill="none" stroke="#475569" stroke-width="1.2"/>
+  <rect x="354" y="140" width="50" height="40" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="379.0" y="165.6" text-anchor="middle" font-size="16" font-weight="700" fill="#064e3b">1</text>
+  <line x1="379" y1="118" x2="379" y2="137" stroke="#059669" stroke-width="1.5" marker-end="url(#a_green)"/>
+  <path d="M 428 108 L 428 116 L 514 116 L 514 108" fill="none" stroke="#475569" stroke-width="1.2"/>
+  <rect x="446" y="140" width="50" height="40" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="471.0" y="165.6" text-anchor="middle" font-size="16" font-weight="700" fill="#064e3b">0</text>
+  <line x1="471" y1="118" x2="471" y2="137" stroke="#059669" stroke-width="1.5" marker-end="url(#a_green)"/>
+  <path d="M 520 108 L 520 116 L 606 116 L 606 108" fill="none" stroke="#475569" stroke-width="1.2"/>
+  <text x="563" y="165" text-anchor="middle" font-size="12.5" font-weight="700" fill="#94a3b8">버림</text>
+  <path d="M 612 108 L 612 116 L 698 116 L 698 108" fill="none" stroke="#475569" stroke-width="1.2"/>
+  <rect x="630" y="140" width="50" height="40" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="655.0" y="165.6" text-anchor="middle" font-size="16" font-weight="700" fill="#064e3b">0</text>
+  <line x1="655" y1="118" x2="655" y2="137" stroke="#059669" stroke-width="1.5" marker-end="url(#a_green)"/>
+  <path d="M 704 108 L 704 116 L 790 116 L 790 108" fill="none" stroke="#475569" stroke-width="1.2"/>
+  <rect x="722" y="140" width="50" height="40" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="747.0" y="165.6" text-anchor="middle" font-size="16" font-weight="700" fill="#064e3b">1</text>
+  <line x1="747" y1="118" x2="747" y2="137" stroke="#059669" stroke-width="1.5" marker-end="url(#a_green)"/>
+  <rect x="60" y="210" width="730" height="90" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="425.0" y="241.1" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a8a">규칙: 두 비트씩 읽어 10 → 1, 01 → 0, 00과 11은 버린다</text>
+  <text x="425.0" y="261.4" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e3a8a">P(10) = P(01) = p(1−p) 이므로 출력의 0과 1은 정확히 같은 확률을 가진다</text>
+  <text x="425.0" y="280.2" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e3a8a">대가: 출력 길이가 크게 줄어든다 (p = 0.6이면 입력 비트당 0.24비트)</text>
+</svg>

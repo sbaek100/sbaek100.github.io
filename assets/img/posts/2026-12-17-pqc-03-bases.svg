@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="330" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">BB84의 두 기저와 측정 결과</text>
+  <rect x="20" y="45" width="400" height="150" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="220" y="72" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">직선 기저 (+)</text>
+  <circle cx="140" cy="125" r="26" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <line x1="120.0" y1="125.0" x2="160.0" y2="125.0" stroke="#2563eb" stroke-width="3.5" stroke-linecap="round"/>
+  <text x="140" y="175" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a8a">수평 → 비트 0</text>
+  <circle cx="300" cy="125" r="26" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <line x1="300.0" y1="145.0" x2="300.0" y2="105.0" stroke="#2563eb" stroke-width="3.5" stroke-linecap="round"/>
+  <text x="300" y="175" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a8a">수직 → 비트 1</text>
+  <rect x="440" y="45" width="400" height="150" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="640" y="72" text-anchor="middle" font-size="15" font-weight="700" fill="#4c1d95">대각 기저 (×)</text>
+  <circle cx="560" cy="125" r="26" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <line x1="545.9" y1="139.1" x2="574.1" y2="110.9" stroke="#7c3aed" stroke-width="3.5" stroke-linecap="round"/>
+  <text x="560" y="175" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4c1d95">45° → 비트 0</text>
+  <circle cx="720" cy="125" r="26" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <line x1="734.1" y1="139.1" x2="705.9" y2="110.9" stroke="#7c3aed" stroke-width="3.5" stroke-linecap="round"/>
+  <text x="720" y="175" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4c1d95">135° → 비트 1</text>
+  <rect x="20" y="215" width="400" height="95" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="220.0" y="257.8" text-anchor="middle" font-size="14" font-weight="700" fill="#064e3b">보낸 기저 = 측정 기저</text>
+  <text x="220.0" y="278.1" text-anchor="middle" font-size="13" font-weight="normal" fill="#064e3b">보낸 비트가 그대로 나온다 (확률 1)</text>
+  <rect x="440" y="215" width="400" height="95" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="640.0" y="248.3" text-anchor="middle" font-size="14" font-weight="700" fill="#7f1d1d">보낸 기저 ≠ 측정 기저</text>
+  <text x="640.0" y="268.6" text-anchor="middle" font-size="13" font-weight="normal" fill="#7f1d1d">0과 1이 각각 1/2 확률로 무작위로 나오고</text>
+  <text x="640.0" y="287.5" text-anchor="middle" font-size="13" font-weight="normal" fill="#7f1d1d">광자의 원래 상태는 사라진다</text>
+</svg>
