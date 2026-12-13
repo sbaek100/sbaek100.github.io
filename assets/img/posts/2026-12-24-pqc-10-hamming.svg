@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 360" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="360" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">해밍(7,4) 부호: 신드롬이 곧 뒤집힌 비트의 위치를 가리킨다 (hamming.py)</text>
+  <text x="95" y="75" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2563eb">검사 행렬 H</text>
+  <text x="190" y="62" text-anchor="middle" font-size="12" font-weight="normal" fill="#475569">0번</text>
+  <rect x="170" y="70" width="40" height="104" rx="4" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <text x="190" y="96" text-anchor="middle" font-size="15" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">0</text>
+  <text x="190" y="126" text-anchor="middle" font-size="15" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">1</text>
+  <text x="190" y="156" text-anchor="middle" font-size="15" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">1</text>
+  <text x="242" y="62" text-anchor="middle" font-size="12" font-weight="normal" fill="#475569">1번</text>
+  <rect x="222" y="70" width="40" height="104" rx="4" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <text x="242" y="96" text-anchor="middle" font-size="15" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">1</text>
+  <text x="242" y="126" text-anchor="middle" font-size="15" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">0</text>
+  <text x="242" y="156" text-anchor="middle" font-size="15" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">1</text>
+  <text x="294" y="62" text-anchor="middle" font-size="12" font-weight="normal" fill="#475569">2번</text>
+  <rect x="274" y="70" width="40" height="104" rx="4" fill="#fef2f2" stroke="#dc2626" stroke-width="2.2"/>
+  <text x="294" y="96" text-anchor="middle" font-size="15" font-weight="700" fill="#dc2626" font-family="Consolas,'D2Coding',monospace">1</text>
+  <text x="294" y="126" text-anchor="middle" font-size="15" font-weight="700" fill="#dc2626" font-family="Consolas,'D2Coding',monospace">1</text>
+  <text x="294" y="156" text-anchor="middle" font-size="15" font-weight="700" fill="#dc2626" font-family="Consolas,'D2Coding',monospace">0</text>
+  <text x="346" y="62" text-anchor="middle" font-size="12" font-weight="normal" fill="#475569">3번</text>
+  <rect x="326" y="70" width="40" height="104" rx="4" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <text x="346" y="96" text-anchor="middle" font-size="15" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">1</text>
+  <text x="346" y="126" text-anchor="middle" font-size="15" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">1</text>
+  <text x="346" y="156" text-anchor="middle" font-size="15" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">1</text>
+  <text x="398" y="62" text-anchor="middle" font-size="12" font-weight="normal" fill="#475569">4번</text>
+  <rect x="378" y="70" width="40" height="104" rx="4" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <text x="398" y="96" text-anchor="middle" font-size="15" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">1</text>
+  <text x="398" y="126" text-anchor="middle" font-size="15" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">0</text>
+  <text x="398" y="156" text-anchor="middle" font-size="15" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">0</text>
+  <text x="450" y="62" text-anchor="middle" font-size="12" font-weight="normal" fill="#475569">5번</text>
+  <rect x="430" y="70" width="40" height="104" rx="4" fill="#fef2f2" stroke="#dc2626" stroke-width="2.2"/>
+  <text x="450" y="96" text-anchor="middle" font-size="15" font-weight="700" fill="#dc2626" font-family="Consolas,'D2Coding',monospace">0</text>
+  <text x="450" y="126" text-anchor="middle" font-size="15" font-weight="700" fill="#dc2626" font-family="Consolas,'D2Coding',monospace">1</text>
+  <text x="450" y="156" text-anchor="middle" font-size="15" font-weight="700" fill="#dc2626" font-family="Consolas,'D2Coding',monospace">0</text>
+  <text x="502" y="62" text-anchor="middle" font-size="12" font-weight="normal" fill="#475569">6번</text>
+  <rect x="482" y="70" width="40" height="104" rx="4" fill="#ffffff" stroke="#2563eb" stroke-width="1"/>
+  <text x="502" y="96" text-anchor="middle" font-size="15" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">0</text>
+  <text x="502" y="126" text-anchor="middle" font-size="15" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">0</text>
+  <text x="502" y="156" text-anchor="middle" font-size="15" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">1</text>
+  <text x="533" y="125" text-anchor="start" font-size="12.5" font-weight="700" fill="#2563eb">← 열 7개가 모두 다르고 0이 아니다</text>
+  <rect x="30" y="200" width="255" height="140" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="157.5" y="246.8" text-anchor="middle" font-size="15" font-weight="700" fill="#7f1d1d">2번 비트가 뒤집히면</text>
+  <text x="157.5" y="268.5" text-anchor="middle" font-size="13" font-weight="normal" fill="#7f1d1d">신드롬 H·r = (1, 1, 0)</text>
+  <text x="157.5" y="287.4" text-anchor="middle" font-size="13" font-weight="700" fill="#7f1d1d">= H의 2번 열</text>
+  <text x="157.5" y="306.2" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#7f1d1d">→ 2번을 다시 뒤집어 복구</text>
+  <rect x="302" y="200" width="255" height="140" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="429.5" y="246.8" text-anchor="middle" font-size="15" font-weight="700" fill="#7f1d1d">5번 비트가 뒤집히면</text>
+  <text x="429.5" y="268.5" text-anchor="middle" font-size="13" font-weight="normal" fill="#7f1d1d">신드롬 H·r = (0, 1, 0)</text>
+  <text x="429.5" y="287.4" text-anchor="middle" font-size="13" font-weight="700" fill="#7f1d1d">= H의 5번 열</text>
+  <text x="429.5" y="306.2" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#7f1d1d">→ 5번을 다시 뒤집어 복구</text>
+  <rect x="575" y="200" width="255" height="140" rx="10" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="702.5" y="246.8" text-anchor="middle" font-size="15" font-weight="700" fill="#713f12">2번과 5번이 함께 뒤집히면</text>
+  <text x="702.5" y="268.5" text-anchor="middle" font-size="13" font-weight="normal" fill="#713f12">신드롬 = (1, 0, 0) = 4번 열</text>
+  <text x="702.5" y="287.4" text-anchor="middle" font-size="13" font-weight="700" fill="#713f12">→ 엉뚱한 4번을 고쳐 실패</text>
+  <text x="702.5" y="306.2" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#713f12">해밍 부호는 오류 1개까지만</text>
+</svg>

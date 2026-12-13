@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="330" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">비밀을 무겁게 하면 안전해지지만, 복호 실패가 늘어난다 (2,000번 중 실패 횟수)</text>
+  <line x1="140" y1="260" x2="800" y2="260" stroke="#475569" stroke-width="1.5"/>
+  <text x="225" y="252.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#059669">0회</text>
+  <text x="225" y="280" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">무게 6</text>
+  <rect x="340" y="259.1" width="90" height="0.9" rx="3" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="385" y="251.1" text-anchor="middle" font-size="13.5" font-weight="700" fill="#059669">5회</text>
+  <text x="385" y="280" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">무게 7</text>
+  <rect x="500" y="249.9" width="90" height="10.1" rx="3" fill="#fefce8" stroke="#ca8a04" stroke-width="1.5"/>
+  <text x="545" y="241.9" text-anchor="middle" font-size="13.5" font-weight="700" fill="#ca8a04">53회</text>
+  <text x="545" y="280" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">무게 8</text>
+  <rect x="660" y="81.8" width="90" height="178.2" rx="3" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="705" y="73.8" text-anchor="middle" font-size="13.5" font-weight="700" fill="#dc2626">938회</text>
+  <text x="705" y="280" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">무게 10</text>
+  <text x="430" y="310" text-anchor="middle" font-size="12.5" font-weight="700" fill="#334155">06편 ML-KEM과 같은 균형: 실제 HQC는 실패 확률을 2⁻¹²⁸ 수준 이하로 맞춘 파라미터를 쓴다</text>
+</svg>

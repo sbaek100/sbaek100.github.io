@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 380" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="380" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">매클리스 암호(1978): 오류를 잘 고치는 부호를 '무작위 부호'로 위장한다</text>
+  <rect x="30" y="60" width="180" height="90" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="120.0" y="100.6" text-anchor="middle" font-size="15" font-weight="700" fill="#4c1d95">S</text>
+  <text x="120.0" y="122.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#4c1d95">섞는 행렬 (가역)</text>
+  <rect x="240" y="60" width="180" height="90" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="330.0" y="91.8" text-anchor="middle" font-size="15" font-weight="700" fill="#064e3b">G</text>
+  <text x="330.0" y="113.6" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#064e3b">고치기 쉬운 부호</text>
+  <text x="330.0" y="131.7" text-anchor="middle" font-size="12" font-weight="normal" fill="#064e3b">(실제: 고파 부호)</text>
+  <rect x="450" y="60" width="180" height="90" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="540.0" y="100.6" text-anchor="middle" font-size="15" font-weight="700" fill="#4c1d95">P</text>
+  <text x="540.0" y="122.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#4c1d95">자리 바꾸기 (순열)</text>
+  <text x="225" y="110" text-anchor="middle" font-size="20" font-weight="700" fill="#1e293b">×</text>
+  <text x="435" y="110" text-anchor="middle" font-size="20" font-weight="700" fill="#1e293b">×</text>
+  <line x1="640" y1="105" x2="676" y2="105" stroke="#475569" stroke-width="2" marker-end="url(#a_gray)"/>
+  <rect x="680" y="60" width="150" height="90" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="755.0" y="91.5" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">G′ = S G P</text>
+  <text x="755.0" y="113.2" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">공개키</text>
+  <text x="755.0" y="132.1" text-anchor="middle" font-size="12" font-weight="normal" fill="#1e3a8a">무작위처럼 보인다</text>
+  <rect x="30" y="180" width="390" height="175" rx="10" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="225.0" y="229.8" text-anchor="middle" font-size="15" font-weight="700" fill="#713f12">암호화 (누구나)</text>
+  <text x="225.0" y="251.5" text-anchor="middle" font-size="15" font-weight="700" fill="#713f12" font-family="Consolas,'D2Coding',monospace">c = m G′ + e</text>
+  <text x="225.0" y="273.3" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#713f12">e: 무작위 위치에 1이 t개인 오류</text>
+  <text x="225.0" y="291.4" text-anchor="middle" font-size="6" font-weight="normal" fill="#713f12"></text>
+  <text x="225.0" y="300.1" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#713f12">공격자는 G′만 보므로 '무작위 부호의</text>
+  <text x="225.0" y="318.2" text-anchor="middle" font-size="12.5" font-weight="700" fill="#713f12">오류 고치기'라는 어려운 문제를 풀어야 한다</text>
+  <rect x="440" y="180" width="390" height="175" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="635.0" y="234.8" text-anchor="middle" font-size="15" font-weight="700" fill="#064e3b">복호 (개인키 S, G, P를 아는 사람)</text>
+  <text x="635.0" y="256.6" text-anchor="middle" font-size="14" font-weight="700" fill="#064e3b" font-family="Consolas,'D2Coding',monospace">c P⁻¹ = (m S) G + e P⁻¹</text>
+  <text x="635.0" y="276.9" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#064e3b">자리만 바뀐 오류이므로 개수는 그대로 t개</text>
+  <text x="635.0" y="295.0" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#064e3b">→ G의 복호기로 오류를 고쳐 m S를 얻고</text>
+  <text x="635.0" y="313.2" text-anchor="middle" font-size="12.5" font-weight="700" fill="#064e3b">→ S⁻¹을 곱해 m을 얻는다</text>
+</svg>

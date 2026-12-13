@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 260" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="260" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">부호 기반 암호의 흐름</text>
+  <line x1="40" y1="130" x2="820" y2="130" stroke="#475569" stroke-width="3"/>
+  <circle cx="80" cy="130" r="7" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <rect x="5" y="50" width="150" height="58" rx="6" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="80.0" y="74.6" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">1950</text>
+  <text x="80.0" y="93.5" text-anchor="middle" font-size="12" font-weight="normal" fill="#1e293b">해밍 부호</text>
+  <line x1="80" y1="108" x2="80" y2="123" stroke="#475569" stroke-width="1.5"/>
+  <circle cx="210" cy="130" r="7" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <rect x="135" y="155" width="150" height="58" rx="6" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="210.0" y="179.6" text-anchor="middle" font-size="13" font-weight="700" fill="#713f12">1978</text>
+  <text x="210.0" y="198.5" text-anchor="middle" font-size="12" font-weight="normal" fill="#713f12">매클리스 암호</text>
+  <line x1="210" y1="137" x2="210" y2="155" stroke="#ca8a04" stroke-width="1.5"/>
+  <circle cx="330" cy="130" r="7" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <rect x="255" y="50" width="150" height="58" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="330.0" y="74.6" text-anchor="middle" font-size="13" font-weight="700" fill="#4c1d95">1978</text>
+  <text x="330.0" y="93.5" text-anchor="middle" font-size="12" font-weight="normal" fill="#4c1d95">신드롬 복호 NP-완전</text>
+  <line x1="330" y1="108" x2="330" y2="123" stroke="#7c3aed" stroke-width="1.5"/>
+  <circle cx="450" cy="130" r="7" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <rect x="375" y="155" width="150" height="58" rx="6" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="450.0" y="179.6" text-anchor="middle" font-size="13" font-weight="700" fill="#713f12">1986</text>
+  <text x="450.0" y="198.5" text-anchor="middle" font-size="12" font-weight="normal" fill="#713f12">니더라이터 변형</text>
+  <line x1="450" y1="137" x2="450" y2="155" stroke="#ca8a04" stroke-width="1.5"/>
+  <circle cx="570" cy="130" r="7" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <rect x="495" y="50" width="150" height="58" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="570.0" y="74.6" text-anchor="middle" font-size="13" font-weight="700" fill="#064e3b">2017</text>
+  <text x="570.0" y="93.5" text-anchor="middle" font-size="12" font-weight="normal" fill="#064e3b">HQC·BIKE·McEliece 제출</text>
+  <line x1="570" y1="108" x2="570" y2="123" stroke="#059669" stroke-width="1.5"/>
+  <circle cx="720" cy="130" r="7" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <rect x="645" y="155" width="150" height="58" rx="6" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="720.0" y="179.6" text-anchor="middle" font-size="13" font-weight="700" fill="#064e3b">2025</text>
+  <text x="720.0" y="198.5" text-anchor="middle" font-size="12" font-weight="normal" fill="#064e3b">HQC 선정</text>
+  <line x1="720" y1="137" x2="720" y2="155" stroke="#059669" stroke-width="1.5"/>
+  <text x="430" y="245" text-anchor="middle" font-size="12.5" font-weight="700" fill="#334155">매클리스 암호는 RSA(1977)와 거의 같은 나이지만, 공개키가 커서 오랫동안 쓰이지 않았다 (간격은 연대 비례 아님)</text>
+</svg>

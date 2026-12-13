@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 300" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="300" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">장난감 매클리스 실행 (mceliece_toy.py, 해밍(7,4) 부호 사용)</text>
+  <rect x="30" y="60" width="148" height="80" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="104.0" y="104.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#4c1d95" font-family="Consolas,'D2Coding',monospace">m = 1011</text>
+  <rect x="194" y="60" width="148" height="80" rx="8" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="268.0" y="94.2" text-anchor="middle" font-size="13.5" font-weight="700" fill="#713f12" font-family="Consolas,'D2Coding',monospace">c = m G′ + e</text>
+  <text x="268.0" y="113.8" text-anchor="middle" font-size="15" font-weight="normal" fill="#713f12" font-family="Consolas,'D2Coding',monospace">1001100</text>
+  <line x1="180" y1="100" x2="192" y2="100" stroke="#475569" stroke-width="2" marker-end="url(#a_gray)"/>
+  <rect x="358" y="60" width="148" height="80" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="432.0" y="94.2" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e3a8a" font-family="Consolas,'D2Coding',monospace">c P⁻¹</text>
+  <text x="432.0" y="113.8" text-anchor="middle" font-size="15" font-weight="normal" fill="#1e3a8a" font-family="Consolas,'D2Coding',monospace">1000110</text>
+  <line x1="344" y1="100" x2="356" y2="100" stroke="#475569" stroke-width="2" marker-end="url(#a_gray)"/>
+  <rect x="522" y="60" width="148" height="80" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="596.0" y="94.2" text-anchor="middle" font-size="13.5" font-weight="700" fill="#064e3b">해밍 복호</text>
+  <text x="596.0" y="113.8" text-anchor="middle" font-size="15" font-weight="normal" fill="#064e3b" font-family="Consolas,'D2Coding',monospace">m S = 1100</text>
+  <line x1="508" y1="100" x2="520" y2="100" stroke="#475569" stroke-width="2" marker-end="url(#a_gray)"/>
+  <rect x="686" y="60" width="148" height="80" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="760.0" y="94.2" text-anchor="middle" font-size="13.5" font-weight="700" fill="#064e3b" font-family="Consolas,'D2Coding',monospace">× S⁻¹</text>
+  <text x="760.0" y="113.8" text-anchor="middle" font-size="15" font-weight="normal" fill="#064e3b" font-family="Consolas,'D2Coding',monospace">m = 1011</text>
+  <line x1="672" y1="100" x2="684" y2="100" stroke="#475569" stroke-width="2" marker-end="url(#a_gray)"/>
+  <rect x="30" y="165" width="800" height="115" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="430.0" y="208.2" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">오류 e = 0010000 (1비트). 공개키 G′는 4×7 행렬로, 해밍 부호의 모양이 드러나지 않는다</text>
+  <text x="430.0" y="227.1" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">그러나 이 장난감은 메시지가 16가지뿐이라 전부 대입하면 바로 풀린다 — 원리 확인용이다</text>
+  <text x="430.0" y="245.9" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e293b">실제 Classic McEliece 348864: 길이 3,488비트, 오류 64개, 오류 위치의 경우의 수 약 2⁴⁵⁶</text>
+</svg>

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 490" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="490" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">KEM 공개키·암호문 크기 비교 (로그 눈금: 한 칸 = 10배, 바이트)</text>
+  <text x="178" y="76" text-anchor="end" font-size="13" font-weight="700" fill="#1e293b">ML-KEM-512</text>
+  <rect x="190" y="56" width="239.6" height="18" rx="2" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="435.6" y="70" text-anchor="start" font-size="12" font-weight="normal" fill="#1e293b">공개키 800</text>
+  <rect x="190" y="78" width="238.1" height="18" rx="2" fill="#eff6ff" stroke="#2563eb" stroke-width="1" stroke-dasharray="7 5"/>
+  <text x="434.1" y="92" text-anchor="start" font-size="12" font-weight="normal" fill="#475569">암호문 768</text>
+  <text x="178" y="130" text-anchor="end" font-size="13" font-weight="700" fill="#1e293b">ML-KEM-768</text>
+  <rect x="190" y="110" width="253.6" height="18" rx="2" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="449.6" y="124" text-anchor="start" font-size="12" font-weight="normal" fill="#1e293b">공개키 1,184</text>
+  <rect x="190" y="132" width="250.6" height="18" rx="2" fill="#eff6ff" stroke="#2563eb" stroke-width="1" stroke-dasharray="7 5"/>
+  <text x="446.6" y="146" text-anchor="start" font-size="12" font-weight="normal" fill="#475569">암호문 1,088</text>
+  <text x="178" y="184" text-anchor="end" font-size="13" font-weight="700" fill="#1e293b">HQC-1</text>
+  <rect x="190" y="164" width="276.5" height="18" rx="2" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="472.5" y="178" text-anchor="start" font-size="12" font-weight="normal" fill="#1e293b">공개키 2,241</text>
+  <rect x="190" y="186" width="300.9" height="18" rx="2" fill="#ecfdf5" stroke="#059669" stroke-width="1" stroke-dasharray="7 5"/>
+  <text x="496.9" y="200" text-anchor="start" font-size="12" font-weight="normal" fill="#475569">암호문 4,433</text>
+  <text x="178" y="238" text-anchor="end" font-size="13" font-weight="700" fill="#1e293b">HQC-3</text>
+  <rect x="190" y="218" width="301.6" height="18" rx="2" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="497.6" y="232" text-anchor="start" font-size="12" font-weight="normal" fill="#1e293b">공개키 4,514</text>
+  <rect x="190" y="240" width="326.2" height="18" rx="2" fill="#ecfdf5" stroke="#059669" stroke-width="1" stroke-dasharray="7 5"/>
+  <text x="522.2" y="254" text-anchor="start" font-size="12" font-weight="normal" fill="#475569">암호문 8,978</text>
+  <text x="178" y="292" text-anchor="end" font-size="13" font-weight="700" fill="#1e293b">HQC-5</text>
+  <rect x="190" y="272" width="318.5" height="18" rx="2" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="514.5" y="286" text-anchor="start" font-size="12" font-weight="normal" fill="#1e293b">공개키 7,237</text>
+  <rect x="190" y="294" width="343.2" height="18" rx="2" fill="#ecfdf5" stroke="#059669" stroke-width="1" stroke-dasharray="7 5"/>
+  <text x="539.2" y="308" text-anchor="start" font-size="12" font-weight="normal" fill="#475569">암호문 14,421</text>
+  <text x="178" y="346" text-anchor="end" font-size="13" font-weight="700" fill="#1e293b">McEliece 348864</text>
+  <rect x="190" y="326" width="447.0" height="18" rx="2" fill="#fefce8" stroke="#ca8a04" stroke-width="1.5"/>
+  <text x="643.0" y="340" text-anchor="start" font-size="12" font-weight="normal" fill="#1e293b">공개키 261,120</text>
+  <rect x="190" y="348" width="163.6" height="18" rx="2" fill="#fefce8" stroke="#ca8a04" stroke-width="1" stroke-dasharray="7 5"/>
+  <text x="359.6" y="362" text-anchor="start" font-size="12" font-weight="normal" fill="#475569">암호문 96</text>
+  <text x="178" y="400" text-anchor="end" font-size="13" font-weight="700" fill="#1e293b">McEliece 6688128</text>
+  <rect x="190" y="380" width="496.7" height="18" rx="2" fill="#fefce8" stroke="#ca8a04" stroke-width="1.5"/>
+  <text x="692.7" y="394" text-anchor="start" font-size="12" font-weight="normal" fill="#1e293b">공개키 1,044,992</text>
+  <rect x="190" y="402" width="191.3" height="18" rx="2" fill="#fefce8" stroke="#ca8a04" stroke-width="1" stroke-dasharray="7 5"/>
+  <text x="387.3" y="416" text-anchor="start" font-size="12" font-weight="normal" fill="#475569">암호문 208</text>
+  <line x1="190.0" y1="52" x2="190.0" y2="432" stroke="#475569" stroke-width="0.8" stroke-dasharray="6 5"/>
+  <text x="190.0" y="448" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#475569">1 B</text>
+  <line x1="272.5" y1="52" x2="272.5" y2="432" stroke="#475569" stroke-width="0.8" stroke-dasharray="6 5"/>
+  <text x="272.5" y="448" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#475569">10</text>
+  <line x1="355.1" y1="52" x2="355.1" y2="432" stroke="#475569" stroke-width="0.8" stroke-dasharray="6 5"/>
+  <text x="355.1" y="448" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#475569">100</text>
+  <line x1="437.6" y1="52" x2="437.6" y2="432" stroke="#475569" stroke-width="0.8" stroke-dasharray="6 5"/>
+  <text x="437.6" y="448" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#475569">1 KB</text>
+  <line x1="520.1" y1="52" x2="520.1" y2="432" stroke="#475569" stroke-width="0.8" stroke-dasharray="6 5"/>
+  <text x="520.1" y="448" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#475569">10 KB</text>
+  <line x1="602.6" y1="52" x2="602.6" y2="432" stroke="#475569" stroke-width="0.8" stroke-dasharray="6 5"/>
+  <text x="602.6" y="448" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#475569">100 KB</text>
+  <line x1="685.2" y1="52" x2="685.2" y2="432" stroke="#475569" stroke-width="0.8" stroke-dasharray="6 5"/>
+  <text x="685.2" y="448" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#475569">1 MB</text>
+  <text x="430" y="476" text-anchor="middle" font-size="12.5" font-weight="700" fill="#334155">McEliece는 공개키가 수백 KB~1 MB를 넘지만 암호문은 가장 작다. HQC는 같은 범주의 ML-KEM보다 3~19배 크다</text>
+</svg>

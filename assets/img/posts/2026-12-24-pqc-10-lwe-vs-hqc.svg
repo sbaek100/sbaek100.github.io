@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="400" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">HQC는 '이진수 위의 LWE'처럼 생겼다</text>
+  <text x="95" y="71" text-anchor="middle" font-size="13" font-weight="700" fill="#334155"></text>
+  <text x="375" y="71" text-anchor="middle" font-size="13.5" font-weight="700" fill="#2563eb">LWE·ML-KEM (05·06편)</text>
+  <text x="670" y="71" text-anchor="middle" font-size="13.5" font-weight="700" fill="#059669">HQC</text>
+  <rect x="30" y="88" width="800" height="34" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="1"/>
+  <text x="95" y="111" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">숫자</text>
+  <text x="375" y="111" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e293b">0 ~ q−1 (q = 3,329)</text>
+  <text x="670" y="111" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e293b">0과 1 (더하기 = XOR)</text>
+  <rect x="30" y="128" width="800" height="34" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1"/>
+  <text x="95" y="151" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">작다는 뜻</text>
+  <text x="375" y="151" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e293b">계수의 절댓값이 작다</text>
+  <text x="670" y="151" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e293b">1의 개수(해밍 무게)가 적다</text>
+  <rect x="30" y="168" width="800" height="34" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="1"/>
+  <text x="95" y="191" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">공개키</text>
+  <text x="375" y="191" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">t = A·s + e</text>
+  <text x="670" y="191" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">s = x + h·y</text>
+  <rect x="30" y="208" width="800" height="34" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1"/>
+  <text x="95" y="231" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">암호문</text>
+  <text x="375" y="231" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">u = Aᵀr + e₁,  v = tᵀr + e₂ + ⌈q/2⌋·m</text>
+  <text x="670" y="231" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e293b">u = r₁ + h·r₂,  v = 부호(m) + s·r₂ + e</text>
+  <rect x="30" y="248" width="800" height="34" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="1"/>
+  <text x="95" y="271" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">복호</text>
+  <text x="375" y="271" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e293b">v − sᵀu → 반올림</text>
+  <text x="670" y="271" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e293b">v − u·y → 오류정정부호로 복호</text>
+  <rect x="30" y="288" width="800" height="34" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1"/>
+  <text x="95" y="311" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">남는 잡음</text>
+  <text x="375" y="311" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">eᵀr + e₂ − sᵀe₁</text>
+  <text x="670" y="311" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">x·r₂ + r₁·y + e</text>
+  <rect x="30" y="328" width="800" height="34" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="1"/>
+  <text x="95" y="351" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">바탕 문제</text>
+  <text x="375" y="351" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e293b">Module-LWE</text>
+  <text x="670" y="351" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e293b">준순환 신드롬 복호 (QCSD)</text>
+  <text x="430" y="388" text-anchor="middle" font-size="12.5" font-weight="700" fill="#334155">HQC에는 매클리스 같은 '숨긴 부호'가 없다. 부호는 공개된 것을 쓰고, 비밀은 무게가 작은 x, y뿐이다</text>
+</svg>

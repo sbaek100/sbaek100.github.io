@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 300" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="300" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">오류정정부호: 여유 비트를 덧붙여, 잡음으로 뒤집힌 비트를 받는 쪽이 고친다</text>
+  <rect x="30" y="60" width="185" height="100" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="122.5" y="93.3" text-anchor="middle" font-size="15" font-weight="700" fill="#4c1d95">메시지</text>
+  <text x="122.5" y="115.1" text-anchor="middle" font-size="17" font-weight="700" fill="#4c1d95" font-family="Consolas,'D2Coding',monospace">1011</text>
+  <text x="122.5" y="139.7" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#4c1d95">4비트</text>
+  <rect x="235" y="60" width="185" height="100" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="327.5" y="93.3" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">부호화</text>
+  <text x="327.5" y="115.1" text-anchor="middle" font-size="17" font-weight="700" fill="#1e3a8a" font-family="Consolas,'D2Coding',monospace">1011010</text>
+  <text x="327.5" y="139.7" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e3a8a">7비트 (여유 3비트)</text>
+  <line x1="217" y1="110" x2="233" y2="110" stroke="#475569" stroke-width="2" marker-end="url(#a_gray)"/>
+  <rect x="440" y="60" width="185" height="100" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="532.5" y="93.3" text-anchor="middle" font-size="15" font-weight="700" fill="#7f1d1d">잡음 채널</text>
+  <text x="532.5" y="115.1" text-anchor="middle" font-size="17" font-weight="700" fill="#7f1d1d" font-family="Consolas,'D2Coding',monospace">1001010</text>
+  <text x="532.5" y="139.7" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#7f1d1d">1비트 뒤집힘</text>
+  <line x1="422" y1="110" x2="438" y2="110" stroke="#475569" stroke-width="2" marker-end="url(#a_gray)"/>
+  <rect x="645" y="60" width="185" height="100" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="737.5" y="93.3" text-anchor="middle" font-size="15" font-weight="700" fill="#064e3b">복호</text>
+  <text x="737.5" y="115.1" text-anchor="middle" font-size="17" font-weight="700" fill="#064e3b" font-family="Consolas,'D2Coding',monospace">1011</text>
+  <text x="737.5" y="139.7" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#064e3b">오류를 찾아 고침</text>
+  <line x1="627" y1="110" x2="643" y2="110" stroke="#475569" stroke-width="2" marker-end="url(#a_gray)"/>
+  <rect x="30" y="185" width="800" height="95" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="430.0" y="218.3" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e293b">통신·저장장치(QR 코드, CD, 위성 통신, 4G·5G)가 매일 쓰는 기술이다</text>
+  <text x="430.0" y="237.8" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e293b">부호 기반 암호는 이 기술을 거꾸로 쓴다: 일부러 오류를 넣어 메시지를 숨기고,</text>
+  <text x="430.0" y="256.7" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">오류를 고치는 비밀 방법을 아는 사람만 메시지를 꺼낸다</text>
+</svg>
