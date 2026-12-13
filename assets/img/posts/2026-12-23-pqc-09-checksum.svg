@@ -38,5 +38,5 @@
   <rect x="30" y="200" width="800" height="90" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
   <text x="430.0" y="230.7" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">체크섬이 없으면 0100 → 0900 위조가 성공한다 (사슬을 8번 더 해시하면 되므로)</text>
   <text x="430.0" y="249.6" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e293b">체크섬이 있으면 숫자를 키운 만큼 체크섬이 줄어, 어떤 체크섬 숫자는 반드시 '뒤로' 가야 한다</text>
-  <text x="430.0" y="268.4" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e293b">뒤로 가는 것은 해시를 거꾸로 푸는 일(역상 찾기)이므로 불가능하다 → 검증 실패</text>
+  <text x="430.0" y="268.4" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e293b">뒤로 가는 것은 해시를 거꾸로 푸는 일(역상 찾기)이므로 계산상 어렵다 → 검증 실패</text>
 </svg>
