@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 350" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="350" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">TCP 느린 시작: 첫 왕복에는 14,600바이트(10패킷)까지만 보낸다</text>
+  <line x1="140" y1="290" x2="830" y2="290" stroke="#475569" stroke-width="1.5"/>
+  <text x="130" y="85" text-anchor="end" font-size="13" font-weight="700" fill="#1e293b">왕복 1</text>
+  <rect x="140.0" y="66" width="165.5" height="30" rx="3" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="148.0" y="86" text-anchor="start" font-size="12" font-weight="700" fill="#059669">+14,600 B (누적 14,600)</text>
+  <text x="130" y="147" text-anchor="end" font-size="13" font-weight="700" fill="#1e293b">왕복 2</text>
+  <rect x="305.5" y="128" width="330.9" height="30" rx="3" fill="#fefce8" stroke="#ca8a04" stroke-width="1.5"/>
+  <text x="313.5" y="148" text-anchor="start" font-size="12" font-weight="700" fill="#ca8a04">+29,200 B (누적 43,800)</text>
+  <text x="130" y="209" text-anchor="end" font-size="13" font-weight="700" fill="#1e293b">왕복 3</text>
+  <rect x="636.4" y="190" width="183.6" height="30" rx="3" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="644.4" y="210" text-anchor="start" font-size="12" font-weight="700" fill="#dc2626">+58,400 B …</text>
+  <line x1="278.8" y1="250" x2="278.8" y2="290" stroke="#2563eb" stroke-width="2"/>
+  <text x="273.8" y="244" text-anchor="end" font-size="11.5" font-weight="700" fill="#2563eb">ML-DSA-44 체인 12,248</text>
+  <line x1="323.5" y1="250" x2="323.5" y2="290" stroke="#dc2626" stroke-width="2"/>
+  <text x="318.5" y="228" text-anchor="end" font-size="11.5" font-weight="700" fill="#dc2626">ML-DSA-65 체인 16,195</text>
+  <line x1="333.7" y1="250" x2="333.7" y2="290" stroke="#dc2626" stroke-width="2"/>
+  <text x="338.7" y="228" text-anchor="start" font-size="11.5" font-weight="700" fill="#dc2626">ML-DSA-44+SCT 2개 17,088</text>
+  <line x1="434.6" y1="250" x2="434.6" y2="290" stroke="#dc2626" stroke-width="2"/>
+  <text x="439.6" y="244" text-anchor="start" font-size="11.5" font-weight="700" fill="#dc2626">SLH-DSA-128s 체인 25,996</text>
+  <text x="140.0" y="308" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#475569">0K</text>
+  <text x="253.3" y="308" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#475569">10K</text>
+  <text x="366.7" y="308" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#475569">20K</text>
+  <text x="480.0" y="308" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#475569">30K</text>
+  <text x="593.3" y="308" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#475569">40K</text>
+  <text x="706.7" y="308" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#475569">50K</text>
+  <text x="820.0" y="308" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#475569">60K</text>
+  <text x="430" y="338" text-anchor="middle" font-size="12.5" font-weight="700" fill="#334155">서버의 첫 응답이 14,600 B를 넘으면 클라이언트의 확인(ACK)을 기다리느라 왕복 한 번(수십 ms)이 더 든다</text>
+</svg>

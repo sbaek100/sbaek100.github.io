@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="330" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">KEM 크기 실측 (sizes.sh, 바이트): 공개키와 암호문</text>
+  <text x="158" y="79" text-anchor="end" font-size="13" font-weight="700" fill="#1e293b">X25519</text>
+  <rect x="170" y="61" width="12.2" height="17" rx="2" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+  <text x="188.2" y="74" text-anchor="start" font-size="12" font-weight="normal" fill="#1e293b">공개키 32</text>
+  <rect x="170" y="81" width="12.2" height="17" rx="2" fill="#f8fafc" stroke="#475569" stroke-width="1" stroke-dasharray="7 5"/>
+  <text x="188.2" y="94" text-anchor="start" font-size="12" font-weight="normal" fill="#475569">암호문 32</text>
+  <text x="158" y="129" text-anchor="end" font-size="13" font-weight="700" fill="#1e293b">RSA-2048</text>
+  <rect x="170" y="111" width="102.6" height="17" rx="2" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+  <text x="278.6" y="124" text-anchor="start" font-size="12" font-weight="normal" fill="#1e293b">공개키 270</text>
+  <rect x="170" y="131" width="97.3" height="17" rx="2" fill="#f8fafc" stroke="#475569" stroke-width="1" stroke-dasharray="7 5"/>
+  <text x="273.3" y="144" text-anchor="start" font-size="12" font-weight="normal" fill="#475569">암호문 256</text>
+  <text x="158" y="179" text-anchor="end" font-size="13" font-weight="700" fill="#1e293b">ML-KEM-512</text>
+  <rect x="170" y="161" width="304.0" height="17" rx="2" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="480.0" y="174" text-anchor="start" font-size="12" font-weight="normal" fill="#1e293b">공개키 800</text>
+  <rect x="170" y="181" width="291.8" height="17" rx="2" fill="#eff6ff" stroke="#2563eb" stroke-width="1" stroke-dasharray="7 5"/>
+  <text x="467.8" y="194" text-anchor="start" font-size="12" font-weight="normal" fill="#475569">암호문 768</text>
+  <text x="158" y="229" text-anchor="end" font-size="13" font-weight="700" fill="#1e293b">ML-KEM-768</text>
+  <rect x="170" y="211" width="449.9" height="17" rx="2" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="625.9" y="224" text-anchor="start" font-size="12" font-weight="normal" fill="#1e293b">공개키 1,184</text>
+  <rect x="170" y="231" width="413.4" height="17" rx="2" fill="#eff6ff" stroke="#2563eb" stroke-width="1" stroke-dasharray="7 5"/>
+  <text x="589.4" y="244" text-anchor="start" font-size="12" font-weight="normal" fill="#475569">암호문 1,088</text>
+  <text x="158" y="279" text-anchor="end" font-size="13" font-weight="700" fill="#1e293b">ML-KEM-1024</text>
+  <rect x="170" y="261" width="595.8" height="17" rx="2" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="771.8" y="274" text-anchor="start" font-size="12" font-weight="normal" fill="#1e293b">공개키 1,568</text>
+  <rect x="170" y="281" width="595.8" height="17" rx="2" fill="#eff6ff" stroke="#2563eb" stroke-width="1" stroke-dasharray="7 5"/>
+  <text x="771.8" y="294" text-anchor="start" font-size="12" font-weight="normal" fill="#475569">암호문 1,568</text>
+  <text x="430" y="315" text-anchor="middle" font-size="12.5" font-weight="700" fill="#334155">ML-KEM-768의 공개키+암호문은 2,272 B로 X25519(64 B)의 약 35배이지만, 둘 다 수 KB 이하이다</text>
+</svg>

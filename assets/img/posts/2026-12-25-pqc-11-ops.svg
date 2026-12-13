@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 320" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="320" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">핸드셰이크 한 번에 누가 무엇을 계산하는가 (인증서 2장 기준)</text>
+  <rect x="30" y="55" width="390" height="175" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="225.0" y="109.6" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">클라이언트</text>
+  <text x="225.0" y="131.3" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e3a8a">KEM 키 생성 1번 (keygen)</text>
+  <text x="225.0" y="150.2" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e3a8a">KEM 역캡슐화 1번 (decaps)</text>
+  <text x="225.0" y="169.0" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e3a8a">서명 검증 3번 (인증서 2장 + CertificateVerify)</text>
+  <text x="225.0" y="187.9" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">→ 검증 속도가 중요</text>
+  <rect x="440" y="55" width="390" height="175" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="635.0" y="109.6" text-anchor="middle" font-size="15" font-weight="700" fill="#064e3b">서버</text>
+  <text x="635.0" y="131.3" text-anchor="middle" font-size="13" font-weight="normal" fill="#064e3b">KEM 캡슐화 1번 (encaps)</text>
+  <text x="635.0" y="150.2" text-anchor="middle" font-size="13" font-weight="normal" fill="#064e3b">서명 1번 (CertificateVerify)</text>
+  <text x="635.0" y="169.0" text-anchor="middle" font-size="13" font-weight="normal" fill="#064e3b">인증서 속 서명은 CA가 미리 해 둔 것</text>
+  <text x="635.0" y="187.9" text-anchor="middle" font-size="13" font-weight="700" fill="#064e3b">→ 서명 속도가 중요 (초당 수천 연결)</text>
+  <rect x="30" y="245" width="800" height="55" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="430.0" y="277.1" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">CA의 서명은 인증서를 발급할 때 한 번만 하므로, 서명 속도는 핸드셰이크에 영향이 없다 (단, 그 서명의 크기는 매번 전송된다)</text>
+</svg>

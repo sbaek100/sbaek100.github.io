@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="330" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">MTU 1,500바이트 이더넷에서 ClientHello가 몇 개의 패킷에 실리는가</text>
+  <rect x="60" y="60" width="40" height="44" rx="3" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+  <text x="80" y="87" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e293b">IP 20</text>
+  <rect x="100" y="60" width="40" height="44" rx="3" fill="#f8fafc" stroke="#475569" stroke-width="1.5"/>
+  <text x="120" y="87" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e293b">TCP 20</text>
+  <rect x="140" y="60" width="660" height="44" rx="3" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="470" y="87" text-anchor="middle" font-size="13" font-weight="700" fill="#2563eb">데이터 최대 1,460 B (MSS)</text>
+  <text x="430" y="125" text-anchor="middle" font-size="12.5" font-weight="700" fill="#475569">패킷 하나 = 1,500 B (MTU)</text>
+  <text x="50" y="168" text-anchor="start" font-size="13" font-weight="700" fill="#1e293b">X25519</text>
+  <rect x="140" y="150" width="242.3" height="30" rx="3" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="390.3" y="170" text-anchor="start" font-size="12.5" font-weight="700" fill="#059669">536 B → 패킷 1개</text>
+  <text x="50" y="228" text-anchor="start" font-size="13" font-weight="700" fill="#1e293b">X25519</text>
+  <text x="50" y="244" text-anchor="start" font-size="13" font-weight="700" fill="#1e293b">MLKEM768</text>
+  <rect x="140" y="210" width="660" height="30" rx="3" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="470" y="230" text-anchor="middle" font-size="12.5" font-weight="700" fill="#dc2626">1,460 B</text>
+  <rect x="140" y="246" width="117.5" height="30" rx="3" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+  <text x="265.5" y="266" text-anchor="start" font-size="12.5" font-weight="700" fill="#dc2626">+ 260 B → 패킷 2개 (총 1,720 B, 추정)</text>
+  <text x="430" y="310" text-anchor="middle" font-size="12.5" font-weight="700" fill="#334155">ClientHello가 둘로 나뉘면, 첫 패킷만 보고 판단하던 일부 중간 장비(방화벽 등)가 연결을 끊는 문제가 실제로 보고되었다</text>
+</svg>

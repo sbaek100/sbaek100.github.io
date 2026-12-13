@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 300" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="300" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">레거시 암호와 PQC를 무엇으로 비교하는가: 세 개의 축</text>
+  <rect x="30" y="55" width="250" height="150" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="155.0" y="107.5" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">① 크기</text>
+  <text x="155.0" y="129.2" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e3a8a">공개키·암호문·서명·인증서</text>
+  <text x="155.0" y="147.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e3a8a">네트워크로 오가는 바이트 수</text>
+  <text x="155.0" y="165.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a8a">→ 2절 (sizes.sh)</text>
+  <rect x="305" y="55" width="250" height="150" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="430.0" y="107.5" text-anchor="middle" font-size="15" font-weight="700" fill="#064e3b">② 속도</text>
+  <text x="430.0" y="129.2" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#064e3b">초당 키 생성·캡슐화·서명·검증 횟수</text>
+  <text x="430.0" y="147.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#064e3b">서버 CPU가 감당할 연결 수</text>
+  <text x="430.0" y="165.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#064e3b">→ 3절 (speed.sh)</text>
+  <rect x="580" y="55" width="250" height="150" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="705.0" y="107.5" text-anchor="middle" font-size="15" font-weight="700" fill="#7f1d1d">③ 구현 위험</text>
+  <text x="705.0" y="129.2" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#7f1d1d">부채널·복호 실패·검증 안 된 새 코드</text>
+  <text x="705.0" y="147.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#7f1d1d">중간 장비와의 호환성</text>
+  <text x="705.0" y="165.5" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7f1d1d">→ 5절</text>
+  <rect x="30" y="225" width="800" height="55" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="430.0" y="257.2" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e293b">크기는 다시 네트워크(MTU·혼잡 윈도)를 통해 지연 시간으로 바뀐다 → 4절 (handshake_bytes.py)</text>
+</svg>

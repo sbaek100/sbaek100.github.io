@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 360" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="360" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">KEM 속도 실측 (Ubuntu 26.04, OpenSSL 3.5.5, 초당 횟수)</text>
+  <line x1="70" y1="290" x2="830" y2="290" stroke="#475569" stroke-width="1.5"/>
+  <rect x="110" y="164.2" width="42" height="125.8" rx="2" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="131" y="158.2" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563eb">46k</text>
+  <rect x="158" y="235.0" width="42" height="55.0" rx="2" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="179" y="229.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#059669">20k</text>
+  <rect x="206" y="188.4" width="42" height="101.6" rx="2" fill="#fefce8" stroke="#ca8a04" stroke-width="1.5"/>
+  <text x="227" y="182.4" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ca8a04">37k</text>
+  <text x="179" y="310" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">X25519</text>
+  <rect x="295" y="146.4" width="42" height="143.6" rx="2" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="316" y="140.4" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563eb">52k</text>
+  <rect x="343" y="86.6" width="42" height="203.4" rx="2" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="364" y="80.6" text-anchor="middle" font-size="11.5" font-weight="700" fill="#059669">74k</text>
+  <rect x="391" y="160.1" width="42" height="129.9" rx="2" fill="#fefce8" stroke="#ca8a04" stroke-width="1.5"/>
+  <text x="412" y="154.1" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ca8a04">47k</text>
+  <text x="364" y="310" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">ML-KEM-512</text>
+  <rect x="480" y="197.1" width="42" height="92.9" rx="2" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="501" y="191.1" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563eb">34k</text>
+  <rect x="528" y="142.6" width="42" height="147.4" rx="2" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="549" y="136.6" text-anchor="middle" font-size="11.5" font-weight="700" fill="#059669">54k</text>
+  <rect x="576" y="193.0" width="42" height="97.0" rx="2" fill="#fefce8" stroke="#ca8a04" stroke-width="1.5"/>
+  <text x="597" y="187.0" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ca8a04">35k</text>
+  <text x="549" y="310" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">ML-KEM-768</text>
+  <rect x="665" y="229.2" width="42" height="60.8" rx="2" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="686" y="223.2" text-anchor="middle" font-size="11.5" font-weight="700" fill="#2563eb">22k</text>
+  <rect x="713" y="183.5" width="42" height="106.5" rx="2" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="734" y="177.5" text-anchor="middle" font-size="11.5" font-weight="700" fill="#059669">39k</text>
+  <rect x="761" y="218.3" width="42" height="71.7" rx="2" fill="#fefce8" stroke="#ca8a04" stroke-width="1.5"/>
+  <text x="782" y="212.3" text-anchor="middle" font-size="11.5" font-weight="700" fill="#ca8a04">26k</text>
+  <text x="734" y="310" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">ML-KEM-1024</text>
+  <rect x="560" y="45" width="14" height="14" rx="2" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="580" y="57" text-anchor="start" font-size="12.5" font-weight="normal" fill="#1e293b">키 생성</text>
+  <rect x="655" y="45" width="14" height="14" rx="2" fill="#ecfdf5" stroke="#059669" stroke-width="1.5"/>
+  <text x="675" y="57" text-anchor="start" font-size="12.5" font-weight="normal" fill="#1e293b">캡슐화</text>
+  <rect x="750" y="45" width="14" height="14" rx="2" fill="#fefce8" stroke="#ca8a04" stroke-width="1.5"/>
+  <text x="770" y="57" text-anchor="start" font-size="12.5" font-weight="normal" fill="#1e293b">역캡슐화</text>
+  <text x="430" y="340" text-anchor="middle" font-size="12.5" font-weight="700" fill="#334155">ML-KEM-768은 X25519와 같은 수준이고 캡슐화는 오히려 2배 이상 빠르다: KEM의 대가는 속도가 아니라 크기이다</text>
+</svg>
