@@ -27,5 +27,5 @@
   <text x="430.0" y="301.4" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e293b">각 방정식은 bᵢ = aᵢ·s + eᵢ 이므로, 골라 더해도 Σbᵢ = (Σaᵢ)·s + Σeᵢ = u·s + Σeᵢ</text>
   <text x="430.0" y="320.2" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e293b">따라서 v − u·s 를 계산하면 s에 관한 부분은 사라지고 '오차의 합 + 비트·q/2'만 남는다</text>
   <text x="430.0" y="339.1" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e293b">s를 모르는 공격자는 u·s를 뺄 수 없어 v가 무작위 수처럼 보인다</text>
-  <text x="430.0" y="357.9" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">오차 합의 절댓값이 q/4 미만(q = 257이면 63 이하)이면 비트를 정확히 되찾는다</text>
+  <text x="430.0" y="357.9" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">오차 합의 절댓값이 63 이하(q = 257, 약 q/4)이면 비트를 정확히 되찾는다 (정리 05.3)</text>
 </svg>
