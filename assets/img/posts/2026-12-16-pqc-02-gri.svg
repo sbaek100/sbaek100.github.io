@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 260" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="260" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1e293b">암호 해독 가능한 양자컴퓨터(CRQC)가 등장할 확률 — 전문가 조사 (GRI 2025)</text>
+  <line x1="200.0" y1="55" x2="200.0" y2="205" stroke="#475569" stroke-width="0.6" stroke-dasharray="6 5"/>
+  <text x="200.0" y="225" text-anchor="middle" font-size="12" font-weight="normal" fill="#334155">0%</text>
+  <line x1="350.0" y1="55" x2="350.0" y2="205" stroke="#475569" stroke-width="0.6" stroke-dasharray="6 5"/>
+  <text x="350.0" y="225" text-anchor="middle" font-size="12" font-weight="normal" fill="#334155">25%</text>
+  <line x1="500.0" y1="55" x2="500.0" y2="205" stroke="#475569" stroke-width="0.6" stroke-dasharray="6 5"/>
+  <text x="500.0" y="225" text-anchor="middle" font-size="12" font-weight="normal" fill="#334155">50%</text>
+  <line x1="650.0" y1="55" x2="650.0" y2="205" stroke="#475569" stroke-width="0.6" stroke-dasharray="6 5"/>
+  <text x="650.0" y="225" text-anchor="middle" font-size="12" font-weight="normal" fill="#334155">75%</text>
+  <line x1="800.0" y1="55" x2="800.0" y2="205" stroke="#475569" stroke-width="0.6" stroke-dasharray="6 5"/>
+  <text x="800.0" y="225" text-anchor="middle" font-size="12" font-weight="normal" fill="#334155">100%</text>
+  <text x="186" y="95" text-anchor="end" font-size="14" font-weight="700" fill="#1e293b">10년 이내</text>
+  <rect x="368.0" y="76" width="126.0" height="32" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="431.0" y="98" text-anchor="middle" font-size="14" font-weight="700" fill="#713f12">28 ~ 49%</text>
+  <text x="186" y="161" text-anchor="end" font-size="14" font-weight="700" fill="#1e293b">15년 이내</text>
+  <rect x="506.0" y="142" width="114.0" height="32" rx="4" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="563.0" y="164" text-anchor="middle" font-size="14" font-weight="700" fill="#7f1d1d">51 ~ 70%</text>
+  <text x="430" y="250" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#334155">막대는 보고서가 제시한 추정 범위(하한~상한)이다. 15년 이내 확률의 하한이 이미 50%를 넘는다</text>
+</svg>

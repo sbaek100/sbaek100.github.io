@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 320" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="320" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">모스카 부등식: X + Y &gt; Z 이면 이미 늦었다</text>
+  <text x="108" y="88" text-anchor="end" font-size="13" font-weight="700" fill="#1e293b">오늘</text>
+  <line x1="120" y1="55" x2="120" y2="250" stroke="#475569" stroke-width="2"/>
+  <rect x="120" y="70" width="130" height="36" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="185.0" y="93" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">Y: 전환 기간 5년</text>
+  <rect x="250" y="70" width="260" height="36" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="341.0" y="93" text-anchor="middle" font-size="13" font-weight="700" fill="#713f12">X: 보호 필요기간 10년</text>
+  <rect x="120" y="130" width="312" height="36" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="276.0" y="153" text-anchor="middle" font-size="13" font-weight="700" fill="#4c1d95">Z: CRQC까지 12년(가정)</text>
+  <line x1="432" y1="55" x2="432" y2="250" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 5"/>
+  <rect x="432" y="64" width="78" height="48" rx="2" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+  <text x="471.0" y="123" text-anchor="middle" font-size="12" font-weight="normal" fill="#1e293b"></text>
+  <rect x="530" y="64" width="200" height="48" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="630.0" y="84.0" text-anchor="middle" font-size="14" font-weight="700" fill="#7f1d1d">위험 구간 3년</text>
+  <text x="630.0" y="104.3" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#7f1d1d">X + Y − Z: 보호가 깨지는 기간</text>
+  <text x="120" y="270" text-anchor="middle" font-size="12" font-weight="normal" fill="#334155">0년</text>
+  <text x="250" y="270" text-anchor="middle" font-size="12" font-weight="normal" fill="#334155">5년</text>
+  <text x="380" y="270" text-anchor="middle" font-size="12" font-weight="normal" fill="#334155">10년</text>
+  <text x="510" y="270" text-anchor="middle" font-size="12" font-weight="normal" fill="#334155">15년</text>
+  <text x="430" y="306" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#334155">X: 데이터 보호 필요기간   Y: 전환에 걸리는 기간   Z: 암호 해독 가능한 양자컴퓨터 등장까지</text>
+</svg>

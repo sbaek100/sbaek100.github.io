@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 340" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="340" fill="#ffffff"/>
+  <rect x="15" y="15" width="400" height="310" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="7 5"/>
+  <rect x="445" y="15" width="400" height="310" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="1.5" stroke-dasharray="7 5"/>
+  <text x="215" y="44" text-anchor="middle" font-size="16" font-weight="700" fill="#7f1d1d">흔한 오해</text>
+  <text x="645" y="44" text-anchor="middle" font-size="16" font-weight="700" fill="#064e3b">실제 원리: 간섭</text>
+  <text x="215" y="70" text-anchor="middle" font-size="13" font-weight="normal" fill="#7f1d1d">"모든 답을 동시에 계산해서 정답을 꺼낸다"</text>
+  <rect x="45" y="110" width="34" height="34" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="1.2"/>
+  <text x="62" y="133" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">0</text>
+  <rect x="89" y="110" width="34" height="34" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="1.2"/>
+  <text x="106" y="133" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">1</text>
+  <rect x="133" y="110" width="34" height="34" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="1.2"/>
+  <text x="150" y="133" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">2</text>
+  <rect x="177" y="110" width="34" height="34" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="1.2"/>
+  <text x="194" y="133" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">3</text>
+  <rect x="221" y="110" width="34" height="34" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="1.2"/>
+  <text x="238" y="133" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">4</text>
+  <rect x="265" y="110" width="34" height="34" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="1.2"/>
+  <text x="282" y="133" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">5</text>
+  <rect x="309" y="110" width="34" height="34" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="1.2"/>
+  <text x="326" y="133" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">6</text>
+  <rect x="353" y="110" width="34" height="34" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="1.2"/>
+  <text x="370" y="133" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">7</text>
+  <text x="215" y="180" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e293b">8개 후보를 동시에 계산하더라도</text>
+  <text x="215" y="202" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">측정하면 그중 하나가 무작위로 나올 뿐이다</text>
+  <text x="215" y="240" text-anchor="middle" font-size="14" font-weight="700" fill="#dc2626">→ 정답을 "꺼내는" 방법이 없다</text>
+  <text x="215" y="290" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#7f1d1d">병렬 계산만으로는 고전 컴퓨터보다 빠르지 않다</text>
+  <text x="545" y="84" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e293b">간섭 전 진폭</text>
+  <text x="745" y="84" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e293b">간섭 후 진폭</text>
+  <line x1="470" y1="175" x2="625" y2="175" stroke="#475569" stroke-width="1"/>
+  <line x1="670" y1="175" x2="825" y2="175" stroke="#475569" stroke-width="1"/>
+  <rect x="475" y="145" width="13" height="30" rx="1" fill="#eff6ff" stroke="#2563eb" stroke-width="0.8"/>
+  <rect x="494" y="145" width="13" height="30" rx="1" fill="#eff6ff" stroke="#2563eb" stroke-width="0.8"/>
+  <rect x="513" y="145" width="13" height="30" rx="1" fill="#eff6ff" stroke="#2563eb" stroke-width="0.8"/>
+  <rect x="532" y="145" width="13" height="30" rx="1" fill="#eff6ff" stroke="#2563eb" stroke-width="0.8"/>
+  <rect x="551" y="145" width="13" height="30" rx="1" fill="#eff6ff" stroke="#2563eb" stroke-width="0.8"/>
+  <rect x="570" y="145" width="13" height="30" rx="1" fill="#eff6ff" stroke="#2563eb" stroke-width="0.8"/>
+  <rect x="589" y="145" width="13" height="30" rx="1" fill="#eff6ff" stroke="#2563eb" stroke-width="0.8"/>
+  <rect x="608" y="145" width="13" height="30" rx="1" fill="#eff6ff" stroke="#2563eb" stroke-width="0.8"/>
+  <rect x="675" y="163.8" width="13" height="11.2" rx="1" fill="#f8fafc" stroke="#475569" stroke-width="0.8"/>
+  <rect x="694" y="175" width="13" height="7.5" rx="1" fill="#f8fafc" stroke="#475569" stroke-width="0.8"/>
+  <rect x="713" y="166.0" width="13" height="9.0" rx="1" fill="#f8fafc" stroke="#475569" stroke-width="0.8"/>
+  <rect x="732" y="103.8" width="13" height="71.2" rx="1" fill="#ecfdf5" stroke="#059669" stroke-width="0.8"/>
+  <rect x="751" y="175" width="13" height="6.0" rx="1" fill="#f8fafc" stroke="#475569" stroke-width="0.8"/>
+  <rect x="770" y="167.5" width="13" height="7.5" rx="1" fill="#f8fafc" stroke="#475569" stroke-width="0.8"/>
+  <rect x="789" y="175" width="13" height="9.0" rx="1" fill="#f8fafc" stroke="#475569" stroke-width="0.8"/>
+  <rect x="808" y="169.0" width="13" height="6.0" rx="1" fill="#f8fafc" stroke="#475569" stroke-width="0.8"/>
+  <line x1="630" y1="160" x2="664" y2="160" stroke="#059669" stroke-width="2" marker-end="url(#a_green)"/>
+  <text x="645" y="222" text-anchor="middle" font-size="13" font-weight="700" fill="#064e3b">오답의 진폭은 서로 상쇄하고, 정답의 진폭은 보강한다</text>
+  <text x="645" y="246" text-anchor="middle" font-size="13" font-weight="normal" fill="#064e3b">그 뒤 측정하면 높은 확률로 정답이 나온다</text>
+  <text x="645" y="290" text-anchor="middle" font-size="12.5" font-weight="700" fill="#059669">이런 구조를 가진 문제(주기 찾기, 탐색)에서만 빨라진다</text>
+</svg>

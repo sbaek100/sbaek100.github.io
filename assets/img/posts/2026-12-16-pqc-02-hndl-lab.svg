@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="400" fill="#ffffff"/>
+  <rect x="20" y="30" width="230" height="150" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="135.0" y="82.9" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">Kali (클라이언트)</text>
+  <text x="135.0" y="104.6" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e3a8a" font-family="Consolas,'D2Coding',monospace">openssl s_client</text>
+  <text x="135.0" y="122.7" text-anchor="middle" font-size="12" font-weight="normal" fill="#1e3a8a" font-family="Consolas,'D2Coding',monospace">-keylogfile keys.log</text>
+  <text x="135.0" y="140.1" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e3a8a" font-family="Consolas,'D2Coding',monospace">tcpdump → hndl.pcap</text>
+  <rect x="600" y="20" width="240" height="75" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="720.0" y="53.1" text-anchor="middle" font-size="15" font-weight="700" fill="#7f1d1d">Ubuntu 24.04 (.30)</text>
+  <text x="720.0" y="74.9" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#7f1d1d">기본 그룹 X25519</text>
+  <rect x="600" y="115" width="240" height="75" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="720.0" y="148.1" text-anchor="middle" font-size="15" font-weight="700" fill="#064e3b">Ubuntu 26.04 (.31)</text>
+  <text x="720.0" y="169.9" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#064e3b">기본 그룹 X25519MLKEM768</text>
+  <line x1="250" y1="80" x2="596" y2="58" stroke="#dc2626" stroke-width="2" marker-end="url(#a_red)"/>
+  <text x="420" y="60" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">GET /?card=… (TLS 1.3)</text>
+  <line x1="250" y1="130" x2="596" y2="152" stroke="#059669" stroke-width="2" marker-end="url(#a_green)"/>
+  <rect x="20" y="220" width="400" height="160" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <rect x="440" y="220" width="400" height="160" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="220" y="250" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">① 오늘: 공격자가 가진 것</text>
+  <rect x="70" y="268" width="300" height="40" rx="8" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="220.0" y="292.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e293b">hndl.pcap (암호문)</text>
+  <text x="220" y="336" text-anchor="middle" font-size="13.5" font-weight="700" fill="#dc2626">card= 검색 결과 0건</text>
+  <text x="220" y="360" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e293b">key_share 그룹은 평문으로 보인다</text>
+  <text x="640" y="250" text-anchor="middle" font-size="15" font-weight="700" fill="#7f1d1d">② 미래: 키 설정을 깬 뒤</text>
+  <rect x="470" y="268" width="160" height="40" rx="8" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="550.0" y="292.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e293b">hndl.pcap</text>
+  <rect x="650" y="268" width="160" height="40" rx="8" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="730.0" y="292.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#713f12">keys.log</text>
+  <text x="640" y="336" text-anchor="middle" font-size="13" font-weight="700" fill="#dc2626">/?card=1234-5678-9012-3456 복원</text>
+  <text x="640" y="360" text-anchor="middle" font-size="12" font-weight="normal" fill="#7f1d1d">keys.log = 쇼어 알고리즘으로 얻을 세션 비밀의 대역</text>
+</svg>

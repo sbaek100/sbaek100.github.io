@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="330" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">RSA-2048 해독에 필요한 물리 큐비트 추정치와 현재 수준 (로그 눈금)</text>
+  <line x1="260.0" y1="50" x2="260.0" y2="270" stroke="#475569" stroke-width="0.6" stroke-dasharray="6 5"/>
+  <text x="260.0" y="290" text-anchor="middle" font-size="12" font-weight="normal" fill="#334155">10</text>
+  <line x1="340.0" y1="50" x2="340.0" y2="270" stroke="#475569" stroke-width="0.6" stroke-dasharray="6 5"/>
+  <text x="340.0" y="290" text-anchor="middle" font-size="12" font-weight="normal" fill="#334155">100</text>
+  <line x1="420.0" y1="50" x2="420.0" y2="270" stroke="#475569" stroke-width="0.6" stroke-dasharray="6 5"/>
+  <text x="420.0" y="290" text-anchor="middle" font-size="12" font-weight="normal" fill="#334155">1000</text>
+  <line x1="500.0" y1="50" x2="500.0" y2="270" stroke="#475569" stroke-width="0.6" stroke-dasharray="6 5"/>
+  <text x="500.0" y="290" text-anchor="middle" font-size="12" font-weight="normal" fill="#334155">10⁴</text>
+  <line x1="580.0" y1="50" x2="580.0" y2="270" stroke="#475569" stroke-width="0.6" stroke-dasharray="6 5"/>
+  <text x="580.0" y="290" text-anchor="middle" font-size="12" font-weight="normal" fill="#334155">10⁵</text>
+  <line x1="660.0" y1="50" x2="660.0" y2="270" stroke="#475569" stroke-width="0.6" stroke-dasharray="6 5"/>
+  <text x="660.0" y="290" text-anchor="middle" font-size="12" font-weight="normal" fill="#334155">10⁶</text>
+  <line x1="740.0" y1="50" x2="740.0" y2="270" stroke="#475569" stroke-width="0.6" stroke-dasharray="6 5"/>
+  <text x="740.0" y="290" text-anchor="middle" font-size="12" font-weight="normal" fill="#334155">10⁷</text>
+  <line x1="820.0" y1="50" x2="820.0" y2="270" stroke="#475569" stroke-width="0.6" stroke-dasharray="6 5"/>
+  <text x="820.0" y="290" text-anchor="middle" font-size="12" font-weight="normal" fill="#334155">10⁸</text>
+  <text x="248" y="96" text-anchor="end" font-size="13" font-weight="700" fill="#1e293b">Google Willow (2024-12)</text>
+  <rect x="260" y="78" width="81.7" height="30" rx="3" fill="#ecfdf5" stroke="#059669" stroke-width="1.2"/>
+  <text x="349.7" y="98" text-anchor="start" font-size="12.5" font-weight="700" fill="#064e3b">105 큐비트 (실제 장비)</text>
+  <text x="248" y="162" text-anchor="end" font-size="13" font-weight="700" fill="#1e293b">Gidney 2025 추정</text>
+  <rect x="260" y="144" width="400.0" height="30" rx="3" fill="#fef2f2" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="668.0" y="164" text-anchor="start" font-size="12.5" font-weight="700" fill="#7f1d1d">100만 개 미만 · 1주 미만</text>
+  <text x="248" y="228" text-anchor="end" font-size="13" font-weight="700" fill="#1e293b">Gidney·Ekerå 2019 추정</text>
+  <rect x="260" y="210" width="504.1" height="30" rx="3" fill="#fefce8" stroke="#ca8a04" stroke-width="1.2"/>
+  <text x="756.1" y="230" text-anchor="end" font-size="12.5" font-weight="700" fill="#713f12">2,000만 개 · 약 8시간</text>
+  <text x="430" y="318" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4c1d95">격차는 약 1만 배. 다만 추정치는 알고리즘 개선으로 6년 만에 약 20분의 1로 줄었다</text>
+</svg>

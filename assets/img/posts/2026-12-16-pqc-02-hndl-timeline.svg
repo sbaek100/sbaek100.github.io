@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 290" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="290" fill="#ffffff"/>
+  <line x1="60" y1="150" x2="820" y2="150" stroke="#475569" stroke-width="2.5"/>
+  <circle cx="90" cy="150" r="9" fill="#475569" stroke="#475569" stroke-width="2"/>
+  <text x="90" y="128" text-anchor="middle" font-size="14" font-weight="700" fill="#475569">2026</text>
+  <text x="90" y="180" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e293b">통신 수집</text>
+  <circle cx="480" cy="150" r="9" fill="#dc2626" stroke="#dc2626" stroke-width="2"/>
+  <text x="480" y="128" text-anchor="middle" font-size="14" font-weight="700" fill="#dc2626">20XX</text>
+  <text x="480" y="180" text-anchor="middle" font-size="13.5" font-weight="700" fill="#7f1d1d">CRQC 등장</text>
+  <circle cx="700" cy="150" r="9" fill="#dc2626" stroke="#dc2626" stroke-width="2"/>
+  <text x="700" y="128" text-anchor="middle" font-size="14" font-weight="700" fill="#dc2626">20XX + α</text>
+  <text x="700" y="180" text-anchor="middle" font-size="13.5" font-weight="700" fill="#7f1d1d">해독</text>
+  <rect x="90" y="205" width="610" height="30" rx="4" fill="#fefce8" stroke="#ca8a04" stroke-width="1.5"/>
+  <text x="395" y="225" text-anchor="middle" font-size="13" font-weight="700" fill="#713f12">데이터가 비밀로 남아야 하는 기간 (보호 필요기간)</text>
+  <rect x="90" y="60" width="390" height="30" rx="4" fill="#e2e8f0" stroke="#475569" stroke-width="1.2"/>
+  <text x="285" y="80" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">공격자는 암호문을 저장해 두고 기다린다</text>
+  <text x="430" y="270" text-anchor="middle" font-size="13.5" font-weight="700" fill="#dc2626">보호 필요기간이 CRQC 등장 시점을 넘는 데이터는 오늘 이미 위험하다</text>
+</svg>

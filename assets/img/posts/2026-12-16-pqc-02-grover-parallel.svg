@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 320" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="320" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">기계 P대로 나누어 탐색할 때 걸리는 시간 (탐색 공간 N)</text>
+  <rect x="20" y="60" width="400" height="230" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <rect x="440" y="60" width="400" height="230" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="220" y="90" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">고전 전수조사</text>
+  <text x="640" y="90" text-anchor="middle" font-size="15" font-weight="700" fill="#4c1d95">그로버 탐색</text>
+  <rect x="50" y="110" width="74" height="34" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="87" y="132" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">N/P</text>
+  <rect x="470" y="110" width="74" height="34" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.2"/>
+  <text x="507" y="132" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4c1d95">√(N/P)</text>
+  <rect x="138" y="110" width="74" height="34" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="175" y="132" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">N/P</text>
+  <rect x="558" y="110" width="74" height="34" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.2"/>
+  <text x="595" y="132" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4c1d95">√(N/P)</text>
+  <rect x="226" y="110" width="74" height="34" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="263" y="132" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">N/P</text>
+  <rect x="646" y="110" width="74" height="34" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.2"/>
+  <text x="683" y="132" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4c1d95">√(N/P)</text>
+  <rect x="314" y="110" width="74" height="34" rx="4" fill="#eff6ff" stroke="#2563eb" stroke-width="1.2"/>
+  <text x="351" y="132" text-anchor="middle" font-size="13" font-weight="700" fill="#1e3a8a">N/P</text>
+  <rect x="734" y="110" width="74" height="34" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.2"/>
+  <text x="771" y="132" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4c1d95">√(N/P)</text>
+  <text x="220" y="180" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a8a">기계당 시간: N/P</text>
+  <text x="220" y="206" text-anchor="middle" font-size="14" font-weight="700" fill="#2563eb">P배 빨라진다</text>
+  <text x="220" y="250" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e3a8a">총 작업량 N (변하지 않음)</text>
+  <text x="640" y="180" text-anchor="middle" font-size="14" font-weight="700" fill="#4c1d95">기계당 시간: √(N/P) = √N / √P</text>
+  <text x="640" y="206" text-anchor="middle" font-size="14" font-weight="700" fill="#dc2626">√P배만 빨라진다</text>
+  <text x="640" y="250" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#4c1d95">총 작업량 P·√(N/P) = √(NP) (늘어남)</text>
+  <text x="430" y="312" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7f1d1d">그로버 탐색은 병렬화 효율이 나빠, 대칭키에 대한 실제 위협은 이론값(키 길이 절반)보다 작다</text>
+</svg>

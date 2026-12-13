@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 290" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="290" fill="#ffffff"/>
+  <line x1="170" y1="230" x2="820" y2="230" stroke="#475569" stroke-width="2"/>
+  <text x="170" y="252" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">오늘</text>
+  <line x1="560" y1="50" x2="560" y2="235" stroke="#dc2626" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="560" y="252" text-anchor="middle" font-size="13" font-weight="700" fill="#dc2626">CRQC 등장</text>
+  <text x="150" y="98" text-anchor="end" font-size="15" font-weight="700" fill="#1e293b">키 설정</text>
+  <text x="150" y="118" text-anchor="end" font-size="12" font-weight="normal" fill="#1e293b">(기밀성)</text>
+  <rect x="170" y="78" width="650" height="40" rx="4" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+  <text x="365.0" y="103" text-anchor="middle" font-size="13" font-weight="700" fill="#7f1d1d">오늘 수집된 통신이 나중에 해독된다 (HNDL)</text>
+  <text x="150" y="178" text-anchor="end" font-size="15" font-weight="700" fill="#1e293b">전자서명</text>
+  <text x="150" y="198" text-anchor="end" font-size="12" font-weight="normal" fill="#1e293b">(인증·무결성)</text>
+  <rect x="170" y="158" width="390" height="40" rx="4" fill="#dcfce7" stroke="#059669" stroke-width="2"/>
+  <text x="365.0" y="183" text-anchor="middle" font-size="13" font-weight="700" fill="#064e3b">아직 위조할 수 없다</text>
+  <rect x="560" y="158" width="260" height="40" rx="4" fill="#fecaca" stroke="#dc2626" stroke-width="2"/>
+  <text x="690.0" y="183" text-anchor="middle" font-size="13" font-weight="700" fill="#7f1d1d">그 순간부터 위조 가능</text>
+  <text x="430" y="280" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4c1d95">키 설정은 지금부터, 서명은 CRQC 전까지 바꾸면 된다 — 단, 오래 쓰는 루트 인증서·펌웨어 서명은 예외</text>
+</svg>

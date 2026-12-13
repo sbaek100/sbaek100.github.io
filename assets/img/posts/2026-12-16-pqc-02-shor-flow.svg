@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="330" fill="#ffffff"/>
+  <rect x="15" y="110" width="125" height="80" rx="8" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="77.5" y="146.1" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">① 정수 N</text>
+  <text x="77.5" y="167.9" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#1e293b">인수분해할 수</text>
+  <rect x="155" y="110" width="125" height="80" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="217.5" y="146.1" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">② a 선택</text>
+  <text x="217.5" y="167.9" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#1e3a8a">1 &lt; a &lt; N, gcd 확인</text>
+  <line x1="142" y1="150" x2="153" y2="150" stroke="#475569" stroke-width="1.8" marker-end="url(#a_gray)"/>
+  <rect x="295" y="110" width="125" height="80" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="3"/>
+  <text x="357.5" y="146.1" text-anchor="middle" font-size="15" font-weight="700" fill="#4c1d95">③ 주기 r 찾기</text>
+  <text x="357.5" y="167.9" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#4c1d95">aˣ mod N의 주기</text>
+  <line x1="282" y1="150" x2="293" y2="150" stroke="#475569" stroke-width="1.8" marker-end="url(#a_gray)"/>
+  <rect x="435" y="110" width="125" height="80" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="497.5" y="146.1" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">④ r 검사</text>
+  <text x="497.5" y="167.9" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#1e3a8a">r 짝수, a^(r/2) ≠ −1</text>
+  <line x1="422" y1="150" x2="433" y2="150" stroke="#475569" stroke-width="1.8" marker-end="url(#a_gray)"/>
+  <rect x="575" y="110" width="125" height="80" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="637.5" y="146.1" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">⑤ gcd 계산</text>
+  <text x="637.5" y="167.9" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#1e3a8a">gcd(a^(r/2) ± 1, N)</text>
+  <line x1="562" y1="150" x2="573" y2="150" stroke="#475569" stroke-width="1.8" marker-end="url(#a_gray)"/>
+  <rect x="715" y="110" width="125" height="80" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="777.5" y="146.1" text-anchor="middle" font-size="15" font-weight="700" fill="#064e3b">⑥ p, q</text>
+  <text x="777.5" y="167.9" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#064e3b">인수 획득</text>
+  <line x1="702" y1="150" x2="713" y2="150" stroke="#475569" stroke-width="1.8" marker-end="url(#a_gray)"/>
+  <rect x="288" y="60" width="145" height="150" rx="10" fill="none" stroke="#7c3aed" stroke-width="1.5" stroke-dasharray="7 5"/>
+  <text x="360" y="52" text-anchor="middle" font-size="13" font-weight="700" fill="#7c3aed">양자컴퓨터가 하는 일</text>
+  <text x="360" y="82" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#4c1d95">양자 푸리에 변환(QFT)으로</text>
+  <text x="360" y="99" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#4c1d95">주기를 빠르게 찾는다</text>
+  <text x="430" y="290" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">나머지 단계는 모두 고전 컴퓨터로 수행하는 단순한 정수 연산이다</text>
+  <path d="M 640 190 C 640 255, 300 255, 290 192" fill="none" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="6 5" marker-end="url(#a_red)"/>
+  <text x="520" y="270" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">실패하면 다른 a로 다시</text>
+</svg>
