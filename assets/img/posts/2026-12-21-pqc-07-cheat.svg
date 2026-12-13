@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 340" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="340" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">비밀키 없이 속이려는 증명자의 성공률 (schnorr_id.py 실측, 20,000번)</text>
+  <line x1="120" y1="280" x2="800" y2="280" stroke="#475569" stroke-width="1.5"/>
+  <line x1="120" y1="280" x2="120" y2="60" stroke="#475569" stroke-width="1.5"/>
+  <text x="110" y="284.0" text-anchor="end" font-size="12" font-weight="normal" fill="#475569">0%</text>
+  <text x="110" y="179.0" text-anchor="end" font-size="12" font-weight="normal" fill="#475569">25%</text>
+  <line x1="120" y1="175.0" x2="800" y2="175.0" stroke="#475569" stroke-width="0.6" stroke-dasharray="6 5"/>
+  <text x="110" y="74.0" text-anchor="end" font-size="12" font-weight="normal" fill="#475569">50%</text>
+  <line x1="120" y1="70.0" x2="800" y2="70.0" stroke="#475569" stroke-width="0.6" stroke-dasharray="6 5"/>
+  <rect x="190" y="70.7" width="60" height="209.3" rx="3" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <rect x="260" y="70.0" width="60" height="210.0" rx="3" fill="#f8fafc" stroke="#475569" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="220" y="62.7" text-anchor="middle" font-size="13" font-weight="700" fill="#7f1d1d">49.84%</text>
+  <text x="290" y="62.0" text-anchor="middle" font-size="12" font-weight="normal" fill="#475569">50.00%</text>
+  <text x="255" y="302" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">챌린지 2가지</text>
+  <rect x="410" y="254.3" width="60" height="25.7" rx="3" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <rect x="480" y="253.8" width="60" height="26.2" rx="3" fill="#f8fafc" stroke="#475569" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="440" y="246.3" text-anchor="middle" font-size="13" font-weight="700" fill="#7f1d1d">6.12%</text>
+  <text x="510" y="245.8" text-anchor="middle" font-size="12" font-weight="normal" fill="#475569">6.25%</text>
+  <text x="475" y="302" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">챌린지 16가지</text>
+  <rect x="630" y="279.7" width="60" height="1.5" rx="3" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <rect x="700" y="279.6" width="60" height="1.5" rx="3" fill="#f8fafc" stroke="#475569" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="660" y="271.7" text-anchor="middle" font-size="13" font-weight="700" fill="#7f1d1d">0.07%</text>
+  <text x="730" y="271.6" text-anchor="middle" font-size="12" font-weight="normal" fill="#475569">0.10%</text>
+  <text x="695" y="302" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">챌린지 1,019가지</text>
+  <rect x="600" y="50" width="14" height="14" rx="2" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="620" y="62" text-anchor="start" font-size="12.5" font-weight="normal" fill="#1e293b">실측</text>
+  <rect x="670" y="50" width="14" height="14" rx="2" fill="#f8fafc" stroke="#475569" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="690" y="62" text-anchor="start" font-size="12.5" font-weight="normal" fill="#1e293b">이론값 1/(챌린지 수)</text>
+  <text x="430" y="330" text-anchor="middle" font-size="12.5" font-weight="700" fill="#334155">실제 슈노르 식별은 챌린지가 q가지(256비트)이므로 속일 확률은 2⁻²⁵⁶ 수준이다</text>
+</svg>

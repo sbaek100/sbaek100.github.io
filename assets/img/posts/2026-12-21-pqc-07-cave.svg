@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="400" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">영지식 증명의 비유: 고리 모양 동굴과 비밀의 문</text>
+  <circle cx="220" cy="200" r="110" fill="none" stroke="#94a3b8" stroke-width="34"/>
+  <circle cx="220" cy="200" r="110" fill="none" stroke="#f8fafc" stroke-width="26"/>
+  <rect x="214" y="288" width="12" height="44" rx="2" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="220" y="354" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7f1d1d">비밀의 문 (암호를 알아야 통과)</text>
+  <rect x="207" y="20" width="26" height="56" fill="#f8fafc" stroke="#94a3b8" stroke-width="3"/>
+  <text x="220" y="14" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e293b">입구</text>
+  <text x="80" y="205" text-anchor="middle" font-size="18" font-weight="700" fill="#2563eb">A</text>
+  <text x="360" y="205" text-anchor="middle" font-size="18" font-weight="700" fill="#059669">B</text>
+  <circle cx="290" cy="282" r="11" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="290" y="287" text-anchor="middle" font-size="12" font-weight="700" fill="#4c1d95">P</text>
+  <circle cx="268" cy="50" r="11" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="268" y="55" text-anchor="middle" font-size="12" font-weight="700" fill="#713f12">V</text>
+  <rect x="420" y="60" width="410" height="100" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="625.0" y="96.2" text-anchor="middle" font-size="15" font-weight="700" fill="#4c1d95">① 증명자 P가 A나 B 쪽으로 들어간다</text>
+  <text x="625.0" y="118.0" text-anchor="middle" font-size="13" font-weight="normal" fill="#4c1d95">검증자 V는 입구 밖에 있어 어느 쪽인지 모른다</text>
+  <text x="625.0" y="136.8" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#4c1d95">(= 커밋: 먼저 하나를 정해 둔다)</text>
+  <rect x="420" y="172" width="410" height="80" rx="10" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="625.0" y="207.4" text-anchor="middle" font-size="15" font-weight="700" fill="#713f12">② V가 'A로 나와라'라고 외친다</text>
+  <text x="625.0" y="229.1" text-anchor="middle" font-size="13" font-weight="normal" fill="#713f12">어느 쪽을 외칠지는 동전으로 정한다 (= 챌린지)</text>
+  <rect x="420" y="264" width="410" height="110" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="625.0" y="295.5" text-anchor="middle" font-size="15" font-weight="700" fill="#064e3b">③ P가 말한 쪽으로 나온다 (= 응답)</text>
+  <text x="625.0" y="317.3" text-anchor="middle" font-size="13" font-weight="700" fill="#064e3b">암호를 알면 문을 지나 언제나 성공</text>
+  <text x="625.0" y="336.1" text-anchor="middle" font-size="13" font-weight="normal" fill="#064e3b">모르면 들어간 쪽을 맞힌 경우만 성공: 1/2</text>
+  <text x="625.0" y="355.0" text-anchor="middle" font-size="13" font-weight="normal" fill="#064e3b">20번 반복하면 속일 확률 (1/2)²⁰ ≈ 100만분의 1</text>
+  <text x="430" y="392" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">V는 P가 암호를 안다는 사실을 확신하게 되지만, 암호 자체는 전혀 알지 못한다</text>
+</svg>

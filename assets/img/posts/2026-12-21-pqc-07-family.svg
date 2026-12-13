@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 370" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="370" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">피아트-샤미르 계보: 이산로그에서 격자로</text>
+  <text x="620" y="58" text-anchor="middle" font-size="13" font-weight="700" fill="#ca8a04">이산로그 계열: 양자컴퓨터에 취약</text>
+  <rect x="30" y="100" width="180" height="60" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="120.0" y="125.6" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">피아트-샤미르</text>
+  <text x="120.0" y="147.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e293b">1986</text>
+  <rect x="250" y="100" width="180" height="60" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="340.0" y="125.6" text-anchor="middle" font-size="15" font-weight="700" fill="#4c1d95">슈노르 서명</text>
+  <text x="340.0" y="147.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#4c1d95">1989</text>
+  <rect x="520" y="70" width="220" height="32" rx="6" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="630.0" y="90.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#713f12">DSA·ECDSA (1990년대)</text>
+  <line x1="432" y1="130" x2="518" y2="86" stroke="#475569" stroke-width="1.8" marker-end="url(#a_gray)"/>
+  <rect x="520" y="110" width="220" height="32" rx="6" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="630.0" y="130.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#713f12">EdDSA (2011)</text>
+  <line x1="432" y1="130" x2="518" y2="126" stroke="#475569" stroke-width="1.8" marker-end="url(#a_gray)"/>
+  <rect x="520" y="150" width="220" height="32" rx="6" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="630.0" y="170.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#713f12">비트코인 BIP340 (2021)</text>
+  <line x1="432" y1="130" x2="518" y2="166" stroke="#475569" stroke-width="1.8" marker-end="url(#a_gray)"/>
+  <line x1="212" y1="130" x2="248" y2="130" stroke="#475569" stroke-width="2" marker-end="url(#a_gray)"/>
+  <text x="560" y="222" text-anchor="middle" font-size="13" font-weight="700" fill="#2563eb">격자 계열 (08편)</text>
+  <rect x="250" y="240" width="180" height="60" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="340.0" y="265.6" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">Fiat-Shamir</text>
+  <text x="340.0" y="287.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e3a8a">with Aborts (2009)</text>
+  <rect x="470" y="240" width="170" height="60" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="555.0" y="265.6" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">Dilithium</text>
+  <text x="555.0" y="287.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e3a8a">(2017)</text>
+  <rect x="660" y="240" width="170" height="60" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="745.0" y="265.6" text-anchor="middle" font-size="15" font-weight="700" fill="#064e3b">ML-DSA</text>
+  <text x="745.0" y="287.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#064e3b">FIPS 204 (2024)</text>
+  <path d="M 120 162 C 120 270, 190 270, 248 270" fill="none" stroke="#475569" stroke-width="2" marker-end="url(#a_gray)"/>
+  <line x1="432" y1="270" x2="468" y2="270" stroke="#475569" stroke-width="2" marker-end="url(#a_gray)"/>
+  <line x1="642" y1="270" x2="658" y2="270" stroke="#475569" stroke-width="2" marker-end="url(#a_gray)"/>
+  <text x="430" y="345" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">같은 '커밋 → 챌린지 → 응답' 구조 위에서, 바탕 문제만 이산로그에서 격자로 바뀌었다</text>
+</svg>

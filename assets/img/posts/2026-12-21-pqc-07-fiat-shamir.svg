@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="330" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">피아트-샤미르 변환: 검증자의 동전 던지기를 해시 함수로 바꾼다</text>
+  <rect x="30" y="55" width="390" height="175" rx="10" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="225.0" y="108.8" text-anchor="middle" font-size="15" font-weight="700" fill="#713f12">대화형 식별 (1.2절)</text>
+  <text x="225.0" y="130.5" text-anchor="middle" font-size="13.5" font-weight="normal" fill="#713f12">증명자 → t → 검증자</text>
+  <text x="225.0" y="150.1" text-anchor="middle" font-size="13.5" font-weight="700" fill="#713f12">검증자 → c(무작위) → 증명자</text>
+  <text x="225.0" y="169.7" text-anchor="middle" font-size="13.5" font-weight="normal" fill="#713f12">증명자 → s → 검증자</text>
+  <text x="225.0" y="189.2" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#713f12">검증자가 그 자리에 있어야 한다</text>
+  <rect x="440" y="55" width="390" height="175" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="635.0" y="108.4" text-anchor="middle" font-size="15" font-weight="700" fill="#064e3b">비대화형 서명</text>
+  <text x="635.0" y="130.2" text-anchor="middle" font-size="13.5" font-weight="normal" fill="#064e3b" font-family="Consolas,'D2Coding',monospace">t = gᵏ</text>
+  <text x="635.0" y="149.7" text-anchor="middle" font-size="14" font-weight="700" fill="#064e3b">e = H(t ‖ 메시지)</text>
+  <text x="635.0" y="170.0" text-anchor="middle" font-size="13.5" font-weight="normal" fill="#064e3b">s = k + e·x  → 서명 (e, s)</text>
+  <text x="635.0" y="189.6" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#064e3b">누구나 나중에 혼자 검증할 수 있다</text>
+  <line x1="422" y1="142" x2="438" y2="142" stroke="#475569" stroke-width="2.5" marker-end="url(#a_gray)"/>
+  <rect x="30" y="250" width="800" height="60" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="430.0" y="275.4" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e293b">해시 출력은 t를 정한 뒤에야 알 수 있으므로 '미리 알 수 없는 챌린지' 역할을 한다</text>
+  <text x="430.0" y="295.0" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e293b">메시지를 해시에 함께 넣어 서명이 그 메시지에 묶인다 (피아트·샤미르, 1986)</text>
+</svg>
