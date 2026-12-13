@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="330" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">반복문 안의 검사: 무엇이 작아야 하는가</text>
+  <rect x="30" y="55" width="188" height="175" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="124.0" y="113.8" text-anchor="middle" font-size="15" font-weight="700" fill="#4c1d95">① z의 계수</text>
+  <text x="124.0" y="135.6" text-anchor="middle" font-size="15" font-weight="700" fill="#4c1d95" font-family="Consolas,'D2Coding',monospace">&lt; γ₁ − β</text>
+  <text x="124.0" y="157.3" text-anchor="middle" font-size="6" font-weight="normal" fill="#4c1d95"></text>
+  <text x="124.0" y="166.0" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#4c1d95">비밀 s₁이 드러나지 않게</text>
+  <text x="124.0" y="184.2" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#4c1d95">(2.1절 거부 샘플링)</text>
+  <rect x="232" y="55" width="188" height="175" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="326.0" y="113.8" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">② w − c·s₂의 아랫자리</text>
+  <text x="326.0" y="135.6" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a" font-family="Consolas,'D2Coding',monospace">&lt; γ₂ − β</text>
+  <text x="326.0" y="157.3" text-anchor="middle" font-size="6" font-weight="normal" fill="#1e3a8a"></text>
+  <text x="326.0" y="166.0" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e3a8a">검증자가 같은 w₁을</text>
+  <text x="326.0" y="184.2" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e3a8a">다시 얻을 수 있게</text>
+  <rect x="434" y="55" width="188" height="175" rx="10" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="528.0" y="113.8" text-anchor="middle" font-size="15" font-weight="700" fill="#713f12">③ c·t₀의 계수</text>
+  <text x="528.0" y="135.6" text-anchor="middle" font-size="15" font-weight="700" fill="#713f12" font-family="Consolas,'D2Coding',monospace">&lt; γ₂</text>
+  <text x="528.0" y="157.3" text-anchor="middle" font-size="6" font-weight="normal" fill="#713f12"></text>
+  <text x="528.0" y="166.0" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#713f12">잘라 낸 t₀의 영향이</text>
+  <text x="528.0" y="184.2" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#713f12">힌트로 보정될 만큼 작게</text>
+  <rect x="636" y="55" width="188" height="175" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="730.0" y="113.8" text-anchor="middle" font-size="15" font-weight="700" fill="#064e3b">④ 힌트의 1 개수</text>
+  <text x="730.0" y="135.6" text-anchor="middle" font-size="15" font-weight="700" fill="#064e3b" font-family="Consolas,'D2Coding',monospace">≤ ω</text>
+  <text x="730.0" y="157.3" text-anchor="middle" font-size="6" font-weight="normal" fill="#064e3b"></text>
+  <text x="730.0" y="166.0" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#064e3b">서명 크기를</text>
+  <text x="730.0" y="184.2" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#064e3b">일정하게 유지하게</text>
+  <rect x="30" y="250" width="800" height="60" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="430.0" y="275.4" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e293b">하나라도 어기면 그 시도를 버리고 새 마스크 y로 처음부터 다시 한다</text>
+  <text x="430.0" y="295.0" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e293b">평균 시도 횟수 ≈ 1 / (첫째 검사 통과 확률 × 둘째 검사 통과 확률) (2.3절 참고 상자)</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 380" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="380" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">ML-DSA 서명 한 번에 몇 번 시도하는가 (mldsa_loop.py, 각 500번)</text>
+  <line x1="80" y1="300" x2="830" y2="300" stroke="#475569" stroke-width="1.5"/>
+  <text x="72" y="304.0" text-anchor="end" font-size="11.5" font-weight="normal" fill="#475569">0</text>
+  <text x="72" y="212.33333333333331" text-anchor="end" font-size="11.5" font-weight="normal" fill="#475569">50</text>
+  <line x1="80" y1="208.33333333333331" x2="830" y2="208.33333333333331" stroke="#475569" stroke-width="0.5" stroke-dasharray="6 5"/>
+  <text x="72" y="120.66666666666666" text-anchor="end" font-size="11.5" font-weight="normal" fill="#475569">100</text>
+  <line x1="80" y1="116.66666666666666" x2="830" y2="116.66666666666666" stroke="#475569" stroke-width="0.5" stroke-dasharray="6 5"/>
+  <text x="40" y="190.0" text-anchor="middle" font-size="12" font-weight="normal" fill="#475569">횟수</text>
+  <text x="120" y="318" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e293b">1</text>
+  <rect x="90" y="91.0" width="18" height="209.0" rx="2" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+  <rect x="110" y="111.2" width="18" height="188.8" rx="2" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1"/>
+  <rect x="130" y="91.0" width="18" height="209.0" rx="2" fill="#ecfdf5" stroke="#059669" stroke-width="1"/>
+  <text x="194" y="318" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e293b">2</text>
+  <rect x="164" y="131.3" width="18" height="168.7" rx="2" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+  <rect x="184" y="153.3" width="18" height="146.7" rx="2" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1"/>
+  <rect x="204" y="140.5" width="18" height="159.5" rx="2" fill="#ecfdf5" stroke="#059669" stroke-width="1"/>
+  <text x="268" y="318" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e293b">3</text>
+  <rect x="238" y="186.3" width="18" height="113.7" rx="2" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+  <rect x="258" y="180.8" width="18" height="119.2" rx="2" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1"/>
+  <rect x="278" y="144.2" width="18" height="155.8" rx="2" fill="#ecfdf5" stroke="#059669" stroke-width="1"/>
+  <text x="342" y="318" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e293b">4</text>
+  <rect x="312" y="197.3" width="18" height="102.7" rx="2" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+  <rect x="332" y="208.3" width="18" height="91.7" rx="2" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1"/>
+  <rect x="352" y="175.3" width="18" height="124.7" rx="2" fill="#ecfdf5" stroke="#059669" stroke-width="1"/>
+  <text x="416" y="318" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e293b">5</text>
+  <rect x="386" y="221.2" width="18" height="78.8" rx="2" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+  <rect x="406" y="250.5" width="18" height="49.5" rx="2" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1"/>
+  <rect x="426" y="224.8" width="18" height="75.2" rx="2" fill="#ecfdf5" stroke="#059669" stroke-width="1"/>
+  <text x="490" y="318" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e293b">6</text>
+  <rect x="460" y="243.2" width="18" height="56.8" rx="2" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+  <rect x="480" y="234.0" width="18" height="66.0" rx="2" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1"/>
+  <rect x="500" y="257.8" width="18" height="42.2" rx="2" fill="#ecfdf5" stroke="#059669" stroke-width="1"/>
+  <text x="564" y="318" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e293b">7</text>
+  <rect x="534" y="252.3" width="18" height="47.7" rx="2" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+  <rect x="554" y="254.2" width="18" height="45.8" rx="2" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1"/>
+  <rect x="574" y="270.7" width="18" height="29.3" rx="2" fill="#ecfdf5" stroke="#059669" stroke-width="1"/>
+  <text x="638" y="318" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e293b">8</text>
+  <rect x="608" y="256.0" width="18" height="44.0" rx="2" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+  <rect x="628" y="256.0" width="18" height="44.0" rx="2" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1"/>
+  <rect x="648" y="263.3" width="18" height="36.7" rx="2" fill="#ecfdf5" stroke="#059669" stroke-width="1"/>
+  <text x="712" y="318" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e293b">9</text>
+  <rect x="682" y="263.3" width="18" height="36.7" rx="2" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+  <rect x="702" y="267.0" width="18" height="33.0" rx="2" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1"/>
+  <rect x="722" y="289.0" width="18" height="11.0" rx="2" fill="#ecfdf5" stroke="#059669" stroke-width="1"/>
+  <text x="786" y="318" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e293b">10+</text>
+  <rect x="756" y="241.3" width="18" height="58.7" rx="2" fill="#eff6ff" stroke="#2563eb" stroke-width="1"/>
+  <rect x="776" y="168.0" width="18" height="132.0" rx="2" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1"/>
+  <rect x="796" y="226.7" width="18" height="73.3" rx="2" fill="#ecfdf5" stroke="#059669" stroke-width="1"/>
+  <text x="455" y="338" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#475569">서명 하나를 만드는 데 걸린 시도 횟수</text>
+  <rect x="500" y="40" width="14" height="14" rx="2" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="520" y="52" text-anchor="start" font-size="12.5" font-weight="normal" fill="#1e293b">ML-DSA-44: 평균 4.15회 (FIPS 204 기대값 4.25회)</text>
+  <rect x="500" y="62" width="14" height="14" rx="2" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="520" y="74" text-anchor="start" font-size="12.5" font-weight="normal" fill="#1e293b">ML-DSA-65: 평균 5.11회 (FIPS 204 기대값 5.1회)</text>
+  <rect x="500" y="84" width="14" height="14" rx="2" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="520" y="96" text-anchor="start" font-size="12.5" font-weight="normal" fill="#1e293b">ML-DSA-87: 평균 4.02회 (FIPS 204 기대값 3.85회)</text>
+  <text x="430" y="372" text-anchor="middle" font-size="12.5" font-weight="700" fill="#334155">첫 시도에 끝나는 경우는 약 21~23%뿐이고, 드물게 20번 이상 걸리기도 한다(최대 48회)</text>
+</svg>

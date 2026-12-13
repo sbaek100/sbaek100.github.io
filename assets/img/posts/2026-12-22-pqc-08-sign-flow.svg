@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 460" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="460" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">ML-DSA 서명: 조건을 만족할 때까지 다시 시도하는 반복문</text>
+  <rect x="130" y="50" width="480" height="52" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="370.0" y="71.6" text-anchor="middle" font-size="15" font-weight="700" fill="#4c1d95">① 마스크 y를 새로 뽑는다</text>
+  <text x="370.0" y="93.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#4c1d95">계수가 ±γ₁ 안의 다항식 l개</text>
+  <rect x="130" y="116" width="480" height="52" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="370.0" y="137.6" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">② w = A·y,  w₁ = HighBits(w)</text>
+  <text x="370.0" y="159.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e3a8a">커밋 (슈노르의 t = gᵏ)</text>
+  <line x1="370" y1="103" x2="370" y2="115" stroke="#475569" stroke-width="2" marker-end="url(#a_gray)"/>
+  <rect x="130" y="182" width="480" height="52" rx="8" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="370.0" y="203.6" text-anchor="middle" font-size="15" font-weight="700" fill="#713f12">③ c̃ = H(μ ‖ w₁) → 챌린지 c</text>
+  <text x="370.0" y="225.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#713f12">±1이 τ개뿐인 작은 다항식</text>
+  <line x1="370" y1="169" x2="370" y2="181" stroke="#475569" stroke-width="2" marker-end="url(#a_gray)"/>
+  <rect x="130" y="248" width="480" height="52" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="370.0" y="269.6" text-anchor="middle" font-size="15" font-weight="700" fill="#4c1d95">④ z = y + c·s₁</text>
+  <text x="370.0" y="291.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#4c1d95">응답 (슈노르의 s = k + e·x)</text>
+  <line x1="370" y1="235" x2="370" y2="247" stroke="#475569" stroke-width="2" marker-end="url(#a_gray)"/>
+  <rect x="130" y="314" width="480" height="52" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="370.0" y="335.6" text-anchor="middle" font-size="15" font-weight="700" fill="#7f1d1d">⑤ 검사: z와 아랫자리가 충분히 작은가?</text>
+  <text x="370.0" y="357.4" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#7f1d1d">하나라도 크면 → ①로 돌아간다</text>
+  <line x1="370" y1="301" x2="370" y2="313" stroke="#475569" stroke-width="2" marker-end="url(#a_gray)"/>
+  <rect x="130" y="380" width="480" height="52" rx="8" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="370.0" y="411.2" text-anchor="middle" font-size="15" font-weight="700" fill="#064e3b">⑥ 서명 = (c̃, z, 힌트 h)</text>
+  <line x1="370" y1="367" x2="370" y2="379" stroke="#475569" stroke-width="2" marker-end="url(#a_gray)"/>
+  <path d="M 612 340 C 760 340, 760 76, 614 76" fill="none" stroke="#dc2626" stroke-width="2.5" marker-end="url(#a_red)"/>
+  <text x="780" y="210" text-anchor="middle" font-size="15" font-weight="700" fill="#dc2626">거부</text>
+  <text x="780" y="230" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#7f1d1d">(평균 3.85~</text>
+  <text x="780" y="248" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#7f1d1d">5.1번 반복)</text>
+</svg>

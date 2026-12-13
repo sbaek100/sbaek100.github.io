@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 450" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="450" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">슈노르 서명과 ML-DSA의 대응 관계</text>
+  <text x="110" y="72" text-anchor="middle" font-size="13.5" font-weight="700" fill="#334155"></text>
+  <text x="360" y="72" text-anchor="middle" font-size="14" font-weight="700" fill="#713f12">슈노르 서명 (07편)</text>
+  <text x="650" y="72" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a8a">ML-DSA (FIPS 204)</text>
+  <rect x="30" y="90" width="800" height="36" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="1"/>
+  <text x="110" y="114" text-anchor="middle" font-size="13.5" font-weight="700" fill="#334155">바탕 문제</text>
+  <text x="360" y="114" text-anchor="middle" font-size="13.5" font-weight="normal" fill="#1e293b">이산로그: y = gˣ</text>
+  <text x="650" y="114" text-anchor="middle" font-size="13.5" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">Module-LWE·SIS: t = A·s₁ + s₂</text>
+  <rect x="30" y="132" width="800" height="36" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1"/>
+  <text x="110" y="156" text-anchor="middle" font-size="13.5" font-weight="700" fill="#334155">비밀키</text>
+  <text x="360" y="156" text-anchor="middle" font-size="13.5" font-weight="normal" fill="#1e293b">정수 x</text>
+  <text x="650" y="156" text-anchor="middle" font-size="13.5" font-weight="normal" fill="#1e293b">작은 다항식 벡터 s₁, s₂</text>
+  <rect x="30" y="174" width="800" height="36" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="1"/>
+  <text x="110" y="198" text-anchor="middle" font-size="13.5" font-weight="700" fill="#334155">커밋</text>
+  <text x="360" y="198" text-anchor="middle" font-size="13.5" font-weight="normal" fill="#1e293b">t = gᵏ  (k 무작위)</text>
+  <text x="650" y="198" text-anchor="middle" font-size="13.5" font-weight="normal" fill="#1e293b">w₁ = HighBits(A·y)  (y 작은 마스크)</text>
+  <rect x="30" y="216" width="800" height="36" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1"/>
+  <text x="110" y="240" text-anchor="middle" font-size="13.5" font-weight="700" fill="#334155">챌린지</text>
+  <text x="360" y="240" text-anchor="middle" font-size="13.5" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">e = H(t ‖ m)</text>
+  <text x="650" y="240" text-anchor="middle" font-size="13.5" font-weight="normal" fill="#1e293b">c̃ = H(μ ‖ w₁) → c (±1이 τ개)</text>
+  <rect x="30" y="258" width="800" height="36" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="1"/>
+  <text x="110" y="282" text-anchor="middle" font-size="13.5" font-weight="700" fill="#334155">응답</text>
+  <text x="360" y="282" text-anchor="middle" font-size="13.5" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">s = k + e·x  mod q</text>
+  <text x="650" y="282" text-anchor="middle" font-size="13.5" font-weight="normal" fill="#1e293b">z = y + c·s₁  (mod 하지 않음)</text>
+  <rect x="30" y="300" width="800" height="36" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1"/>
+  <text x="110" y="324" text-anchor="middle" font-size="13.5" font-weight="700" fill="#334155">가림막</text>
+  <text x="360" y="324" text-anchor="middle" font-size="13.5" font-weight="normal" fill="#1e293b">k가 x를 완벽히 가림</text>
+  <text x="650" y="324" text-anchor="middle" font-size="13.5" font-weight="normal" fill="#1e293b">y가 덜 가림 → 거부 샘플링 필요</text>
+  <rect x="30" y="342" width="800" height="36" rx="4" fill="#f8fafc" stroke="#475569" stroke-width="1"/>
+  <text x="110" y="366" text-anchor="middle" font-size="13.5" font-weight="700" fill="#334155">검증</text>
+  <text x="360" y="366" text-anchor="middle" font-size="13.5" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">H(gˢ·y⁻ᵉ ‖ m) = e ?</text>
+  <text x="650" y="366" text-anchor="middle" font-size="13.5" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">H(μ ‖ HighBits(A·z − c·t)) = c̃ ?</text>
+  <rect x="30" y="384" width="800" height="36" rx="4" fill="#ffffff" stroke="#475569" stroke-width="1"/>
+  <text x="110" y="408" text-anchor="middle" font-size="13.5" font-weight="700" fill="#334155">서명 크기</text>
+  <text x="360" y="408" text-anchor="middle" font-size="13.5" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">64 B</text>
+  <text x="650" y="408" text-anchor="middle" font-size="13.5" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">2,420 ~ 4,627 B</text>
+  <rect x="472" y="300" width="356" height="36" rx="4" fill="none" stroke="#dc2626" stroke-width="2"/>
+  <text x="430" y="442" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">구조는 같고, 바탕 문제와 '가림막이 완벽하지 않다'는 점이 다르다</text>
+</svg>
