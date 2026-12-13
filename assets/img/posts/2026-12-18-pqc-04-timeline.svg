@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="400" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">공개키 암호와 양자내성암호의 50년</text>
+  <line x1="40" y1="200" x2="820" y2="200" stroke="#475569" stroke-width="3"/>
+  <line x1="40.0" y1="195" x2="40.0" y2="205" stroke="#475569" stroke-width="1.5"/>
+  <text x="40.0" y="222" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#334155">1975</text>
+  <line x1="115.0" y1="195" x2="115.0" y2="205" stroke="#475569" stroke-width="1.5"/>
+  <text x="115.0" y="222" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#334155">1980</text>
+  <line x1="190.0" y1="195" x2="190.0" y2="205" stroke="#475569" stroke-width="1.5"/>
+  <text x="190.0" y="222" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#334155">1985</text>
+  <line x1="265.0" y1="195" x2="265.0" y2="205" stroke="#475569" stroke-width="1.5"/>
+  <text x="265.0" y="222" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#334155">1990</text>
+  <line x1="340.0" y1="195" x2="340.0" y2="205" stroke="#475569" stroke-width="1.5"/>
+  <text x="340.0" y="222" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#334155">1995</text>
+  <line x1="415.0" y1="195" x2="415.0" y2="205" stroke="#475569" stroke-width="1.5"/>
+  <text x="415.0" y="222" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#334155">2000</text>
+  <line x1="490.0" y1="195" x2="490.0" y2="205" stroke="#475569" stroke-width="1.5"/>
+  <text x="490.0" y="222" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#334155">2005</text>
+  <line x1="565.0" y1="195" x2="565.0" y2="205" stroke="#475569" stroke-width="1.5"/>
+  <text x="565.0" y="222" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#334155">2010</text>
+  <line x1="640.0" y1="195" x2="640.0" y2="205" stroke="#475569" stroke-width="1.5"/>
+  <text x="640.0" y="222" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#334155">2015</text>
+  <line x1="715.0" y1="195" x2="715.0" y2="205" stroke="#475569" stroke-width="1.5"/>
+  <text x="715.0" y="222" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#334155">2020</text>
+  <line x1="790.0" y1="195" x2="790.0" y2="205" stroke="#475569" stroke-width="1.5"/>
+  <text x="790.0" y="222" text-anchor="middle" font-size="11.5" font-weight="normal" fill="#334155">2025</text>
+  <line x1="55.0" y1="194" x2="55.0" y2="142" stroke="#2563eb" stroke-width="1.2"/>
+  <circle cx="55.0" cy="200" r="6" fill="#2563eb" stroke="#2563eb" stroke-width="2"/>
+  <text x="55.0" y="136" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a8a">1976 디피-헬만</text>
+  <line x1="70.0" y1="194" x2="70.0" y2="108" stroke="#2563eb" stroke-width="1.2"/>
+  <circle cx="70.0" cy="200" r="6" fill="#2563eb" stroke="#2563eb" stroke-width="2"/>
+  <text x="70.0" y="102" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a8a">1977 RSA</text>
+  <line x1="190.0" y1="194" x2="190.0" y2="142" stroke="#2563eb" stroke-width="1.2"/>
+  <circle cx="190.0" cy="200" r="6" fill="#2563eb" stroke="#2563eb" stroke-width="2"/>
+  <text x="190.0" y="136" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a8a">1985 타원곡선 암호</text>
+  <line x1="325.0" y1="194" x2="325.0" y2="108" stroke="#dc2626" stroke-width="1.2"/>
+  <circle cx="325.0" cy="200" r="6" fill="#dc2626" stroke="#dc2626" stroke-width="2"/>
+  <text x="325.0" y="102" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7f1d1d">1994 쇼어 알고리즘</text>
+  <line x1="355.0" y1="194" x2="355.0" y2="74" stroke="#dc2626" stroke-width="1.2"/>
+  <circle cx="355.0" cy="200" r="6" fill="#dc2626" stroke="#dc2626" stroke-width="2"/>
+  <text x="355.0" y="68" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7f1d1d">1996 그로버 알고리즘</text>
+  <line x1="85.0" y1="206" x2="85.0" y2="260" stroke="#059669" stroke-width="1.2"/>
+  <circle cx="85.0" cy="200" r="6" fill="#059669" stroke="#059669" stroke-width="2"/>
+  <text x="85.0" y="274" text-anchor="middle" font-size="12.5" font-weight="700" fill="#064e3b">1978 McEliece (부호)</text>
+  <line x1="100.0" y1="206" x2="100.0" y2="294" stroke="#059669" stroke-width="1.2"/>
+  <circle cx="100.0" cy="200" r="6" fill="#059669" stroke="#059669" stroke-width="2"/>
+  <text x="100.0" y="308" text-anchor="middle" font-size="12.5" font-weight="700" fill="#064e3b">1979 머클 서명 (해시)</text>
+  <line x1="355.0" y1="206" x2="355.0" y2="260" stroke="#059669" stroke-width="1.2"/>
+  <circle cx="355.0" cy="200" r="6" fill="#059669" stroke="#059669" stroke-width="2"/>
+  <text x="355.0" y="274" text-anchor="middle" font-size="12.5" font-weight="700" fill="#064e3b">1996 Ajtai·NTRU (격자)</text>
+  <line x1="490.0" y1="206" x2="490.0" y2="294" stroke="#059669" stroke-width="1.2"/>
+  <circle cx="490.0" cy="200" r="6" fill="#059669" stroke="#059669" stroke-width="2"/>
+  <text x="490.0" y="308" text-anchor="middle" font-size="12.5" font-weight="700" fill="#064e3b">2005 LWE (Regev)</text>
+  <line x1="655.0" y1="206" x2="655.0" y2="260" stroke="#7c3aed" stroke-width="1.2"/>
+  <circle cx="655.0" cy="200" r="6" fill="#7c3aed" stroke="#7c3aed" stroke-width="2"/>
+  <text x="655.0" y="274" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4c1d95">2016 NIST 공모 시작</text>
+  <line x1="745.0" y1="206" x2="745.0" y2="294" stroke="#dc2626" stroke-width="1.2"/>
+  <circle cx="745.0" cy="200" r="6" fill="#dc2626" stroke="#dc2626" stroke-width="2"/>
+  <text x="745.0" y="308" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7f1d1d">2022 SIKE·Rainbow 붕괴</text>
+  <line x1="775.0" y1="206" x2="775.0" y2="328" stroke="#7c3aed" stroke-width="1.2"/>
+  <circle cx="775.0" cy="200" r="6" fill="#7c3aed" stroke="#7c3aed" stroke-width="2"/>
+  <text x="775.0" y="342" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4c1d95">2024 FIPS 203·204·205</text>
+  <text x="140" y="375" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">위: 현재 공개키 암호와 양자 알고리즘</text>
+  <text x="560" y="375" text-anchor="middle" font-size="12" font-weight="700" fill="#059669">아래: 양자내성암호의 수학적 뿌리와 표준화</text>
+</svg>

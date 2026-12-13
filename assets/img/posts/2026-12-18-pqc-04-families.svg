@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 440" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="440" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">양자내성암호의 수학 계열 지도 (2026-12)</text>
+  <rect x="15" y="50" width="158" height="330" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="94" y="82" text-anchor="middle" font-size="17" font-weight="700" fill="#2563eb">격자</text>
+  <text x="94" y="102" text-anchor="middle" font-size="12" font-weight="normal" fill="#1e3a8a">Lattice</text>
+  <line x1="30" y1="116" x2="158" y2="116" stroke="#2563eb" stroke-width="1"/>
+  <text x="94" y="146" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a8a">ML-KEM ✔ 표준</text>
+  <text x="94" y="180" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a8a">ML-DSA ✔ 표준</text>
+  <text x="94" y="214" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a8a">FN-DSA △ 초안 전</text>
+  <text x="94" y="248" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e3a8a">HAWK ✘ 철회</text>
+  <text x="94" y="360" text-anchor="middle" font-size="12" font-weight="700" fill="#2563eb">작고 빠름 · 주력</text>
+  <rect x="183" y="50" width="158" height="330" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="262" y="82" text-anchor="middle" font-size="17" font-weight="700" fill="#059669">해시</text>
+  <text x="262" y="102" text-anchor="middle" font-size="12" font-weight="normal" fill="#064e3b">Hash</text>
+  <line x1="198" y1="116" x2="326" y2="116" stroke="#059669" stroke-width="1"/>
+  <text x="262" y="146" text-anchor="middle" font-size="12.5" font-weight="700" fill="#064e3b">SLH-DSA ✔ 표준</text>
+  <text x="262" y="180" text-anchor="middle" font-size="12.5" font-weight="700" fill="#064e3b">LMS · XMSS ✔ (상태형)</text>
+  <text x="262" y="360" text-anchor="middle" font-size="12" font-weight="700" fill="#059669">가장 보수적 · 서명 큼</text>
+  <rect x="351" y="50" width="158" height="330" rx="10" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="430" y="82" text-anchor="middle" font-size="17" font-weight="700" fill="#ca8a04">부호</text>
+  <text x="430" y="102" text-anchor="middle" font-size="12" font-weight="normal" fill="#713f12">Code</text>
+  <line x1="366" y1="116" x2="494" y2="116" stroke="#ca8a04" stroke-width="1"/>
+  <text x="430" y="146" text-anchor="middle" font-size="12.5" font-weight="700" fill="#713f12">HQC △ 선정·초안 전</text>
+  <text x="430" y="180" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#713f12">Classic McEliece</text>
+  <text x="430" y="214" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#713f12">(ISO 표준)</text>
+  <text x="430" y="248" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#713f12">BIKE</text>
+  <text x="430" y="360" text-anchor="middle" font-size="12" font-weight="700" fill="#ca8a04">오래 검증 · 키 큼</text>
+  <rect x="519" y="50" width="158" height="330" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="598" y="82" text-anchor="middle" font-size="17" font-weight="700" fill="#7c3aed">다변수</text>
+  <text x="598" y="102" text-anchor="middle" font-size="12" font-weight="normal" fill="#4c1d95">Multivariate</text>
+  <line x1="534" y1="116" x2="662" y2="116" stroke="#7c3aed" stroke-width="1"/>
+  <text x="598" y="146" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4c1d95">Rainbow ✘ 붕괴</text>
+  <text x="598" y="180" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#4c1d95">UOV · MAYO</text>
+  <text x="598" y="214" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#4c1d95">SNOVA · QR-UOV</text>
+  <text x="598" y="248" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#4c1d95">(추가 공모)</text>
+  <text x="598" y="360" text-anchor="middle" font-size="12" font-weight="700" fill="#7c3aed">서명 작음 · 공개키 큼</text>
+  <rect x="687" y="50" width="158" height="330" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="766" y="82" text-anchor="middle" font-size="17" font-weight="700" fill="#dc2626">아이소제니</text>
+  <text x="766" y="102" text-anchor="middle" font-size="12" font-weight="normal" fill="#7f1d1d">Isogeny</text>
+  <line x1="702" y1="116" x2="830" y2="116" stroke="#dc2626" stroke-width="1"/>
+  <text x="766" y="146" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7f1d1d">SIKE ✘ 붕괴</text>
+  <text x="766" y="180" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#7f1d1d">SQIsign</text>
+  <text x="766" y="214" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#7f1d1d">(추가 공모)</text>
+  <text x="766" y="360" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">가장 작음 · 느림</text>
+  <text x="430" y="410" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#334155">✔ 표준 확정   △ 선정되었으나 표준 문서 미공개   ✘ 붕괴 또는 철회</text>
+  <text x="430" y="430" text-anchor="middle" font-size="12" font-weight="normal" fill="#475569">추가 서명 공모에는 영지식 증명 방식의 FAEST(AES)·MQOM(다변수)·SDitH(부호)도 남아 있다</text>
+</svg>

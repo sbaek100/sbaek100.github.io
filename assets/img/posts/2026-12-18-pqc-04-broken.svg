@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 380" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="380" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">공모 도중 무너진 후보들</text>
+  <rect x="20" y="50" width="260" height="240" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="150" y="84" text-anchor="middle" font-size="20" font-weight="700" fill="#dc2626">Rainbow</text>
+  <text x="150" y="110" text-anchor="middle" font-size="12" font-weight="normal" fill="#7f1d1d">다변수 서명 · 3라운드 최종 후보</text>
+  <line x1="45" y1="124" x2="255" y2="124" stroke="#dc2626" stroke-width="1"/>
+  <text x="150" y="152" text-anchor="middle" font-size="15" font-weight="700" fill="#7f1d1d">2022-02</text>
+  <text x="150" y="184" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#7f1d1d">Beullens</text>
+  <text x="150" y="218" text-anchor="middle" font-size="12.5" font-weight="700" fill="#dc2626">노트북 한 대로 주말 동안</text>
+  <text x="150" y="262" text-anchor="middle" font-size="12" font-weight="normal" fill="#7f1d1d">고전 컴퓨터로 공격</text>
+  <rect x="300" y="50" width="260" height="240" rx="10" fill="#fef2f2" stroke="#dc2626" stroke-width="2"/>
+  <text x="430" y="84" text-anchor="middle" font-size="20" font-weight="700" fill="#dc2626">SIKE</text>
+  <text x="430" y="110" text-anchor="middle" font-size="12" font-weight="normal" fill="#7f1d1d">아이소제니 KEM · 4라운드 후보</text>
+  <line x1="325" y1="124" x2="535" y2="124" stroke="#dc2626" stroke-width="1"/>
+  <text x="430" y="152" text-anchor="middle" font-size="15" font-weight="700" fill="#7f1d1d">2022-07</text>
+  <text x="430" y="184" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#7f1d1d">Castryck · Decru</text>
+  <text x="430" y="218" text-anchor="middle" font-size="12.5" font-weight="700" fill="#dc2626">단일 코어 약 1시간 (SIKEp434)</text>
+  <text x="430" y="262" text-anchor="middle" font-size="12" font-weight="normal" fill="#7f1d1d">고전 컴퓨터로 공격</text>
+  <rect x="580" y="50" width="260" height="240" rx="10" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="710" y="84" text-anchor="middle" font-size="20" font-weight="700" fill="#ca8a04">HAWK</text>
+  <text x="710" y="110" text-anchor="middle" font-size="12" font-weight="normal" fill="#713f12">격자 서명 · 추가 공모 3라운드</text>
+  <line x1="605" y1="124" x2="815" y2="124" stroke="#ca8a04" stroke-width="1"/>
+  <text x="710" y="152" text-anchor="middle" font-size="15" font-weight="700" fill="#713f12">2026-07</text>
+  <text x="710" y="184" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#713f12">AI(Claude)가 구조적 약점 발견</text>
+  <text x="710" y="218" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ca8a04">강도 2^150 → 2^108 → 철회</text>
+  <text x="710" y="262" text-anchor="middle" font-size="12" font-weight="normal" fill="#713f12">Falcon(FN-DSA)과는 무관</text>
+  <text x="430" y="322" text-anchor="middle" font-size="14" font-weight="700" fill="#dc2626">양자컴퓨터가 아니라 '새로운 수학적 관찰'로 무너졌다</text>
+  <text x="430" y="346" text-anchor="middle" font-size="13" font-weight="normal" fill="#334155">→ 오래 분석된 문제일수록 믿을 만하고, 한 계열에만 의존하지 않는 것이 중요하다</text>
+</svg>

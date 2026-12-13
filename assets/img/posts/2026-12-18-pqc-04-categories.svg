@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="330" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">NIST 보안 범주(security category) 1~5</text>
+  <rect x="30" y="50" width="82" height="40" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="71.0" y="76" text-anchor="middle" font-size="14" font-weight="700" fill="#7c3aed">범주 1</text>
+  <text x="220" y="76" text-anchor="start" font-size="13.5" font-weight="700" fill="#1e293b">AES-128 키 탐색</text>
+  <text x="400" y="76" text-anchor="start" font-size="12.5" font-weight="normal" fill="#1e3a8a">ML-KEM-512 · SLH-DSA-128 · FN-DSA-512</text>
+  <rect x="30" y="102" width="104" height="40" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="82.0" y="128" text-anchor="middle" font-size="14" font-weight="700" fill="#7c3aed">범주 2</text>
+  <text x="220" y="128" text-anchor="start" font-size="13.5" font-weight="700" fill="#1e293b">SHA-256 충돌 탐색</text>
+  <text x="400" y="128" text-anchor="start" font-size="12.5" font-weight="normal" fill="#1e3a8a">ML-DSA-44</text>
+  <rect x="30" y="154" width="126" height="40" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="93.0" y="180" text-anchor="middle" font-size="14" font-weight="700" fill="#7c3aed">범주 3</text>
+  <text x="220" y="180" text-anchor="start" font-size="13.5" font-weight="700" fill="#1e293b">AES-192 키 탐색</text>
+  <text x="400" y="180" text-anchor="start" font-size="12.5" font-weight="normal" fill="#1e3a8a">ML-KEM-768 · ML-DSA-65 · SLH-DSA-192</text>
+  <rect x="30" y="206" width="148" height="40" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="104.0" y="232" text-anchor="middle" font-size="14" font-weight="700" fill="#7c3aed">범주 4</text>
+  <text x="220" y="232" text-anchor="start" font-size="13.5" font-weight="700" fill="#1e293b">SHA-384 충돌 탐색</text>
+  <text x="400" y="232" text-anchor="start" font-size="12.5" font-weight="normal" fill="#1e3a8a">—</text>
+  <rect x="30" y="258" width="170" height="40" rx="6" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="115.0" y="284" text-anchor="middle" font-size="14" font-weight="700" fill="#7c3aed">범주 5</text>
+  <text x="220" y="284" text-anchor="start" font-size="13.5" font-weight="700" fill="#1e293b">AES-256 키 탐색</text>
+  <text x="400" y="284" text-anchor="start" font-size="12.5" font-weight="normal" fill="#1e3a8a">ML-KEM-1024 · ML-DSA-87 · SLH-DSA-256 · FN-DSA-1024</text>
+  <text x="430" y="316" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#334155">"이 알고리즘을 깨는 일은 적어도 AES-128 키를 찾는 일만큼 어렵다"처럼 기존 대칭 암호를 기준으로 강도를 정의한다</text>
+</svg>

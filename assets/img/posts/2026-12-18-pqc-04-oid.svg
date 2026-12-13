@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 330" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="330" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">openssl list 출력의 객체 식별자(OID) 읽기</text>
+  <rect x="40" y="55" width="780" height="50" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="430.0" y="84.9" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">2.16.840.1.101.3.4  =  미국(840) · 정부(101) · NIST 알고리즘</text>
+  <rect x="60" y="150" width="340" height="70" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="230.0" y="180.2" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a8a" font-family="Consolas,'D2Coding',monospace">.4.4.1 ~ .4.4.3</text>
+  <text x="230.0" y="200.6" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e3a8a">KEM: ML-KEM-512 / 768 / 1024</text>
+  <rect x="460" y="150" width="340" height="70" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="630.0" y="180.2" text-anchor="middle" font-size="14" font-weight="700" fill="#064e3b" font-family="Consolas,'D2Coding',monospace">.4.3.17 ~ .4.3.31</text>
+  <text x="630.0" y="200.6" text-anchor="middle" font-size="13" font-weight="normal" fill="#064e3b">서명: ML-DSA 3종(17~19), SLH-DSA 12종(20~31)</text>
+  <line x1="330" y1="105" x2="240" y2="146" stroke="#2563eb" stroke-width="2" marker-end="url(#a_blue)"/>
+  <line x1="530" y1="105" x2="620" y2="146" stroke="#059669" stroke-width="2" marker-end="url(#a_green)"/>
+  <rect x="60" y="245" width="740" height="60" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="430.0" y="270.4" text-anchor="middle" font-size="13" font-weight="700" fill="#4c1d95">X25519MLKEM768 · SecP256r1MLKEM768 등 하이브리드는 OID 없이 이름만 표시된다</text>
+  <text x="430.0" y="289.2" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#4c1d95">(TLS 그룹 번호로 식별: X25519MLKEM768 = 0x11EC)</text>
+</svg>
