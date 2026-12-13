@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 350" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="350" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">암호자산 인벤토리: 무엇을 기록하고, 어떻게 모으는가</text>
+  <rect x="30" y="52" width="380" height="280" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="220" y="78" text-anchor="middle" font-size="14" font-weight="700" fill="#1e3a8a">조사 항목 6가지 (민간 가이드 표13)</text>
+  <text x="55" y="112" text-anchor="start" font-size="13" font-weight="normal" fill="#1e293b">1. 정보시스템 (이름·담당·중요도)</text>
+  <text x="55" y="148" text-anchor="start" font-size="13" font-weight="normal" fill="#1e293b">2. 알고리즘 (RSA-2048, X25519 …)</text>
+  <text x="55" y="184" text-anchor="start" font-size="13" font-weight="normal" fill="#1e293b">3. 모듈·라이브러리 (OpenSSL 3.0 …)</text>
+  <text x="55" y="220" text-anchor="start" font-size="13" font-weight="normal" fill="#1e293b">4. 프로토콜 (TLS 1.3, SSH …)</text>
+  <text x="55" y="256" text-anchor="start" font-size="13" font-weight="normal" fill="#1e293b">5. 인증서·키 (종류·길이·만료)</text>
+  <text x="55" y="292" text-anchor="start" font-size="13" font-weight="normal" fill="#1e293b">6. 운영 환경 (OS·장비·위치)</text>
+  <rect x="450" y="52" width="380" height="60" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="640.0" y="77.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#4c1d95">네트워크 스캔</text>
+  <text x="640.0" y="97.3" text-anchor="middle" font-size="12" font-weight="normal" fill="#4c1d95">밖에서 본 실제 제공 (testssl, ssh)</text>
+  <rect x="450" y="122" width="380" height="60" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="640.0" y="147.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#064e3b">호스트 점검</text>
+  <text x="640.0" y="167.3" text-anchor="middle" font-size="12" font-weight="normal" fill="#064e3b">설정·버전 (nginx -T, sshd -T)</text>
+  <rect x="450" y="192" width="380" height="60" rx="10" fill="#fefce8" stroke="#ca8a04" stroke-width="2"/>
+  <text x="640.0" y="217.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#713f12">담당자 설문</text>
+  <text x="640.0" y="237.3" text-anchor="middle" font-size="12" font-weight="normal" fill="#713f12">백업·펌웨어·앱처럼 안 보이는 곳</text>
+  <rect x="450" y="262" width="380" height="60" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="640.0" y="287.7" text-anchor="middle" font-size="13.5" font-weight="700" fill="#1e293b">코드·바이너리 분석</text>
+  <text x="640.0" y="307.3" text-anchor="middle" font-size="12" font-weight="normal" fill="#1e293b">소스·이미지 속 키와 호출 (SAST·SCA)</text>
+  <text x="640" y="340" text-anchor="middle" font-size="11.5" font-weight="700" fill="#dc2626">비밀키 값은 수집하지 않는다 · 스캔 전 승인 · OT 장비는 능동 스캔을 피한다</text>
+</svg>

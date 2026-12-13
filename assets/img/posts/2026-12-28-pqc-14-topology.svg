@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 300" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="300" fill="#ffffff"/>
+  <text x="430" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">14편 실습 구성: 실습망 전체를 하나의 '기관'으로 보고 암호를 조사한다</text>
+  <rect x="30" y="62" width="240" height="160" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="150.0" y="111.4" text-anchor="middle" font-size="15" font-weight="700" fill="#4c1d95">Kali (점검자)</text>
+  <text x="150.0" y="133.2" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#4c1d95" font-family="Consolas,'D2Coding',monospace">192.168.0.10</text>
+  <text x="150.0" y="151.3" text-anchor="middle" font-size="12" font-weight="normal" fill="#4c1d95">testssl.sh 3.2 · sslyze 6.3</text>
+  <text x="150.0" y="168.7" text-anchor="middle" font-size="12" font-weight="normal" fill="#4c1d95">OpenSSH 10.3 클라이언트</text>
+  <text x="150.0" y="186.1" text-anchor="middle" font-size="12" font-weight="normal" fill="#4c1d95">Python: CBOM · 의존 그래프</text>
+  <rect x="310" y="62" width="240" height="160" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="430.0" y="111.4" text-anchor="middle" font-size="15" font-weight="700" fill="#1e293b">Ubuntu 24.04 (레거시)</text>
+  <text x="430.0" y="133.2" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#1e293b" font-family="Consolas,'D2Coding',monospace">192.168.0.30</text>
+  <text x="430.0" y="151.3" text-anchor="middle" font-size="12" font-weight="normal" fill="#1e293b">web-legacy  nginx 1.24 :443</text>
+  <text x="430.0" y="168.7" text-anchor="middle" font-size="12" font-weight="normal" fill="#1e293b">OpenSSL 3.0 · RSA-2048 인증서</text>
+  <text x="430.0" y="186.1" text-anchor="middle" font-size="12" font-weight="normal" fill="#1e293b">ssh-legacy  OpenSSH 9.6 :22</text>
+  <rect x="590" y="62" width="240" height="160" rx="10" fill="#ecfdf5" stroke="#059669" stroke-width="2"/>
+  <text x="710.0" y="111.4" text-anchor="middle" font-size="15" font-weight="700" fill="#064e3b">Ubuntu 26.04 (PQC)</text>
+  <text x="710.0" y="133.2" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#064e3b" font-family="Consolas,'D2Coding',monospace">192.168.0.31</text>
+  <text x="710.0" y="151.3" text-anchor="middle" font-size="12" font-weight="normal" fill="#064e3b">web-pqc  nginx 1.28 :443</text>
+  <text x="710.0" y="168.7" text-anchor="middle" font-size="12" font-weight="normal" fill="#064e3b">OpenSSL 3.5 · 하이브리드 키 설정</text>
+  <text x="710.0" y="186.1" text-anchor="middle" font-size="12" font-weight="normal" fill="#064e3b">ssh-pqc  OpenSSH 10.2 :22</text>
+  <line x1="150" y1="250" x2="710" y2="250" stroke="#475569" stroke-width="2"/>
+  <line x1="150" y1="222" x2="150" y2="250" stroke="#475569" stroke-width="2"/>
+  <line x1="430" y1="222" x2="430" y2="250" stroke="#475569" stroke-width="2"/>
+  <line x1="710" y1="222" x2="710" y2="250" stroke="#475569" stroke-width="2"/>
+  <text x="430" y="275" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#475569">192.168.0.0/24 (00편에서 구성한 실습망) · 스캔은 이 망 안에서만, 사전 승인을 받은 대상에만 한다</text>
+</svg>
