@@ -28,7 +28,7 @@ mermaid: false
 2. 양자컴퓨터에 대해 교체해야 하는 암호와 유지할 수 있는 암호를 구분하고, 허용·한시적 허용·금지와 deprecated·disallowed 같은 상태 용어를 설명할 수 있다.
 3. 암호가 쓰이는 다섯 지점과 인벤토리의 조사 항목을 설명하고, 네트워크 스캔·호스트 점검·설문으로 실습망의 인벤토리를 만들 수 있다.
 4. '지원', '설정', '협상(사용)'의 차이와 점검 도구의 한계를 실측 결과로 설명할 수 있다.
-5. 인벤토리를 CycloneDX 1.6 형식의 CBOM으로 바꾸고 공식 스키마로 검증할 수 있다.
+5. 인벤토리를 CycloneDX 1.6 형식의 CBOM으로 바꾸고 공식 스키마로 검증하며, 자동 도구로 CBOM을 보강하고 그 한계를 설명할 수 있다.
 6. 키 사슬과 의존 그래프로 데이터의 노출 경로를 찾고, 그 근거를 증명의 흐름에 따라 설명할 수 있다.
 
 ---
@@ -48,6 +48,13 @@ mermaid: false
 ```bash
 # === Kali ===
 sudo apt update && sudo apt install -y testssl.sh sslyze python3-venv
+mkdir -p ~/pqc/14 && cd ~/pqc/14
+```
+
+두 Ubuntu 서버에도 실습 폴더를 만든다. 서버에서 실행하는 스크립트(`legacy_web.sh`, `collect_local.sh`)는 이 폴더에 저장한다.
+
+```bash
+# === Ubuntu 26.04 / Ubuntu 24.04 ===
 mkdir -p ~/pqc/14 && cd ~/pqc/14
 ```
 
@@ -279,7 +286,7 @@ Signature Algorithm: sha256WithRSAEncryption
 
 두 서버의 차이가 분명하다. `web-pqc`는 TLS 1.3만 제공하고 하이브리드 그룹 `X25519MLKEM768`을 제공한다(`KEMs offered`). `web-legacy`는 KEM이 없고(`None`) 고전 곡선만 제공하며, 인증서는 RSA-2048이다.
 
-호스트 점검 결과와 비교하면 중요한 차이가 하나 보인다. 24.04의 `nginx.conf`에는 TLS 1.0·1.1이 적혀 있지만 스캔 결과는 `not offered`이다. OpenSSL 3.0은 SHA-1·MD5에 기대는 TLS 1.0·1.1을 기본 보안 수준(security level 1, OpenSSL 3.0의 기본값)에서 허용하지 않으므로, 설정에 적힌 버전이 실제로는 제공되지 않는다. 반대 방향의 경우도 있다. 3.2절에서 보았듯이 sshd는 설정 파일에 아무것도 적혀 있지 않아도 기본값으로 여러 알고리즘을 제공한다. **설정 파일만으로 만든 인벤토리는 양쪽 방향으로 틀릴 수 있다.**
+호스트 점검 결과와 비교하면 중요한 차이가 하나 보인다. 24.04의 `nginx.conf`에는 TLS 1.0·1.1이 적혀 있지만 스캔 결과는 `not offered`이다. OpenSSL 3.0은 SHA-1·MD5에 기대는 TLS 1.0·1.1을 보안 수준(security level) 1 이상에서 허용하지 않고, Ubuntu는 기본 보안 수준을 2로 높여 두었으므로, 설정에 적힌 버전이 실제로는 제공되지 않는다. 반대 방향의 경우도 있다. 3.2절에서 보았듯이 sshd는 설정 파일에 아무것도 적혀 있지 않아도 기본값으로 여러 알고리즘을 제공한다. **설정 파일만으로 만든 인벤토리는 양쪽 방향으로 틀릴 수 있다.**
 
 ## 3.4 [체험] SSH의 세 층: 지원, 설정, 협상 (Kali)
 
@@ -347,7 +354,7 @@ sslyze 6.3  :  Supported curves: X25519
 openssl 3.6 : Negotiated TLS1.3 group: X25519MLKEM768
 ```
 
-sslyze 6.3은 `X25519`만 지원한다고 보고한다. ML-KEM 하이브리드 그룹을 시험할 줄 모르기 때문에, 서버가 실제로 협상하는 `X25519MLKEM768`이 결과에서 빠진 것이다(그림 14-8). 이 결과를 그대로 인벤토리에 옮기면 이미 전환된 서버를 '고전 키 설정만 쓰는 서버'로 잘못 기록하게 된다. 마찬가지로, 도구의 시험 목록에 없는 고전 알고리즘(예: Brainpool 곡선)도 같은 방식으로 빠질 수 있다. 이 결과는 Kali 저장소의 sslyze 6.3 기준이다. sslyze 7.0(2026년 11월)은 `--elliptic_curves`를 대신하는 `--supported_groups` 점검을 추가하여 `X25519MLKEM768` 같은 하이브리드 그룹도 시험하므로, 7.0 이상에서는 이 스크립트의 sslyze 줄이 비어 있거나 다른 결과가 나온다. 이 차이 자체가 도구의 버전을 함께 기록해야 하는 이유이다. 따라서 인벤토리에는 결과와 함께 **어떤 도구의 어느 버전으로 점검했는지**를 기록하고, 도구의 결과가 엇갈리면 실제 핸드셰이크로 확인해야 한다.
+sslyze 6.3은 `X25519`만 지원한다고 보고한다. ML-KEM 하이브리드 그룹을 시험할 줄 모르기 때문에, 서버가 실제로 협상하는 `X25519MLKEM768`이 결과에서 빠진 것이다(그림 14-8). 이 결과를 그대로 인벤토리에 옮기면 이미 전환된 서버를 '고전 키 설정만 쓰는 서버'로 잘못 기록하게 된다. 마찬가지로, 도구의 시험 목록에 없는 고전 알고리즘(예: Brainpool 곡선)도 같은 방식으로 빠질 수 있다. 이 결과는 Kali 저장소의 sslyze 6.3 기준이며, 도구의 이후 판이 하이브리드 그룹 점검을 지원하면 같은 서버에 대해 다른 결과가 나올 수 있다. 이 차이 자체가 도구의 버전을 함께 기록해야 하는 이유이다. 따라서 인벤토리에는 결과와 함께 **어떤 도구의 어느 버전으로 점검했는지**를 기록하고, 도구의 결과가 엇갈리면 실제 핸드셰이크로 확인해야 한다.
 
 ![같은 서버, 다른 답(실측). X25519MLKEM768:X25519로 설정된 web-pqc(192.168.0.31:443)를 점검하면 testssl.sh 3.2는 KEMs offered X25519MLKEM768로 하이브리드 그룹을 보고하고, sslyze 6.3은 ML-KEM 그룹을 몰라 Supported curves X25519만 보고하며, openssl 3.6의 실제 협상 결과는 X25519MLKEM768이다. 도구의 버전과 지원 범위도 인벤토리 기록의 일부이며, 결과가 엇갈리면 openssl s_client로 실제 핸드셰이크를 확인한다.](/assets/img/posts/2026-12-28-pqc-14-toolgap.svg){: width="860" height="300" }
 _그림 14-8. 점검 도구에 따른 결과의 차이_
@@ -358,7 +365,7 @@ _그림 14-8. 점검 도구에 따른 결과의 차이_
 
 ## 4.1 [체험] 인벤토리 작성과 양자 취약성 판정 (Kali)
 
-3절의 스캔 결과와 담당자 설문 결과를 하나의 표로 모은다. 아래 `inventory.csv`는 채워 넣은 예시이다. `T`와 `S`로 시작하는 행은 3절의 실측 결과를 옮긴 것이고(`source`가 `scan`. 단, `T3`의 암호 스위트는 위 출력에 없으며 `openssl s_client` 출력의 `Ciphersuite` 줄로 확인한 값이다. `T5`는 TLS 1.2에서 제공되는 곡선 가운데 P-256을 대표로 적었다), `B`, `F`, `A`로 시작하는 행은 가상 기관의 백업·펌웨어·인사 응용 담당자에게 물어 얻었다고 가정한 설문 결과이다(`source`가 `survey`). 특히 `B1`은 백업 파일의 데이터 암호화 키(DEK)를 RSA-1024로 래핑해 보관하는 경우로, 가이드북 초안이 HNDL의 대표 사례로 드는 구조이다. `data.csv`는 기관이 지켜야 할 데이터와 그 **보호 필요 기간**, 그 데이터가 지나가는 시스템을 적은 것이다.
+3절의 스캔 결과와 담당자 설문 결과를 하나의 표로 모은다. 아래 `inventory.csv`는 채워 넣은 예시이다. `T`와 `S`로 시작하는 행은 3절의 실측 결과를 옮긴 것이고(`source`가 `scan`. 단, `T3`의 암호 스위트는 위 출력에 없으며 `openssl s_client` 출력의 `Ciphersuite` 줄로 확인한 값이다. `T5`는 TLS 1.2에서 제공되는 곡선 가운데 P-256을 대표로 적었다), `B`, `F`, `A`로 시작하는 행은 가상 기관의 백업·펌웨어·인사 응용 담당자에게 물어 얻었다고 가정한 설문 결과이다(`source`가 `survey`). 특히 `B1`은 백업 파일의 데이터 암호화 키(DEK)를 RSA-1024로 래핑해 보관하는 경우로, 가이드북 초안이 HNDL의 대표 사례로 드는 구조이다. 인벤토리의 전송 구간 행에는 **기관의 표준 클라이언트(여기서는 Kali의 기본 설정)와 실제로 협상된 방식**을 적는다는 범위 규칙을 따른다. 그래서 `web-pqc`가 하이브리드와 함께 제공하는 고전 그룹(X25519)이나 두 SSH 서버가 함께 제공하는 `curve25519-sha256`은 행으로 적지 않았다. 이렇게 '제공은 되지만 표준 클라이언트와는 협상되지 않는' 고전 방식, 곧 **폴백**(fallback)은 구형 클라이언트가 접속할 때 HNDL 경로가 되므로 별도 점검 항목으로 남기며, 15편의 전환 계획에서 다시 다룬다. `data.csv`는 기관이 지켜야 할 데이터와 그 **보호 필요 기간**, 그 데이터가 지나가는 시스템을 적은 것이다.
 
 ```bash
 # === Kali ===
@@ -493,7 +500,9 @@ python3 -c "import networkx, cyclonedx; print('networkx', networkx.__version__)"
 networkx 3.7
 ```
 
-`make_cbom.py`는 `inventory.csv`를 읽어 알고리즘마다 하나의 구성 요소를 만들고, TLS·SSH는 프로토콜로, X.509는 인증서로, 설문으로 찾은 항목은 응용이 알고리즘을 직접 쓰는 것으로 기술한다. 알고리즘별 NIST 범주는 04편 정의 04.3과 06편의 값을 따른다(ML-KEM-768은 3, AES-256은 5, AES-128은 1, 고전 공개키는 0). sntrup761은 NIST 범주가 정해져 있지 않으므로 값을 적지 않는다.
+가상 환경의 활성화(`. venv/bin/activate`)는 그 명령을 실행한 셸에서만 유지된다. `bash setup_py.sh`처럼 스크립트 안에서 활성화한 것은 스크립트가 끝나면 사라지므로, 이후의 실행 블록은 매번 `cd ~/pqc/14 && . venv/bin/activate`로 시작한다.
+
+`make_cbom.py`는 `inventory.csv`를 읽어 알고리즘마다 하나의 구성 요소를 만들고, TLS·SSH는 프로토콜로, X.509는 인벤토리 행마다 하나의 인증서로, 설문으로 찾은 항목은 응용이 알고리즘을 직접 쓰는 것으로 기술한다. 알고리즘별 NIST 범주는 04편 정의 04.3과 06편의 값을 따른다(ML-KEM-768은 3, AES-256은 5, AES-128은 1, 고전 공개키는 0). sntrup761은 NIST 범주가 정해져 있지 않으므로 값을 적지 않는다.
 
 ```python
 # === Kali ===
@@ -538,12 +547,15 @@ for (system, proto) in sorted({(r["system"], r["protocol"]) for r in rows}):
         components.append({"type": "cryptographic-asset", "bom-ref": pref, "name": f"{proto} on {system}",
                            "cryptoProperties": {"assetType": "protocol", "protocolProperties": pp}})
         deps.setdefault(f"app/{system}", []).append(pref)
-    elif kind == "X.509":                           # the server certificate found by the scan
-        cref = f"cert/{system}"
-        components.append({"type": "cryptographic-asset", "bom-ref": cref, "name": f"certificate of {system}",
-                           "cryptoProperties": {"assetType": "certificate", "certificateProperties": {
-                               "certificateFormat": "X.509", "signatureAlgorithmRef": algs[0]}}})
-        deps.setdefault(f"app/{system}", []).append(cref)
+    elif kind == "X.509":                           # one component per certificate (one inventory row each)
+        for r in rows:
+            if r["system"] == system and r["protocol"] == proto:
+                cref = f"cert/{system}/{r['id'].lower()}"
+                components.append({"type": "cryptographic-asset", "bom-ref": cref,
+                                   "name": f"certificate of {system} ({r['algorithm']})",
+                                   "cryptoProperties": {"assetType": "certificate", "certificateProperties": {
+                                       "certificateFormat": "X.509", "signatureAlgorithmRef": ref(r["algorithm"])}}})
+                deps.setdefault(f"app/{system}", []).append(cref)
     else:                                           # survey rows: the application uses the algorithm directly
         deps.setdefault(f"app/{system}", []).extend(algs)
 for system in sorted(deps):
@@ -567,11 +579,13 @@ print("level 0 (no NIST PQ category):",
 
 ```python
 # === Kali ===
-# check_cbom.py : validate cbom.json against the official CycloneDX 1.6 JSON schema
+# check_cbom.py : validate a CBOM file (default cbom.json) against the official CycloneDX 1.6 JSON schema
+import sys
 from cyclonedx.schema import SchemaVersion
 from cyclonedx.validation.json import JsonStrictValidator
 
-errors = JsonStrictValidator(SchemaVersion.V1_6).validate_str(open("cbom.json").read())
+path = sys.argv[1] if len(sys.argv) > 1 else "cbom.json"
+errors = JsonStrictValidator(SchemaVersion.V1_6).validate_str(open(path).read())
 print("CycloneDX 1.6 schema:", "valid" if errors is None else errors)
 ```
 
@@ -643,6 +657,100 @@ PY
   }
 }
 ```
+
+
+## 4.4 [체험] 도구로 CBOM 보강하기: cbomkit-theia (Kali)
+
+4.3절의 CBOM은 사람이 인벤토리를 옮겨 적은 것이다. 실제 기관에서는 서버의 파일 시스템이나 컨테이너 이미지를 자동으로 훑어 암호자산을 찾는 도구로 이를 보강한다. **cbomkit-theia**는 IBM 연구소가 만들어 리눅스 재단 산하의 양자내성암호 연합(Post-Quantum Cryptography Alliance, PQCA)에 기증한 오픈소스 도구(Apache-2.0)로, 지정한 디렉터리나 컨테이너 이미지에서 인증서·개인키·OpenSSL 설정 파일·`java.security` 파일을 찾아 CycloneDX CBOM의 구성 요소로 기록한다. `--bom` 옵션으로 기존 CBOM을 주면 그 위에 찾은 내용을 덧붙인다. 도구는 컨테이너 이미지로 배포되므로 Kali에 Docker를 설치하여 실행한다.
+
+```bash
+# === Kali ===
+sudo apt install -y docker.io
+sudo systemctl enable --now docker
+sudo docker pull ghcr.io/cbomkit/cbomkit-theia:latest
+```
+
+실제 점검에서는 서버의 인증서 폴더를 직접 훑지만, 여기서는 점검자가 네트워크에서 받은 인증서를 `certs` 폴더에 모아 같은 효과를 낸다. `openssl x509`는 `s_client` 출력에서 첫 번째 인증서(서버 인증서)만 PEM 형식으로 꺼낸다.
+
+```bash
+# === Kali ===
+# fetch_certs.sh : save the certificate that each web server presents
+cd ~/pqc/14
+mkdir -p certs
+echo | openssl s_client -connect 192.168.0.31:443 2>/dev/null | openssl x509 > certs/web-pqc.crt
+echo | openssl s_client -connect 192.168.0.30:443 2>/dev/null | openssl x509 > certs/web-legacy.crt
+openssl x509 -in certs/web-pqc.crt -noout -subject
+openssl x509 -in certs/web-legacy.crt -noout -subject
+```
+
+```text
+subject=CN=pqc.lab
+subject=CN=legacy.lab
+```
+
+이제 `certs` 폴더를 훑게 하고, 4.3절의 `cbom.json`을 입력으로 주어 보강한 결과를 `cbom-theia.json`으로 받는다. `--mount`는 현재 폴더를 컨테이너 안의 `/work`에 읽기 전용으로 연결하고, `--bom`으로 입력을 주면 출력은 입력과 같은 규격 버전(여기서는 CycloneDX 1.6)을 따르지만, 입력 없이 실행할 때의 기본값은 1.7이므로 `--spec-version 1.6`을 함께 적어 버전을 명시해 둔다. 결과는 표준 출력으로, 진행 기록은 표준 오류로 나오므로 각각 파일에 저장한다.
+
+```bash
+# === Kali ===
+# theia.sh : let cbomkit-theia scan the certs folder and enrich cbom.json
+cd ~/pqc/14
+sudo docker run --rm --mount "type=bind,source=$PWD,target=/work,readonly" \
+  ghcr.io/cbomkit/cbomkit-theia:latest dir /work/certs \
+  --bom /work/cbom.json --spec-version 1.6 > cbom-theia.json 2> theia.log
+tail -n 3 theia.log
+```
+
+```text
+... level=info msg="=> Running java.security Plugin"
+... level=warning msg="Current version does not take dynamic changes of java javaSecurity properties (e.g. via System.setProperty) into account."
+... level=warning msg="No java.security file found"
+```
+
+`certs` 폴더에는 인증서만 있으므로 `java.security` 파일(그리고 그 앞 줄들에서 OpenSSL 설정 파일)을 찾지 못했다는 기록이 남는다. 각 줄 앞의 `time=…` 부분은 실행 시각이므로 생략하였다. 보강한 CBOM이 스키마에 맞는지 확인하고, 새로 생긴 구성 요소를 출력한다.
+
+```bash
+# === Kali ===
+cd ~/pqc/14 && . venv/bin/activate
+python3 check_cbom.py cbom-theia.json
+python3 - <<'PY'
+import json
+old = {c["bom-ref"] for c in json.load(open("cbom.json"))["components"]}
+new = json.load(open("cbom-theia.json"))["components"]
+print("components:", len(old), "->", len(new))
+for c in new:
+    if c["bom-ref"] not in old:
+        cp = c["cryptoProperties"]
+        level = cp.get("algorithmProperties", {}).get("nistQuantumSecurityLevel", "-")
+        print(f'{cp["assetType"]:<24} {c["name"]:<22} level={level}')
+PY
+```
+
+```text
+CycloneDX 1.6 schema: valid
+components: 26 -> 38
+algorithm                RSA                    level=-
+algorithm                SHA-256                level=-
+algorithm                RSA-PKCS1-1.5-SHA-256  level=-
+algorithm                RSA-2048               level=-
+related-crypto-material  RSA-2048               level=-
+certificate              legacy.lab             level=-
+algorithm                ECDSA                  level=-
+algorithm                SHA-256                level=-
+algorithm                ECDSA-SHA-256          level=-
+algorithm                ECDSA-secp256r1        level=-
+related-crypto-material  ECDSA                  level=-
+certificate              pqc.lab                level=-
+```
+
+결과를 읽으면 다음과 같다(그림 14-11).
+
+- **도구가 더한 것.** 인증서 2장마다 인증서 자체(`certificate`: 주체·발급자·유효기간), 서명 알고리즘(`RSA-PKCS1-1.5-SHA-256`, `ECDSA-SHA-256`), 공개키(`related-crypto-material`), 그 기반 알고리즘(`RSA-2048`, `ECDSA-secp256r1`, `SHA-256`)이 구성 요소로 추가되어 26개가 38개로 늘었다. 사람이 만든 CBOM에는 `T2`, `T6`처럼 '서명 알고리즘 하나'로만 적혀 있던 항목이 인증서 단위의 세부로 채워진 것이다. 각 항목에는 발견 위치(`evidence.occurrences`, 예: `web-legacy.crt`)도 기록된다.
+- **도구가 하지 않은 것.** 새 항목에는 NIST 양자 안전성 범주(`nistQuantumSecurityLevel`)가 없다(`level=-`). 양자 취약 여부의 판정은 여전히 4.1절의 규칙으로 사람이 해야 한다. 또 이 도구는 파일에 남은 자산만 보므로, 실제로 협상되는 TLS 그룹이나 SSH 키 설정(3.3·3.4절), 설문으로만 알 수 있는 백업·펌웨어 같은 시스템은 찾지 못한다.
+
+따라서 자동 도구는 인벤토리를 **대신하는 것이 아니라 보강하는 것**이다. 3.5절에서 본 스캔 도구의 한계와 마찬가지로, 도구의 이름과 버전을 함께 기록하고 도구가 보지 못하는 영역을 사람의 점검으로 메워야 한다.
+
+![사람이 만든 CBOM을 도구로 보강하기(실측). inventory.csv(스캔과 설문 결과)를 make_cbom.py로 바꾼 cbom.json(구성 요소 26개)과 두 웹 서버의 인증서를 모은 certs 폴더를 cbomkit-theia에 주면 cbom-theia.json(구성 요소 38개, 인증서 2, 알고리즘 8, 키 2 추가)이 나온다. 도구가 보지 못하는 것은 협상된 TLS 그룹과 SSH 키 설정, 설문으로만 알 수 있는 백업·펌웨어 시스템, 양자 안전성 범주의 판정이다.](/assets/img/posts/2026-12-28-pqc-14-theia.svg){: width="860" height="340" }
+_그림 14-11. 도구로 CBOM 보강하기_
 
 ---
 
@@ -750,14 +858,14 @@ admin-access (protection 1y): 2 quantum-vulnerable dependencies
   forgery admin-access -> ssh-legacy -> S4:Ed25519
 ```
 
-그래프는 꼭짓점 25개(데이터 4, 시스템 7, 알고리즘 항목 14)와 변 21개이다. 결과를 보호 필요 기간과 위협의 종류로 읽으면 전환의 우선순위가 드러난다(그림 14-11).
+그래프는 꼭짓점 25개(데이터 4, 시스템 7, 알고리즘 항목 14)와 변 21개이다. 결과를 보호 필요 기간과 위협의 종류로 읽으면 전환의 우선순위가 드러난다(그림 14-12).
 
 - **customer-records(10년)**: HNDL 경로가 셋이다. 그중 `backup → B1:RSA-1024`는 백업 파일이 오랫동안 보관되므로 가장 위험하다. 정리 14.1에 따라 AES 부분을 강화해도 소용이 없고, 새 백업부터 키 래핑을 ML-KEM으로 바꾸고, 장기 보관 중인 기존 백업은 새 DEK로 다시 암호화한 뒤 옛 RSA 래핑 사본을 폐기해야 한다. 같은 DEK를 다시 래핑하기만 하면 옛 래핑 사본을 가진 공격자에게는 효과가 없다. `web-legacy`의 X25519·ECDHE 경로는 12편처럼 하이브리드 키 설정으로 바꾸면 된다.
 - **device-firmware(15년)**: 펌웨어 서명 `F1:RSA-2048`은 위조 위협이지만, 장비가 15년 쓰이고 펌웨어 검증 키는 장비 안에 고정되어 바꾸기 어렵다. 위협의 종류는 서명이지만 교체가 어려우므로 일찍 계획해야 한다. 민간 가이드 초안도 루트 CA와 펌웨어 서명 같은 장기 신뢰 기반은 다른 요소가 낮아도 위험도를 '높음'으로 두도록 한다.
-- **member-login(3년)**, **admin-access(1년)**: 남은 경로는 모두 서명이다. `web-pqc`는 12편에서 하이브리드 키 설정으로 바꾸었고, 두 SSH 서버는 OpenSSH 기본값으로 이미 하이브리드 키 설정을 쓰므로 HNDL 경로가 없다. 다만 `ssh-legacy`의 sntrup761은 NIST 표준이 아니므로 표준 방식으로의 전환 대상으로는 남는다. 또 `hr-app`은 서명(JWT)만 조사되었고 전송 구간이 인벤토리에 없으므로, 그 HNDL 경로는 그래프에 나타나지 않을 뿐 없다고 단정할 수 없다(정리 14.2 뒤의 설명).
+- **member-login(3년)**, **admin-access(1년)**: 남은 경로는 모두 서명이다. `web-pqc`는 12편에서 하이브리드 키 설정으로 바꾸었고, 두 SSH 서버는 OpenSSH 기본값으로 이미 하이브리드 키 설정을 쓰므로, 4.1절의 범위 규칙(표준 클라이언트와의 협상)으로 그린 이 그래프에는 HNDL 경로가 없다. 다만 세 서버 모두 고전 방식도 함께 제공하므로 구형 클라이언트가 접속하면 폴백으로 HNDL 경로가 생긴다. 이 폴백을 언제 닫을지는 15편에서 다룬다. 다만 `ssh-legacy`의 sntrup761은 NIST 표준이 아니므로 표준 방식으로의 전환 대상으로는 남는다. 또 `hr-app`은 서명(JWT)만 조사되었고 전송 구간이 인벤토리에 없으므로, 그 HNDL 경로는 그래프에 나타나지 않을 뿐 없다고 단정할 수 없다(정리 14.2 뒤의 설명).
 
 ![의존 그래프(depgraph.py 실측). device-firmware(보호 15년)는 firmware를 거쳐 F1 RSA-2048에, customer-records(보호 10년)는 backup을 거쳐 B1 RSA-1024와 B2 AES-128-CBC에, web-legacy를 거쳐 T4 X25519, T5 ECDHE P-256, T6 RSA-2048에 연결된다. member-login(보호 3년)은 hr-app의 A1 RS256과 web-pqc의 T1 X25519MLKEM768, T2 ECDSA P-256에, admin-access(보호 1년)는 ssh-pqc의 S1 mlkem768, S2 Ed25519와 ssh-legacy의 S3 sntrup761, S4 Ed25519에 연결된다. 빨간 경로는 HNDL 경로 3개(backup→B1 RSA-1024, web-legacy→T4 X25519, web-legacy→T5 ECDHE P-256)이며, 그중 백업의 RSA-1024 키 래핑 경로는 오늘 기록된 백업이 CRQC 이후 해독될 수 있음을 보여 준다(정리 14.1).](/assets/img/posts/2026-12-28-pqc-14-depgraph.svg){: width="860" height="450" }
-_그림 14-11. 의존 그래프와 노출 경로_
+_그림 14-12. 의존 그래프와 노출 경로_
 
 이 결과를 우선순위 점수로 바꾸는 방법, 즉 보호 필요 기간, 외부 노출, 교체 난이도 같은 기준을 어떻게 결합할지는 15편에서 다룬다.
 
@@ -772,7 +880,7 @@ _그림 14-11. 의존 그래프와 노출 경로_
 
 > **정의 14.8 (암호 민첩성)** **암호 민첩성**(crypto-agility)은 프로토콜, 응용, 소프트웨어, 하드웨어, 펌웨어, 기반 시설에서 암호 알고리즘을 보안과 운영을 해치지 않으면서 교체하고 적응시킬 수 있게 하는 능력의 총체이다(NIST CSWP 39). 01편 핵심 용어에서 소개한 개념을 조직 차원으로 확장한 것이다.
 
-민첩한 구조와 그렇지 않은 구조는 그림 14-12와 같이 대비된다. 이 강의에서 이미 민첩성의 예를 여러 번 보았다. 12편에서 nginx의 키 설정 그룹은 `ssl_ecdh_curve` 한 줄로 바뀌었고, 13편에서 인증서는 파일 경로 두 줄로 바뀌었다. 응용 코드가 알고리즘을 직접 다루지 않고 OpenSSL 같은 암호 라이브러리에 맡겼기 때문이다. 반대로 응용 코드 안에 RSA-2048과 그 키 길이, OID(알고리즘을 가리키는 객체 식별자, 13편)가 고정되어 있으면 교체는 소스 수정, 빌드, 재배포를 거쳐야 하고, 장비 펌웨어라면 교체 자체가 불가능할 수 있다.
+민첩한 구조와 그렇지 않은 구조는 그림 14-13과 같이 대비된다. 이 강의에서 이미 민첩성의 예를 여러 번 보았다. 12편에서 nginx의 키 설정 그룹은 `ssl_ecdh_curve` 한 줄로 바뀌었고, 13편에서 인증서는 파일 경로 두 줄로 바뀌었다. 응용 코드가 알고리즘을 직접 다루지 않고 OpenSSL 같은 암호 라이브러리에 맡겼기 때문이다. 반대로 응용 코드 안에 RSA-2048과 그 키 길이, OID(알고리즘을 가리키는 객체 식별자, 13편)가 고정되어 있으면 교체는 소스 수정, 빌드, 재배포를 거쳐야 하고, 장비 펌웨어라면 교체 자체가 불가능할 수 있다.
 
 민첩성을 갖추기 위한 원칙은 다음과 같다.
 
@@ -782,7 +890,7 @@ _그림 14-11. 의존 그래프와 노출 경로_
 4. **조달 단계에서 요구한다.** 새로 도입하는 제품에는 양자내성 알고리즘 지원과 알고리즘 교체 가능성을 요구 사항으로 넣는다(15편).
 
 ![암호 민첩성. 민첩하지 않은 구조는 응용 코드 안에 RSA-2048이 고정되어 있고 키 길이와 OID를 직접 다루며, 교체하려면 소스 수정·빌드·재배포가 필요하고 어디에 쓰였는지 모르므로 전환에 수년이 걸리고 일부는 교체가 불가능하다. 민첩한 구조는 응용이 암호 API와 프로바이더를 거쳐 알고리즘을 쓰고, 알고리즘은 설정 한 줄(ssl_ecdh_curve, 12편)로 바뀌며, 협상과 다운그레이드 보호(12편 2.3절)를 갖추고, CBOM을 변경 관리와 함께 갱신하므로 다음 전환(예: 파라미터 상향)도 같은 길로 할 수 있다. NIST CSWP 39는 운영을 깨뜨리지 않고 알고리즘을 바꾸고 적응시키는 능력으로 정의하며, PQC 전환은 마지막 전환이 아니다.](/assets/img/posts/2026-12-28-pqc-14-agility.svg){: width="860" height="360" }
-_그림 14-12. 암호 민첩성_
+_그림 14-13. 암호 민첩성_
 
 ---
 
@@ -834,7 +942,7 @@ _그림 14-12. 암호 민첩성_
 > ④ 설정 파일과 스캔 결과는 항상 같다
 {: .prompt-tip }
 
-**정답:** **②** 스캔 결과는 TLS 1.2와 1.3만 `offered`였다. 설정 파일만 보고 만든 인벤토리는 틀릴 수 있다(3.3절).
+**정답:** **②** 스캔 결과는 TLS 1.2와 1.3만 `offered`였다. OpenSSL 3.0은 보안 수준 1 이상에서 TLS 1.0·1.1을 허용하지 않으며, Ubuntu의 기본 보안 수준은 2이다. 설정 파일만 보고 만든 인벤토리는 틀릴 수 있다(3.3절).
 
 > **문제 5.** 같은 서버를 점검했을 때 sslyze 6.3이 `X25519`만 보고하고 testssl.sh 3.2가 `X25519MLKEM768`을 보고하였다. 가장 적절한 조치는?  
 > ① sslyze의 결과를 인벤토리에 그대로 적는다  
@@ -900,6 +1008,7 @@ _그림 14-12. 암호 민첩성_
 | 의존 그래프 / 의존 폐포 | dependency graph / dependency closure | 데이터·시스템·알고리즘의 의존 관계 그래프 / 한 데이터에서 도달 가능한 꼭짓점 집합(정의 14.7, 정리 14.2) |
 | 너비 우선 탐색 | breadth-first search, BFS | 큐를 써서 가까운 꼭짓점부터 방문하는 그래프 탐색 |
 | 암호 민첩성 | crypto-agility | 운영을 해치지 않고 알고리즘을 교체·적응시키는 능력(정의 14.8) |
+| cbomkit-theia | cbomkit-theia | 디렉터리·컨테이너 이미지에서 인증서·키·설정 파일을 찾아 CBOM을 만들거나 보강하는 오픈소스 도구(4.4절) |
 
 # 참고문헌
 
@@ -917,3 +1026,4 @@ _그림 14-12. 암호 민첩성_
 12. OpenSSL, *Migration guide: OpenSSL 3.0* (보안 수준과 TLS 1.0·1.1에 관한 변경 사항).
 13. testssl.sh 3.2 문서, https://testssl.sh/
 14. T. H. Cormen, C. E. Leiserson, R. L. Rivest, C. Stein, *Introduction to Algorithms*, 4th ed., MIT Press, 2022 (너비 우선 탐색).
+15. PQCA(Post-Quantum Cryptography Alliance), *cbomkit-theia* (github.com/cbomkit/cbomkit-theia), Apache-2.0, 2026년 12월 판.
