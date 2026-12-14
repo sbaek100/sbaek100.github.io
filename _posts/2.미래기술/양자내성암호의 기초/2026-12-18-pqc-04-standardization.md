@@ -58,7 +58,7 @@ mkdir $HOME\pqc\04 -Force; cd $HOME\pqc\04
 
 ## 1.1 [이론] 공개키 암호의 탄생과 양자 알고리즘의 등장
 
-1976년 디피(Whitfield Diffie)와 헬만(Martin Hellman)은 만난 적 없는 두 사람이 공개된 통신만으로 비밀 키를 공유하는 방법을 발표하였다. 이듬해인 1977년 리베스트(Ron Rivest)·샤미르(Adi Shamir)·애들먼(Leonard Adleman)이 **RSA**를, 1985년에는 코블리츠(Neal Koblitz)와 밀러(Victor Miller)가 각각 **타원곡선 암호**(Elliptic Curve Cryptography, ECC)를 제안하였다. 오늘날 인터넷의 전자서명과 키 교환은 대부분 이 세 가지에 기대고 있다(01편). 키 교환은 2024년 이후 ML-KEM과 결합한 하이브리드 방식으로 빠르게 바뀌는 중이다.
+1976년 디피(Whitfield Diffie)와 헬만(Martin Hellman)은 만난 적 없는 두 사람이 공개된 통신만으로 비밀 키를 공유하는 방법을 발표하였다. 이듬해인 1977년 리베스트(Ron Rivest)·샤미르(Adi Shamir)·애들먼(Leonard Adleman)이 **RSA**를, 1985년에는 코블리츠(Neal Koblitz)와 밀러(Victor Miller)가 각각 **타원곡선 암호**(Elliptic Curve Cryptography, ECC)를 제안하였다. 오늘날 인터넷의 전자서명과 키 설정은 대부분 이 세 가지에 기대고 있다(01편). 키 설정은 2024년 이후 ML-KEM과 결합한 하이브리드 방식으로 빠르게 바뀌는 중이다.
 
 그런데 1994년 쇼어 알고리즘이, 1996년 그로버 알고리즘이 발표되면서 상황이 바뀌었다. 쇼어 알고리즘은 RSA·디피-헬만·ECC가 기대는 인수분해와 이산로그 문제를 양자컴퓨터로 효율적으로 푼다(02편). 즉 현재 널리 쓰이는 공개키 암호는 모두 쇼어 알고리즘이 푸는 '주기 찾기' 문제로 바꿀 수 있는 **같은 뿌리**를 가졌기 때문에 **한꺼번에** 위협을 받는다. 그림 04-1은 공개키 암호와 양자내성암호의 역사를 한 연표에 나타낸 것이다.
 
@@ -84,7 +84,8 @@ _그림 04-1. 공개키 암호와 양자내성암호의 연표_
 미국 국립표준기술연구소(National Institute of Standards and Technology, NIST)는 중요한 암호 표준을 다음 방식으로 정해 왔다.
 
 > **정의 04.1 (공개 공모)** 암호 표준화에서 **공개 공모**(open competition)는 표준화 기관이 공개 요청으로 후보 알고리즘을 받아 그 설계를 모두 공개하고, 여러 해에 걸친 공개 분석과 여러 차례의 평가 라운드를 거쳐 표준으로 채택할 알고리즘을 정하는 방식이다.
- 1997~2000년 AES 공모에서는 15개 후보 가운데 Rijndael이, 2007~2012년 SHA-3 공모에서는 64개 제출 가운데 Keccak이 선정되었다.
+
+1997~2000년 AES 공모에서는 15개 후보 가운데 Rijndael이, 2007~2012년 SHA-3 공모에서는 64개 제출 가운데 Keccak이 선정되었다.
 
 공모 방식의 핵심은 **누구나 제출하고, 누구나 공격한다**는 것이다. 알고리즘의 설계를 모두 공개하고, 전 세계 연구자가 수년간 약점을 찾게 한 뒤 살아남은 것을 표준으로 정한다. 이는 다음 원리에 따른 것이다.
 
@@ -97,7 +98,7 @@ _그림 04-2. NIST 공개 공모의 세 사례_
 
 NIST는 2016년 양자내성암호 보고서(NIST IR 8105, IR은 Interagency or Internal Report의 약자)를 내고, 같은 해 12월 공식 공모를 시작하였다. 공모는 두 종류의 알고리즘을 찾았다.
 
-- **키 캡슐화 메커니즘**(Key Encapsulation Mechanism, KEM): 공개키로 비밀 값을 '캡슐'에 넣어 보내 공유 비밀을 만든다. 디피-헬만·RSA 키 교환을 대신한다(01편 정의 01.8).
+- **키 캡슐화 메커니즘**(Key Encapsulation Mechanism, KEM): 공개키로 비밀 값을 '캡슐'에 넣어 보내 공유 비밀을 만든다. 디피-헬만·RSA 키 설정을 대신한다(01편 정의 01.9).
 - **전자서명**(digital signature): RSA 서명·ECDSA를 대신한다.
 
 ## 2.2 [이론] 보안 범주: 무엇과 비교하여 '안전'한가
@@ -332,7 +333,7 @@ _그림 04-11. 양자내성암호의 수학 계열 지도(2026년 12월)_
 알고리즘이 FIPS로 확정되었다고 바로 쓸 수 있는 것은 아니다. 실제로 쓰이려면 세 층의 표준과 구현이 모두 갖추어져야 한다(그림 04-12).
 
 1. **알고리즘 표준**: NIST의 FIPS 203·204·205, 특별 간행물(Special Publication, SP)인 상태형 서명 SP 800-208, KEM 사용 권고 SP 800-227 등
-2. **프로토콜 표준**: 국제 인터넷 표준화 기구(Internet Engineering Task Force, IETF)가 발행하는 표준 문서인 **RFC**(Request for Comments). TLS 하이브리드 키 교환(RFC 10024), SSH(RFC 10042), X.509 인증서(RFC 9881·9909·9935), 복합 서명(RFC 10073) 등
+2. **프로토콜 표준**: 국제 인터넷 표준화 기구(Internet Engineering Task Force, IETF)가 발행하는 표준 문서인 **RFC**(Request for Comments). TLS 하이브리드 키 설정(RFC 10024), SSH(RFC 10042), X.509 인증서(RFC 9881·9909·9935), 복합 서명(RFC 10073) 등
 3. **제품·서비스**: OpenSSL 3.5, OpenSSH 10, 주요 브라우저, CDN 등
 
 그 아래에는 언제까지 무엇을 바꿀지 정하는 **전환 일정과 정책**이 놓인다. NIST IR 8547(2026-10 최종)은 기존 공개키 암호를 2030년 이후 사용 비권고(deprecated), 2035년 이후 금지(disallowed)하는 일정을 제시하였다(15·16편).
@@ -340,7 +341,7 @@ _그림 04-11. 양자내성암호의 수학 계열 지도(2026년 12월)_
 ![표준의 세 층. 아래부터 전환 일정·정책(NIST IR 8547, 국정원 기준 초안, 민간 가이드 초안), 알고리즘 표준(FIPS 203·204·205, SP 800-208, SP 800-227), 프로토콜 표준(TLS RFC 10024, SSH RFC 10042, X.509 RFC 9881·9909·9935, 복합 서명 RFC 10073), 제품·서비스(OpenSSL 3.5, OpenSSH 10, Chrome 131 이후, Firefox, Cloudflare)가 쌓여 있다.](/assets/img/posts/2026-12-18-pqc-04-stack.svg){: width="860" height="400" }
 _그림 04-12. 알고리즘·프로토콜·제품의 세 층과 전환 정책_
 
-한국도 독자적인 표준화를 진행해 왔다. 2021년 시작한 **한국형 양자내성암호 공모**(Korean Post-Quantum Cryptography, KpqC)는 2025년 1월 서명 HAETAE·AIMer, KEM SMAUG-T·NTRU+의 4종을 최종 선정하였다. 또한 국가·공공기관에 납품하는 암호모듈을 검증하는 **암호모듈 검증제도**(Korea Cryptographic Module Validation Program, KCMVP)는 2026년 9월 PQC 검증 정책을 공개하였다. 국제 표준(ML-KEM·ML-DSA·SLH-DSA)과 KpqC 알고리즘을 함께 후보로 두고, KEM부터 2027년 1월 검증 대상 선정, 2028년 1월 검증 시행(하이브리드 구현 필수), 2029년 1월 암호모듈의 PQC KEM 탑재 의무화로 이어지는 일정이다(그림 04-13). 이 일정은 언론 보도와 국가정보원·국가보안기술연구소의 「PQC 전환 가이드북」 초안(2026년 11월)에 근거하며, 확정 문서가 나오면 다시 확인해야 한다.
+한국도 독자적인 표준화를 진행해 왔다. 2021년 말 공고하여 2022년부터 평가한 **한국형 양자내성암호 공모**(Korean Post-Quantum Cryptography, KpqC)는 2025년 1월 서명 HAETAE·AIMer, KEM SMAUG-T·NTRU+의 4종을 최종 선정하였다. 또한 국가·공공기관에 납품하는 암호모듈을 검증하는 **암호모듈 검증제도**(Korea Cryptographic Module Validation Program, KCMVP)는 2026년 9월 PQC 검증 정책을 공개하였다. 국제 표준(ML-KEM·ML-DSA·SLH-DSA)과 KpqC 알고리즘을 함께 후보로 두고, KEM부터 2027년 1월 검증 대상 선정, 2028년 1월 검증 시행(하이브리드 구현 필수), 2029년 1월 암호모듈의 PQC KEM 탑재 의무화로 이어지는 일정이다(그림 04-13). 이 일정은 언론 보도와 국가정보원·국가보안기술연구소의 「PQC 전환 가이드북」 초안(2026년 11월)에 근거하며, 확정 문서가 나오면 다시 확인해야 한다.
 
 ![한국의 양자내성암호 표준화와 검증 제도. KpqC 공모(2021~2025-01)는 서명 HAETAE와 AIMer, KEM SMAUG-T와 NTRU+를 선정하였다. KCMVP PQC 검증 정책(2026-09)은 KEM 후보로 ML-KEM, NTRU+, SMAUG-T를, 서명 후보로 ML-DSA, SLH-DSA, HAETAE, AIMer를 둔다. KEM은 2027-01 검증대상 선정, 2028-01 검증 시행(하이브리드 필수), 2029-01 PQC KEM 탑재 의무로 이어진다.](/assets/img/posts/2026-12-18-pqc-04-korea.svg){: width="860" height="330" }
 _그림 04-13. 한국의 양자내성암호 표준화와 검증 제도_
@@ -395,7 +396,7 @@ X25519MLKEM768
 SecP384r1MLKEM1024
 ```
 
-OpenSSL 3.5는 FIPS 203의 ML-KEM 3종, FIPS 204의 ML-DSA 3종, FIPS 205의 SLH-DSA 12종을 기본 공급자(default provider), 즉 OpenSSL에 기본으로 들어 있는 알고리즘 구현 묶음에서 바로 제공한다. KEM 목록의 `X25519MLKEM768` 등은 기존 타원곡선과 ML-KEM을 결합한 **하이브리드**(hybrid) 방식이며, 마지막 목록은 TLS 키 교환에 쓸 수 있는 그룹이다(12편). `X448MLKEM1024`는 KEM으로는 있지만 TLS 그룹 번호가 정해지지 않아 마지막 목록에는 없다. FN-DSA와 HQC는 아직 표준 문서가 없으므로 목록에 없다.
+OpenSSL 3.5는 FIPS 203의 ML-KEM 3종, FIPS 204의 ML-DSA 3종, FIPS 205의 SLH-DSA 12종을 기본 공급자(default provider), 즉 OpenSSL에 기본으로 들어 있는 알고리즘 구현 묶음에서 바로 제공한다. KEM 목록의 `X25519MLKEM768` 등은 기존 타원곡선과 ML-KEM을 결합한 **하이브리드**(hybrid) 방식이며, 마지막 목록은 TLS 키 설정에 쓸 수 있는 그룹이다(12편). `X448MLKEM1024`는 KEM으로는 있지만 TLS 그룹 번호가 정해지지 않아 마지막 목록에는 없다. FN-DSA와 HQC는 아직 표준 문서가 없으므로 목록에 없다.
 
 각 줄의 `2.16.840.1.101.3.4…`는 **객체 식별자**(Object Identifier, OID)이다. 인증서나 키 파일 안에서 "이 키는 어떤 알고리즘인가"를 나타내는 전 세계 공통 번호로, 주소처럼 앞에서부터 기관과 분류를 좁혀 간다(그림 04-14).
 
@@ -438,7 +439,7 @@ Protocol version: TLSv1.3
 Negotiated TLS1.3 group: X25519MLKEM768
 ```
 
-옛 이름은 OpenSSL 3.5가 아예 알지 못하므로 설정 단계에서 실패하였고(그림 04-15), 새 이름으로는 TLS 1.3 접속이 성립하여 `X25519MLKEM768` 그룹으로 키를 교환하였다. 같은 새 이름을 레거시 서버에서 지정해 본다.
+옛 이름은 OpenSSL 3.5가 아예 알지 못하므로 설정 단계에서 실패하였고(그림 04-15), 새 이름으로는 TLS 1.3 접속이 성립하여 `X25519MLKEM768` 그룹으로 키를 설정하였다. 같은 새 이름을 레거시 서버에서 지정해 본다.
 
 ```bash
 # === Ubuntu 24.04 ===
@@ -471,7 +472,7 @@ _그림 04-15. 표준 전후의 하이브리드 TLS 그룹 번호_
 | 1 | SPHINCS+는 해시 기반 서명 표준 후보이다. | |
 | 2 | Falcon 표준은 2024년에 발표될 예정이다. | |
 | 3 | 4라운드 KEM 후보는 BIKE, Classic McEliece, HQC, SIKE이다. | |
-| 4 | Chrome은 X25519Kyber768로 양자내성 키 교환을 지원한다. | |
+| 4 | Chrome은 X25519Kyber768로 양자내성 키 설정을 지원한다. | |
 | 5 | 추가 서명 공모 1라운드에 40종이 경쟁하고 있다. | |
 
 <details markdown="1">
@@ -605,6 +606,13 @@ _그림 04-15. 표준 전후의 하이브리드 TLS 그룹 번호_
 14. NIST, *IR 8547: Transition to Post-Quantum Cryptography Standards*, 2026.
 15. NIST, *IR 8545: Status Report on the Fourth Round of the NIST Post-Quantum Cryptography Standardization Process*, 2025.
 16. Anthropic, "Discovering cryptographic weaknesses with Claude," 2026 (관련 논문: IACR ePrint 2026/1593).
-17. ISO/IEC 18033-2:2006/Amd 2:2026 (ML-KEM·FrodoKEM·Classic McEliece를 추가한 추록), 2026.
-18. IETF, *RFC 10024* (TLS 1.3의 ECDHE-MLKEM 하이브리드 키 합의), 2026.
+17. ISO/IEC, *ISO/IEC 18033-2:2006/Amd 2:2026, Information technology — Encryption algorithms — Part 2: Asymmetric ciphers, Amendment 2*, 2026.
+18. IETF, *RFC 10024: Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3*, 2026.
 19. 국가정보원·국가보안기술연구소, 「PQC 전환 가이드북」(초안), 2026.
+20. R. C. Merkle, *Secrecy, Authentication, and Public Key Systems*, Ph.D. thesis, Stanford University, 1979.
+21. J. Hoffstein, J. Pipher, J. H. Silverman, "NTRU: A Ring-Based Public Key Cryptosystem," *ANTS-III*, LNCS 1423, 1998.
+22. N. Koblitz, "Elliptic Curve Cryptosystems," *Mathematics of Computation* 48, 1987. / V. S. Miller, "Use of Elliptic Curves in Cryptography," *CRYPTO '85*, LNCS 218, 1986.
+23. IETF, *RFC 10042: Post-Quantum/Traditional Hybrid Key Exchange with the Module-Lattice-Based Key-Encapsulation Mechanism for Use in SSH*, 2026.
+24. IETF, *RFC 9881*(X.509의 ML-DSA 알고리즘 식별자, 2025), *RFC 9909*(SLH-DSA, 2025), *RFC 9935*(ML-KEM, 2026), *RFC 10073*(복합 ML-DSA, 2026).
+25. 한국형 양자내성암호 연구단, KpqC 공모 최종 결과 발표, 2025년 1월. / 국가정보원, KCMVP 양자내성암호 검증 정책, 2026년 9월.
+26. NIST, *NIST IR 8610*(추가 서명 공모 2라운드 현황 보고서, 3라운드 후보 9종 발표), 2026년 5월.

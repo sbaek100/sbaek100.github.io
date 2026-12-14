@@ -259,7 +259,7 @@ _그림 03-5. 가로채기-재전송 공격의 오류 확률 나무(정리 03.2)
 > 이다. 잡음이 없는 채널에서는 오류가 하나라도 나오면 도청으로 판정할 수 있으므로, 이것이 곧 탐지 확률이다. $m=20$이면 약 $99.7\%$, $m=72$이면 $1-10^{-9}$ 수준이다. $\blacksquare$
 {: .prompt-info }
 
-실제 광섬유에도 잡음이 있어 도청이 없어도 QBER가 0이 되지는 않는다. 그래서 프로토콜은 QBER가 일정한 **문턱값**보다 작을 때만 키를 만든다. 단일 광자를 쓰는 BB84에서 일방향(한쪽에서 다른 쪽으로만 정정 정보를 보내는) 오류 정정과 비밀성 증폭을 쓰는 표준 방식으로는, QBER가 약 11% 이하일 때 안전한 키를 뽑아낼 수 있음이 쇼어(Peter Shor)와 프레스킬(John Preskill)의 2000년 증명으로 알려져 있다(참고문헌 4). 이 증명에 따르면 QBER가 $e$일 때 기저 비교를 통과한 비트 하나당 얻을 수 있는 비밀키는 $1-2H(e)$비트이며($H$는 정의 03.7의 섀넌 엔트로피), 이 값이 0이 되는 $epprox 11.0\%$가 문턱값이다. 양방향 후처리를 쓰면 이보다 높은 오류율도 견딜 수 있지만, 이 과정에서는 약 11%를 기준으로 삼는다.
+실제 광섬유에도 잡음이 있어 도청이 없어도 QBER가 0이 되지는 않는다. 그래서 프로토콜은 QBER가 일정한 **문턱값**보다 작을 때만 키를 만든다. 단일 광자를 쓰는 BB84에서 일방향(한쪽에서 다른 쪽으로만 정정 정보를 보내는) 오류 정정과 비밀성 증폭을 쓰는 표준 방식으로는, QBER가 약 11% 이하일 때 안전한 키를 뽑아낼 수 있음이 쇼어(Peter Shor)와 프레스킬(John Preskill)의 2000년 증명으로 알려져 있다(참고문헌 4). 이 증명에 따르면 QBER가 $e$일 때 기저 비교를 통과한 비트 하나당 얻을 수 있는 비밀키는 $1-2H(e)$비트이며($H$는 정의 03.7의 섀넌 엔트로피), 이 값이 0이 되는 $e\approx 11.0\%$가 문턱값이다. 양방향 후처리를 쓰면 이보다 높은 오류율도 견딜 수 있지만, 이 과정에서는 약 11%를 기준으로 삼는다.
 
 ## 2.5 [체험] 도청자가 있을 때와 잡음이 있을 때 (Windows)
 
@@ -306,7 +306,7 @@ verdict           : OK -> error correction, privacy amplification
 
 잡음으로 생긴 3.4%의 오류는 문턱값 아래이므로 오류 정정으로 고친 뒤 키를 만든다. 프로토콜은 오류의 원인이 잡음인지 도청인지 구분하지 않고, **모든 오류를 도청으로 간주**하여 그만큼 비밀성 증폭으로 키를 더 줄인다.
 
-마지막으로 이브가 가로채는 비율을 0%에서 100%까지 바꾸며 QBER를 측정하는 스크립트를 실행한다.
+마지막으로 이브가 가로채는 비율을 0%에서 100%까지 바꾸며 QBER를 측정하는 스크립트를 실행한다. 이 스크립트는 `bb84.py`를 불러 쓰므로, 두 파일을 같은 폴더(`$HOME\pqc\03`)에 저장하고 그 폴더에서 실행한다.
 
 ```python
 # qber_sweep.py : QBER as a function of the share of intercepted photons
@@ -595,7 +595,7 @@ one exchange : 10.72 ms
 hardware     : this laptop, no optical fiber, no photon detector
 ```
 
-시간 값은 컴퓨터마다 다르다. 첫 번째 교환(10.72 ms)에는 첫 호출에서 한 번만 일어나는 내부 초기화 시간이 포함되어 있으며, 1,000번 반복한 평균은 한 번에 약 0.19 ms이다. 공개키 1,184바이트와 암호문 1,088바이트를 주고받아 32바이트(256비트) 공유 비밀을 만들었고, 두 값이 같다. 노트북 한 대의 소프트웨어만으로 충분하며, 상대가 인터넷 어디에 있든 상관없다. 다만 그 안전성은 물리 법칙이 아니라 격자 문제가 어렵다는 **계산 복잡도 가정**에 기댄다(05·06편). 또한 이 교환도 그 자체로는 상대를 인증하지 않으므로 3.3절과 같은 중간자 공격에 노출된다. 실제 TLS에서는 서버가 인증서의 서명 키(PQC로 전환하면 ML-DSA 등)로 핸드셰이크 전체에 서명하여 키 교환을 인증한다(13편). 두 방법을 비교하면 그림 03-15와 같다.
+시간 값은 컴퓨터마다 다르다. 첫 번째 교환(10.72 ms)에는 첫 호출에서 한 번만 일어나는 내부 초기화 시간이 포함되어 있으며, 1,000번 반복한 평균은 한 번에 약 0.19 ms이다. 공개키 1,184바이트와 암호문 1,088바이트를 주고받아 32바이트(256비트) 공유 비밀을 만들었고, 두 값이 같다. 노트북 한 대의 소프트웨어만으로 충분하며, 상대가 인터넷 어디에 있든 상관없다. 다만 그 안전성은 물리 법칙이 아니라 격자 문제가 어렵다는 **계산 복잡도 가정**에 기댄다(05·06편). 또한 이 교환도 그 자체로는 상대를 인증하지 않으므로 3.3절과 같은 중간자 공격에 노출된다. 실제 TLS에서는 서버가 인증서의 서명 키(PQC로 전환하면 ML-DSA 등)로 핸드셰이크 전체에 서명하여 키 설정을 인증한다(13편). 두 방법을 비교하면 그림 03-15와 같다.
 
 ![같은 목표(256비트 공유 비밀)를 이루는 두 방법: QKD는 전용 광원·광섬유·광검출기, 약 100 km 거리 제한, 인증용 사전 공유 키 또는 PQC 서명이 필요하고 안전성은 물리 법칙과 장비 구현에 기댄다. ML-KEM은 기존 컴퓨터의 소프트웨어로 인터넷 어디서나 쓰이며, 인증은 ML-DSA, 안전성은 격자 문제의 어려움(가정)에 기대고, 교환 1회는 약 0.19 ms이다](/assets/img/posts/2026-12-17-pqc-03-same-job.svg){: width="860" height="360" }
 _그림 03-15. 256비트 공유 비밀을 만드는 두 방법(QKD와 ML-KEM)_
@@ -734,6 +734,9 @@ _그림 03-16. 세 기술의 관계_
 | 신뢰 노드 | trusted node | 구간별 QKD 키로 복호화·재암호화하여 비밀을 중계하는 노드(정의 03.6) |
 | 사전 공유 키 | pre-shared key, PSK | 통신 전에 미리 안전하게 나누어 둔 대칭키. QKD의 인증에 쓰인다 |
 | 광자수 분할 공격 | photon-number-splitting attack, PNS | 광자가 여러 개 나온 펄스에서 일부를 빼내는 구현 공격 |
+| 의사난수 발생기 | pseudo-random number generator, PRNG | 짧은 시드로부터 수학 공식으로 난수처럼 보이는 수열을 만드는 장치 |
+| 물리 난수 발생기 | true random number generator, TRNG | 열잡음 등 물리 현상에서 예측 불가능한 비트를 얻는 장치 |
+| 섀넌 엔트로피 | Shannon entropy | 확률분포의 평균적 불확실성을 비트 단위로 나타낸 양(정의 03.7) |
 | 최소 엔트로피 | min-entropy | 가장 가능성 높은 값을 맞힐 확률로 정한 엔트로피(정의 03.7) |
 | 폰 노이만 추출기 | von Neumann extractor | 두 비트씩 묶어 10→1, 01→0으로 치우침을 없애는 후처리(정의 03.8, 정리 03.3) |
 | 암호용 의사난수 발생기 | cryptographically secure PRNG, CSPRNG | 엔트로피를 시드로 써서 예측 불가능한 난수를 빠르게 만드는 발생기 |
@@ -748,11 +751,11 @@ _그림 03-16. 세 기술의 관계_
 6. H.-K. Lo, X. Ma, K. Chen, "Decoy state quantum key distribution," *Physical Review Letters* 94, 2005.
 7. L. Lydersen 외, "Hacking commercial quantum cryptography systems by tailored bright illumination," *Nature Photonics* 4, 2010.
 8. Y.-A. Chen 외, "An integrated space-to-ground quantum communication network over 4,600 kilometres," *Nature* 589, 2021.
-9. ANSSI·BSI·NLNCSA·Swedish Armed Forces, (양자키분배에 관한 공동 입장문), 2024.
-10. NCSC(영국), (양자 보안 기술에 관한 백서), 2025.
+9. ANSSI, BSI, NLNCSA, Swedish Armed Forces, *Position Paper on Quantum Key Distribution*, 2024년 1월.
+10. NCSC(UK National Cyber Security Centre), 양자 보안 기술(QKD·QRNG)에 관한 백서, 2025년 8월.
 11. J. von Neumann, "Various techniques used in connection with random digits," *NBS Applied Mathematics Series* 12, 1951.
 12. NIST, *SP 800-90B: Recommendation for the Entropy Sources Used for Random Bit Generation*, 2018.
 13. NIST, *SP 800-22 Rev. 1a: A Statistical Test Suite for Random and Pseudorandom Number Generators for Cryptographic Applications*, 2010.
 14. Debian, *DSA-1571-1: openssl — predictable random number generator*, 2008.
 15. NIST, *FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard*, 2024.
-16. ITU-T, *Recommendation Y.3800* (QKD를 지원하는 네트워크의 개요), 2019.
+16. ITU-T, *Recommendation Y.3800: Overview on networks supporting quantum key distribution*, 2019.

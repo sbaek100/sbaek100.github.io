@@ -21,5 +21,5 @@
   <text x="330" y="240" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e293b">서명 매우 느림</text>
   <text x="530" y="240" text-anchor="middle" font-size="13" font-weight="normal" fill="#1e293b">응답 +23 KB</text>
   <text x="700" y="240" text-anchor="middle" font-size="13" font-weight="700" fill="#dc2626">특수 용도 (루트 CA·펌웨어)</text>
-  <text x="430" y="280" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">그래서 세계는 키 교환을 먼저 바꾸고(2023~), 인증서는 그다음에 바꾸고 있다</text>
+  <text x="430" y="280" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">그래서 세계는 키 설정을 먼저 바꾸고(2023~), 인증서는 그다음에 바꾸고 있다</text>
 </svg>

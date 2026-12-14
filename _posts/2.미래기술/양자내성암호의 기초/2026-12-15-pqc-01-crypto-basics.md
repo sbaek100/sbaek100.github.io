@@ -169,7 +169,7 @@ bad decrypt
 40A7B3B9A6790000:error:1C800064:Provider routines:ossl_cipher_unpadblock:bad decrypt:...
 ```
 
-틀린 키로 복호화하면 무의미한 바이트열이 나오고, 마지막 블록의 패딩 형식이 맞지 않아 `bad decrypt` 오류가 발생한다. 다만 이 오류는 패딩 검사에서 우연히 발견된 것일 뿐 무결성 검사가 아니다. 틀린 키로도 낮은 확률(약 1/256)로 패딩 형식이 맞아 오류 없이 엉뚱한 평문이 출력될 수 있다. 무결성까지 보장하려면 AES-GCM 같은 인증 암호를 쓰거나 3절의 MAC을 함께 사용해야 한다.
+틀린 키로 복호화하면 무의미한 바이트열이 나오고, 마지막 블록의 패딩 형식이 맞지 않아 `bad decrypt` 오류가 발생한다. 다만 이 오류는 패딩 검사에서 우연히 발견된 것일 뿐 무결성 검사가 아니다. 틀린 키로도 낮은 확률(약 1/256)로 패딩 형식이 맞아 오류 없이 엉뚱한 평문이 출력될 수 있다. 무결성까지 보장하려면 AES-GCM 같은 인증 암호를 쓰거나 3.4절의 메시지 인증 코드(MAC)를 함께 사용해야 한다.
 
 ---
 
@@ -270,7 +270,37 @@ sqrt(pi/2*2^n) : 5134
 ![24비트 해시의 충돌 확률 곡선: 약 4,823회에서 충돌 확률이 50%에 이르며, 실측 5회(1,899~11,316회)가 곡선 위에 분포한다](/assets/img/posts/2026-12-15-pqc-01-birthday-curve.svg){: width="860" height="380" }
 _그림 01-5. 24비트 해시의 충돌 확률과 실측값(정리 01.2)_
 
-`nbits`를 32로 바꾸어 실행하면 약 8만 번 안팎에서 충돌이 나온다. 비트 수가 8 늘 때 필요한 횟수가 $2^{8/2}=16$배 늘어나는지 확인해 본다.
+비트 수를 명령행 인자로 주어 `& $py birthday.py 32`로 실행하면 약 8만 번 안팎에서 충돌이 나온다. 비트 수가 8 늘 때 필요한 횟수가 $2^{8/2}=16$배 늘어나는지 확인해 본다.
+
+## 3.4 [이론] 메시지 인증 코드
+
+해시 함수는 누구나 계산할 수 있으므로, 공격자가 메시지를 바꾸고 해시값도 새로 계산하여 함께 바꾸어 넣으면 수신자는 변조를 알아챌 수 없다. 변조를 탐지하려면 **키를 아는 사람만 계산할 수 있는** 검사값이 필요하다.
+
+> **정의 01.4 (메시지 인증 코드)** **메시지 인증 코드**(message authentication code, MAC)는 비밀 키 $K$와 메시지 $M$으로부터 짧은 **태그**(tag) $t=\mathrm{MAC}_K(M)$를 계산하는 함수이다. 송신자는 $(M, t)$를 보내고, 같은 키를 가진 수신자는 $\mathrm{MAC}_K(M)$을 다시 계산하여 $t$와 같은지 확인한다. 키를 모르는 공격자가 아직 태그를 본 적 없는 메시지에 대해 올바른 태그를 만들 수 없을 때 그 MAC은 안전하다(위조 불가능성, unforgeability). 해시 함수로 만든 대표적 MAC이 **HMAC**(RFC 2104, FIPS 198-1)이며, $\mathrm{HMAC}_K(M)=H\big((K\oplus opad)\parallel H((K\oplus ipad)\parallel M)\big)$로 정의된다.
+
+MAC은 대칭키 방식이므로 무결성과 신원확인(같은 키를 가진 상대가 만들었다는 사실)을 제공하지만, 부인방지는 제공하지 못한다. 수신자도 같은 키로 똑같은 태그를 만들 수 있기 때문이다. 부인방지는 6절의 전자서명이 맡는다. TLS 1.3에서는 HMAC이 키 유도(HKDF)와 핸드셰이크의 Finished 메시지에 쓰인다(8절).
+
+## 3.5 [체험] HMAC으로 변조 탐지 (Ubuntu)
+
+```bash
+# === Ubuntu 26.04 ===
+cd ~/pqc01
+openssl dgst -sha256 -hmac lab-secret msg.txt
+sed 's/10 AM/11 AM/' msg.txt > msg-mod.txt
+openssl dgst -sha256 -hmac lab-secret msg-mod.txt
+openssl dgst -sha256 -hmac wrong-secret msg.txt
+```
+
+```
+HMAC-SHA2-256(msg.txt)= 507e288763f64a2d937cc9e3746f8d7edc7455abe982984b391fa0407b54f54e
+HMAC-SHA2-256(msg-mod.txt)= 10aecae19df7e4400f8c151a4630339383834d2287ee86509c9ff419f78b80af
+HMAC-SHA2-256(msg.txt)= f7984f0bab645c09ac0ed7cdf12bd616cd3c5b6e58088302c1f9abb57966bf7b
+```
+
+- 첫 줄은 키 `lab-secret`으로 계산한 원래 메시지의 태그이다. 같은 파일과 같은 키로 계산하면 누구나 같은 값을 얻는다.
+- 메시지를 한 글자만 바꾸면(둘째 줄) 태그가 완전히 달라진다. 수신자는 받은 태그와 다시 계산한 태그가 다르므로 변조를 탐지한다.
+- 같은 메시지라도 키가 다르면(셋째 줄) 태그가 다르다. 따라서 키를 모르는 공격자는 변조한 메시지에 맞는 태그를 만들 수 없다. 이 점이 키 없이 누구나 계산하는 해시값(3.2절)과의 차이이다.
+
 
 ---
 
@@ -278,7 +308,7 @@ _그림 01-5. 24비트 해시의 충돌 확률과 실측값(정리 01.2)_
 
 ## 4.1 [이론] 공개키와 개인키
 
-> **정의 01.4 (공개키 암호)** **공개키 암호**(public-key cryptography)는 각 사용자가 **공개키**(public key)와 **개인키**(private key)의 쌍을 가지며, 공개키는 누구에게나 공개하고 개인키는 본인만 보관하는 암호 방식이다. 공개키 암호화에서는 공개키로 암호화한 것을 대응하는 개인키로만 복호화할 수 있다.
+> **정의 01.5 (공개키 암호)** **공개키 암호**(public-key cryptography)는 각 사용자가 **공개키**(public key)와 **개인키**(private key)의 쌍을 가지며, 공개키는 누구에게나 공개하고 개인키는 본인만 보관하는 암호 방식이다. 공개키 암호화에서는 공개키로 암호화한 것을 대응하는 개인키로만 복호화할 수 있다.
 
 그림 01-6은 공개키 암호화의 과정을 나타낸다.
 
@@ -287,13 +317,13 @@ _그림 01-6. 공개키 암호화와 복호화_
 
 공개키 암호화는 다음 성질을 갖는 함수에 기반한다.
 
-> **정의 01.5 (트랩도어 일방향 함수)** **트랩도어 일방향 함수**(trapdoor one-way function)는 누구나 쉽게 계산할 수 있지만 그 역을 구하기는 어렵고, 특별한 비밀 정보인 **트랩도어**(trapdoor)를 아는 사람만 역을 쉽게 구할 수 있는 함수이다.
+> **정의 01.6 (트랩도어 일방향 함수)** **트랩도어 일방향 함수**(trapdoor one-way function)는 누구나 쉽게 계산할 수 있지만 그 역을 구하기는 어렵고, 특별한 비밀 정보인 **트랩도어**(trapdoor)를 아는 사람만 역을 쉽게 구할 수 있는 함수이다.
 
 RSA에서 이 함수는 $x\mapsto x^e \bmod n$이고 트랩도어는 개인키 $d$이다. $n=pq$의 두 소인수 $p, q$를 알면 $d$를 계산할 수 있으므로, RSA의 안전성은 $n$만 보고 $p$와 $q$를 찾는 **소인수분해 문제**(integer factorization problem)가 어렵다는 가정에 기대고 있다. 거꾸로 RSA를 깨는 일이 소인수분해만큼 어려운지는 증명되어 있지 않다.
 
 RSA의 동작은 다음과 같다.
 
-1. **키 생성**: 큰 소수 $p, q$를 고르고 $n=pq$, $\varphi(n)=(p-1)(q-1)$을 계산한다. $\gcd(e,\varphi(n))=1$인 $e$를 고르고, $ed\equiv 1 \pmod{\varphi(n)}$인 $d$를 구한다(정리 01.3). 공개키는 $(n, e)$, 개인키는 $d$이다. 표준 문서 FIPS 186-5는 $\varphi(n)$ 대신 $\mathrm{lcm}(p-1, q-1)$을 법으로 쓰지만, 아래 정리 01.4의 증명은 그대로 성립한다.
+1. **키 생성**: 큰 소수 $p, q$를 고르고 $n=pq$, $\varphi(n)=(p-1)(q-1)$을 계산한다. $\gcd(e,\varphi(n))=1$인 $e$를 고르고, $ed\equiv 1 \pmod{\varphi(n)}$인 $d$를 구한다(정리 01.3). 공개키는 $(n, e)$, 개인키는 $d$이다. 표준 문서 FIPS 186-5는 $\varphi(n)$ 대신 $\lambda(n)=\mathrm{lcm}(p-1, q-1)$을 법으로 쓰지만, $\lambda(n)$도 $p-1$과 $q-1$의 공배수이므로 아래 정리 01.4의 증명은 같은 방식으로 성립한다(키 생성 절차의 세부는 NIST SP 800-56B Rev. 2와 FIPS 186-5 부록 A).
 2. **암호화**: 평문 $m$ ($0\le m<n$)에 대해 $c = m^e \bmod n$
 3. **복호화**: $m = c^d \bmod n$
 
@@ -413,7 +443,7 @@ _그림 01-8. 작은 수의 디피-헬만 키 합의(p = 23, g = 5)_
 
 도청자는 $p, g, A, B$를 모두 볼 수 있다(그림 01-8). 도청자가 공유 비밀을 계산하는 가장 직접적인 방법은 $A$에서 $a$를 구하는 것이며, 이는 다음 문제이다.
 
-> **정의 01.6 (이산로그 문제)** 소수 $p$와 생성원 $g$, 그리고 $A=g^a \bmod p$가 주어졌을 때 지수 $a$를 구하는 문제를 법 $p$에 대한 **이산로그 문제**(discrete logarithm problem)라 한다. 타원곡선 위의 점 $P$와 그 $a$배인 점 $aP$로부터 $a$를 구하는 문제는 **타원곡선 이산로그 문제**(elliptic curve discrete logarithm problem, ECDLP)라 한다.
+> **정의 01.7 (이산로그 문제)** 소수 $p$와 생성원 $g$, 그리고 $A=g^a \bmod p$가 주어졌을 때 지수 $a$를 구하는 문제를 법 $p$에 대한 **이산로그 문제**(discrete logarithm problem)라 한다. 타원곡선 위의 점 $P$와 그 $a$배인 점 $aP$로부터 $a$를 구하는 문제는 **타원곡선 이산로그 문제**(elliptic curve discrete logarithm problem, ECDLP)라 한다.
 
 큰 $p$에 대해서는 이 문제를 효율적으로 푸는 고전 알고리즘이 알려져 있지 않다. 현재 TLS 1.3과 SSH는 같은 원리를 타원곡선 위에서 구현한 **타원곡선 디피-헬만(ECDH)**, 특히 X25519를 사용한다.
 
@@ -497,7 +527,7 @@ SAME
 
 ## 6.1 [이론] 개인키로 서명하고 공개키로 검증한다
 
-> **정의 01.7 (전자서명)** **전자서명 기법**(digital signature scheme)은 세 알고리즘 $\mathsf{KeyGen}() \rightarrow (pk, sk)$, $\mathsf{Sign}(sk, M) \rightarrow \sigma$, $\mathsf{Verify}(pk, M, \sigma) \rightarrow$ 참 또는 거짓으로 이루어진다. 올바르게 만든 서명은 항상 검증을 통과해야 하고(**정확성**), 개인키를 모르는 자는 서명받은 적이 없는 메시지에 대해 검증을 통과하는 서명을 만들 수 없어야 한다(**위조 불가능성**, unforgeability).
+> **정의 01.8 (전자서명)** **전자서명 기법**(digital signature scheme)은 세 알고리즘 $\mathsf{KeyGen}() \rightarrow (pk, sk)$, $\mathsf{Sign}(sk, M) \rightarrow \sigma$, $\mathsf{Verify}(pk, M, \sigma) \rightarrow$ 참 또는 거짓으로 이루어진다. 올바르게 만든 서명은 항상 검증을 통과해야 하고(**정확성**), 개인키를 모르는 자는 서명받은 적이 없는 메시지에 대해 검증을 통과하는 서명을 만들 수 없어야 한다(**위조 불가능성**, unforgeability).
 
 서명자는 **개인키**로 서명을 만들고, 누구나 서명자의 **공개키**로 그 서명을 검증한다(그림 01-9). 개인키는 서명자만 가지고 있으므로 올바른 서명은 서명자만 만들 수 있다.
 
@@ -529,6 +559,7 @@ Verification failure
 ```
 
 - ECDSA P-256 서명은 두 정수 $(r, s)$를 DER 형식으로 담은 것으로, 대개 70~72바이트이다.
+- 오류 줄(표준 오류)과 `Verification failure` 줄(표준 출력)의 순서는 터미널에 따라 바뀌어 보일 수 있다.
 - 메시지의 `10`을 `11`로 한 글자만 바꾸었는데 검증에 실패하였다. 해시값이 완전히 달라지기 때문이다(3.2절).
 
 ---
@@ -539,7 +570,7 @@ Verification failure
 
 NIST가 표준화한 양자내성 키 설정 알고리즘 ML-KEM은 디피-헬만 같은 키 합의가 아니라 **키 캡슐화 메커니즘**이다.
 
-> **정의 01.8 (키 캡슐화 메커니즘)** **키 캡슐화 메커니즘**(key encapsulation mechanism, KEM)은 다음 세 알고리즘으로 이루어진다. $\mathsf{KeyGen}() \rightarrow (pk, sk)$는 수신자의 공개키와 개인키를 만든다. $\mathsf{Encaps}(pk) \rightarrow (K, ct)$는 송신자가 실행하며, 무작위 공유 비밀 $K$와 이를 $pk$로 "포장한" 암호문 $ct$를 만든다. $\mathsf{Decaps}(sk, ct) \rightarrow K$는 수신자가 실행하며, 개인키로 포장을 풀어 $K$를 얻는다. 올바르게 만든 $(K, ct)$에 대해 $\mathsf{Decaps}(sk, ct)=K$가 성립해야 한다(**정확성**).
+> **정의 01.9 (키 캡슐화 메커니즘)** **키 캡슐화 메커니즘**(key encapsulation mechanism, KEM)은 다음 세 알고리즘으로 이루어진다. $\mathsf{KeyGen}() \rightarrow (pk, sk)$는 수신자의 공개키와 개인키를 만든다. $\mathsf{Encaps}(pk) \rightarrow (K, ct)$는 송신자가 실행하며, 무작위 공유 비밀 $K$와 이를 $pk$로 "포장한" 암호문 $ct$를 만든다. $\mathsf{Decaps}(sk, ct) \rightarrow K$는 수신자가 실행하며, 개인키로 포장을 풀어 $K$를 얻는다. 올바르게 만든 $(K, ct)$에 대해 $\mathsf{Decaps}(sk, ct)=K$가 성립해야 한다(**정확성**).
 
 ML-KEM처럼 정확성이 무시할 만큼 작은 확률로 깨질 수 있는 KEM도 있다(06편). 그림 01-10은 디피-헬만 키 합의와 KEM의 메시지 흐름을 비교한 것이다.
 
@@ -790,13 +821,14 @@ AES-256 자체는 깨지지 않았다. 그러나 AES 키는 키 설정에서 만
 | 키 분배 문제 | key distribution problem | 대칭키를 미리 안전하게 나누어 가져야 하는 문제(정리 01.1) |
 | 인증 암호 | authenticated encryption with associated data, AEAD | 암호화와 무결성 확인을 함께 제공하는 대칭키 암호 방식(예: AES-GCM) |
 | 암호학적 해시 함수 | cryptographic hash function | 역상·제2역상·충돌 저항성을 갖는 해시 함수(정의 01.3) |
+| 메시지 인증 코드 | message authentication code, MAC | 비밀 키로 계산하여 무결성과 신원확인을 제공하는 짧은 태그, 대표 예는 HMAC(정의 01.4) |
 | 생일 공격 | birthday attack | 약 $2^{n/2}$번의 계산으로 $n$비트 해시의 충돌을 찾는 일반 공격(정리 01.2) |
-| 공개키 암호 | public-key cryptography | 공개키와 개인키의 쌍을 쓰는 암호 방식(정의 01.4) |
-| 트랩도어 일방향 함수 | trapdoor one-way function | 트랩도어를 아는 사람만 역을 쉽게 구하는 일방향 함수(정의 01.5) |
-| 이산로그 문제 | discrete logarithm problem | $g^a \bmod p$에서 $a$를 구하는 문제(정의 01.6) |
+| 공개키 암호 | public-key cryptography | 공개키와 개인키의 쌍을 쓰는 암호 방식(정의 01.5) |
+| 트랩도어 일방향 함수 | trapdoor one-way function | 트랩도어를 아는 사람만 역을 쉽게 구하는 일방향 함수(정의 01.6) |
+| 이산로그 문제 | discrete logarithm problem | $g^a \bmod p$에서 $a$를 구하는 문제(정의 01.7) |
 | 디피-헬만 키 합의 | Diffie-Hellman key agreement | 공개된 값의 교환만으로 같은 비밀을 만드는 방법(정리 01.5) |
-| 전자서명 | digital signature | 개인키로 서명하고 공개키로 검증하는 기법(정의 01.7) |
-| 키 캡슐화 메커니즘 | key encapsulation mechanism, KEM | 공개키로 무작위 공유 비밀을 캡슐화하여 전달하는 기법(정의 01.8) |
+| 전자서명 | digital signature | 개인키로 서명하고 공개키로 검증하는 기법(정의 01.8) |
+| 키 캡슐화 메커니즘 | key encapsulation mechanism, KEM | 공개키로 무작위 공유 비밀을 캡슐화하여 전달하는 기법(정의 01.9) |
 | 암호 민첩성 | crypto-agility | 시스템을 크게 바꾸지 않고 암호 알고리즘을 교체할 수 있는 성질 |
 
 # 참고문헌
@@ -814,3 +846,6 @@ AES-256 자체는 깨지지 않았다. 그러나 AES 키는 키 설정에서 만
 11. P. W. Shor, "Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer," *SIAM Journal on Computing*, 26(5), 1997.
 12. L. K. Grover, "A Fast Quantum Mechanical Algorithm for Database Search," *Proceedings of the 28th Annual ACM Symposium on Theory of Computing*, 1996.
 13. 과학기술정보통신부·한국인터넷진흥원, 「민간 양자내성암호 전환 가이드」(초안), 2026.
+14. H. Krawczyk, M. Bellare, R. Canetti, *RFC 2104: HMAC: Keyed-Hashing for Message Authentication*, IETF, 1997. / NIST, *FIPS 198-1: The Keyed-Hash Message Authentication Code (HMAC)*, 2008.
+15. The White House, *Executive Order 14412: Securing the Nation Against Advanced Cryptographic Attacks*, 2026.
+16. NSA, *Commercial National Security Algorithm Suite 2.0 (CNSA 2.0)*, 2022.

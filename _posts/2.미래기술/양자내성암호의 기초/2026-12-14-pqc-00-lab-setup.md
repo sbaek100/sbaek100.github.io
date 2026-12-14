@@ -50,7 +50,7 @@ mermaid: false
 | 3부. 전환의 기술 체험 | 11~13 | 기존 암호와의 실측 비교, 하이브리드 TLS 1.3, PQC 인증서 |
 | 4부. 전환의 이론과 실행 | 14~17 | 암호자산 식별, 전환 계획 수립, 국내외 정책, 종합 과제 |
 
-각 편은 학습 목표로 시작하며, **[이론]** 절 바로 뒤에 그 내용을 확인하는 **[체험]** 절을 두는 방식으로 구성한다. 핵심 개념은 번호를 붙인 **정의**로 제시한다. 근거가 필요한 성질은 번호를 붙인 **정리**로 진술하고 그 증명을 **[참고]** 상자에 따로 제시하므로, 처음 읽을 때에는 증명을 건너뛰어도 흐름을 따라가는 데 지장이 없다. 각 편의 끝에는 요약, 확인 문제, 핵심 용어, 참고문헌을 둔다.
+각 편은 학습 목표로 시작하며, **[이론]** 절 바로 뒤에 그 내용을 확인하는 **[체험]** 절을 두는 방식으로 구성한다. 핵심 개념은 번호를 붙인 **정의**로 제시한다. 근거가 필요한 성질은 번호를 붙인 **정리**(또는 **성질**)로 진술하고, 그 진술과 증명을 **[참고]** 상자에 함께 제시한다. 정리의 결론은 상자 앞뒤의 본문에서 다시 설명하므로, 처음 읽을 때에는 상자를 건너뛰어도 흐름을 따라가는 데 지장이 없다. 각 편의 끝에는 요약, 확인 문제, 핵심 용어, 참고문헌을 둔다.
 
 ![과정 구성도: 1부 왜 양자내성암호인가(00~04), 2부 알고리즘(05~10), 3부 전환의 기술 체험(11~13), 4부 전환의 이론과 실행(14~17)](/assets/img/posts/2026-12-14-pqc-00-roadmap.svg){: width="860" height="360" }
 _그림 00-1. 과정의 구성_
@@ -171,7 +171,7 @@ _그림 00-5. 실습에 쓰는 Python 패키지의 구성_
 
 ## 2.2 [체험] 가상환경 만들기 (Windows)
 
-Python 3.10 이상이 설치되어 있어야 한다. PowerShell을 열고 다음을 실행한다.
+Python 3.10 이상이 설치되어 있어야 한다. 설치되어 있지 않다면 python.org에서 Windows용 설치 도구를 내려받아 설치한다. 기존의 전체 설치 파일(installer)을 쓴다면 첫 화면에서 **py 런처 설치**(Use admin privileges when installing py.exe)와 **Add python.exe to PATH**를 선택한다. Python 3.14부터 안내되는 Python 설치 관리자(Python install manager)는 `py` 명령을 함께 설치한다. 어느 방법이든 설치 뒤 새 PowerShell 창에서 `py -3 --version`이 버전을 출력하는지 확인한다. 이 명령이 없는 설치(예: 예전 Microsoft Store판 Python)는 이 과정의 명령과 맞지 않으므로 쓰지 않는다. PowerShell을 열고 다음을 실행한다.
 
 ```powershell
 # === Windows PowerShell ===
@@ -188,7 +188,7 @@ $py = "$HOME\pqc-venv\Scripts\python.exe"
 
 ## 2.3 [체험] 설치 확인 (Windows)
 
-`$HOME\pqc` 폴더를 만들고, 메모장으로 다음 내용을 `check_env.py`로 저장한다.
+실습 파일을 둘 `$HOME\pqc` 폴더를 만든다(PowerShell에서 `mkdir $HOME\pqc -Force`). 메모장으로 다음 내용을 `check_env.py`로 그 폴더에 저장한다. 메모장의 [다른 이름으로 저장] 창에서 **파일 형식을 '모든 파일'**, **인코딩을 UTF-8**로 지정해야 `check_env.py.txt`로 저장되는 일을 막을 수 있다. 이후 편의 Python 파일도 모두 같은 방법으로, 그 편의 폴더(`$HOME\pqc\01`, `$HOME\pqc\02`, …)에 저장한다.
 
 ```python
 # check_env.py : verify the PQC lab environment
@@ -207,6 +207,7 @@ print("ML-KEM-768 :", len(ek), len(ct), k1 == k2)
 
 ```powershell
 # === Windows PowerShell ===
+mkdir $HOME\pqc -Force | Out-Null
 cd $HOME\pqc
 & $py check_env.py
 ```
@@ -264,6 +265,9 @@ _그림 00-6. Ubuntu LTS 판별 OpenSSL 버전_
 > 어댑터의 연결 방식을 **NAT** 로 두면 가상 머신끼리 통신할 수 없다. 반드시 **NAT 네트워크** 를 선택하고 모든 가상 머신에 같은 이름(`LabNet`)을 지정한다.
 {: .prompt-warning }
 
+> 가정용 공유기도 `192.168.0.0/24`를 쓰는 경우가 많다. `LabNet`은 VirtualBox 내부의 별도 네트워크이므로 주소가 겹쳐도 실습에는 지장이 없다. 다만 가상 머신에서 같은 대역의 실제 공유기·PC에는 접속할 수 없다.
+{: .prompt-info }
+
 ## 3.3 [체험] Ubuntu 26.04 LTS 설치
 
 [Ubuntu Server 다운로드 페이지](https://ubuntu.com/download/server)에서 **Ubuntu Server 26.04 LTS** ISO 파일을 내려받는다. 서버 역할만 하므로 데스크톱 판이 아닌 서버 판을 사용한다.
@@ -278,6 +282,7 @@ VirtualBox에서 새 가상 머신을 표 00-7과 같이 만든다.
 | 메모리 / CPU | 2,048 MB / 2개 |
 | 디스크 | 25 GB |
 | 네트워크 어댑터 1 | NAT 네트워크 → `LabNet` |
+| ISO 이미지 | 내려받은 ISO 파일, **무인 설치 건너뛰기(Skip Unattended Installation)** 선택 |
 
 설치 과정에서 표 00-8의 항목만 지정하고 나머지는 기본값을 따른다.
 
@@ -286,7 +291,7 @@ VirtualBox에서 새 가상 머신을 표 00-7과 같이 만든다.
 | 설치 화면 | 지정 값 |
 |---|---|
 | Network configuration | 주소를 받지 못했다는 표시가 나와도 **Continue without network** 로 진행 (주소는 설치 후 지정) |
-| Profile setup | 이름 `student`, 서버 이름 `pqc-server`, 사용자 이름 `student` |
+| Profile setup | 이름 `student`, 서버 이름 `pqc-server`, 사용자 이름 `student`, 암호는 실습용으로 정하여 기록해 둔다(`sudo`·`ssh`에서 묻는다) |
 | SSH configuration | **Install OpenSSH server** 선택 |
 
 설치가 끝나고 재부팅되면 콘솔에서 `student`로 로그인하여 고정 주소 `192.168.0.31`을 지정한다.
@@ -319,7 +324,12 @@ ip -br addr | grep 192.168.0
 
 ## 3.4 [체험] Ubuntu 24.04와 Kali의 주소 확인
 
-다른 과정에서 사용하던 Ubuntu 24.04(`192.168.0.30`)와 Kali(`192.168.0.10`)가 있다면 그대로 사용한다. 새로 구성해야 한다면 Ubuntu 24.04는 3.3절의 netplan 설정에서 주소만 `192.168.0.30/24`로 바꾸어 적용하고, Kali는 NetworkManager로 다음과 같이 지정한다.
+다른 과정에서 사용하던 Ubuntu 24.04(`192.168.0.30`)와 Kali(`192.168.0.10`)가 있다면 그대로 사용한다. 새로 구성해야 한다면 다음과 같이 만든다.
+
+- **Ubuntu 24.04**: Ubuntu 배포 사이트(releases.ubuntu.com/24.04)에서 **Ubuntu Server 24.04 LTS** ISO를 내려받아, 표 00-7과 같은 사양(이름 `ubuntu2404-legacy`)으로 가상 머신을 만들고 표 00-8과 같이 설치한다. 서버 이름만 `legacy-server`로 하고 사용자 이름은 같은 `student`를 쓴다. 설치 후 3.3절의 netplan 설정에서 주소만 `192.168.0.30/24`로 바꾸어 적용한다. 설치 뒤 `sudo apt update && sudo apt upgrade -y`로 갱신하여도 OpenSSL은 3.0.x로 유지된다.
+- **Kali Linux**: Kali 배포 사이트(kali.org/get-kali)의 **Installer** ISO 또는 VirtualBox용 사전 구성 이미지를 쓴다. 메모리 2,048 MB, CPU 2개, 디스크 25 GB, 네트워크 어댑터는 NAT 네트워크 `LabNet`으로 하고, 설치 중 소프트웨어 선택은 기본값(데스크톱 환경과 기본 도구)을 따른다. 사용자 이름은 `kali`로 한다(사전 구성 이미지의 계정은 `kali`, 암호 `kali`).
+
+Kali의 주소는 NetworkManager로 다음과 같이 지정한다.
 
 ```bash
 # === Kali ===
@@ -340,7 +350,29 @@ ping -c 2 192.168.0.31
 ssh student@192.168.0.31 'grep PRETTY /etc/os-release'
 ```
 
-두 서버 모두 응답이 오고, 마지막 명령이 `PRETTY_NAME="Ubuntu 26.04.1 LTS"`(또는 그 이후 판)를 출력하면 실습 환경 구성이 끝난다.
+처음 접속하는 서버에서는 `Are you sure you want to continue connecting (yes/no/[fingerprint])?`라는 질문이 나온다. 이는 그 서버의 호스트 키를 처음 보았다는 뜻이므로 `yes`를 입력하고, 이어서 3.3절에서 정한 `student`의 암호를 입력한다. 두 서버 모두 응답이 오고, 마지막 명령이 `PRETTY_NAME="Ubuntu 26.04.1 LTS"`(또는 그 이후 판)를 출력하면 네트워크 구성이 끝난다.
+
+이후 편에서 "Ubuntu 26.04" 또는 "Ubuntu 24.04"라고 표시된 명령은 해당 가상 머신의 콘솔 창에서 실행하거나, Kali에서 `ssh student@192.168.0.31`(또는 `.30`)로 접속하여 실행한다. `sudo`를 처음 실행할 때에는 그 계정의 암호를 묻는다. 새 터미널이나 새 SSH 세션을 열면 현재 폴더가 홈 디렉터리(`~`)로 돌아가므로, 각 편의 명령은 그 편의 실습 폴더로 이동(`cd`)한 뒤 실행한다.
+
+## 3.6 [체험] 필수 도구 설치
+
+이후 편에서 쓰는 도구 가운데 기본 설치에 포함되지 않을 수 있는 것을 미리 설치한다. `apt update`는 패키지 저장소에 정상적으로 접속되는지도 함께 확인한다. 26.04는 설치 중 네트워크 없이 진행하였으므로 이 단계가 특히 필요하다.
+
+```bash
+# === Ubuntu 26.04 / Ubuntu 24.04 ===
+sudo apt update
+sudo apt install -y xxd curl
+```
+
+```bash
+# === Kali ===
+sudo apt update
+sudo apt install -y tshark tcpdump curl
+```
+
+- `xxd`는 바이너리 파일을 16진수로 보여 주는 도구이다(01·06·07편).
+- `tshark`(Wireshark의 명령행 판)와 `tcpdump`는 패킷을 캡처·분석하는 도구이다(02·12편). `tshark` 설치 중 "일반 사용자의 패킷 캡처를 허용할 것인가"를 물으면 기본값(No)을 선택한다. 이 과정에서는 캡처를 `sudo`로 실행한다.
+- 13편 이후에 필요한 도구(nginx 등)는 해당 편에서 설치한다.
 
 ---
 
@@ -591,8 +623,10 @@ OpenSSL 3.5는 기본 그룹 목록의 첫 번째에 `X25519MLKEM768`을 둔다.
 
 1. NIST, *FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard*, 2024.
 2. E. Rescorla, *RFC 8446: The Transport Layer Security (TLS) Protocol Version 1.3*, IETF, 2018.
-3. IETF, *RFC 10024* (TLS 1.3의 ECDHE-MLKEM 하이브리드 키 합의), 2026.
-4. IETF, *RFC 10042* (SSH의 ML-KEM 하이브리드 키 교환), 2026.
+3. IETF, *RFC 10024: Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3*, 2026.
+4. IETF, *RFC 10042: Post-Quantum/Traditional Hybrid Key Exchange with the Module-Lattice-Based Key-Encapsulation Mechanism for Use in SSH*, 2026.
 5. 과학기술정보통신부·한국인터넷진흥원, 「민간 양자내성암호 전환 가이드」(초안), 2026.
 6. NIST CSRC, *Glossary* (post-quantum cryptography 항목).
 7. OpenSSL Project, OpenSSL 3.5 릴리스 노트(ML-KEM·ML-DSA·SLH-DSA와 하이브리드 TLS 그룹 지원), 2025.
+8. Cloudflare, *Cloudflare Radar: Post-Quantum Encryption Adoption* (radar.cloudflare.com, 2026년 4월 확인).
+9. Google Chrome Releases, *Chrome 131 Stable Channel Update* (X25519MLKEM768 기본 사용), 2024. Mozilla, *Firefox 132 Release Notes*, 2024.

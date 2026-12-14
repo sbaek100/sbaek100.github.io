@@ -16,7 +16,7 @@
 | SP 800-227 KEM 권고 | 최종 2025-09-18. §4.6 하이브리드 결합기(SP 800-56C KDF 또는 SP 800-133) | 상 |
 | NIST IR 8547 | **최종 2026-10-27**. 양자 취약 공개키 전부 2030 이후 deprecated, 2035 이후 disallowed. 112비트 대칭 2030 disallowed | 상 |
 | SP 800-131A Rev.3 | 아직 초안(2024-10) | 상 |
-| 추가 서명 공모 | 3라운드 9종 발표(2026-05-14) → HAWK 철회(2026-07-29) → 8종 | 상 |
+| 추가 서명 공모 | 3라운드 9종 발표(2026-05-14, NIST IR 8610: FAEST, HAWK, MAYO, MQOM, QR-UOV, SDitH, SNOVA, SQIsign, UOV) → HAWK 철회(2026-07-29) → 8종 (2026-12-14 NIST 공지로 재확인) | 상 |
 | HAWK 철회 사유 | Anthropic Claude Mythos Preview가 HAWK 격자의 자기동형을 찾아 실효 키 강도를 약 절반으로 낮춤(HAWK-512 2^150→2^108). ePrint 2026/1593. Falcon(FN-DSA)과는 무관 | 상 |
 | RFC 10024 | 2026-08. TLS 1.3 PQ/T 하이브리드: X25519MLKEM768(0x11EC, 권장), SecP256r1MLKEM768(0x11EB), SecP384r1MLKEM1024(0x11ED) | 상 |
 | 순수 ML-KEM TLS | draft-ietf-tls-mlkem, RFC 번호 대기 | 상 |

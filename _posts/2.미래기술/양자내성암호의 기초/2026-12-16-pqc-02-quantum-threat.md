@@ -511,14 +511,14 @@ openssl req -x509 -newkey ec -pkeyopt ec_paramgen_curve:P-256 -noenc \
 openssl s_server -accept 4434 -key key.pem -cert cert.pem -www
 ```
 
-두 터미널은 실습이 끝날 때까지 그대로 둔다.
+두 터미널은 실습이 끝날 때까지 그대로 둔다. 이 실습에는 터미널이 네 개 필요하다. Ubuntu 24.04 콘솔(서버), Ubuntu 26.04 콘솔(서버), Kali 터미널 1(캡처), Kali 터미널 2(요청 전송과 분석)이다.
 
-**② 캡처 시작.** Kali에서 터미널을 하나 열어 캡처를 시작한다. `-Z $USER`는 캡처 파일을 일반 사용자 권한으로 만들게 하여, 이후 `sudo` 없이 파일을 분석할 수 있게 한다.
+**② 캡처 시작.** Kali에서 터미널을 하나 열어 캡처를 시작한다. `-Z $USER`는 캡처 파일을 일반 사용자 권한으로 만들게 하여, 이후 `sudo` 없이 파일을 분석할 수 있게 한다. `-U`는 받은 패킷을 버퍼에 모아 두지 않고 곧바로 파일에 기록하게 한다. `sudo`는 Kali 사용자의 암호를 묻는다. `tcpdump`와 `tshark`는 00편 3.6절에서 설치하였다.
 
 ```bash
 # === Kali ===
 mkdir -p ~/pqc02 && cd ~/pqc02
-sudo tcpdump -i eth0 -Z $USER -w hndl.pcap 'tcp port 4433 or tcp port 4434'
+sudo tcpdump -i eth0 -Z $USER -U -w hndl.pcap 'tcp port 4433 or tcp port 4434'
 ```
 
 **③ 비밀 요청 전송.** Kali에서 터미널을 하나 더 열어, 두 서버에 같은 요청을 보낸다. `-keylogfile` 옵션은 핸드셰이크에서 유도된 세션 비밀을 `keys.log`에 기록한다. 이 파일은 브라우저의 `SSLKEYLOGFILE` 환경 변수가 만드는 것과 같은 형식으로, 원래는 개발자가 자기 통신을 디버깅할 때 쓴다.
@@ -557,7 +557,7 @@ CLIENT_TRAFFIC_SECRET_0 2c807afbb4273b3e5e074d2e97ed17166420
 ```bash
 # === Kali ===
 grep -c "card=" hndl.pcap
-tshark -r hndl.pcap -Y http.request | wc -l
+tshark -r hndl.pcap -d tcp.port==4433,tls -d tcp.port==4434,tls -Y http.request | wc -l
 ```
 
 ```
@@ -565,13 +565,15 @@ tshark -r hndl.pcap -Y http.request | wc -l
 0
 ```
 
-두 방법 모두 결과가 0건이다. 요청은 TLS로 암호화되어 있어 평문이 어디에도 없다. 그러나 키 설정에 쓰인 그룹과 공개 값은 핸드셰이크에서 **평문으로** 전송되므로 볼 수 있다. 서버가 보낸 ServerHello(핸드셰이크 유형 2)에서 선택된 그룹을 확인한다.
+`-d tcp.port==4433,tls -d tcp.port==4434,tls`는 4433·4434번 포트의 통신을 TLS로 해석하라는 지정이다(Decode As). tshark가 TLS로 자동 인식하는 포트 목록에 실습용 포트가 없을 수 있기 때문이다. 두 방법 모두 결과가 0건이다. 요청은 TLS로 암호화되어 있어 평문이 어디에도 없다. 그러나 키 설정에 쓰인 그룹과 공개 값은 핸드셰이크에서 **평문으로** 전송되므로 볼 수 있다. 서버가 보낸 ServerHello(핸드셰이크 유형 2)에서 선택된 그룹을 확인한다.
 
 ```bash
 # === Kali ===
-tshark -r hndl.pcap -Y "tls.handshake.type==2" -T fields \
+tshark -r hndl.pcap -d tcp.port==4433,tls -d tcp.port==4434,tls \
+  -Y "tls.handshake.type==2" -T fields \
   -e tcp.srcport -e tls.handshake.extensions_key_share_group
-tshark -r hndl.pcap -Y "tls.handshake.type==2" -V | grep -o "Key Share Entry.*"
+tshark -r hndl.pcap -d tcp.port==4433,tls -d tcp.port==4434,tls \
+  -Y "tls.handshake.type==2" -V | grep -o "Key Share Entry.*"
 ```
 
 ```
@@ -587,7 +589,8 @@ Key Share Entry: Group: X25519MLKEM768, Key Exchange length: 1120
 
 ```bash
 # === Kali ===
-tshark -r hndl.pcap -o tls.keylog_file:keys.log -Y http.request \
+tshark -r hndl.pcap -d tcp.port==4433,tls -d tcp.port==4434,tls \
+  -o tls.keylog_file:keys.log -Y http.request \
   -T fields -e tcp.dstport -e http.request.uri
 ```
 
@@ -596,7 +599,7 @@ tshark -r hndl.pcap -o tls.keylog_file:keys.log -Y http.request \
 4434	/?card=1234-5678-9012-3456
 ```
 
-몇 분 전에는 0건이던 요청이 카드 번호까지 그대로 복원된다. 캡처 파일은 한 바이트도 바뀌지 않았고, 달라진 것은 공격자가 **세션 비밀**을 갖게 되었다는 사실 하나뿐이다. Wireshark 화면에서 확인하려면 `Edit → Preferences → Protocols → TLS`의 `(Pre)-Master-Secret log filename`에 `keys.log`를 지정한 뒤 `hndl.pcap`을 연다.
+몇 분 전에는 0건이던 요청이 카드 번호까지 그대로 복원된다. 캡처 파일은 한 바이트도 바뀌지 않았고, 달라진 것은 공격자가 **세션 비밀**을 갖게 되었다는 사실 하나뿐이다. Wireshark 화면에서 확인하려면 `Edit → Preferences → Protocols → TLS`의 `(Pre)-Master-Secret log filename`에 `keys.log`를 지정한 뒤 `hndl.pcap`을 연다. 4433·4434번 포트가 TLS로 표시되지 않으면 패킷을 오른쪽 클릭하여 `Decode As…`에서 TLS를 지정한다.
 
 두 연결이 모두 풀린 것은 이 실습이 키 기록 파일을 **직접** 주었기 때문이다. 실제 HNDL 공격자가 세션 비밀을 얻으려면 키 설정을 깨야 하며, 그 결과는 두 서버에서 다르다(표 02-5).
 
@@ -833,7 +836,7 @@ national secrets          X=50  Y=10  X+Y=60  -> AT RISK
 | 그로버 알고리즘 | Grover's algorithm | 비구조적 탐색을 약 $\frac{\pi}{4}\sqrt N$번의 반복으로 푸는 알고리즘(정리 02.3, 따름정리 02.4) |
 | 지금 수집하고 나중에 해독 | harvest now, decrypt later, HNDL | 오늘 수집한 암호 통신을 미래에 해독하는 공격(정의 02.6) |
 | 키 기록 파일 | key log file (SSLKEYLOGFILE) | TLS 연결의 세션 비밀을 기록한 파일. 이 파일이 있으면 캡처한 통신을 해독할 수 있다 |
-| 보호 필요기간 | — | 데이터가 비밀로 남아야 하는 기간(정의 02.7) |
+| 보호 필요기간 | security shelf-life | 데이터가 비밀로 남아야 하는 기간(정의 02.7) |
 | 모스카 부등식 | Mosca's inequality | $X+Y>Z$이면 전환 전에 해독되는 데이터가 생긴다는 판단식(정리 02.5) |
 
 # 참고문헌
@@ -855,4 +858,4 @@ national secrets          X=50  Y=10  X+Y=60  -> AT RISK
 15. 과학기술정보통신부·한국인터넷진흥원, 「민간 양자내성암호 전환 가이드」(초안), 2026.
 16. NSA, *Commercial National Security Algorithm Suite 2.0 (CNSA 2.0)*, 2022.
 17. E. Rescorla, *RFC 8446: The Transport Layer Security (TLS) Protocol Version 1.3*, IETF, 2018.
-18. IETF, *RFC 10024* (TLS 1.3의 ECDHE-MLKEM 하이브리드 키 합의), 2026.
+18. IETF, *RFC 10024: Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3*, 2026.

@@ -489,7 +489,7 @@ _그림 10-10. KEM의 공개키와 암호문 크기(로그 눈금)_
 ![부호 기반 KEM의 표준화 현황(2026년 12월). HQC는 2025-03 NIST 선정으로 ML-KEM의 예비 KEM이며 FIPS 207 예정이지만 초안은 미공개이다. Classic McEliece는 NIST 4라운드에서 선정되지 않았고 ISO/IEC 18033-2 Amd 2:2026에 포함되었으며 독일 BSI 등이 권고한다. BIKE는 HQC와 같은 준순환 구조의 4라운드 후보였으나 2025-03 미선정되었다. ML-KEM(격자)에 예상 못 한 약점이 발견될 때를 대비해 전혀 다른 수학(부호)에 기대는 KEM을 준비해 두는 것이다(04편 3.3절).](/assets/img/posts/2026-12-24-pqc-10-status.svg){: width="860" height="330" }
 _그림 10-11. 부호 기반 KEM의 표준화 현황(2026년 12월)_
 
-크기의 차이는 쓰임새를 가른다. TLS 1.3처럼 연결마다 새 공개키를 보내는 프로토콜에서는 1 MB 가까운 공개키를 매번 보낼 수 없으므로 Classic McEliece는 어울리지 않는다. 반대로 공개키를 한 번 배포해 두고 짧은 암호문만 자주 주고받는 곳에서는, 오랜 검증을 거친 안전성과 작은 암호문이 장점이 된다. 예를 들어 WireGuard VPN에 양자내성 키 교환을 덧붙이는 오픈소스 Rosenpass는 미리 교환해 두는 장기 고정 키에 Classic McEliece를 쓴다. HQC는 ML-KEM보다 크고 느리지만 일반 프로토콜에도 쓸 수 있는 크기여서, 격자와 다른 수학에 기대는 예비 KEM 역할에 알맞다. 두 방식을 표 10-3에 비교한다.
+크기의 차이는 쓰임새를 가른다. TLS 1.3처럼 연결마다 새 공개키를 보내는 프로토콜에서는 1 MB 가까운 공개키를 매번 보낼 수 없으므로 Classic McEliece는 어울리지 않는다. 반대로 공개키를 한 번 배포해 두고 짧은 암호문만 자주 주고받는 곳에서는, 오랜 검증을 거친 안전성과 작은 암호문이 장점이 된다. 예를 들어 WireGuard VPN에 양자내성 키 설정을 덧붙이는 오픈소스 Rosenpass는 미리 교환해 두는 장기 고정 키에 Classic McEliece를 쓴다. HQC는 ML-KEM보다 크고 느리지만 일반 프로토콜에도 쓸 수 있는 크기여서, 격자와 다른 수학에 기대는 예비 KEM 역할에 알맞다. 두 방식을 표 10-3에 비교한다.
 
 **표 10-3.** Classic McEliece와 HQC의 비교(보안 범주 1 파라미터 기준)
 
@@ -620,7 +620,7 @@ _그림 10-12. 부호 기반 KEM의 쓰임새_
 | NP-완전 | NP-complete | NP에 속하는 문제 가운데 가장 어려운 문제들의 부류(2.3절) |
 | 정보 집합 복호 | information set decoding, ISD | 오류 없는 자리를 무작위로 골라 메시지를 푸는 공격(2.3절) |
 | 순환 행렬 | circulant matrix | 첫 행을 순환 이동하여 쌓은 정사각 행렬(정의 10.5) |
-| 준순환 신드롬 복호 | quasi-cyclic syndrome decoding, QCSD | 준순환 부호에 대한 신드롬 복호 문제, HQC의 바탕 문제(정의 10.5) |
+| 준순환 신드롬 복호 | quasi-cyclic syndrome decoding, QCSD | 준순환 부호에 대한 신드롬 복호 문제, HQC의 바탕 문제(3.1절) |
 | 반복 부호 | repetition code | 비트 하나를 여러 번 반복하는 부호(정의 10.6) |
 | 연접 부호 | concatenated code | 안쪽 부호와 바깥 부호를 겹쳐 쓴 부호(3.3절) |
 
@@ -639,3 +639,5 @@ _그림 10-12. 부호 기반 KEM의 쓰임새_
 11. NIST, *IR 8545: Status Report on the Fourth Round of the NIST Post-Quantum Cryptography Standardization Process*, 2025.
 12. ISO/IEC, *ISO/IEC 18033-2 Amd 2:2026*(비대칭 암호 추록: ML-KEM·FrodoKEM·Classic McEliece), 2026.
 13. NIST, *FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard*, 2024.
+14. Rosenpass 프로젝트, *Rosenpass* 백서(WireGuard에 Classic McEliece·ML-KEM 기반 키 설정을 덧붙이는 프로토콜), rosenpass.eu.
+15. BSI, *TR-02102-1: Kryptographische Verfahren — Empfehlungen und Schlüssellängen*(Classic McEliece·FrodoKEM 권고 포함), 최신판.

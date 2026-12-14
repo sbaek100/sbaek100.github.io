@@ -21,6 +21,6 @@
   <text x="710.0" y="208.6" text-anchor="middle" font-size="15" font-weight="700" fill="#4c1d95">TPM 칩 키 추출</text>
   <text x="710.0" y="230.3" text-anchor="middle" font-size="12.5" font-weight="normal" fill="#4c1d95">nonce 길이가 시간으로 새어</text>
   <text x="710.0" y="248.4" text-anchor="middle" font-size="12.5" font-weight="700" fill="#4c1d95">격자 공격으로 키 복원</text>
-  <text x="430" y="70" text-anchor="middle" font-size="13.5" font-weight="700" fill="#334155">모두 ECDSA(슈노르와 같은 구조의 nonce 사용)에서 일어났다</text>
+  <text x="430" y="70" text-anchor="middle" font-size="13.5" font-weight="700" fill="#334155">주로 ECDSA(슈노르와 같은 구조의 nonce 사용)에서 일어났다</text>
   <text x="430" y="92" text-anchor="middle" font-size="13" font-weight="normal" fill="#475569">nonce는 '한 번만, 예측 불가능하게, 치우침 없이' 써야 한다</text>
 </svg>

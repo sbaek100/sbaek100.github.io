@@ -80,7 +80,7 @@ _그림 05-1. 2차원 격자와 기저 벡터_
 ![같은 격자의 좋은 기저와 나쁜 기저. 왼쪽은 짧고 거의 수직인 기저 (5,1), (-2,6)과 작은 평행사변형, 오른쪽은 길고 거의 평행한 기저 (4,20), (5,33)과 길쭉한 평행사변형이다. 두 기저가 만드는 점의 집합은 같고, 평행사변형(기본 영역)의 넓이도 32로 같다.](/assets/img/posts/2026-12-19-pqc-05-two-bases.svg){: width="860" height="380" }
 _그림 05-2. 같은 격자의 좋은 기저와 나쁜 기저_
 
-> **정의 05.2 (기본 영역과 격자의 행렬식)** 기저 $\mathbf{b}_1, \mathbf{b}_2$의 **기본 영역**(fundamental domain)은 집합 $\lbrace x_1\mathbf{b}_1 + x_2\mathbf{b}_2 : 0 \le x_1 < 1,\ 0 \le x_2 < 1 \rbrace$, 즉 두 기저 벡터가 이루는 평행사변형이다. 기본 영역의 넓이를 격자 $L$의 **행렬식**(determinant)이라 하고 $\det L$로 쓴다.
+> **정의 05.2 (기본 영역과 격자의 행렬식)** 기저 $\mathbf{b}_1, \mathbf{b}_2$의 **기본 영역**(fundamental domain)은 집합 $\lbrace x_1\mathbf{b}_1 + x_2\mathbf{b}_2 : 0 \le x_1 < 1,\ 0 \le x_2 < 1 \rbrace$, 즉 두 기저 벡터가 이루는 평행사변형이다. 기본 영역의 넓이를 격자 $L$의 **행렬식**(determinant)이라 하고 $\det L$로 쓴다. $n$차원 격자에서는 기저 벡터를 열로 하는 행렬 $B$에 대해 $\det L = \lvert\det B\rvert$이며, 이는 $n$차원 평행체의 부피이다.
 
 기본 영역을 격자점마다 하나씩 옮겨 놓으면 평면이 겹침 없이 채워지므로, 기본 영역의 넓이는 격자점 하나가 차지하는 넓이, 곧 '점이 얼마나 촘촘한가'를 나타낸다. 이 값이 기저의 선택과 무관하다는 것, 즉 같은 격자라면 좋은 기저와 나쁜 기저의 기본 영역 넓이가 같다는 것(그림 05-2)은 정리 05.1에서 증명한다. 정의 05.2의 $\det L$이 기저와 상관없이 하나로 정해지는 것도 이 정리 덕분이다.
 
@@ -273,7 +273,7 @@ $$\mathbf{b} = A\mathbf{s} + \mathbf{e} \pmod{q}$$
 
 를 계산하고(여기서 $A\mathbf{s}$는 위의 $3s_1+5s_2$처럼 $A$의 각 행과 $\mathbf{s}$를 곱해 더한 값을 세로로 모은 벡터이다) $(A, \mathbf{b})$만 공개했을 때, 여기서 $\mathbf{s}$를 찾는 문제가 LWE이다. 비유하면 '조금씩 틀린 답이 섞인 시험지 여러 장'을 보고 정답지를 복원하는 문제이다(그림 05-6). 정확한 정의는 다음과 같다.
 
-> **정의 05.4 (LWE 문제)** 정수 $n, m, q$와, 절댓값이 작은 정수를 주로 내는 **오차 분포**(error distribution) $\chi$가 주어졌다고 하자. 비밀 벡터 $\mathbf{s} \in \mathbb{Z}_q^n$에 대해, 성분을 $\mathbb{Z}_q = \lbrace 0, 1, \dots, q-1 \rbrace$에서 균등하게(모든 값을 같은 확률로) 뽑은 $m\times n$ 행렬 $A$와 성분을 $\chi$에서 뽑은 오차 벡터 $\mathbf{e}$로 $\mathbf{b} = A\mathbf{s} + \mathbf{e} \bmod q$를 만든다. $(A, \mathbf{b})$에서 $\mathbf{s}$를 찾는 문제를 **탐색 LWE**(search LWE) 문제, $(A, \mathbf{b})$를 균등한 무작위 쌍과 구별하는 문제를 **결정 LWE**(decision LWE) 문제라 한다.
+> **정의 05.4 (LWE 문제)** 정수 $n, m, q$와, 절댓값이 작은 정수를 주로 내는 **오차 분포**(error distribution) $\chi$가 주어졌다고 하자. 비밀 벡터 $\mathbf{s} \in \mathbb{Z}_q^n$에 대해, 성분을 $\mathbb{Z}_q = \lbrace 0, 1, \dots, q-1 \rbrace$에서 균등하게(모든 값을 같은 확률로) 뽑은 $m\times n$ 행렬 $A$와 성분을 $\chi$에서 뽑은 오차 벡터 $\mathbf{e}$로 $\mathbf{b} = A\mathbf{s} + \mathbf{e} \bmod q$를 만든다. $(A, \mathbf{b})$에서 $\mathbf{s}$를 찾는 문제를 **탐색 LWE**(search LWE) 문제, $(A, \mathbf{b})$를 균등한 무작위 쌍과 구별하는 문제를 **결정 LWE**(decision LWE) 문제라 한다. 표준적인 정의에서 $\mathbf{s}$는 $\mathbb{Z}_q^n$에서 균등하게 뽑는다. ML-KEM처럼 $\mathbf{s}$도 $\chi$에서 뽑아 계수가 작은 경우(작은 비밀 LWE, 정규형 LWE)도 표준 LWE와 같은 정도로 어렵다는 것이 알려져 있다(Applebaum 외, 2009).
 
 두 형태는 적절한 조건(예: $q$가 차원에 대해 다항 크기인 소수)에서 서로 환원됨이 알려져 있으며(Regev, 2005), 암호의 안전성 논증에는 주로 결정 LWE가 쓰인다.
 
@@ -471,7 +471,7 @@ _그림 05-10. 오차 범위에 따른 복호 실패율(실측)_
 
 ## 4.1 [이론] 일반 LWE의 문제: 공개키가 너무 크다
 
-일반 LWE에서는 공개 행렬 $A$의 성분을 모두 전달해야 한다. 차원이 768이면 $768 \times 768 = 589{,}824$개의 수가 필요하고, 수 하나를 12비트로 저장해도 약 88만 바이트가 된다. 키 교환 한 번에 이만큼을 주고받는 것은 비현실적이다. 물론 일반 LWE도 시드로 $A$를 만들 수 있지만(FrodoKEM이 이 방식이다), 행렬 곱셈의 계산량이 차원의 제곱에 비례하고, 공개키도 FrodoKEM-640이 9,616바이트로 ML-KEM-512(800바이트)의 약 12배이다.
+일반 LWE에서는 공개 행렬 $A$의 성분을 모두 전달해야 한다. 차원이 768이면 $768 \times 768 = 589{,}824$개의 수가 필요하고, 수 하나를 12비트로 저장해도 약 88만 바이트가 된다. 키 설정 한 번에 이만큼을 주고받는 것은 비현실적이다. 물론 일반 LWE도 시드로 $A$를 만들 수 있지만(FrodoKEM이 이 방식이다), 행렬 곱셈의 계산량이 차원의 제곱에 비례하고, 공개키도 FrodoKEM-640이 9,616바이트로 ML-KEM-512(800바이트)의 약 12배이다.
 
 해결책은 행렬 대신 **다항식**(polynomial)을 쓰는 것이다. 다항식 하나가 특별한 구조를 가진 행렬 하나의 역할을 하도록 만들면, 저장해야 할 수가 크게 줄어든다.
 
@@ -562,7 +562,7 @@ ML-KEM-768 규모에서 공개 행렬은 일반 LWE로 884,736바이트, 다항�
 > **정의 05.6 (Module-LWE와 Ring-LWE)** 정의 05.4에서 $\mathbb{Z}_q$의 수 대신 환 $R_q$의 다항식을 쓴 문제를 **Module-LWE**(모듈 LWE) 문제라 한다. 즉 공개 행렬 $\mathbf{A}$는 $R_q$의 원소로 이루어진 행렬(ML-KEM에서는 $k\times k$), 비밀 $\mathbf{s}$와 오차 $\mathbf{e}$는 계수가 작은 다항식 $k$개로 이루어진 벡터이며, $(\mathbf{A}, \mathbf{t} = \mathbf{A}\mathbf{s} + \mathbf{e})$에서 $\mathbf{s}$를 찾거나 $(\mathbf{A}, \mathbf{t})$를 균등한 무작위 쌍과 구별하는 문제이다. $k = 1$인 경우를 **Ring-LWE**라 한다.
 
 - **Ring-LWE**(Lyubashevsky·Peikert·Regev, 2010): 행렬 전체를 다항식 하나로 바꾼다. 가장 작고 빠르지만 대수적 구조가 많아, 그 구조를 이용한 공격이 나올 여지를 걱정하는 시각도 있다.
-- **Module-LWE**(2012년 이후): 다항식들로 이루어진 작은 $k\times k$ 행렬을 쓴다. 일반 LWE와 Ring-LWE의 중간으로, $k$를 바꾸는 것만으로 보안 강도를 조절할 수 있다.
+- **Module-LWE**(2012년 이후, Brakerski·Gentry·Vaikuntanathan 2012, Langlois·Stehlé 2015): 다항식들로 이루어진 작은 $k\times k$ 행렬을 쓴다. 일반 LWE와 Ring-LWE의 중간으로, $k$를 바꾸는 것만으로 보안 강도를 조절할 수 있다.
 
 ![LWE에서 ML-KEM과 ML-DSA까지. LWE(숫자 벡터와 행렬, Regev 2005)에서 Ring-LWE(다항식 하나, 2010), Module-LWE(다항식의 k×k 행렬, 2012~)로 발전하였다. ML-KEM(FIPS 203)은 n=256, q=3329, k=2,3,4로 ML-KEM-512, 768, 1024가 되고, ML-DSA(FIPS 204)는 Module-LWE와 Module-SIS를 쓴다. ML-KEM-768의 768은 k×n=3×256으로 숨은 격자의 차원이다.](/assets/img/posts/2026-12-19-pqc-05-family.svg){: width="860" height="340" }
 _그림 05-13. LWE에서 ML-KEM·ML-DSA까지_
@@ -716,3 +716,6 @@ _그림 05-14. 쇼어 알고리즘이 격자 문제에 통하지 않는 이유_
 6. NIST, *FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard*, 2024.
 7. NIST, *FIPS 204: Module-Lattice-Based Digital Signature Standard*, 2024.
 8. IETF, *draft-longa-cfrg-frodokem* (FrodoKEM 인터넷 초안, 파라미터별 키 크기).
+9. B. Applebaum, D. Cash, C. Peikert, A. Sahai, "Fast Cryptographic Primitives and Circular-Secure Encryption Based on Hard Learning Problems," *CRYPTO 2009*, LNCS 5677, 2009.
+10. Z. Brakerski, C. Gentry, V. Vaikuntanathan, "(Leveled) Fully Homomorphic Encryption without Bootstrapping," *ITCS 2012*, 2012.
+11. A. Langlois, D. Stehlé, "Worst-case to average-case reductions for module lattices," *Designs, Codes and Cryptography* 75, 2015.
