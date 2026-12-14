@@ -1,5 +1,5 @@
 ---
-title: "[양자내성암호의 기초] 12. 하이브리드 키 교환과 TLS 1.3 — 결합의 원리와 설정 검증"
+title: "[양자내성암호의 기초] 12. 하이브리드 키 설정과 TLS 1.3 — 결합의 원리와 설정 검증"
 date: 2026-12-26 09:00:00 +0900
 categories:
   - 2.미래기술
@@ -7,7 +7,7 @@ categories:
 tags:
   - PQC
   - 양자내성암호
-  - 하이브리드 키 교환
+  - 하이브리드 키 설정
   - TLS 1.3
   - X25519MLKEM768
   - nginx
@@ -17,7 +17,7 @@ math: true
 mermaid: false
 ---
 
-> 11편의 실측은 키 교환이 서명보다 바꾸기 쉽고, 또 더 급하다는 결론에 이르렀다. 실제로 오늘날 웹과 SSH의 키 교환은 이미 상당 부분 양자내성 방식으로 바뀌었는데, 그 방식은 PQC 단독이 아니라 고전 암호와 PQC를 함께 쓰는 **하이브리드**(hybrid)이다. 이 편에서는 하이브리드가 왜 필요하고 두 비밀을 어떻게 결합하는지를 이론으로 정리한 뒤, Ubuntu 26.04에 하이브리드 TLS 1.3 웹 서버를 직접 구축한다. 이어서 설정 한 줄로 양자내성 보호가 **아무 경고 없이** 사라지는 현상을 재현하고, 패킷과 SSH에서 하이브리드가 실제로 쓰이는지 검증한다.
+> 11편의 실측은 키 설정이 서명보다 바꾸기 쉽고, 또 더 급하다는 결론에 이르렀다. 실제로 오늘날 웹과 SSH의 키 설정은 이미 상당 부분 양자내성 방식으로 바뀌었는데, 그 방식은 PQC 단독이 아니라 고전 암호와 PQC를 함께 쓰는 **하이브리드**(hybrid)이다. 이 편에서는 하이브리드가 왜 필요하고 두 비밀을 어떻게 결합하는지를 이론으로 정리한 뒤, Ubuntu 26.04에 하이브리드 TLS 1.3 웹 서버를 직접 구축한다. 이어서 설정 한 줄로 양자내성 보호가 **아무 경고 없이** 사라지는 현상을 재현하고, 패킷과 SSH에서 하이브리드가 실제로 쓰이는지 검증한다.
 {: .prompt-info }
 
 ## 학습 목표
@@ -28,7 +28,7 @@ mermaid: false
 2. 연결 결합기가 두 공유 비밀 중 하나만 안전해도 안전한 키를 만든다는 성질을 증명의 흐름에 따라 설명할 수 있다.
 3. RFC 10024가 정한 TLS 1.3 하이브리드 그룹의 구성과 `key_share` 크기를 계산하고, 그룹 협상과 다운그레이드 방어의 원리를 설명할 수 있다.
 4. nginx로 하이브리드 TLS 1.3 서버를 구축하고, 설정·연결·패킷의 세 수준에서 하이브리드 사용 여부를 검증할 수 있다.
-5. SSH의 하이브리드 키 교환(`mlkem768x25519-sha256`, `sntrup761x25519-sha512`)을 구별하고, 고전 전용 설정의 위험을 재현할 수 있다.
+5. SSH의 하이브리드 키 설정(`mlkem768x25519-sha256`, `sntrup761x25519-sha512`)을 구별하고, 고전 전용 설정의 위험을 재현할 수 있다.
 
 ---
 
@@ -42,7 +42,7 @@ mermaid: false
 | Ubuntu 24.04 LTS | `192.168.0.30` | 레거시 클라이언트(OpenSSL 3.0), OpenSSH 9.6 서버·클라이언트 |
 | Kali Linux | `192.168.0.10` | 최신 클라이언트(OpenSSL 3.6, OpenSSH 10.3), 패킷 캡처·분석 |
 
-장비 배치는 00편에서 구성한 그대로이다(그림 12-1). 세 장비에 각각 실습 폴더를 만든다.
+장비 배치는 00편에서 구성한 그대로이다(그림 12-1). 26.04와 Kali에 실습 폴더를 만든다. Ubuntu 24.04의 폴더는 3.3절에서 만든다.
 
 ```bash
 # === Ubuntu 26.04 ===
@@ -54,6 +54,9 @@ mkdir -p ~/pqc/12 && cd ~/pqc/12
 mkdir -p ~/pqc/12 && cd ~/pqc/12
 ```
 
+> **스크립트 블록의 사용법.** 둘째 줄이 `# 이름.sh : 설명`인 bash 코드 블록은 파일로 저장하여 실행하는 스크립트이다. 해당 장비에서 `nano 이름.sh`로 편집기를 열고 블록 전체를 붙여 넣은 뒤 `Ctrl+O`, `Enter`, `Ctrl+X`로 저장하고 `bash 이름.sh`로 실행한다. 새 터미널을 열었다면 먼저 `cd ~/pqc/12`로 실습 폴더로 이동한다.
+{: .prompt-info }
+
 ![12편 실습 구성. Kali(192.168.0.10, OpenSSL 3.6과 OpenSSH 10.3, s_client·ssh·tshark), Ubuntu 24.04(192.168.0.30, OpenSSL 3.0과 OpenSSH 9.6, 구형 클라이언트와 sshd), Ubuntu 26.04(192.168.0.31, OpenSSL 3.5와 OpenSSH 10.2, nginx 443번 포트와 sshd 22번 포트)가 같은 네트워크 192.168.0.0/24에 연결되어 있다.](/assets/img/posts/2026-12-26-pqc-12-topology.svg){: width="860" height="300" }
 _그림 12-1. 12편 실습 구성_
 
@@ -63,9 +66,9 @@ _그림 12-1. 12편 실습 구성_
 
 ## 1.1 [이론] 왜 하이브리드인가
 
-키 교환을 바꿀 때 우리는 두 가지 불확실성 사이에 놓인다.
+키 설정을 바꿀 때 우리는 두 가지 불확실성 사이에 놓인다.
 
-- **고전 암호의 불확실성**: X25519 같은 타원곡선 키 교환은 수십 년간 검증되었지만, 암호학적으로 의미 있는 양자컴퓨터(CRQC)가 등장하면 쇼어 알고리즘으로 깨진다(02편). 언제 등장할지는 알 수 없다.
+- **고전 암호의 불확실성**: X25519 같은 타원곡선 키 설정은 수십 년간 검증되었지만, 암호학적으로 의미 있는 양자컴퓨터(CRQC)가 등장하면 쇼어 알고리즘으로 깨진다(02편). 언제 등장할지는 알 수 없다.
 - **PQC의 불확실성**: ML-KEM은 표준으로 확정되었지만 역사가 짧다. 4라운드 후보였던 SIKE가 2022년에 고전 컴퓨터로 깨진 것처럼(04편 3.1절), 새 수학 문제에 대한 공격이 나중에 발견될 수 있다. 구현 결함의 위험도 있다(11편 5절).
 
 어느 쪽이 먼저 무너질지 모르므로, 두 방식을 함께 수행하여 **둘 중 하나만 안전해도** 안전한 키를 얻는 것이 합리적이다.
@@ -105,7 +108,7 @@ _그림 12-4. TLS 1.3 키 스케줄 안의 연결 결합기_
 
 연결 결합기가 '둘 중 하나만 안전해도 안전하다'는 성질은 KDF를 이상적인 무작위 함수, 즉 **랜덤 오라클**(random oracle, 07편 2.1절)로 모델링하면 다음과 같이 증명된다.
 
-> **[참고] 정리 12.1 (연결 결합기의 안전성)** KDF $H$를 출력 길이 $n$비트의 랜덤 오라클로 모델링하고, 두 공유 비밀 $s_1, s_2$의 길이는 고정되어 있다고 하자. 둘 가운데 하나를 $s_i$, 다른 하나를 $s_j$라 할 때, 공격자가 공개 정보(교환된 공개키·암호문 등)와 $s_j$를 모두 알더라도 $s_i$를 한 번에 맞힐 확률이 $\varepsilon$ 이하라고 하자. 그러면 $H$에 최대 $q$번 질의하는 공격자 $\mathcal{A}$가 $K = H(s_1 \parallel s_2)$와 $n$비트 균등 난수 $R$을 구별하는 **우위**(advantage) $\lvert \Pr[\mathcal{A}(K)=1] - \Pr[\mathcal{A}(R)=1] \rvert$는 $q\varepsilon$ 이하이다.
+> **[참고] 정리 12.1 (연결 결합기의 안전성)** KDF $H$를 출력 길이 $n$비트의 랜덤 오라클로 모델링하고, 두 공유 비밀 $s_1, s_2$의 길이는 고정되어 있다고 하자. 둘 가운데 하나를 $s_i$, 다른 하나를 $s_j$라 할 때, 공격자가 공개 정보(교환된 공개키·암호문 등)를 관찰만 하는 수동 공격자(인증은 정리 12.2에서 다룬다)이고 그 공개 정보와 $s_j$를 모두 알더라도 $s_i$를 한 번에 맞힐 확률이 $\varepsilon$ 이하라고 하자. 그러면 $H$에 최대 $q$번 질의하는 공격자 $\mathcal{A}$가 $K = H(s_1 \parallel s_2)$와 $n$비트 균등 난수 $R$을 구별하는 **우위**(advantage) $\lvert \Pr[\mathcal{A}(K)=1] - \Pr[\mathcal{A}(R)=1] \rvert$는 $q\varepsilon$ 이하이다.
 >
 > **증명.** 두 세계를 비교한다. 실제 세계에서 공격자는 $K = H(s_1 \parallel s_2)$를 받고, 이상 세계에서는 $H$와 무관한 균등 난수 $R$을 받는다. $x^{\ast} = s_1 \parallel s_2$라 하고, 공격자가 $H$에 $x^{\ast}$를 질의하는 사건을 $E$라 하자.
 >
@@ -170,7 +173,7 @@ _그림 12-6. 그룹 협상과 HelloRetryRequest_
 >
 > 공격자가 $\mathit{CH}$를 다른 세션에서 서버에 그대로 전달할 수는 있지만, 그 세션에서 서버는 진짜 제안 목록을 보고 그룹을 고르므로 다운그레이드가 일어나지 않는다. 또한 실제 TLS 1.3의 서명 대상은 고정 문자열(공백 64바이트와 문맥 문자열)과 전사본 해시를 이은 값이며, 여기서는 이를 $H(T)$로 줄여 썼다.
 >
-> 이 정리에는 세 가지 한계가 있다. 첫째, 서명 방식 자체가 실시간으로 깨지면(예: 핸드셰이크 도중 CRQC로 ECDSA 서명을 위조) 방어가 무너진다. 이것이 인증서도 결국 양자내성 서명으로 바꾸어야 하는 이유이며 13편의 주제이다. 둘째, 이 정리는 **공격자**의 개입만 막는다. 서버 설정이 처음부터 하이브리드 그룹을 빼고 있다면 공격자 없이도 고전 단독으로 연결된다(4절). 셋째, '지금 수집하고 나중에 해독하는'(HNDL, harvest now, decrypt later, 02편 정의 02.6) 공격자는 개입하지 않고 기록만 하므로, 이 공격자에 대해서는 실제로 협상된 그룹이 무엇인지가 전부이다. 넷째, 세션 재개(PSK) 핸드셰이크에는 CertificateVerify가 없으며 Finished 메시지의 MAC이 같은 역할을 한다. 한편 TLS 1.2 이하로의 **버전** 다운그레이드는 ServerHello.random의 마지막 8바이트에 정해진 값을 넣는 별도의 장치로 막는다(RFC 8446 4.1.3절).
+> 이 정리에는 네 가지 한계가 있다. 첫째, 서명 방식 자체가 실시간으로 깨지면(예: 핸드셰이크 도중 CRQC로 ECDSA 서명을 위조) 방어가 무너진다. 이것이 인증서도 결국 양자내성 서명으로 바꾸어야 하는 이유이며 13편의 주제이다. 둘째, 이 정리는 **공격자**의 개입만 막는다. 서버 설정이 처음부터 하이브리드 그룹을 빼고 있다면 공격자 없이도 고전 단독으로 연결된다(4절). 셋째, '지금 수집하고 나중에 해독하는'(HNDL, harvest now, decrypt later, 02편 정의 02.6) 공격자는 개입하지 않고 기록만 하므로, 이 공격자에 대해서는 실제로 협상된 그룹이 무엇인지가 전부이다. 넷째, 세션 재개(PSK) 핸드셰이크에는 CertificateVerify가 없으며 Finished 메시지의 MAC이 같은 역할을 한다. 한편 TLS 1.2 이하로의 **버전** 다운그레이드는 ServerHello.random의 마지막 8바이트에 정해진 값을 넣는 별도의 장치로 막는다(RFC 8446 4.1.3절).
 {: .prompt-info }
 
 ![다운그레이드 시도와 전사본 서명. 클라이언트가 X25519MLKEM768과 X25519를 담은 ClientHello(CH)를 보내면 중간의 공격자가 X25519만 남긴 CH′으로 바꾸어 서버에 전달한다. 서버는 X25519를 고르고 CH′을 포함한 전사본의 해시에 서명하여 CertificateVerify로 보낸다. 클라이언트는 자기가 보낸 CH로 해시를 계산하므로 두 해시가 달라 서명 검증이 실패하고 연결을 중단한다. 공격자가 통과하려면 서버 서명을 위조해야 한다.](/assets/img/posts/2026-12-26-pqc-12-downgrade.svg){: width="860" height="360" }
@@ -187,9 +190,10 @@ Ubuntu 26.04의 nginx는 OpenSSL 3.5를 쓰므로 하이브리드 그룹을 지�
 ```bash
 # === Ubuntu 26.04 ===
 # setup_nginx.sh : TLS 1.3 web server that offers hybrid key exchange
+sudo apt update > /dev/null
 sudo apt install -y nginx > /dev/null
 sudo mkdir -p /etc/nginx/pqc && cd /etc/nginx/pqc
-sudo openssl req -x509 -newkey ec -pkeyopt ec_paramgen_curve:P-256 -nodes -days 365 \
+sudo openssl req -x509 -newkey ec -pkeyopt ec_paramgen_curve:P-256 -noenc -days 365 \
   -keyout key.pem -out cert.pem -subj "/CN=pqc.lab" 2>/dev/null
 sudo tee /etc/nginx/sites-available/pqc > /dev/null <<'CONF'
 server {
@@ -407,6 +411,7 @@ _그림 12-9. ssl_ecdh_curve 설정과 실제 협상 결과_
 # capture.sh : capture one hybrid and one classic handshake, then read the key_share sizes
 S=192.168.0.31
 cd ~/pqc/12
+sudo -v
 sudo tcpdump -i eth0 -Z $USER -U -w pq.pcap "host $S and tcp port 443" 2>/dev/null &
 sleep 2
 echo | openssl s_client -connect $S:443 > /dev/null 2>&1
@@ -482,20 +487,20 @@ X25519 first : max value 4045, values >= 3329: 151
 
 > **[참고] 성질 12.3 (순서 판정의 신뢰도, 어림)** 12비트 균등 난수 768개가 모두 3329보다 작을 확률은 약 $2^{-230}$이다. 반대로 계수의 경계와 어긋난 위치에서 읽은 12비트 값들을 균등 난수로 보면, 768개 가운데 3329 이상인 값의 개수는 평균 약 144개이다.
 >
-> **어림 계산.** X25519가 앞에 있다면 앞 1,152바이트는 X25519 공개키 32바이트와 캡슐화 키의 앞 1,120바이트로 이루어진다. 32바이트는 256비트이고 256은 12의 배수가 아니므로, 캡슐화 키 부분을 12비트씩 읽은 값은 계수의 경계와 어긋난다. 어긋나게 읽은 값의 위쪽 비트는 어떤 계수의 아래쪽 비트(4비트 또는 8비트)이며, ML-KEM 공개키의 계수는 0~3328에 거의 균등하게 퍼져 있으므로 그 아래쪽 비트도 거의 균등하다. 그래서 어긋난 값이 3329 이상일 확률은 12비트 균등 난수의 경우인 $767/4096 \approx 0.187$과 거의 같다(모의실험으로도 0.187). 각 값을 서로 독립인 12비트 균등 난수로 모형화하면, 768개가 모두 3329보다 작을 확률은 $(3329/4096)^{768} = 2^{768 \log_2 0.8127} \approx 2^{-230}$이고, 3329 이상인 값의 기댓값은 $768 \times 767/4096 \approx 143.8$이다. 이는 엄밀한 증명이 아니라 위 모형에 따른 추정이다.
+> **어림 계산.** X25519가 앞에 있다면 앞 1,152바이트는 X25519 공개키 32바이트와 캡슐화 키의 앞 1,120바이트로 이루어진다. 32바이트는 256비트이고 256은 12의 배수가 아니므로, 캡슐화 키 부분을 12비트씩 읽은 값은 계수의 경계와 어긋난다. ML-KEM은 계수를 낮은 비트부터 채워 부호화하므로, 어긋나게 읽은 12비트 값의 위쪽 8비트는 어떤 계수의 아래쪽 8비트이고 아래쪽 4비트는 그 앞 계수의 위쪽 4비트이다. 이 값이 3329 이상인지는 거의 위쪽 8비트가 정하며, ML-KEM 공개키의 계수는 0~3328에 거의 균등하게 퍼져 있으므로 그 아래쪽 비트도 거의 균등하다. 그래서 어긋난 값이 3329 이상일 확률은 12비트 균등 난수의 경우인 $767/4096 \approx 0.187$과 거의 같다(모의실험으로도 0.187). 각 값을 서로 독립인 12비트 균등 난수로 모형화하면, 768개가 모두 3329보다 작을 확률은 $(3329/4096)^{768} = 2^{768 \log_2 0.8127} \approx 2^{-230}$이고, 3329 이상인 값의 기댓값은 $768 \times 767/4096 \approx 143.8$이다. 이는 엄밀한 증명이 아니라 위 모형에 따른 추정이다.
 >
 > 실측한 151개는 기댓값 144개에 가깝고, 0개라는 결과가 우연히 나올 확률은 사실상 0이다. 따라서 ML-KEM 부분이 앞에 온다.
 {: .prompt-info }
 
 ---
 
-# 6. SSH의 하이브리드 키 교환
+# 6. SSH의 하이브리드 키 설정
 
-## 6.1 [이론] SSH의 키 교환 방식
+## 6.1 [이론] SSH의 키 설정 방식
 
-SSH도 접속할 때마다 키 교환으로 세션 키를 만든다. OpenSSH에서 쓰이는 대표적인 키 교환 방식은 표 12-3과 같다. 하이브리드 방식의 이름은 '양자내성 구성 요소 + 고전 구성 요소 + 해시 함수' 순서로 짓는다.
+SSH도 접속할 때마다 키 설정으로 세션 키를 만든다(SSH 규격에서는 이 절차를 key exchange, 줄여서 kex라 부르며, 아래 출력의 `kex`도 같은 뜻이다). OpenSSH에서 쓰이는 대표적인 키 설정 방식은 표 12-3과 같다. 하이브리드 방식의 이름은 '양자내성 구성 요소 + 고전 구성 요소 + 해시 함수' 순서로 짓는다.
 
-**표 12-3.** OpenSSH의 대표적인 키 교환 방식
+**표 12-3.** OpenSSH의 대표적인 키 설정 방식
 
 | 이름 | 구성 | 성격 | 도입 |
 |---|---|---|---|
@@ -503,11 +508,11 @@ SSH도 접속할 때마다 키 교환으로 세션 키를 만든다. OpenSSH에�
 | `sntrup761x25519-sha512` | Streamlined NTRU Prime 761 + X25519, SHA-512 | PQ/T 하이브리드, NIST 표준이 아님 | OpenSSH 9.0부터 기본값 |
 | `curve25519-sha256` | X25519, SHA-256 | 고전 단독 | OpenSSH 6.5(2014)에 `curve25519-sha256@libssh.org`로 도입 |
 
-`sntrup761`(Streamlined NTRU Prime)은 NIST 공모 3라운드의 대체 후보였던 격자 기반 KEM으로, OpenSSH는 NIST 표준이 확정되기 전인 2022년부터 이를 하이브리드로 써 왔다. 따라서 Ubuntu 24.04(OpenSSH 9.6)의 SSH도 이미 양자내성 하이브리드이다. 다만 NIST 표준 알고리즘이 아니고 KCMVP의 PQC 검증 대상 후보(ML-KEM·NTRU+·SMAUG-T)에도 들어 있지 않으므로, 표준 준수가 요구되는 환경에서는 `mlkem768x25519-sha256`으로 옮겨야 한다. 또한 OpenSSH 10.1부터 클라이언트는 고전 키 교환으로 접속할 때 경고를 출력한다.
+`sntrup761`(Streamlined NTRU Prime)은 NIST 공모 3라운드의 대체 후보였던 격자 기반 KEM으로, OpenSSH는 NIST 표준이 확정되기 전인 2022년부터 이를 하이브리드로 써 왔다. 따라서 Ubuntu 24.04(OpenSSH 9.6)의 SSH도 이미 양자내성 하이브리드이다. 다만 NIST 표준 알고리즘이 아니고 KCMVP의 PQC 검증 대상 후보(ML-KEM·NTRU+·SMAUG-T)에도 들어 있지 않으므로, 표준 준수가 요구되는 환경에서는 `mlkem768x25519-sha256`으로 옮겨야 한다. 또한 OpenSSH 10.1부터 클라이언트는 고전 키 설정으로 접속할 때 경고를 출력한다.
 
-## 6.2 [체험] 두 서버의 키 교환 확인 (Kali)
+## 6.2 [체험] 두 서버의 키 설정 확인 (Kali)
 
-`ssh -v`는 접속 과정을 자세히 출력하며, 그중 `kex: algorithm:` 줄이 협상된 키 교환 방식이다. 키 교환은 로그인보다 먼저 일어나므로 계정이 없어도 확인할 수 있다. `BatchMode=yes`는 암호를 묻지 않고 바로 끝내게 한다. `StrictHostKeyChecking=no`와 `UserKnownHostsFile=/dev/null`은 실습을 위해 서버 키 확인을 건너뛰는 옵션이며, 실제 운영 환경에서는 쓰면 안 된다.
+`ssh -v`는 접속 과정을 자세히 출력하며, 그중 `kex: algorithm:` 줄이 협상된 키 설정 방식이다. 키 설정은 로그인보다 먼저 일어나므로 계정이 없어도 확인할 수 있다. `BatchMode=yes`는 암호를 묻지 않고 바로 끝내게 한다. `StrictHostKeyChecking=no`와 `UserKnownHostsFile=/dev/null`은 실습을 위해 서버 키 확인을 건너뛰는 옵션이며, 실제 운영 환경에서는 쓰면 안 된다.
 
 ```bash
 # === Kali ===
@@ -533,7 +538,7 @@ debug1: kex: algorithm: mlkem768x25519-sha256
 debug1: kex: algorithm: sntrup761x25519-sha512@openssh.com
 ```
 
-Ubuntu 26.04 서버와는 표준 하이브리드인 `mlkem768x25519-sha256`으로, Ubuntu 24.04 서버와는 `sntrup761x25519-sha512@openssh.com`으로 협상되었다. `@openssh.com`이 붙은 것은 같은 방식의 예전 이름이다. 26.04 서버가 지원하는 키 교환 목록은 다음과 같이 확인한다.
+Ubuntu 26.04 서버와는 표준 하이브리드인 `mlkem768x25519-sha256`으로, Ubuntu 24.04 서버와는 `sntrup761x25519-sha512@openssh.com`으로 협상되었다. `@openssh.com`이 붙은 것은 같은 방식의 예전 이름이다. 26.04 서버가 지원하는 키 설정 목록은 다음과 같이 확인한다.
 
 ```bash
 # === Ubuntu 26.04 ===
@@ -546,11 +551,11 @@ kexalgorithms mlkem768x25519-sha256,sntrup761x25519-sha512,sntrup761x25519-sha51
 
 ## 6.3 [체험] 고전 전용 서버와 경고 (Ubuntu 26.04, Kali, Ubuntu 24.04)
 
-26.04 서버의 키 교환을 고전 방식 하나로 제한하는 설정 파일을 추가한다. `sshd_config` 맨 앞의 `Include`가 `sshd_config.d` 폴더를 먼저 읽고, sshd는 같은 항목에 대해 처음 읽은 값을 쓰므로 이 파일의 설정이 우선한다.
+26.04 서버의 키 설정을 고전 방식 하나로 제한하는 설정 파일을 추가한다. `sshd_config` 맨 앞의 `Include`가 `sshd_config.d` 폴더를 먼저 읽고, sshd는 같은 항목에 대해 처음 읽은 값을 쓰므로 이 파일의 설정이 우선한다. 폴더 안의 파일은 이름순으로 읽으므로, 다른 설정 파일보다 먼저 읽히도록 이름을 `00-`으로 시작한다.
 
 ```bash
 # === Ubuntu 26.04 ===
-echo "KexAlgorithms curve25519-sha256" | sudo tee /etc/ssh/sshd_config.d/90-classic-kex.conf
+echo "KexAlgorithms curve25519-sha256" | sudo tee /etc/ssh/sshd_config.d/00-classic-kex.conf
 sudo sshd -t && sudo systemctl restart ssh
 sudo sshd -T | grep -i "^kexalgorithms"
 ```
@@ -578,25 +583,28 @@ debug1: kex: algorithm: curve25519-sha256
 debug1: kex: algorithm: sntrup761x25519-sha512@openssh.com
 ```
 
-OpenSSH 10.3 클라이언트는 고전 키 교환으로 연결되자 이 세션이 '지금 저장하고 나중에 해독하는'(store now, decrypt later, HNDL과 같은 뜻) 공격에 취약할 수 있다고 경고한다. 같은 서버에 Ubuntu 24.04의 구형 클라이언트로 접속해 본다.
+OpenSSH 10.3 클라이언트는 고전 키 설정으로 연결되자 이 세션이 '지금 저장하고 나중에 해독하는'(store now, decrypt later, HNDL과 같은 뜻) 공격에 취약할 수 있다고 경고한다. 같은 서버에 Ubuntu 24.04의 구형 클라이언트로 접속해 본다.
 
 ```bash
 # === Ubuntu 24.04 ===
 ssh -V
 ssh -v -o BatchMode=yes -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null \
     test@192.168.0.31 true 2>&1 | grep -E "kex: algorithm:|^\*\*"
+ssh -v -o BatchMode=yes -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null \
+    test@192.168.0.30 true 2>&1 | grep -E "kex: algorithm:|^\*\*"
 ```
 
 ```text
 OpenSSH_9.6p1 Ubuntu-3ubuntu13.20, OpenSSL 3.0.13 30 Jan 2024
 debug1: kex: algorithm: curve25519-sha256
+debug1: kex: algorithm: sntrup761x25519-sha512@openssh.com
 ```
 
-구형 클라이언트는 고전 방식으로 연결되어도 아무 경고를 하지 않는다. 고전 전용 설정을 추가하기 전, 즉 기본 상태의 26.04 서버에 24.04 클라이언트로 접속하면 `sntrup761x25519-sha512@openssh.com`이 협상된다. OpenSSH 9.6이 ML-KEM 방식을 모르기 때문이다. 그림 12-10은 이 결과를 정리한 것이다. 확인이 끝나면 설정 파일을 지우고 서버를 다시 시작한다.
+구형 클라이언트는 고전 방식으로 연결되어도 아무 경고를 하지 않는다. 셋째 줄(두 번째 kex 줄)은 24.04 클라이언트가 자기 자신(24.04 서버)에 접속한 결과로, 두 OpenSSH 9.6이 공통으로 아는 하이브리드인 sntrup761x25519가 협상되었다. 고전 전용 설정을 추가하기 전, 즉 기본 상태의 26.04 서버에 24.04 클라이언트로 접속하면 `sntrup761x25519-sha512@openssh.com`이 협상된다. OpenSSH 9.6이 ML-KEM 방식을 모르기 때문이다. 그림 12-10은 이 결과를 정리한 것이다. 확인이 끝나면 설정 파일을 지우고 서버를 다시 시작한다.
 
 ```bash
 # === Ubuntu 26.04 ===
-sudo rm /etc/ssh/sshd_config.d/90-classic-kex.conf
+sudo rm /etc/ssh/sshd_config.d/00-classic-kex.conf
 sudo systemctl restart ssh
 sudo sshd -T | grep -i "^kexalgorithms"
 ```
@@ -605,8 +613,8 @@ sudo sshd -T | grep -i "^kexalgorithms"
 kexalgorithms mlkem768x25519-sha256,sntrup761x25519-sha512,sntrup761x25519-sha512@openssh.com,curve25519-sha256,curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sha2-nistp521
 ```
 
-![SSH 키 교환 실측. Kali(OpenSSH 10.3) 클라이언트는 26.04 서버(기본)와 mlkem768x25519-sha256, 24.04 서버(기본)와 sntrup761x25519-sha512, 26.04 서버(고전 전용 설정)와 curve25519-sha256으로 협상하며 마지막 경우 경고를 출력한다. Ubuntu 24.04(OpenSSH 9.6) 클라이언트는 26.04 서버(기본)와 24.04 서버(기본) 모두 sntrup761x25519-sha512, 고전 전용 서버와는 curve25519-sha256으로 협상하며 경고하지 않는다.](/assets/img/posts/2026-12-26-pqc-12-ssh.svg){: width="860" height="330" }
-_그림 12-10. SSH 키 교환 실측(클라이언트 × 서버)_
+![SSH 키 설정 실측. Kali(OpenSSH 10.3) 클라이언트는 26.04 서버(기본)와 mlkem768x25519-sha256, 24.04 서버(기본)와 sntrup761x25519-sha512, 26.04 서버(고전 전용 설정)와 curve25519-sha256으로 협상하며 마지막 경우 경고를 출력한다. Ubuntu 24.04(OpenSSH 9.6) 클라이언트는 26.04 서버(기본)와 24.04 서버(기본) 모두 sntrup761x25519-sha512, 고전 전용 서버와는 curve25519-sha256으로 협상하며 경고하지 않는다.](/assets/img/posts/2026-12-26-pqc-12-ssh.svg){: width="860" height="330" }
+_그림 12-10. SSH 키 설정 실측(클라이언트 × 서버)_
 
 ---
 
@@ -616,7 +624,7 @@ _그림 12-10. SSH 키 교환 실측(클라이언트 × 서버)_
 
 지금까지의 실습을 점검 목록으로 정리하면 표 12-4와 같다. 전환 작업에서는 아래쪽 '사용' 층위까지 확인해야 완료된 것으로 본다.
 
-**표 12-4.** 하이브리드 키 교환의 점검 목록
+**표 12-4.** 하이브리드 키 설정의 점검 목록
 
 | 층위 | 확인할 것 | TLS (nginx) | SSH |
 |---|---|---|---|
@@ -624,10 +632,10 @@ _그림 12-10. SSH 키 교환 실측(클라이언트 × 서버)_
 | 설정 | 설정이 하이브리드를 포함하는가 | `ssl_ecdh_curve` 확인 (없으면 OpenSSL 기본값) | `sudo sshd -T` |
 | 사용 | 실제 연결에서 협상되었는가 | `s_client`의 `Negotiated TLS1.3 group`, 패킷의 key_share | `ssh -v`의 `kex: algorithm:` |
 
-보급 과정을 돌아보면, 키 교환의 하이브리드 전환은 표준이 확정되기 전부터 빠르게 진행되었다(그림 12-11). OpenSSH는 2022년에, Chrome과 Firefox는 2024년에 하이브리드를 기본값으로 켰고, 2026년 8월 RFC 10024와 RFC 10042가 이를 표준으로 확정하였다. 오늘날 전환의 과제는 새 알고리즘의 개발보다 **오래된 클라이언트와 오래된 설정**을 찾아 바꾸는 일이며, 이것이 14편과 15편에서 다루는 인벤토리와 전환 절차의 출발점이다.
+보급 과정을 돌아보면, 키 설정의 하이브리드 전환은 표준이 확정되기 전부터 빠르게 진행되었다(그림 12-11). OpenSSH는 2022년에, Chrome과 Firefox는 2024년에 하이브리드를 기본값으로 켰고, 2026년 8월 RFC 10024와 RFC 10042가 이를 표준으로 확정하였다. 오늘날 전환의 과제는 새 알고리즘의 개발보다 **오래된 클라이언트와 오래된 설정**을 찾아 바꾸는 일이며, 이것이 14편과 15편에서 다루는 인벤토리와 전환 절차의 출발점이다.
 
-![하이브리드 키 교환의 보급 연표. 2022년 4월 OpenSSH 9.0이 sntrup761x25519 하이브리드를 기본 키 교환으로 채택하였다. 2024년 4월 Chrome 124가 X25519Kyber768을 기본으로 켰고, 2024년 8월 NIST FIPS 203으로 ML-KEM이 확정되었으며, 2024년 11월 Chrome 131이 X25519MLKEM768로 전환하였다. 2025년 4월 OpenSSH 10.0과 OpenSSL 3.5가 ML-KEM 하이브리드를 기본값으로 하였고, 2026년 4월 Ubuntu 26.04 LTS가 이를 탑재하였으며, 2026년 8월 RFC 10024와 RFC 10042가 TLS 1.3과 SSH의 ML-KEM 하이브리드를 표준으로 정하였다.](/assets/img/posts/2026-12-26-pqc-12-timeline.svg){: width="860" height="330" }
-_그림 12-11. 하이브리드 키 교환의 보급 연표_
+![하이브리드 키 설정의 보급 연표. 2022년 4월 OpenSSH 9.0이 sntrup761x25519 하이브리드를 기본 키 설정으로 채택하였다. 2024년 4월 Chrome 124가 X25519Kyber768을 기본으로 켰고, 2024년 8월 NIST FIPS 203으로 ML-KEM이 확정되었으며, 2024년 11월 Chrome 131이 X25519MLKEM768로 전환하였다. 2025년 4월 OpenSSH 10.0과 OpenSSL 3.5가 ML-KEM 하이브리드를 기본값으로 하였고, 2026년 4월 Ubuntu 26.04 LTS가 이를 탑재하였으며, 2026년 8월 RFC 10024와 RFC 10042가 TLS 1.3과 SSH의 ML-KEM 하이브리드를 표준으로 정하였다.](/assets/img/posts/2026-12-26-pqc-12-timeline.svg){: width="860" height="330" }
+_그림 12-11. 하이브리드 키 설정의 보급 연표_
 
 ---
 
@@ -638,7 +646,7 @@ _그림 12-11. 하이브리드 키 교환의 보급 연표_
 - **연결 결합기**는 랜덤 오라클 모형에서 두 비밀 중 하나만 예측 불가능해도 구별 우위가 $q\varepsilon$ 이하인 키를 만든다(정리 12.1). TLS 1.3은 두 비밀을 이어 붙여 키 스케줄에 넣고, 전사본 해시를 함께 쓴다.
 - RFC 10024의 `X25519MLKEM768`은 클라이언트 1,216바이트, 서버 1,120바이트의 key_share를 쓰며 ML-KEM 부분이 앞에 온다(실측 확인).
 - 공격자에 의한 그룹 다운그레이드는 전사본 서명으로 막히지만(정리 12.2), 서버 설정이 하이브리드를 빼는 **조용한 누락**은 막을 수 없다. `ssl_ecdh_curve X25519:prime256v1`은 `nginx -t`를 통과하면서 양자내성 보호를 없앤다.
-- SSH는 OpenSSH 10.0 이후 `mlkem768x25519-sha256`이 기본이고, 24.04의 OpenSSH 9.6은 비표준 `sntrup761x25519-sha512`를 쓴다. OpenSSH 10.1 이후 클라이언트는 고전 키 교환에 경고한다.
+- SSH는 OpenSSH 10.0 이후 `mlkem768x25519-sha256`이 기본이고, 24.04의 OpenSSH 9.6은 비표준 `sntrup761x25519-sha512`를 쓴다. OpenSSH 10.1 이후 클라이언트는 고전 키 설정에 경고한다.
 - 하이브리드 전환은 '사용' 층위, 즉 실제 연결과 패킷에서 확인해야 완료된다. 다음 13편에서는 남은 과제인 인증서를 ML-DSA로 바꾸어 이 서버에 적용한다.
 
 ---
@@ -751,8 +759,8 @@ _그림 12-11. 하이브리드 키 교환의 보급 연표_
 # 참고문헌
 
 1. E. Rescorla, *RFC 8446: The Transport Layer Security (TLS) Protocol Version 1.3*, IETF, 2018.
-2. IETF, *RFC 10024* (TLS 1.3의 ECDHE-MLKEM 하이브리드 키 합의), 2026.
-3. IETF, *RFC 10042* (SSH의 ML-KEM 하이브리드 키 교환), 2026.
+2. IETF, *RFC 10024: Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3*, 2026.
+3. IETF, *RFC 10042: Post-Quantum/Traditional Hybrid Key Exchange with the Module-Lattice-Based Key-Encapsulation Mechanism for Use in SSH*, 2026.
 4. H. Krawczyk, P. Eronen, *RFC 5869: HMAC-based Extract-and-Expand Key Derivation Function (HKDF)*, IETF, 2010.
 5. NIST, *SP 800-227: Recommendations for Key-Encapsulation Mechanisms*, 2025.
 6. NIST, *FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard*, 2024.
