@@ -43,6 +43,13 @@ mermaid: false
 | Ubuntu 26.04 (OpenSSL 3.5, nginx 1.28) | `192.168.0.31` | 양자내성 프런트, 기관 인증 기관(CA), 공격 실험의 가짜 서버 |
 | Ubuntu 24.04 (OpenSSL 3.0, nginx 1.24) | `192.168.0.30` | 과제 대상 `portal.lab`(레거시), 구형 클라이언트 |
 
+세 장비에 이 편의 실습 폴더를 만든다. 이름이 붙은 스크립트(둘째 줄이 `# 이름.sh : 설명`인 블록)는 해당 장비의 `~/pqc/17`에서 `nano 이름.sh`로 저장한 뒤 `bash 이름.sh`로 실행하며, 바로 뒤의 출력 블록이 그 실행 결과이다. 새 터미널을 열었다면 먼저 `cd ~/pqc/17`로 이동한다.
+
+```bash
+# === Ubuntu 26.04 / Ubuntu 24.04 / Kali ===
+mkdir -p ~/pqc/17 && cd ~/pqc/17
+```
+
 과제의 출발점을 만든다. Ubuntu 24.04에 학사 포털 `portal.lab`을 올린다. 14편에서 만든 `legacy.lab`과 같은 전형적인 레거시 구성(RSA-2048 자체 서명 인증서, OpenSSL 3.0의 기본 TLS 설정)이며, 같은 nginx에 이름 기반 가상 서버로 추가된다. 이 시스템에는 학생의 성적·학적·개인정보가 오가며, 보호 필요기간은 10년 이상이라고 가정한다.
 
 ```bash
@@ -88,7 +95,7 @@ _그림 17-1. 종합 과제의 여섯 단계와 산출물_
 
 과제의 끝에서 "이 시스템은 전환되었는가?"라는 질문에 답해야 한다. 15편은 조직 단위의 **전환 성숙도**(정의 15.5)를 다루었고, 16편은 정책 판정을 시스템이 아니라 **사용 지점(행) 단위**로 해야 한다고 하였다. 여기서는 한 시스템의 상태를 사용 지점 단위로 정의한다.
 
-> **정의 17.1 (시스템의 전환 상태)** 어떤 시스템이 보호하는 데이터에서 출발하여, 그 데이터가 거치는 모든 통신 구간·저장 지점과 그 시스템을 인증하는 모든 신뢰 경로를 생각하자. 각 구간·저장 지점의 키 설정(저장 데이터의 경우 키 감싸기. 협상될 수 있는 방식마다 하나씩이며 폴백을 포함한다)과 각 신뢰 경로의 서명을 그 시스템의 **사용 지점**이라 하며, 각 사용 지점은 양자내성(하이브리드-AND 포함)이거나 양자 취약하다. 양자내성 사용 지점이 하나도 없는 시스템은 **미전환**, 양자내성 사용 지점과 양자 취약 사용 지점이 함께 있는 시스템은 **부분 전환**, 양자 취약 사용 지점이 하나도 없는 시스템은 **전환 완료** 상태라 한다. 부분 전환 시스템의 각 양자 취약 사용 지점에는 그것을 없애도 되는 측정 가능한 **종료 조건**(예: 구형 클라이언트 비율이 1% 미만)과 정책상 시점을 함께 기록한다.
+> **정의 17.1 (시스템의 전환 상태)** 어떤 시스템이 보호하는 데이터에서 출발하여, 그 데이터가 거치는 모든 통신 구간·저장 지점과 그 시스템을 인증하는 모든 신뢰 경로를 생각하자. 각 구간·저장 지점의 키 설정(저장 데이터의 경우 키 래핑. 협상될 수 있는 방식마다 하나씩이며 폴백을 포함한다)과 각 신뢰 경로의 서명을 그 시스템의 **사용 지점**이라 하며, 각 사용 지점은 양자내성(하이브리드-AND 포함)이거나 양자 취약하다. 양자내성 사용 지점이 하나도 없는 시스템은 **미전환**, 양자내성 사용 지점과 양자 취약 사용 지점이 함께 있는 시스템은 **부분 전환**, 양자 취약 사용 지점이 하나도 없는 시스템은 **전환 완료** 상태라 한다. 부분 전환 시스템의 각 양자 취약 사용 지점에는 그것을 없애도 되는 측정 가능한 **종료 조건**(예: 구형 클라이언트 비율이 1% 미만)과 정책상 시점을 함께 기록한다.
 
 세 상태는 사용 지점이 하나 이상인 모든 시스템을 빠짐없이, 겹치지 않게 나눈다. 이 정의의 '전환 완료'는 한 시스템의 상태이며, 정의 15.5에서 조직의 성숙도 단계로 쓴 '전환 완료'(기존 시스템의 격리까지 포함하는 조직 전체의 단계)와는 구별해야 한다.
 
@@ -247,7 +254,7 @@ must be gone by 2036 (KR banned/below-min): 3 of 3 -> U1 U2 U3
 not acceptable even today: none
 ```
 
-포털은 15점으로 공공 점수제의 **2순위**이고, 민간 매트릭스로는 **우선 전환**이다. 15편의 보정 규칙(① = ② = 3이면 1순위 검토)도 표시되었다. HNDL 위험이 큰 데이터를 다루므로 합산 점수만으로 뒤로 미루어서는 안 된다는 뜻이다(15편 성질 15.1). 정책 판정에서는 세 행 모두 2031년 1월에 한시적 허용이 되고 2036년 1월에 금지된다. 지금 기준을 어긴 행은 없다. 따라서 이 시스템의 전환은 '위반의 시정'이 아니라 '장기 보호 데이터에 대한 선제 조치'이며, 근거는 성질 16.2(정책 기한과 HNDL)이다.
+포털은 15점으로 공공 점수제의 **2순위**이고, 민간 매트릭스로는 **우선 전환**이다. 15편의 보정 규칙(① = ② = 3인데 1순위에 못 미치면 별도 검토, `*`)도 표시되었다. HNDL 위험이 큰 데이터를 다루므로 합산 점수만으로 뒤로 미루어서는 안 된다는 뜻이다(15편 성질 15.1). 정책 판정에서는 세 행 모두 2031년 1월에 한시적 허용이 되고 2036년 1월에 금지된다. 지금 기준을 어긴 행은 없다. 따라서 이 시스템의 전환은 '위반의 시정'이 아니라 '장기 보호 데이터에 대한 선제 조치'이며, 근거는 성질 16.2(정책 기한과 HNDL)이다.
 
 ---
 
@@ -378,7 +385,7 @@ ecdsa root 1A:47:16:7F:A8:18:2E:AA:29:68:E0:0A:D1:4B:AE:4E:67:E6:90:43:C5:E6:F9:
 
 ## 6.2 프런트 구성
 
-프런트 설정에서는 `ssl_certificate`를 두 번 써서 이중 인증서를 구성한다. 내부 구간을 검증할 신뢰 앵커로는 레거시 서버의 인증서(공개 정보)만 네트워크에서 받아 온다. 받아 온 인증서의 지문이 2절에서 서버 자체로 확인한 지문과 같은지 확인하는 것이 중요하다. 같지 않다면 프런트와 레거시 서버 사이에 다른 누군가가 끼어 있다는 뜻이다. 스크립트는 기준 지문 전체를 적어 두고, 받아 온 인증서의 지문이 그와 같을 때에만 설치하며 다르면 멈춘다.
+프런트 설정에서는 `ssl_certificate`를 두 번 써서 이중 인증서를 구성한다. 내부 구간을 검증할 신뢰 앵커로는 레거시 서버의 인증서(공개 정보)만 네트워크에서 받아 온다. 받아 온 인증서의 지문이 2절에서 서버 자체로 확인한 지문과 같은지 확인하는 것이 중요하다. 같지 않다면 프런트와 레거시 서버 사이에 다른 누군가가 끼어 있다는 뜻이다. 스크립트는 기준 지문 전체를 적어 두고, 받아 온 인증서의 지문이 그와 같을 때에만 설치하며 다르면 멈춘다. 아래 `EXPECTED`의 값은 저자의 실측값이다. 인증서는 `portal_setup.sh`를 실행할 때마다 새로 만들어지므로, **반드시 자신의 `fp24.sh` 출력 값으로 바꾸어 넣어야 한다.** 그대로 두면 스크립트는 `fingerprint mismatch - stop`을 출력하고 멈춘다.
 
 ```bash
 # === Ubuntu 26.04 ===
@@ -421,7 +428,7 @@ fingerprint matches
 nginx: configuration file /etc/nginx/nginx.conf test is successful
 ```
 
-`fingerprint matches`가 그 확인의 결과이다. 프로토콜과 키 설정 그룹을 적지 않은 것은 15편 4.3절에서 확인한 대로 같은 주소·포트의 가상 서버들이 기본 서버(`pqc.lab`)의 설정을 따르기 때문이다. 설정 파일의 주석에 그 사실을 적어 두었다. 접속 로그 형식 `pqtls`는 15편에서 정의한 것을 그대로 쓴다.
+`fingerprint matches`가 그 확인의 결과이다. 프로토콜과 키 설정 그룹을 적지 않은 것은 15편 4.3절에서 확인한 대로 같은 주소·포트의 가상 서버들이 기본 서버(`pqc.lab`)의 설정을 따르기 때문이다. 설정 파일의 주석에 그 사실을 적어 두었다. 접속 로그 형식 `pqtls`는 15편의 `proxy-legacy` 사이트 설정에서 정의한 것을 그대로 쓴다. 15편의 사이트를 지웠다면 이 형식도 함께 사라져 `nginx -t`가 실패하므로, 그때는 15편 4.2절의 `log_format pqtls …` 줄을 이 설정 파일 맨 앞에 넣는다.
 
 ---
 
@@ -588,7 +595,7 @@ proxy-portal
 # === Kali ===
 # cutover17.sh : step 5d - move the name portal.lab to the front (in production: the DNS record)
 cd ~/pqc/17
-sudo cp /etc/hosts /etc/hosts.bak17
+sudo cp -n /etc/hosts /etc/hosts.bak17     # back up once; -n never overwrites
 sudo sed -i '/ portal\.lab$/d' /etc/hosts
 echo "192.168.0.31 portal.lab" | sudo tee -a /etc/hosts
 echo | openssl s_client -connect portal.lab:443 -servername portal.lab -CAfile both-roots.crt -verify_hostname portal.lab 2>&1 |
@@ -622,8 +629,8 @@ echo "10 requests sent"
 ```bash
 # === Ubuntu 26.04 ===
 # monitor17.sh : step 5e - what did the last 10 clients negotiate? (protocol + group from the front's access log)
-tail -n 10 /var/log/nginx/portal-proxy.log | awk '{print $(NF-1), $NF}' | sort | uniq -c
-tail -n 10 /var/log/nginx/portal-proxy.log |
+sudo tail -n 10 /var/log/nginx/portal-proxy.log | awk '{print $(NF-1), $NF}' | sort | uniq -c
+sudo tail -n 10 /var/log/nginx/portal-proxy.log |
   awk '{n++; if ($NF ~ /MLKEM/) h++} END {printf "hybrid share: %d of %d (%.0f%%)\n", h, n, 100*h/n}'
 ```
 
@@ -739,7 +746,7 @@ student-records (protection 10y): 7 quantum-vulnerable dependencies
   forgery student-records -> clients -> U9:ECDSA P-256
 
 CycloneDX 1.6 schema: valid
-CBOM: 40 components, 13 algorithms; NIST PQ category >= 1: AES-128-CBC, AES-256-GCM, ML-DSA-65, X25519MLKEM768, mlkem768x25519-sha256
+CBOM: 41 components, 13 algorithms; NIST PQ category >= 1: AES-128-CBC, AES-256-GCM, ML-DSA-65, X25519MLKEM768, mlkem768x25519-sha256
 id  system       algorithm               | KR 2026    KR 2031      KR 2036      | US 2031    US 2036
 U1  portal       X25519MLKEM768          | allowed+   allowed+     temp-allowed | acceptable acceptable  # 128 bits + C3 is unequal: TLS 1.3 exception (our reading)
 U2  portal       X25519                  | allowed    temp-allowed banned       | deprecated disallowed  # not in KR tables: general rule (112+ bits)
@@ -759,7 +766,7 @@ not acceptable even today: none
 ![portal의 정책 판정과 노출 경로: 전환 전 3행에서 전환 후 9행으로(실측). 전환 전 U1 TLS 1.3 X25519, U2 TLS 1.2 X25519, U3 X.509 RSA-2048은 모두 한국 기준 2030년까지 허용, 2031년부터 한시적, 2036년부터 금지이며 노출 경로는 HNDL, HNDL, 위조이다. 전환 후 U1 TLS 1.3 X25519MLKEM768은 허용◈, 허용◈, 한시적이고 노출 경로 없음, U3 X.509 ML-DSA-65는 ※, 허용, 허용이고 노출 경로 없음이다. 나머지 U2 TLS 1.3 X25519(폴백, HNDL), U4 X.509 ECDSA P-256(폴백, 위조), U5 내부 TLS 1.3 X25519(HNDL), U6 내부 X.509 RSA-2048(위조), U7 직접 경로 TLS X25519(HNDL), U8 직접 경로 X.509 RSA-2048(위조), U9 단말 신뢰 저장소 ECDSA 루트(위조)는 모두 허용, 한시적, 금지이다. 새 클라이언트의 외부 연결은 하이브리드 키 설정과 ML-DSA-65 인증서로 바뀌었다(모의 트래픽 하이브리드 80%). 그러나 폴백, 내부 구간, 레거시 서버로의 직접 경로, 단말의 ECDSA 루트가 드러나 노출 경로는 3개에서 7개가 되었고 시스템 판정은 부분 전환(정의 17.1)이다. 남은 행이 다음 반복의 입력이 된다.](/assets/img/posts/2026-12-31-pqc-17-results.svg){: width="860" height="556" }
 _그림 17-5. 전환 전후의 정책 판정과 노출 경로_
 
-CBOM의 요약 줄을 3절과 비교하면 구성 요소는 33개에서 40개로, 알고리즘은 12개에서 13개로 늘었고, 양자 보안 범주가 매겨진 알고리즘에 ML-DSA-65가 새로 들어왔다.
+CBOM의 요약 줄을 3절과 비교하면 구성 요소는 33개에서 41개로(인증서 두 장이 각각 기록된다), 알고리즘은 12개에서 13개로 늘었고, 양자 보안 범주가 매겨진 알고리즘에 ML-DSA-65가 새로 들어왔다.
 
 결과를 정리하면 그림 17-5와 같다. 새 클라이언트가 쓰는 외부 경로(`U1`, `U3`)는 양자 취약 판정에서 벗어났고, 정책 판정으로는 2031~2035년에 둘 다 '허용'이다. `U3`의 2030년까지 ※ 표시는 양자내성 서명의 단독 사용에 대한 별도 정책이 아직 없고 가능하면 다른 선택지(하이브리드)를 우선하라는 뜻이다(16편). 이중 인증서는 이 권고를 만족하지 않는다. 연결마다 둘 중 하나를 쓰는 OR 구조이기 때문이다(13편 표 13-4, 성질 17.2). 이 과제가 이중 인증서를 고른 것은 구형 클라이언트와의 호환 때문이며, ※가 가리키는 복합(AND) 인증서(RFC 10073)는 실습에 쓰는 OpenSSL 3.5·3.6이 아직 지원하지 않는다.
 
@@ -769,6 +776,71 @@ CBOM의 요약 줄을 3절과 비교하면 구성 요소는 33개에서 40개로
 
 ![남은 작업과 종료 조건: 부분 전환에서 전환 완료로. U7·U8 직접 경로는 레거시 서버 443을 프런트에서만 허용(방화벽)하여 외부 직접 접속 0건이 되면 닫히며 즉시 시행하고 롤백 시 다시 연다. U2 X25519 폴백은 로그의 X25519 비율이 1% 미만으로 한 달 유지되면 끄며 2031-01 검토, 2035-12 상한이다. U4·U9 ECDSA는 ML-DSA 미지원 단말 비율이 기준 미만이 되면 단말에서 ECDSA 루트를 제거하며 2031-01 검토, Q 전·2035-12 상한이다. U5·U6 내부 구간은 24.04 교체(OpenSSL 3.5, ML-DSA-65 인증서) 또는 내부 구간 격리로 해결하며 2031-01 검토, 2035-12 상한이다. 롤백 전제로 레거시 인증서를 기관 ECDSA CA로 재발급하여 롤백 시 검증 실패를 막으며 다음 롤백 리허설 전에 하고, 이 롤백 경로는 U9 전까지만 유효하다. 정책상 시점은 한국 기준이다.](/assets/img/posts/2026-12-31-pqc-17-remaining.svg){: width="860" height="440" }
 _그림 17-6. 남은 작업과 종료 조건_
+
+
+**실습 환경 정리(선택).** 이 편으로 강의의 실습이 모두 끝난다. 실습 환경을 다른 과정에 다시 쓰려면 이 편에서 바꾼 것을 되돌린다. 특히 기관 CA의 개인키(`root.key`, `int.key`)는 실습용이라도 남겨 두지 않는다. 각 장비에서 다음을 실행한다.
+
+```bash
+# === Kali ===
+# restore17.sh : optional - undo this lecture's change on Kali (the name portal.lab)
+sudo cp /etc/hosts.bak17 /etc/hosts
+grep portal.lab /etc/hosts || echo "portal.lab removed"
+```
+
+```text
+portal.lab removed
+```
+
+```bash
+# === Ubuntu 26.04 ===
+# restore17_front.sh : optional - remove the portal front, the published roots and the lab CA keys
+sudo rm -f /etc/nginx/sites-enabled/proxy-portal /etc/nginx/sites-available/proxy-portal
+sudo rm -rf /etc/nginx/portal /var/www/html/pqc17
+shred -u ~/pqc/17/mldsa65/*.key ~/pqc/17/ecdsa/*.key
+sudo nginx -t -q && sudo systemctl reload nginx
+ls /etc/nginx/sites-enabled/
+```
+
+```text
+default
+pqc
+proxy-legacy
+```
+
+```bash
+# === Ubuntu 24.04 ===
+# restore17_portal.sh : optional - remove the student portal from the legacy server
+sudo rm -f /etc/nginx/sites-enabled/portal /etc/nginx/sites-available/portal
+sudo rm -rf /etc/nginx/portal /var/www/portal
+sudo nginx -t -q && sudo systemctl reload nginx
+ls /etc/nginx/sites-enabled/
+```
+
+```text
+default
+legacy
+```
+
+12·14·15편의 구성(`pqc.lab`, `proxy-legacy`, `legacy.lab`)은 그대로 남는다. 강의의 실습 환경을 모두 처음 상태로 돌리려면 다음을 더 실행한다. Kali의 `/etc/hosts`는 15편에서 만든 백업(`/etc/hosts.bak`)으로 되돌린다.
+
+```bash
+# === Ubuntu 26.04 ===
+sudo rm -f /etc/nginx/sites-enabled/pqc /etc/nginx/sites-enabled/proxy-legacy
+sudo rm -rf /etc/nginx/pqc /etc/nginx/legacy
+sudo nginx -t -q && sudo systemctl reload nginx
+```
+
+```bash
+# === Ubuntu 24.04 ===
+sudo rm -f /etc/nginx/sites-enabled/legacy
+sudo rm -rf /etc/nginx/legacy
+sudo nginx -t -q && sudo systemctl reload nginx
+```
+
+```bash
+# === Kali ===
+sudo cp /etc/hosts.bak /etc/hosts
+```
 
 ---
 

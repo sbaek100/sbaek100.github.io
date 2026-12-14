@@ -54,6 +54,13 @@ mkdir -p ~/pqc/15 && cd ~/pqc/15
 ls ~/pqc/14/inventory.csv ~/pqc/14/venv/bin/activate
 ```
 
+두 Ubuntu 서버에도 실습 폴더를 만든다. 서버에서 실행하는 스크립트는 이 폴더에 저장한다.
+
+```bash
+# === Ubuntu 26.04 / Ubuntu 24.04 ===
+mkdir -p ~/pqc/15 && cd ~/pqc/15
+```
+
 ---
 
 # 1. 전환의 절차
@@ -238,9 +245,9 @@ physical-access     1 1 1 1 0 2 0 1 0      7  4 monitor    -
 |---|---|---|
 | `web-legacy` | 고객 정보(①3), 10년 보호(②3), 인터넷 공개(③3), 24.04를 3년 안에 교체 예정(⑧3), 운영체제 교체로 수개월(⑨1) | 높음·가능(운영체제 교체로 전환 가능, 그 전까지 프런트로 위험 완화) |
 | `backup` | 고객 정보(①3), 10년 보관(②3), 내부망(③1), 상용 백업 장비 의존(⑥2), 최근 도입(⑧1), 키 래핑 구조 변경에 수년(⑨2) | 높음·곤란(제조사 지원 필요) |
-| `firmware` | 장비가 15년 쓰임(②3), 다수 장비로 파급(④3), 코드 서명 기반(⑦2), 장비 안 검증 키 교체에 수년(⑨2) | 높음·곤란(장기 신뢰 기반, 장비 안 검증 키를 바꿀 수 없음) |
+| `firmware` | 장비가 15년 쓰임(②3), 다수 장비로 파급(④3), 서명 도구는 자체 운영하나 장비 부트로더는 제조사 지원에 부분 의존(⑥1), 코드 서명 기반(⑦2), 차기 장비 교체 3~7년 뒤(⑧2), 장비 안 검증 키 교체에 수년(⑨2) | 높음·곤란(장기 신뢰 기반, 장비 안 검증 키를 바꿀 수 없음) |
 | `hr-app` | 회원 로그인(①2), 3년(②2), JWT 인증 검증(⑦1), 3년 안에 개편(⑧3) | 보통·가능 |
-| `web-pqc` | 키 설정은 전환 완료, 인증서(ECDSA)만 남음, 최근 구축(⑧1), 설정 변경으로 가능(⑨0) | 보통·가능 |
+| `web-pqc` | 키 설정은 전환 완료(구형 클라이언트용 X25519 폴백은 남음, 14편 5.3절), 인증서(ECDSA)도 남음, 최근 구축(⑧1), 설정 변경으로 가능(⑨0) | 보통·가능 |
 | `ssh-legacy` | 관리자 접속 1년(②1), 내부망(③1), sntrup761로 이미 하이브리드 | 낮음·가능 |
 
 14편의 7개 시스템 가운데 `ssh-pqc`는 표준 하이브리드(mlkem768x25519)로 이미 전환되었으므로 평가에서 뺐다. 공공 가이드북도 적합한 양자내성암호로 전환을 마친 시스템은 평가 대상에서 제외하고 인벤토리로 계속 관리하도록 한다.
@@ -382,7 +389,7 @@ OpenSSL 3.6의 `-brief` 출력은 고전 그룹으로 협상하면 `Peer Temp Ke
 
 ## 4.2 양자내성 프런트 구성 (Ubuntu 24.04, Ubuntu 26.04)
 
-프런트는 클라이언트에게 레거시 서버와 같은 신원을 보여야 하므로 레거시 서버의 인증서와 개인키를 옮긴다. 개인키는 한 번만, 권한을 제한하여 옮기고 사본은 바로 지운다.
+프런트는 클라이언트에게 레거시 서버와 같은 신원을 보여야 하므로 레거시 서버의 인증서와 개인키를 옮긴다. 개인키는 한 번만, 권한을 제한하여 옮기고 사본은 바로 지운다. `scp`는 26.04의 `student` 계정 암호를 묻는다(처음 접속이면 호스트 키 확인 질문에 `yes`를 입력한다).
 
 ```bash
 # === Ubuntu 24.04 ===
@@ -390,6 +397,14 @@ OpenSSL 3.6의 `-brief` 출력은 고전 그룹으로 협상하면 `Peer Temp Ke
 sudo install -m 600 -o $USER /etc/nginx/legacy/key.pem /tmp/legacy-key.pem
 scp /etc/nginx/legacy/cert.pem /tmp/legacy-key.pem student@192.168.0.31:/tmp/
 rm -f /tmp/legacy-key.pem
+```
+
+24.04의 `~/pqc/15`에 저장하고 실행한다. 암호를 입력하면 두 파일이 전송되고, 화면에는 파일마다 전송률(100%)이 표시된다.
+
+```bash
+# === Ubuntu 24.04 ===
+cd ~/pqc/15
+bash cert_out.sh
 ```
 
 26.04에서 옮겨 온 인증서를 설치하고 프런트 설정을 만든다. `ssl_ecdh_curve`의 첫 그룹이 하이브리드 그룹이고(이 줄이 실제로 쓰이는지는 4.3절에서 다시 확인한다), 접속 로그에는 협상된 프로토콜(`$ssl_protocol`)과 그룹(`$ssl_curve`)을 남긴다. 이 로그가 4.7절 모니터링의 근거가 된다. 레거시 서버가 TLS 1.2도 제공하였으므로 호환성을 위해 `ssl_protocols`에 TLS 1.2를 함께 적었다.
@@ -512,8 +527,8 @@ _그림 15-11. 검증에서 발견한 설정 상속 문제와 대응_
 # === Ubuntu 26.04 ===
 # proxy_align.sh : decision (3) - write down what the front really does (it inherits pqc.lab's policy)
 F=/etc/nginx/sites-available/proxy-legacy
-sudo sed -i -e 's/ssl_protocols       TLSv1.2 TLSv1.3;/ssl_protocols       TLSv1.3;/' \
-            -e 's/ssl_ecdh_curve      X25519MLKEM768:X25519:prime256v1;/ssl_ecdh_curve      X25519MLKEM768:X25519;/' $F
+sudo sed -i -e 's/^\( *\)ssl_protocols .*/\1ssl_protocols       TLSv1.3;/' \
+            -e 's/^\( *\)ssl_ecdh_curve .*/\1ssl_ecdh_curve      X25519MLKEM768:X25519;/' $F
 grep -E 'ssl_protocols|ssl_ecdh_curve' $F
 sudo nginx -t -q && sudo systemctl reload nginx
 ```
@@ -548,7 +563,7 @@ TLS 수립 시간은 약 0.25 ms 늘었고, 전체 시간은 약 1.2 ms 늘었�
 
 ## 4.6 전환 (Kali)
 
-검증을 통과하였으므로 이름이 가리키는 주소를 프런트로 바꾼다. 실습에서는 Kali의 `/etc/hosts`를 고치지만, 운영 환경에서는 DNS 레코드를 바꾼다. 이때 DNS 레코드의 TTL(캐시 유지 시간)이 롤백에 걸리는 시간의 대략적인 상한이 되므로, 전환 며칠 전에 TTL을 짧게 줄여 두는 것이 일반적인 절차이다. 다만 TTL을 지키지 않고 더 오래 캐시하는 클라이언트도 있고, 이미 맺어진 연결은 이름을 바꾸어도 유지된다. 스크립트는 바꾸기 전에 `/etc/hosts`를 백업한다(롤백 계획 ①). 전환 직전에 26.04에서 프런트의 접속 로그를 비워, 전환 이후의 연결만 집계되게 한다.
+검증을 통과하였으므로 이름이 가리키는 주소를 프런트로 바꾼다. 실습에서는 Kali의 `/etc/hosts`를 고치지만, 운영 환경에서는 DNS 레코드를 바꾼다. 이때 DNS 레코드의 TTL(캐시 유지 시간)이 롤백에 걸리는 시간의 대략적인 상한이 되므로, 전환 며칠 전에 TTL을 짧게 줄여 두는 것이 일반적인 절차이다. 다만 TTL을 지키지 않고 더 오래 캐시하는 클라이언트도 있고, 이미 맺어진 연결은 이름을 바꾸어도 유지된다. 스크립트는 바꾸기 전에 `/etc/hosts`를 백업한다(롤백 계획 ①). `cp -n`은 백업 파일이 이미 있으면 덮어쓰지 않으므로, 4.8절에서 `cutover.sh`를 다시 실행해도 처음의 원본이 보존된다. 전환 직전에 26.04에서 프런트의 접속 로그를 비워, 전환 이후의 연결만 집계되게 한다.
 
 ```bash
 # === Ubuntu 26.04 ===
@@ -558,7 +573,7 @@ sudo truncate -s 0 /var/log/nginx/legacy-proxy.log
 ```bash
 # === Kali ===
 # cutover.sh : cut over: point the name legacy.lab at the PQ front (in production this is the DNS record)
-sudo cp /etc/hosts /etc/hosts.bak    # back up what we change (rollback plan, item 1)
+sudo cp -n /etc/hosts /etc/hosts.bak    # back up once (rollback plan, item 1); -n never overwrites
 sudo sed -i '/ legacy\.lab$/d' /etc/hosts
 echo "192.168.0.31 legacy.lab" | sudo tee -a /etc/hosts
 echo | openssl s_client -connect legacy.lab:443 -servername legacy.lab -brief 2>&1 | grep -E 'Peer Temp Key|Negotiated TLS1.3 group'
@@ -604,7 +619,7 @@ sudo awk '{n++; if ($NF ~ /MLKEM/) p++} END {printf "PQ hybrid share: %d/%d = %.
 PQ hybrid share: 18/22 = 82%
 ```
 
-22건은 4.6절 `cutover.sh`의 확인 연결 2건과 이번 20건을 합친 TLS 연결 수이다. 이 가운데 `openssl s_client`로 맺은 연결 5건은 HTTP 요청을 보내지 않으므로 로그에 상태 코드 400으로 남지만, 키 설정은 이루어졌으므로 집계에 포함한다. 하이브리드 연결의 비율은 82%로, 공공 가이드북의 핵심 지표 예시인 '양자내성암호 지원 TLS 연결 비율 95% 이상'에 미치지 못한다(그림 15-12). 나머지 18%는 하향 안전 협상으로 연결된 구형 클라이언트이며, 이들의 트래픽은 여전히 HNDL 위협을 받는다. 이 비율을 주기적으로 집계하여 구형 클라이언트가 줄어드는 추세를 확인하는 것이 하이브리드-OR 경로를 언제 닫을지 판단하는 근거가 된다. 공공 가이드북은 운영 모니터링 항목으로 알고리즘 다운그레이드 시도의 감지도 요구한다. 다만 지금의 로그 형식으로는 X25519 연결이 구형 클라이언트인지, 하이브리드를 지원하는데도 X25519로 내려간 연결인지 구별할 수 없다. 로그에 클라이언트가 제시한 그룹 목록(nginx 변수 `$ssl_curves`)을 함께 남기면, 클라이언트가 `X25519MLKEM768`을 제시했는데 협상 결과(`$ssl_curve`)가 X25519인 줄을 골라 다운그레이드나 중간 장비 문제를 의심할 수 있다.
+22건은 4.6절 `cutover.sh`의 확인 연결 2건과 이번 20건을 합친 TLS 연결 수이다. 이 가운데 `cutover.sh`의 `openssl s_client` 확인 연결 1건은 HTTP 요청을 보내지 않으므로 로그에 상태 코드 400으로 남지만, 키 설정은 이루어졌으므로 집계에 포함한다. 하이브리드 연결의 비율은 82%로, 공공 가이드북의 핵심 지표 예시인 '양자내성암호 지원 TLS 연결 비율 95% 이상'에 미치지 못한다(그림 15-12). 나머지 18%는 하향 안전 협상으로 연결된 구형 클라이언트이며, 이들의 트래픽은 여전히 HNDL 위협을 받는다. 이 비율을 주기적으로 집계하여 구형 클라이언트가 줄어드는 추세를 확인하는 것이 하이브리드-OR 경로를 언제 닫을지 판단하는 근거가 된다. 공공 가이드북은 운영 모니터링 항목으로 알고리즘 다운그레이드 시도의 감지도 요구한다. 다만 지금의 로그 형식으로는 X25519 연결이 구형 클라이언트인지, 하이브리드를 지원하는데도 X25519로 내려간 연결인지 구별할 수 없다. 로그에 클라이언트가 제시한 그룹 목록(nginx 변수 `$ssl_curves`)을 함께 남기면, 클라이언트가 `X25519MLKEM768`을 제시했는데 협상 결과(`$ssl_curve`)가 X25519인 줄을 골라 다운그레이드나 중간 장비 문제를 의심할 수 있다.
 
 ![전환 후 확인: 실제 협상 비율과 성능(실측). 접속 로그의 $ssl_curve 집계(컷오버 후 22건)는 X25519MLKEM768 18건, X25519 4건으로 PQ 하이브리드 82%이며 KPI 목표 95%에 못 미친다. 새 연결 100회 평균(단일 호스트 실습 환경의 상대 비교)은 직접(.30) TLS 수립 1.98 ms·전체 2.19 ms, 프런트 경유(.31) TLS 수립 2.23 ms·전체 3.39 ms이다. TLS 수립 시간 증가는 작고(+0.25 ms), 전체 시간 증가(+1.2 ms)는 대부분 프런트에서 레거시로의 추가 연결 때문이다. 운영 환경에서는 피크 시간대 동시 접속으로 다시 측정하며(단건 측정은 과소 평가), 허용 기준은 기관의 SLA로 정한다.](/assets/img/posts/2026-12-29-pqc-15-monitor.svg){: width="860" height="330" }
 _그림 15-12. 전환 후 협상 비율과 성능_
@@ -628,7 +643,7 @@ Peer Temp Key: X25519, 253 bits
 HTTP 200
 ```
 
-서비스는 정상(HTTP 200)이지만 협상 그룹이 X25519로 돌아갔다. 롤백은 서비스 가용성을 되찾는 대신 **양자 취약 경로를 되살리는 것**이며, 롤백한 기간에 기록된 트래픽은 HNDL 위협을 받는다. 민간 가이드가 롤백 기간을 최소화하라고 하는 이유가 여기에 있다. 리허설을 마쳤으면 `cutover.sh`를 다시 실행하여 전환 상태로 되돌려 둔다. 실제 운영에서는 롤백에 걸린 시간(DNS TTL로 인한 지연을 포함)도 측정하여 기록한다. 공공 가이드북은 이 복구 소요 시간의 측정을 롤백 시험의 필수 항목으로 둔다.
+서비스는 정상(HTTP 200)이지만 협상 그룹이 X25519로 돌아갔다. 롤백은 서비스 가용성을 되찾는 대신 **양자 취약 경로를 되살리는 것**이며, 롤백한 기간에 기록된 트래픽은 HNDL 위협을 받는다. 민간 가이드가 롤백 기간을 최소화하라고 하는 이유가 여기에 있다. 리허설을 마쳤으면 `cutover.sh`를 다시 실행하여 전환 상태로 되돌려 둔다. 이후 편의 실습을 모두 마친 뒤 Kali를 처음 상태로 되돌리려면 `sudo cp /etc/hosts.bak /etc/hosts`로 백업을 복원한다. 실제 운영에서는 롤백에 걸린 시간(DNS TTL로 인한 지연을 포함)도 측정하여 기록한다. 공공 가이드북은 이 복구 소요 시간의 측정을 롤백 시험의 필수 항목으로 둔다.
 
 ## 4.9 내부 구간 확인 (Ubuntu 26.04)
 
@@ -903,7 +918,7 @@ _그림 15-14. 성숙도 5단계와 실습 기관의 위치_
 4. NIST, *IR 8547: Transition to Post-Quantum Cryptography Standards*, 2026.
 5. NIST, *CSWP 39 (upd1): Considerations for Achieving Crypto Agility: Strategies and Practices*, 2026.
 6. NIST, *SP 800-227: Recommendations for Key-Encapsulation Mechanisms*, 2025.
-7. IETF, *RFC 10024* (TLS 1.3의 ECDHE-MLKEM 하이브리드 키 합의), 2026.
+7. IETF, *RFC 10024: Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3*, 2026.
 8. The White House, *Executive Order 14412*, 2026. / OMB, *Memorandum M-26-15*, 2026.
 9. nginx, *Module ngx_http_ssl_module* 및 *Configuring HTTPS servers* 문서(`ssl_protocols`, `ssl_ecdh_curve`, `$ssl_curve`, 이름 기반 HTTPS 서버).
 10. curl, *curl man page* (`--write-out`의 `time_appconnect`, `time_total`).
