@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 430" font-family="'Noto Sans KR','Malgun Gothic',sans-serif">
+  <defs><marker id="a_blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563eb"/></marker><marker id="a_green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#059669"/></marker><marker id="a_red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#dc2626"/></marker><marker id="a_amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#ca8a04"/></marker><marker id="a_purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7c3aed"/></marker><marker id="a_gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#475569"/></marker><marker id="a_indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4f46e5"/></marker></defs>
+  <rect x="0" y="0" width="860" height="430" fill="#ffffff"/>
+  <text x="430.0" y="28" text-anchor="middle" font-size="16" font-weight="700" fill="#1e293b">조달 계약에 넣는 요구사항과 대응 기한 (공공 가이드북의 예시)</text>
+  <text x="200" y="60" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">계약 요구사항</text>
+  <rect x="40" y="72" width="320" height="50" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="200.0" y="93.75" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b">알고리즘 이름 대신 유연한 구조</text>
+  <text x="200.0" y="110.25" text-anchor="middle" font-size="10.5" font-weight="400" fill="#334155">검증되지 않은 알고리즘 강제 → 사업 무산 위험</text>
+  <rect x="40" y="130" width="320" height="50" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="200.0" y="151.75" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b">암호 민첩성과 CBOM 제출</text>
+  <text x="200.0" y="168.25" text-anchor="middle" font-size="10.5" font-weight="400" fill="#334155">설정으로 교체, 모듈 독립 교체</text>
+  <rect x="40" y="188" width="320" height="50" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="200.0" y="209.75" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b">하이브리드-AND 지원 계획</text>
+  <text x="200.0" y="226.25" text-anchor="middle" font-size="10.5" font-weight="400" fill="#334155">알고리즘 확정 후 최대 1년(예시), '미정'만 적으면 감점 가능</text>
+  <rect x="40" y="246" width="320" height="50" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="200.0" y="267.75" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b">폴백 조건 문서</text>
+  <text x="200.0" y="284.25" text-anchor="middle" font-size="10.5" font-weight="400" fill="#334155">허용 조건·동작·통제 절차</text>
+  <rect x="40" y="304" width="320" height="50" rx="10" fill="#eff6ff" stroke="#2563eb" stroke-width="2"/>
+  <text x="200.0" y="325.75" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b">납품 검수 시 시험 결과</text>
+  <text x="200.0" y="342.25" text-anchor="middle" font-size="10.5" font-weight="400" fill="#334155">CBOM, 민첩성, 성능, 상호운용성</text>
+  <text x="620" y="60" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">사건이 생기면 공급업체가 지켜야 할 기한</text>
+  <rect x="420" y="72" width="110" height="42" rx="8" fill="#dc2626" stroke="none" stroke-width="0" opacity="1.0"/>
+  <text x="475" y="98" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">30일 이내</text>
+  <rect x="530" y="72" width="290" height="42" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5" opacity="1.0"/>
+  <text x="675" y="89" text-anchor="middle" font-size="10.5" font-weight="400" fill="#334155">암호 알고리즘 취약점 발견</text>
+  <text x="675" y="106" text-anchor="middle" font-size="11" font-weight="700" fill="#7f1d1d">→ 무상 패치</text>
+  <rect x="420" y="122" width="110" height="42" rx="8" fill="#dc2626" stroke="none" stroke-width="0" opacity="1.0"/>
+  <text x="475" y="148" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">60일 이내</text>
+  <rect x="530" y="122" width="290" height="42" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5" opacity="1.0"/>
+  <text x="675" y="139" text-anchor="middle" font-size="10.5" font-weight="400" fill="#334155">국가정보원·관계부처의 사용 중단·교체 권고</text>
+  <text x="675" y="156" text-anchor="middle" font-size="11" font-weight="700" fill="#7f1d1d">→ 대응 계획 서면 제출</text>
+  <rect x="420" y="172" width="110" height="42" rx="8" fill="#dc2626" stroke="none" stroke-width="0" opacity="1.0"/>
+  <text x="475" y="198" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">3개월 이내</text>
+  <rect x="530" y="172" width="290" height="42" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5" opacity="1.0"/>
+  <text x="675" y="189" text-anchor="middle" font-size="10.5" font-weight="400" fill="#334155">PQC 전환 정책 변경</text>
+  <text x="675" y="206" text-anchor="middle" font-size="11" font-weight="700" fill="#7f1d1d">→ 업그레이드 계획 제출</text>
+  <rect x="420" y="222" width="110" height="42" rx="8" fill="#dc2626" stroke="none" stroke-width="0" opacity="1.0"/>
+  <text x="475" y="248" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">만료 6개월 전</text>
+  <rect x="530" y="222" width="290" height="42" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5" opacity="1.0"/>
+  <text x="675" y="239" text-anchor="middle" font-size="10.5" font-weight="400" fill="#334155">계약 만료 예정</text>
+  <text x="675" y="256" text-anchor="middle" font-size="11" font-weight="700" fill="#7f1d1d">→ 제조사 지원 종료 여부 고지</text>
+  <rect x="420" y="282" width="400" height="72" rx="10" fill="#f5f3ff" stroke="#7c3aed" stroke-width="2"/>
+  <text x="620.0" y="306.0" text-anchor="middle" font-size="12" font-weight="700" fill="#3b0764">기존 공급업체 질의서</text>
+  <text x="620.0" y="323.0" text-anchor="middle" font-size="11" font-weight="400" fill="#334155">5개 영역 19문항, 회신 2주 이내</text>
+  <text x="620.0" y="340.0" text-anchor="middle" font-size="11" font-weight="400" fill="#334155">확인 어려운 항목은 '미정' + 확인 가능 시점</text>
+  <rect x="40" y="370" width="780" height="34" rx="10" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+  <text x="430.0" y="392.0" text-anchor="middle" font-size="11" font-weight="400" fill="#334155">실습 기관에서 질의서가 필요한 곳: backup(상용 백업 장비), firmware(장비 제조사) → 표 15-4의 '전환 곤란'</text>
+</svg>
