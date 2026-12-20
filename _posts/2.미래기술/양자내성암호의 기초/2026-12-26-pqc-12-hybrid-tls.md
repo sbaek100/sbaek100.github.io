@@ -862,7 +862,7 @@ bash ssh_kex_name.sh
 예측과 결과는 다음과 같다.
 
 - **192.168.0.31(OpenSSH 10.2)**: 6.2절의 `sshd -T` 목록에 `sntrup761x25519-sha512`가 들어 있으므로 `debug1: kex: algorithm: sntrup761x25519-sha512`로 협상된다. 양자내성 하이브리드이므로 6.3절의 경고(`**`로 시작하는 줄)는 나오지 않는다.
-- **192.168.0.30(OpenSSH 9.6)**: 6.2절과 6.3절에서 이 서버는 같은 방식을 예전 이름 `sntrup761x25519-sha512@openssh.com`으로만 협상하였다. SSH는 방식을 이름으로 비교하므로, 수학적으로 같은 방식이라도 이름이 다르면 공통 방식이 없는 것으로 본다. 따라서 `Unable to negotiate with 192.168.0.30 port 22: no matching key exchange method found.`로 시작하는 줄이 출력되고 접속이 끝난다. 그 줄의 `Their offer:` 뒤에는 서버가 제안한 목록이 나오며, 그 안에서 sntrup761은 `@openssh.com`이 붙은 예전 이름으로만 들어 있다.
+- **192.168.0.30(OpenSSH 9.6)**: 6.2절과 6.3절에서 이 서버는 같은 방식을 예전 이름 `sntrup761x25519-sha512@openssh.com`으로만 협상하였다. SSH는 방식을 이름으로 비교하므로, 수학적으로 같은 방식이라도 이름이 다르면 공통 방식이 없는 것으로 본다. 따라서 협상 결과가 없음을 뜻하는 `debug1: kex: algorithm: (no match)` 줄에 이어 `Unable to negotiate with 192.168.0.30 port 22: no matching key exchange method found.`로 시작하는 줄이 출력되고 접속이 끝난다. 그 줄의 `Their offer:` 뒤에는 서버가 제안한 목록이 나오며, 그 안에서 sntrup761은 `@openssh.com`이 붙은 예전 이름으로만 들어 있다.
 
 이 연습은 인벤토리와 설정 점검에서 알고리즘의 **이름**도 확인 대상이라는 것을 보여 준다. 클라이언트 설정을 새 이름으로만 정리하면 구형 서버와의 접속이 끊기고, 반대로 예전 이름만 남기면 표준 이름을 쓰는 새 장비와 맞지 않을 수 있다.
 
