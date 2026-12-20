@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 364" width="680" height="364" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker></defs>
+<text x="20" y="26" font-size="16" fill="#244F83" text-anchor="start" font-weight="bold">해시 테이블: 버킷 7개(주소 0~6) × 슬롯 2개, 주소 = 키 mod 7</text>
+<text x="65" y="60" font-size="13" fill="#5B6B7F" text-anchor="middle" font-weight="bold">주소</text>
+<text x="130" y="60" font-size="13" fill="#5B6B7F" text-anchor="middle" font-weight="bold">슬롯 1</text>
+<text x="210" y="60" font-size="13" fill="#5B6B7F" text-anchor="middle" font-weight="bold">슬롯 2</text>
+<rect x="40" y="68" width="50" height="32" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.1" rx="0"/>
+<text x="65" y="89" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">0</text>
+<rect x="90" y="68" width="80" height="32" fill="#fff" stroke="#9BAABD" stroke-width="1.1" rx="0"/>
+<rect x="170" y="68" width="80" height="32" fill="#fff" stroke="#9BAABD" stroke-width="1.1" rx="0"/>
+<rect x="40" y="100" width="50" height="32" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.1" rx="0"/>
+<text x="65" y="121" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">1</text>
+<rect x="90" y="100" width="80" height="32" fill="#fff" stroke="#9BAABD" stroke-width="1.1" rx="0"/>
+<rect x="170" y="100" width="80" height="32" fill="#fff" stroke="#9BAABD" stroke-width="1.1" rx="0"/>
+<rect x="40" y="132" width="50" height="32" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.1" rx="0"/>
+<text x="65" y="153" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">2</text>
+<rect x="90" y="132" width="80" height="32" fill="#fff" stroke="#9BAABD" stroke-width="1.1" rx="0"/>
+<rect x="170" y="132" width="80" height="32" fill="#fff" stroke="#9BAABD" stroke-width="1.1" rx="0"/>
+<rect x="40" y="164" width="50" height="32" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.1" rx="0"/>
+<text x="65" y="185" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">3</text>
+<rect x="90" y="164" width="80" height="32" fill="#fff" stroke="#9BAABD" stroke-width="1.1" rx="0"/>
+<rect x="170" y="164" width="80" height="32" fill="#fff" stroke="#9BAABD" stroke-width="1.1" rx="0"/>
+<text x="130" y="185" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">38</text>
+<rect x="40" y="196" width="50" height="32" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.1" rx="0"/>
+<text x="65" y="217" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">4</text>
+<rect x="90" y="196" width="80" height="32" fill="#fff" stroke="#9BAABD" stroke-width="1.1" rx="0"/>
+<rect x="170" y="196" width="80" height="32" fill="#fff" stroke="#9BAABD" stroke-width="1.1" rx="0"/>
+<text x="130" y="217" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">25</text>
+<rect x="40" y="228" width="50" height="32" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.1" rx="0"/>
+<text x="65" y="249" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">5</text>
+<rect x="90" y="228" width="80" height="32" fill="#fff" stroke="#9BAABD" stroke-width="1.1" rx="0"/>
+<rect x="170" y="228" width="80" height="32" fill="#fff" stroke="#9BAABD" stroke-width="1.1" rx="0"/>
+<text x="130" y="249" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">47</text>
+<rect x="170" y="228" width="80" height="32" fill="#FFF4E8" stroke="#B77A3E" stroke-width="2" rx="0"/>
+<text x="210" y="249" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">54</text>
+<rect x="40" y="260" width="50" height="32" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.1" rx="0"/>
+<text x="65" y="281" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">6</text>
+<rect x="90" y="260" width="80" height="32" fill="#fff" stroke="#9BAABD" stroke-width="1.1" rx="0"/>
+<rect x="170" y="260" width="80" height="32" fill="#fff" stroke="#9BAABD" stroke-width="1.1" rx="0"/>
+<rect x="90" y="228" width="160" height="32" fill="none" stroke="#e03131" stroke-width="2.2" rx="0"/>
+<rect x="172" y="70" width="76" height="28" fill="none" stroke="#244F83" stroke-width="2" rx="0" stroke-dasharray="4 2"/>
+<line x1="250" y1="84" x2="286" y2="84" stroke="#244F83" stroke-width="1.5" marker-end="url(#ahb)"/>
+<text x="292" y="89" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">슬롯(Slot): 레코드 1개를 저장하는 칸</text>
+<rect x="92" y="102" width="156" height="28" fill="none" stroke="#244F83" stroke-width="2" rx="0" stroke-dasharray="4 2"/>
+<line x1="250" y1="116" x2="286" y2="116" stroke="#244F83" stroke-width="1.5" marker-end="url(#ahb)"/>
+<text x="292" y="121" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">버킷(Bucket): 주소 하나의 공간 = 슬롯 2개</text>
+<rect x="570" y="228" width="56" height="32" fill="#FDECEC" stroke="#e03131" stroke-width="1.6" rx="4"/>
+<text x="598" y="249" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold">61</text>
+<line x1="568" y1="244" x2="256" y2="244" stroke="#e03131" stroke-width="2" marker-end="url(#ahr)"/>
+<path d="M300,236 L316,252 M316,236 L300,252" stroke="#e03131" stroke-width="2.6"/>
+<text x="410" y="220" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">61 mod 7 = 5 → 버킷 5는 이미 꽉 참</text>
+<text x="410" y="278" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">오버플로(Overflow)</text>
+<text x="40" y="324" font-size="13" fill="#B77A3E" text-anchor="start" font-weight="bold">충돌: 54는 47과 같은 주소 5로 해싱되었지만 빈 슬롯 2에 들어가므로 오버플로가 아님</text>
+<text x="40" y="348" font-size="13" fill="#222" text-anchor="start" font-weight="bold">동의어(Synonym) = {47, 54, 61} — 모두 홈 주소 5로 계산된 레코드의 집합</text>
+</svg>

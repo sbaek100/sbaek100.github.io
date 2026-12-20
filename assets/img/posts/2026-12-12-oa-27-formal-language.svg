@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 300" width="660" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="330" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">형식 언어: 규칙에 맞는 문자열들의 집합</text>
+  <rect x="20" y="60" width="150" height="70" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="95" y="90.94" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">알파벳</text>
+  <text xml:space="preserve" x="95" y="109.14" font-size="18" fill="#1F2D3D" text-anchor="middle" font-weight="bold">{0, 1}</text>
+  <text xml:space="preserve" x="95" y="150" font-size="12" fill="#5B6B7F" text-anchor="middle">쓸 수 있는 기호의</text>
+  <text xml:space="preserve" x="95" y="166" font-size="12" fill="#5B6B7F" text-anchor="middle">유한 집합</text>
+  <line x1="172" y1="95" x2="200" y2="95" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#ad)"/>
+  <rect x="202" y="52" width="440" height="230" rx="14" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="422" y="76" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">0과 1로 만들 수 있는 모든 문자열</text>
+  <ellipse cx="390" cy="176" rx="140" ry="78" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.8"/>
+  <text xml:space="preserve" x="390" y="128" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">언어 L</text>
+  <text xml:space="preserve" x="390" y="146" font-size="12" fill="#B77A3E" text-anchor="middle">1로 시작하는 모든 2진 문자열</text>
+  <text xml:space="preserve" x="320" y="178" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">1</text>
+  <text xml:space="preserve" x="372" y="176" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">10</text>
+  <text xml:space="preserve" x="436" y="172" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">101</text>
+  <text xml:space="preserve" x="360" y="214" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">1100</text>
+  <text xml:space="preserve" x="444" y="214" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">111</text>
+  <text xml:space="preserve" x="470" y="192" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">...</text>
+  <text xml:space="preserve" x="236" y="120" font-size="16" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0</text>
+  <text xml:space="preserve" x="246" y="236" font-size="16" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">011</text>
+  <text xml:space="preserve" x="580" y="118" font-size="16" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">00</text>
+  <text xml:space="preserve" x="584" y="240" font-size="16" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0101</text>
+  <text xml:space="preserve" x="600" y="180" font-size="16" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">...</text>
+  <text xml:space="preserve" x="422" y="270" font-size="12" fill="#5B6B7F" text-anchor="middle">언어는 무한 집합일 수 있음</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 372" width="680" height="372" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">통신 방식 — 데이터가 흐르는 방향</text>
+<rect x="10" y="56" width="660" height="94" rx="6" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<rect x="20" y="73" width="112" height="60" rx="6" fill="#244F83"/>
+<text x="76" y="98.54" font-size="14" fill="#ffffff" text-anchor="middle">단방향</text>
+<text x="76" y="117.54" font-size="14" fill="#ffffff" text-anchor="middle">(Simplex)</text>
+<g transform="translate(196,94) scale(0.8)"><path d="M-12,24 L0,-14 L12,24" fill="none" stroke="#5B6B7F" stroke-width="2.6" stroke-linejoin="round"/><line x1="-8" y1="12" x2="8" y2="12" stroke="#5B6B7F" stroke-width="1.8"/><line x1="-5" y1="2" x2="5" y2="2" stroke="#5B6B7F" stroke-width="1.8"/><line x1="-8" y1="12" x2="5" y2="2" stroke="#5B6B7F" stroke-width="1.2"/><line x1="8" y1="12" x2="-5" y2="2" stroke="#5B6B7F" stroke-width="1.2"/><circle cx="0" cy="-16" r="3.4" fill="#244F83"/><path d="M-4.8,-22.4 A8,8 0 0 0 -4.8,-9.6" fill="none" stroke="#244F83" stroke-width="1.8" stroke-linecap="round"/><path d="M4.8,-22.4 A8,8 0 0 1 4.8,-9.6" fill="none" stroke="#244F83" stroke-width="1.8" stroke-linecap="round"/><path d="M-7.8,-26.4 A13,13 0 0 0 -7.8,-5.6" fill="none" stroke="#244F83" stroke-width="1.8" stroke-linecap="round"/><path d="M7.8,-26.4 A13,13 0 0 1 7.8,-5.6" fill="none" stroke="#244F83" stroke-width="1.8" stroke-linecap="round"/></g>
+<text x="196" y="142" font-size="13" fill="#1f2933" text-anchor="middle">방송국 A</text>
+<g transform="translate(436,92) scale(0.85)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="436" y="142" font-size="13" fill="#1f2933" text-anchor="middle">TV B</text>
+<line x1="232" y1="96" x2="398" y2="96" stroke="#244F83" stroke-width="2.4" marker-end="url(#m-blue)"/>
+<text x="315" y="86" font-size="13" fill="#244F83" text-anchor="middle">A → B 한쪽으로만</text>
+<text x="568" y="98" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">예: TV, 라디오</text>
+<text x="568" y="120" font-size="13" fill="#B77A3E" text-anchor="middle">2선식 회선</text>
+<rect x="10" y="160" width="660" height="94" rx="6" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<rect x="20" y="177" width="112" height="60" rx="6" fill="#244F83"/>
+<text x="76" y="202.54" font-size="14" fill="#ffffff" text-anchor="middle">반이중</text>
+<text x="76" y="221.54" font-size="14" fill="#ffffff" text-anchor="middle">(Half-Duplex)</text>
+<g transform="translate(196,200)"><rect x="-3" y="-30" width="4" height="14" rx="1.5" fill="#5B6B7F"/><rect x="-12" y="-18" width="24" height="40" rx="5" fill="#244F83"/><rect x="-8" y="-13" width="16" height="10" rx="1.5" fill="#EAF1FB"/><line x1="-7" y1="3" x2="7" y2="3" stroke="#fff" stroke-width="1.4"/><line x1="-7" y1="7" x2="7" y2="7" stroke="#fff" stroke-width="1.4"/><line x1="-7" y1="11" x2="7" y2="11" stroke="#fff" stroke-width="1.4"/><rect x="-15" y="-6" width="3" height="10" rx="1" fill="#B77A3E"/></g>
+<text x="196" y="246" font-size="13" fill="#1f2933" text-anchor="middle">무전기 A</text>
+<g transform="translate(436,200)"><rect x="-3" y="-30" width="4" height="14" rx="1.5" fill="#5B6B7F"/><rect x="-12" y="-18" width="24" height="40" rx="5" fill="#244F83"/><rect x="-8" y="-13" width="16" height="10" rx="1.5" fill="#EAF1FB"/><line x1="-7" y1="3" x2="7" y2="3" stroke="#fff" stroke-width="1.4"/><line x1="-7" y1="7" x2="7" y2="7" stroke="#fff" stroke-width="1.4"/><line x1="-7" y1="11" x2="7" y2="11" stroke="#fff" stroke-width="1.4"/><rect x="-15" y="-6" width="3" height="10" rx="1" fill="#B77A3E"/></g>
+<text x="436" y="246" font-size="13" fill="#1f2933" text-anchor="middle">무전기 B</text>
+<line x1="232" y1="190" x2="398" y2="190" stroke="#244F83" stroke-width="2.4" marker-end="url(#m-blue)"/>
+<text x="315" y="182" font-size="13" fill="#244F83" text-anchor="middle">말할 때(시점 1)</text>
+<line x1="398" y1="216" x2="232" y2="216" stroke="#5B6B7F" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#m-gray)"/>
+<text x="315" y="236" font-size="13" fill="#5B6B7F" text-anchor="middle">그다음(시점 2)</text>
+<text x="568" y="202" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">예: 무전기</text>
+<text x="568" y="224" font-size="13" fill="#B77A3E" text-anchor="middle">2선식 회선</text>
+<rect x="10" y="264" width="660" height="94" rx="6" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<rect x="20" y="281" width="112" height="60" rx="6" fill="#244F83"/>
+<text x="76" y="306.54" font-size="14" fill="#ffffff" text-anchor="middle">전이중</text>
+<text x="76" y="325.54" font-size="14" fill="#ffffff" text-anchor="middle">(Full-Duplex)</text>
+<g transform="translate(196,302) scale(0.85)"><path d="M-20,-2 L20,-2 L24,18 L-24,18 Z" fill="#5B6B7F"/><path d="M-24,-10 Q-24,-18 -16,-18 L16,-18 Q24,-18 24,-10 L24,-6 L13,-6 L13,-10 L-13,-10 L-13,-6 L-24,-6 Z" fill="#244F83"/><circle cx="0" cy="8" r="7" fill="#ffffff"/><circle cx="0" cy="8" r="2.2" fill="#5B6B7F"/><circle cx="2.5" cy="3.67" r="0.9" fill="#5B6B7F"/><circle cx="4.33" cy="5.5" r="0.9" fill="#5B6B7F"/><circle cx="5" cy="8" r="0.9" fill="#5B6B7F"/><circle cx="4.33" cy="10.5" r="0.9" fill="#5B6B7F"/><circle cx="2.5" cy="12.33" r="0.9" fill="#5B6B7F"/><circle cx="0" cy="13" r="0.9" fill="#5B6B7F"/><circle cx="-2.5" cy="12.33" r="0.9" fill="#5B6B7F"/><circle cx="-4.33" cy="10.5" r="0.9" fill="#5B6B7F"/></g>
+<text x="196" y="350" font-size="13" fill="#1f2933" text-anchor="middle">전화 A</text>
+<g transform="translate(436,302) scale(0.85)"><path d="M-20,-2 L20,-2 L24,18 L-24,18 Z" fill="#5B6B7F"/><path d="M-24,-10 Q-24,-18 -16,-18 L16,-18 Q24,-18 24,-10 L24,-6 L13,-6 L13,-10 L-13,-10 L-13,-6 L-24,-6 Z" fill="#244F83"/><circle cx="0" cy="8" r="7" fill="#ffffff"/><circle cx="0" cy="8" r="2.2" fill="#5B6B7F"/><circle cx="2.5" cy="3.67" r="0.9" fill="#5B6B7F"/><circle cx="4.33" cy="5.5" r="0.9" fill="#5B6B7F"/><circle cx="5" cy="8" r="0.9" fill="#5B6B7F"/><circle cx="4.33" cy="10.5" r="0.9" fill="#5B6B7F"/><circle cx="2.5" cy="12.33" r="0.9" fill="#5B6B7F"/><circle cx="0" cy="13" r="0.9" fill="#5B6B7F"/><circle cx="-2.5" cy="12.33" r="0.9" fill="#5B6B7F"/><circle cx="-4.33" cy="10.5" r="0.9" fill="#5B6B7F"/></g>
+<text x="436" y="350" font-size="13" fill="#1f2933" text-anchor="middle">전화 B</text>
+<line x1="232" y1="294" x2="398" y2="294" stroke="#244F83" stroke-width="2.4" marker-end="url(#m-blue)"/>
+<line x1="398" y1="316" x2="232" y2="316" stroke="#244F83" stroke-width="2.4" marker-end="url(#m-blue)"/>
+<text x="315" y="286" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">동시에 양쪽으로</text>
+<text x="568" y="306" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">예: 전화</text>
+<text x="568" y="328" font-size="13" fill="#B77A3E" text-anchor="middle">4선식 회선</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 260" width="680" height="260" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">크로스 컴파일러: 번역하는 컴퓨터와 실행할 컴퓨터가 다르다</text>
+  <rect x="20" y="52" width="400" height="150" rx="10" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+  <text xml:space="preserve" x="220" y="76" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">개발자 PC (x86 CPU)</text>
+  <rect x="40" y="100" width="100" height="50" rx="6" fill="#FFFFFF" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="90" y="129.68" font-size="13" fill="#1F2D3D" text-anchor="middle">원시 프로그램</text>
+  <line x1="142" y1="125" x2="166" y2="125" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#ad)"/>
+  <rect x="168" y="96" width="110" height="58" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="223" y="120.94" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">크로스</text>
+  <text xml:space="preserve" x="223" y="139.14" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">컴파일러</text>
+  <line x1="280" y1="125" x2="304" y2="125" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#ad)"/>
+  <rect x="306" y="96" width="100" height="58" rx="6" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="356" y="120.94" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">ARM용</text>
+  <text xml:space="preserve" x="356" y="139.14" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">기계어</text>
+  <text xml:space="preserve" x="220" y="186" font-size="12" fill="#5B6B7F" text-anchor="middle">여기서는 번역만 함</text>
+  <line x1="408" y1="125" x2="474" y2="125" stroke="#B77A3E" stroke-width="2.2" marker-end="url(#ao)"/>
+  <text xml:space="preserve" x="441" y="115" font-size="12" fill="#B77A3E" text-anchor="middle">옮김</text>
+  <rect x="476" y="52" width="184" height="150" rx="10" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.6"/>
+  <text xml:space="preserve" x="568" y="76" font-size="15" fill="#B77A3E" text-anchor="middle" font-weight="bold">임베디드 장치</text>
+  <text xml:space="preserve" x="568" y="96" font-size="13" fill="#B77A3E" text-anchor="middle">(ARM CPU)</text>
+  <rect x="508" y="116" width="120" height="44" rx="6" fill="#E6F4EA" stroke="#2B8A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="568" y="143.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">실행</text>
+  <text xml:space="preserve" x="568" y="184" font-size="12" fill="#5B6B7F" text-anchor="middle">스마트폰·가전제품</text>
+  <text xml:space="preserve" x="340" y="242" font-size="13" fill="#1F2D3D" text-anchor="middle">컴파일러가 수행되는 컴퓨터의 기계어가 아니라 다른 기종의 기계어로 번역</text>
+</svg>

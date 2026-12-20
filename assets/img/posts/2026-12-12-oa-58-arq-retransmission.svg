@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 285" width="680" height="285" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">3번 프레임 오류 시 Go-Back-N과 선택적 재전송</text>
+<text x="20" y="70" font-size="14" fill="#1f2933" text-anchor="start" font-weight="bold">송신</text>
+<rect x="160" y="52" width="54" height="32" rx="3" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="187" y="73.04" font-size="14" fill="#1f2933" text-anchor="middle">F0</text>
+<rect x="218" y="52" width="54" height="32" rx="3" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="245" y="73.04" font-size="14" fill="#1f2933" text-anchor="middle">F1</text>
+<rect x="276" y="52" width="54" height="32" rx="3" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="303" y="73.04" font-size="14" fill="#1f2933" text-anchor="middle">F2</text>
+<rect x="334" y="52" width="54" height="32" rx="3" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="361" y="73.04" font-size="14" fill="#1f2933" text-anchor="middle">F3</text>
+<rect x="392" y="52" width="54" height="32" rx="3" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="419" y="73.04" font-size="14" fill="#1f2933" text-anchor="middle">F4</text>
+<rect x="450" y="52" width="54" height="32" rx="3" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="477" y="73.04" font-size="14" fill="#1f2933" text-anchor="middle">F5</text>
+<rect x="508" y="52" width="54" height="32" rx="3" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="535" y="73.04" font-size="14" fill="#1f2933" text-anchor="middle">F6</text>
+<rect x="566" y="52" width="54" height="32" rx="3" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="593" y="73.04" font-size="14" fill="#1f2933" text-anchor="middle">F7</text>
+<text x="20" y="124" font-size="14" fill="#1f2933" text-anchor="start" font-weight="bold">수신</text>
+<text x="187" y="122.68" font-size="13" fill="#4f8a63" text-anchor="middle">정상</text>
+<text x="245" y="122.68" font-size="13" fill="#4f8a63" text-anchor="middle">정상</text>
+<text x="303" y="122.68" font-size="13" fill="#4f8a63" text-anchor="middle">정상</text>
+<rect x="334" y="102" width="54" height="32" rx="3" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="361" y="122.68" font-size="13" fill="#e03131" text-anchor="middle">오류</text>
+<text x="392" y="122.68" font-size="13" fill="#e03131" text-anchor="start" font-weight="bold">NAK 3을 송신 측에 보냄</text>
+<line x1="187" y1="86" x2="187" y2="100" stroke="#9BAABD" stroke-width="1"/>
+<line x1="245" y1="86" x2="245" y2="100" stroke="#9BAABD" stroke-width="1"/>
+<line x1="303" y1="86" x2="303" y2="100" stroke="#9BAABD" stroke-width="1"/>
+<line x1="361" y1="86" x2="361" y2="100" stroke="#9BAABD" stroke-width="1"/>
+<line x1="419" y1="86" x2="419" y2="100" stroke="#9BAABD" stroke-width="1"/>
+<line x1="477" y1="86" x2="477" y2="100" stroke="#9BAABD" stroke-width="1"/>
+<line x1="535" y1="86" x2="535" y2="100" stroke="#9BAABD" stroke-width="1"/>
+<line x1="593" y1="86" x2="593" y2="100" stroke="#9BAABD" stroke-width="1"/>
+<text x="20" y="180" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">Go-Back-N</text>
+<text x="20" y="198" font-size="13" fill="#5B6B7F" text-anchor="start">5개 재전송</text>
+<rect x="334" y="166" width="54" height="32" rx="3" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="361" y="187.04" font-size="14" fill="#1f2933" text-anchor="middle">F3</text>
+<rect x="392" y="166" width="54" height="32" rx="3" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="419" y="187.04" font-size="14" fill="#1f2933" text-anchor="middle">F4</text>
+<rect x="450" y="166" width="54" height="32" rx="3" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="477" y="187.04" font-size="14" fill="#1f2933" text-anchor="middle">F5</text>
+<rect x="508" y="166" width="54" height="32" rx="3" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="535" y="187.04" font-size="14" fill="#1f2933" text-anchor="middle">F6</text>
+<rect x="566" y="166" width="54" height="32" rx="3" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="593" y="187.04" font-size="14" fill="#1f2933" text-anchor="middle">F7</text>
+<text x="160" y="186.68" font-size="13" fill="#B77A3E" text-anchor="start">3번부터 뒤의 모든 프레임</text>
+<text x="20" y="244" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">선택적 재전송</text>
+<text x="20" y="262" font-size="13" fill="#5B6B7F" text-anchor="start">1개 재전송</text>
+<rect x="334" y="230" width="54" height="32" rx="3" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="361" y="251.04" font-size="14" fill="#1f2933" text-anchor="middle">F3</text>
+<text x="398" y="250.68" font-size="13" fill="#B77A3E" text-anchor="start">오류 난 프레임만</text>
+</svg>

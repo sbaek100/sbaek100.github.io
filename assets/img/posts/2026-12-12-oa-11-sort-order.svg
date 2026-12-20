@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 210" width="690" height="210" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="345" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">정렬 순서: 빈 셀은 오름차순이든 내림차순이든 항상 맨 뒤</text>
+  <text xml:space="preserve" x="20" y="82" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">오름차순 ▲</text>
+  <rect x="118" y="60" width="62" height="34" rx="4" fill="#ffffff" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="149" y="81.32" font-size="12" fill="#1F2D3D" text-anchor="middle">숫자</text>
+  <line x1="180" y1="77" x2="188" y2="77" stroke="#244F83" stroke-width="1.4"/>
+  <rect x="189" y="60" width="62" height="34" rx="4" fill="#ffffff" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="220" y="81.32" font-size="12" fill="#1F2D3D" text-anchor="middle">특수 문자</text>
+  <line x1="251" y1="77" x2="259" y2="77" stroke="#244F83" stroke-width="1.4"/>
+  <rect x="260" y="60" width="62" height="34" rx="4" fill="#ffffff" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="291" y="81.32" font-size="12" fill="#1F2D3D" text-anchor="middle">영문</text>
+  <line x1="322" y1="77" x2="330" y2="77" stroke="#244F83" stroke-width="1.4"/>
+  <rect x="331" y="60" width="62" height="34" rx="4" fill="#ffffff" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="362" y="81.32" font-size="12" fill="#1F2D3D" text-anchor="middle">한글</text>
+  <line x1="393" y1="77" x2="401" y2="77" stroke="#244F83" stroke-width="1.4"/>
+  <rect x="402" y="60" width="62" height="34" rx="4" fill="#ffffff" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="433" y="81.32" font-size="12" fill="#1F2D3D" text-anchor="middle">FALSE</text>
+  <line x1="464" y1="77" x2="472" y2="77" stroke="#244F83" stroke-width="1.4"/>
+  <rect x="473" y="60" width="62" height="34" rx="4" fill="#ffffff" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="504" y="81.32" font-size="12" fill="#1F2D3D" text-anchor="middle">TRUE</text>
+  <line x1="535" y1="77" x2="543" y2="77" stroke="#244F83" stroke-width="1.4"/>
+  <rect x="544" y="60" width="62" height="34" rx="4" fill="#ffffff" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="575" y="81.32" font-size="12" fill="#1F2D3D" text-anchor="middle">오류값</text>
+  <line x1="606" y1="77" x2="614" y2="77" stroke="#244F83" stroke-width="1.4"/>
+  <rect x="615" y="60" width="62" height="34" rx="4" fill="#FDECEC" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="646" y="81.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">빈 셀</text>
+  <text xml:space="preserve" x="260" y="112" font-size="11" fill="#5B6B7F" text-anchor="middle">문자: 특수 문자 → 영문 → 한글</text>
+  <text xml:space="preserve" x="437.5" y="112" font-size="11" fill="#5B6B7F" text-anchor="middle">논리값</text>
+  <text xml:space="preserve" x="20" y="162" font-size="14" fill="#B77A3E" text-anchor="start" font-weight="bold">내림차순 ▼</text>
+  <rect x="118" y="140" width="62" height="34" rx="4" fill="#ffffff" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="149" y="161.32" font-size="12" fill="#1F2D3D" text-anchor="middle">오류값</text>
+  <line x1="180" y1="157" x2="188" y2="157" stroke="#B77A3E" stroke-width="1.4"/>
+  <rect x="189" y="140" width="62" height="34" rx="4" fill="#ffffff" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="220" y="161.32" font-size="12" fill="#1F2D3D" text-anchor="middle">TRUE</text>
+  <line x1="251" y1="157" x2="259" y2="157" stroke="#B77A3E" stroke-width="1.4"/>
+  <rect x="260" y="140" width="62" height="34" rx="4" fill="#ffffff" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="291" y="161.32" font-size="12" fill="#1F2D3D" text-anchor="middle">FALSE</text>
+  <line x1="322" y1="157" x2="330" y2="157" stroke="#B77A3E" stroke-width="1.4"/>
+  <rect x="331" y="140" width="62" height="34" rx="4" fill="#ffffff" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="362" y="161.32" font-size="12" fill="#1F2D3D" text-anchor="middle">한글</text>
+  <line x1="393" y1="157" x2="401" y2="157" stroke="#B77A3E" stroke-width="1.4"/>
+  <rect x="402" y="140" width="62" height="34" rx="4" fill="#ffffff" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="433" y="161.32" font-size="12" fill="#1F2D3D" text-anchor="middle">영문</text>
+  <line x1="464" y1="157" x2="472" y2="157" stroke="#B77A3E" stroke-width="1.4"/>
+  <rect x="473" y="140" width="62" height="34" rx="4" fill="#ffffff" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="504" y="161.32" font-size="12" fill="#1F2D3D" text-anchor="middle">특수 문자</text>
+  <line x1="535" y1="157" x2="543" y2="157" stroke="#B77A3E" stroke-width="1.4"/>
+  <rect x="544" y="140" width="62" height="34" rx="4" fill="#ffffff" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="575" y="161.32" font-size="12" fill="#1F2D3D" text-anchor="middle">숫자</text>
+  <line x1="606" y1="157" x2="614" y2="157" stroke="#B77A3E" stroke-width="1.4"/>
+  <rect x="615" y="140" width="62" height="34" rx="4" fill="#FDECEC" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="646" y="161.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">빈 셀</text>
+  <text xml:space="preserve" x="260" y="192" font-size="11" fill="#5B6B7F" text-anchor="middle">문자: 한글 → 영문 → 특수 문자</text>
+  <text xml:space="preserve" x="437.5" y="192" font-size="11" fill="#5B6B7F" text-anchor="middle">논리값</text>
+</svg>

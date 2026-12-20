@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 300" width="700" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="350.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">DELETE 세 예제 — 행이 지워져도 테이블 구조는 남는다</text>
+  <text xml:space="preserve" x="14" y="62" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">① name = 'Choi'</text>
+  <rect x="14" y="70" width="40" height="26" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="34.0" y="86.96" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">sno</text>
+  <rect x="54" y="70" width="46" height="26" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="77.0" y="86.96" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">name</text>
+  <rect x="100" y="70" width="36" height="26" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="118.0" y="86.96" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">year</text>
+  <rect x="136" y="70" width="44" height="26" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="158.0" y="86.96" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">dept</text>
+  <rect x="14" y="96" width="40" height="26" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="34.0" y="112.96" font-size="11" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">101</text>
+  <rect x="54" y="96" width="46" height="26" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="77.0" y="112.96" font-size="11" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">Kim</text>
+  <rect x="100" y="96" width="36" height="26" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="118.0" y="112.96" font-size="11" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">2</text>
+  <rect x="136" y="96" width="44" height="26" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="158.0" y="112.96" font-size="11" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">CS</text>
+  <rect x="14" y="122" width="40" height="26" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="34.0" y="138.96" font-size="11" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">102</text>
+  <rect x="54" y="122" width="46" height="26" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="77.0" y="138.96" font-size="11" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">Lee</text>
+  <rect x="100" y="122" width="36" height="26" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="118.0" y="138.96" font-size="11" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">2</text>
+  <rect x="136" y="122" width="44" height="26" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="158.0" y="138.96" font-size="11" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">EE</text>
+  <rect x="14" y="148" width="40" height="26" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="34.0" y="164.96" font-size="11" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">103</text>
+  <rect x="54" y="148" width="46" height="26" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="77.0" y="164.96" font-size="11" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">Park</text>
+  <rect x="100" y="148" width="36" height="26" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="118.0" y="164.96" font-size="11" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">3</text>
+  <rect x="136" y="148" width="44" height="26" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="158.0" y="164.96" font-size="11" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">ME</text>
+  <rect x="14" y="174" width="40" height="26" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="34.0" y="190.96" font-size="11" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">104</text>
+  <rect x="54" y="174" width="46" height="26" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="77.0" y="190.96" font-size="11" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">Choi</text>
+  <rect x="100" y="174" width="36" height="26" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="118.0" y="190.96" font-size="11" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">1</text>
+  <rect x="136" y="174" width="44" height="26" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="158.0" y="190.96" font-size="11" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">NULL</text>
+  <rect x="14" y="200" width="40" height="26" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="34.0" y="216.96" font-size="11" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">105</text>
+  <rect x="54" y="200" width="46" height="26" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="77.0" y="216.96" font-size="11" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">Jung</text>
+  <rect x="100" y="200" width="36" height="26" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="118.0" y="216.96" font-size="11" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">2</text>
+  <rect x="136" y="200" width="44" height="26" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="158.0" y="216.96" font-size="11" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">CS</text>
+  <line x1="184" y1="140" x2="196" y2="140" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <text xml:space="preserve" x="200" y="62" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">② year = 2</text>
+  <rect x="200" y="70" width="40" height="26" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="220.0" y="86.96" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">sno</text>
+  <rect x="240" y="70" width="46" height="26" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="263.0" y="86.96" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">name</text>
+  <rect x="286" y="70" width="36" height="26" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="304.0" y="86.96" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">year</text>
+  <rect x="322" y="70" width="44" height="26" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="344.0" y="86.96" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">dept</text>
+  <rect x="200" y="96" width="40" height="26" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="220.0" y="112.96" font-size="11" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">101</text>
+  <rect x="240" y="96" width="46" height="26" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="263.0" y="112.96" font-size="11" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">Kim</text>
+  <rect x="286" y="96" width="36" height="26" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="304.0" y="112.96" font-size="11" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">2</text>
+  <rect x="322" y="96" width="44" height="26" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="344.0" y="112.96" font-size="11" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">CS</text>
+  <rect x="200" y="122" width="40" height="26" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="220.0" y="138.96" font-size="11" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">102</text>
+  <rect x="240" y="122" width="46" height="26" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="263.0" y="138.96" font-size="11" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">Lee</text>
+  <rect x="286" y="122" width="36" height="26" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="304.0" y="138.96" font-size="11" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">2</text>
+  <rect x="322" y="122" width="44" height="26" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="344.0" y="138.96" font-size="11" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">EE</text>
+  <rect x="200" y="148" width="40" height="26" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="220.0" y="164.96" font-size="11" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">103</text>
+  <rect x="240" y="148" width="46" height="26" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="263.0" y="164.96" font-size="11" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">Park</text>
+  <rect x="286" y="148" width="36" height="26" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="304.0" y="164.96" font-size="11" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">3</text>
+  <rect x="322" y="148" width="44" height="26" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="344.0" y="164.96" font-size="11" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">ME</text>
+  <rect x="200" y="174" width="40" height="26" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="220.0" y="190.96" font-size="11" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">105</text>
+  <rect x="240" y="174" width="46" height="26" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="263.0" y="190.96" font-size="11" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">Jung</text>
+  <rect x="286" y="174" width="36" height="26" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="304.0" y="190.96" font-size="11" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">2</text>
+  <rect x="322" y="174" width="44" height="26" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="344.0" y="190.96" font-size="11" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">CS</text>
+  <line x1="370" y1="140" x2="382" y2="140" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <text xml:space="preserve" x="386" y="62" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">③ WHERE 없음</text>
+  <rect x="386" y="70" width="40" height="26" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="406.0" y="86.96" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">sno</text>
+  <rect x="426" y="70" width="46" height="26" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="449.0" y="86.96" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">name</text>
+  <rect x="472" y="70" width="36" height="26" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="490.0" y="86.96" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">year</text>
+  <rect x="508" y="70" width="44" height="26" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="530.0" y="86.96" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">dept</text>
+  <rect x="386" y="96" width="40" height="26" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="406.0" y="112.96" font-size="11" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">103</text>
+  <rect x="426" y="96" width="46" height="26" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="449.0" y="112.96" font-size="11" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">Park</text>
+  <rect x="472" y="96" width="36" height="26" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="490.0" y="112.96" font-size="11" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">3</text>
+  <rect x="508" y="96" width="44" height="26" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="530.0" y="112.96" font-size="11" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">ME</text>
+  <line x1="556" y1="140" x2="568" y2="140" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <text xml:space="preserve" x="572" y="62" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">결과</text>
+  <rect x="572" y="70" width="28" height="26" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="586.0" y="86.6" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">sno</text>
+  <rect x="600" y="70" width="34" height="26" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="617.0" y="86.6" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">name</text>
+  <rect x="634" y="70" width="28" height="26" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="648.0" y="86.6" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">year</text>
+  <rect x="662" y="70" width="30" height="26" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="677.0" y="86.6" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">dept</text>
+  <rect x="572" y="96" width="120" height="26" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1" stroke-dasharray="4 3"/>
+  <text xml:space="preserve" x="632" y="114" font-size="11" fill="#9BAABD" text-anchor="middle">(행 없음)</text>
+  <text xml:space="preserve" x="632" y="146" font-size="12" fill="#2F7D4F" text-anchor="middle" font-weight="bold">빈 테이블</text>
+  <text xml:space="preserve" x="632" y="164" font-size="12" fill="#2F7D4F" text-anchor="middle" font-weight="bold">구조는 남음</text>
+  <text xml:space="preserve" x="350" y="250" font-size="13" fill="#5B6B7F" text-anchor="middle">② 결과는 Park 한 행,  ③ DELETE FROM STUDENT; → 열 제목만 있는 빈 테이블</text>
+  <text xml:space="preserve" x="350" y="278" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">DROP TABLE은 구조까지 없앤다 (DDL)</text>
+</svg>

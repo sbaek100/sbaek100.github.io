@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 360" width="700" height="360" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="350.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">수평 분할의 분할 키 기준</text>
+  <rect x="14" y="44" width="330" height="140" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="179" y="68" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">범위 분할 (Range)</text>
+  <rect x="356" y="44" width="330" height="140" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="521" y="68" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">목록 분할 (List)</text>
+  <rect x="14" y="196" width="330" height="140" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="179" y="220" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">해시 분할 (Hash)</text>
+  <rect x="356" y="196" width="330" height="140" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="521" y="220" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">라운드 로빈 (Round-Robin)</text>
+  <rect x="28" y="88" width="70" height="30" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="63.0" y="107.32" font-size="12" fill="#1F2D3D" text-anchor="middle">1~3월</text>
+  <rect x="28" y="128" width="70" height="26" rx="6" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="63.0" y="145.32" font-size="12" fill="#1F2D3D" text-anchor="middle">P1</text>
+  <rect x="105" y="88" width="70" height="30" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="140.0" y="107.32" font-size="12" fill="#1F2D3D" text-anchor="middle">4~6월</text>
+  <rect x="105" y="128" width="70" height="26" rx="6" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="140.0" y="145.32" font-size="12" fill="#1F2D3D" text-anchor="middle">P2</text>
+  <rect x="182" y="88" width="70" height="30" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="217.0" y="107.32" font-size="12" fill="#1F2D3D" text-anchor="middle">7~9월</text>
+  <rect x="182" y="128" width="70" height="26" rx="6" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="217.0" y="145.32" font-size="12" fill="#1F2D3D" text-anchor="middle">P3</text>
+  <rect x="259" y="88" width="70" height="30" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="294.0" y="107.32" font-size="12" fill="#1F2D3D" text-anchor="middle">10~12월</text>
+  <rect x="259" y="128" width="70" height="26" rx="6" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="294.0" y="145.32" font-size="12" fill="#1F2D3D" text-anchor="middle">P4</text>
+  <text xml:space="preserve" x="179" y="174" font-size="12" fill="#5B6B7F" text-anchor="middle">값이 어느 구간에 드는가 (구간은 예시)</text>
+  <rect x="370" y="84" width="196" height="52" rx="6" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="468.0" y="106.22" font-size="12" fill="#1F2D3D" text-anchor="middle">Iceland, Norway, Sweden,</text>
+  <text xml:space="preserve" x="468.0" y="122.42" font-size="12" fill="#1F2D3D" text-anchor="middle">Finland, Denmark</text>
+  <line x1="568" y1="110" x2="592" y2="110" stroke="#B77A3E" stroke-width="2" marker-end="url(#ao)"/>
+  <rect x="594" y="94" width="80" height="32" rx="6" fill="#B77A3E" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="634.0" y="114.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">북유럽</text>
+  <text xml:space="preserve" x="521" y="164" font-size="12" fill="#5B6B7F" text-anchor="middle">값 목록에 파티션을 할당</text>
+  <rect x="28" y="248" width="80" height="32" rx="6" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="68.0" y="268.68" font-size="13" fill="#1F2D3D" text-anchor="middle">분할 키</text>
+  <line x1="110" y1="264" x2="132" y2="264" stroke="#5B6B7F" stroke-width="2" marker-end="url(#ad)"/>
+  <rect x="134" y="248" width="70" height="32" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="169.0" y="268.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">h(키)</text>
+  <line x1="206" y1="264" x2="250" y2="238" stroke="#5B6B7F" stroke-width="1.2" marker-end="url(#ad)"/>
+  <text xml:space="preserve" x="266" y="243" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">P0</text>
+  <line x1="206" y1="264" x2="250" y2="256" stroke="#5B6B7F" stroke-width="1.2" marker-end="url(#ad)"/>
+  <text xml:space="preserve" x="266" y="261" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">P1</text>
+  <line x1="206" y1="264" x2="250" y2="274" stroke="#5B6B7F" stroke-width="1.2" marker-end="url(#ad)"/>
+  <text xml:space="preserve" x="266" y="279" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">P2</text>
+  <line x1="206" y1="264" x2="250" y2="292" stroke="#5B6B7F" stroke-width="1.2" marker-end="url(#ad)"/>
+  <text xml:space="preserve" x="266" y="297" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">P3</text>
+  <text xml:space="preserve" x="300" y="272" font-size="12" fill="#244F83" text-anchor="middle">0~3</text>
+  <text xml:space="preserve" x="179" y="324" font-size="12" fill="#5B6B7F" text-anchor="middle">해시 함수 값으로 파티션 선택 (4개면 0~3)</text>
+  <rect x="376" y="236" width="44" height="26" rx="6" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="398.0" y="253.32" font-size="12" fill="#1F2D3D" text-anchor="middle">1행</text>
+  <rect x="428" y="236" width="44" height="26" rx="6" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="450.0" y="253.32" font-size="12" fill="#1F2D3D" text-anchor="middle">2행</text>
+  <rect x="480" y="236" width="44" height="26" rx="6" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="502.0" y="253.32" font-size="12" fill="#1F2D3D" text-anchor="middle">3행</text>
+  <rect x="532" y="236" width="44" height="26" rx="6" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="554.0" y="253.32" font-size="12" fill="#1F2D3D" text-anchor="middle">4행</text>
+  <rect x="386" y="284" width="70" height="28" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="421.0" y="302.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">P1</text>
+  <rect x="482" y="284" width="70" height="28" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="517.0" y="302.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">P2</text>
+  <rect x="578" y="284" width="70" height="28" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="613.0" y="302.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">P3</text>
+  <line x1="398" y1="264" x2="421" y2="282" stroke="#5B6B7F" stroke-width="1.3" marker-end="url(#ad)"/>
+  <line x1="450" y1="264" x2="517" y2="282" stroke="#5B6B7F" stroke-width="1.3" marker-end="url(#ad)"/>
+  <line x1="502" y1="264" x2="613" y2="282" stroke="#5B6B7F" stroke-width="1.3" marker-end="url(#ad)"/>
+  <line x1="554" y1="264" x2="421" y2="282" stroke="#B77A3E" stroke-width="1.3" marker-end="url(#ao)"/>
+  <text xml:space="preserve" x="521" y="328" font-size="12" fill="#5B6B7F" text-anchor="middle">차례로 돌아가며 할당 (4행은 다시 P1)</text>
+  <text xml:space="preserve" x="350" y="350" font-size="13" fill="#1F2D3D" text-anchor="middle">합성 분할(Composite) = 위 방식을 결합 (예: 범위로 나눈 뒤 다시 해시)</text>
+</svg>

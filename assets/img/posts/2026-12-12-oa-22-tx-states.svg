@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 370" width="600" height="370" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+</defs>
+<!-- start -->
+<circle cx="310" cy="18" r="7" fill="#222"/>
+<text x="326" y="23" font-size="14" fill="#5B6B7F">시작 (start)</text>
+<line x1="310" y1="25" x2="310" y2="48" stroke="#5B6B7F" stroke-width="2" marker-end="url(#g)"/>
+<!-- arrows -->
+<g stroke-width="2" fill="none">
+<line x1="275" y1="100" x2="175" y2="168" stroke="#5B6B7F" marker-end="url(#g)"/>
+<line x1="345" y1="100" x2="445" y2="168" stroke="#e03131" marker-end="url(#r)"/>
+<line x1="240" y1="195" x2="378" y2="195" stroke="#e03131" marker-end="url(#r)"/>
+<line x1="150" y1="220" x2="150" y2="298" stroke="#5B6B7F" marker-end="url(#g)"/>
+<line x1="460" y1="220" x2="460" y2="298" stroke="#e03131" marker-end="url(#r)"/>
+</g>
+<g font-size="14">
+<text x="40" y="122" font-weight="bold" fill="#222">마지막 연산 실행</text>
+<text x="40" y="140" font-size="13" fill="#5B6B7F">(last op executed)</text>
+<text x="420" y="128" font-weight="bold" fill="#e03131">오류 <tspan font-size="13" font-weight="normal">(error)</tspan></text>
+<text x="162" y="265" font-weight="bold" fill="#222">Commit</text>
+<text x="472" y="265" font-weight="bold" fill="#e03131">Rollback</text>
+</g>
+<!-- states -->
+<g text-anchor="middle">
+<rect x="240" y="50" width="140" height="50" rx="8" fill="#244F83"/>
+<text x="310" y="72" font-size="15" font-weight="bold" fill="#ffffff">활동</text>
+<text x="310" y="91" font-size="13" fill="#ffffff">Active</text>
+<rect x="60" y="170" width="180" height="50" rx="8" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+<text x="150" y="192" font-size="15" font-weight="bold" fill="#e03131">부분 완료</text>
+<text x="150" y="211" font-size="13" fill="#5B6B7F">Partially Committed</text>
+<rect x="380" y="170" width="160" height="50" rx="8" fill="#F4F6F8" stroke="#e03131" stroke-width="1.6"/>
+<text x="460" y="192" font-size="15" font-weight="bold" fill="#222">실패</text>
+<text x="460" y="211" font-size="13" fill="#5B6B7F">Failed</text>
+<rect x="60" y="300" width="180" height="50" rx="8" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+<rect x="64" y="304" width="172" height="42" rx="6" fill="none" stroke="#244F83" stroke-width="1"/>
+<text x="150" y="322" font-size="15" font-weight="bold" fill="#222">완료</text>
+<text x="150" y="340" font-size="13" fill="#5B6B7F">Committed</text>
+<rect x="380" y="300" width="160" height="50" rx="8" fill="#F4F6F8" stroke="#e03131" stroke-width="1.6"/>
+<rect x="384" y="304" width="152" height="42" rx="6" fill="none" stroke="#e03131" stroke-width="1"/>
+<text x="460" y="322" font-size="15" font-weight="bold" fill="#222">철회</text>
+<text x="460" y="340" font-size="13" fill="#5B6B7F">Aborted</text>
+</g>
+</svg>

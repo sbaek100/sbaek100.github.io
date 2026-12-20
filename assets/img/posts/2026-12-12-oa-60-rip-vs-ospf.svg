@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 305" width="640" height="305" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="320" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">RIP와 OSPF가 고르는 경로 (A → D)</text>
+<line x1="80" y1="90" x2="320" y2="90" stroke="#B77A3E" stroke-width="5"/>
+<line x1="320" y1="90" x2="560" y2="90" stroke="#B77A3E" stroke-width="5"/>
+<line x1="80" y1="90" x2="80" y2="205" stroke="#244F83" stroke-width="5"/>
+<line x1="80" y1="205" x2="560" y2="205" stroke="#244F83" stroke-width="5"/>
+<line x1="560" y1="205" x2="560" y2="90" stroke="#244F83" stroke-width="5"/>
+<text x="200" y="76" font-size="13" fill="#1f2933" text-anchor="middle">10 Mbps · 비용 10</text>
+<text x="440" y="76" font-size="13" fill="#1f2933" text-anchor="middle">10 Mbps · 비용 10</text>
+<text x="96" y="152" font-size="13" fill="#1f2933" text-anchor="start">100 Mbps · 비용 1</text>
+<text x="544" y="152" font-size="13" fill="#1f2933" text-anchor="end">100 Mbps · 비용 1</text>
+<text x="320" y="197" font-size="13" fill="#1f2933" text-anchor="middle">100 Mbps · 비용 1</text>
+<g transform="translate(80,90) scale(0.78)"><circle cx="0" cy="0" r="22" fill="#244F83"/><line x1="-3" y1="-3" x2="-9.26" y2="-9.26" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M-13.5,-13.5 L-6.63,-11.89 L-11.89,-6.63 Z" fill="#ffffff"/><line x1="3" y1="3" x2="9.26" y2="9.26" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M13.5,13.5 L6.63,11.89 L11.89,6.63 Z" fill="#ffffff"/><line x1="-13.5" y1="13.5" x2="-7.74" y2="7.74" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M-3.5,3.5 L-5.11,10.37 L-10.37,5.11 Z" fill="#ffffff"/><line x1="13.5" y1="-13.5" x2="7.74" y2="-7.74" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M3.5,-3.5 L5.11,-10.37 L10.37,-5.11 Z" fill="#ffffff"/></g>
+<text x="50" y="95.76" font-size="16" fill="#1f2933" text-anchor="end" font-weight="bold">A</text>
+<g transform="translate(320,90) scale(0.78)"><circle cx="0" cy="0" r="22" fill="#244F83"/><line x1="-3" y1="-3" x2="-9.26" y2="-9.26" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M-13.5,-13.5 L-6.63,-11.89 L-11.89,-6.63 Z" fill="#ffffff"/><line x1="3" y1="3" x2="9.26" y2="9.26" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M13.5,13.5 L6.63,11.89 L11.89,6.63 Z" fill="#ffffff"/><line x1="-13.5" y1="13.5" x2="-7.74" y2="7.74" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M-3.5,3.5 L-5.11,10.37 L-10.37,5.11 Z" fill="#ffffff"/><line x1="13.5" y1="-13.5" x2="7.74" y2="-7.74" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M3.5,-3.5 L5.11,-10.37 L10.37,-5.11 Z" fill="#ffffff"/></g>
+<text x="320" y="65.76" font-size="16" fill="#1f2933" text-anchor="middle" font-weight="bold">B</text>
+<g transform="translate(560,90) scale(0.78)"><circle cx="0" cy="0" r="22" fill="#244F83"/><line x1="-3" y1="-3" x2="-9.26" y2="-9.26" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M-13.5,-13.5 L-6.63,-11.89 L-11.89,-6.63 Z" fill="#ffffff"/><line x1="3" y1="3" x2="9.26" y2="9.26" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M13.5,13.5 L6.63,11.89 L11.89,6.63 Z" fill="#ffffff"/><line x1="-13.5" y1="13.5" x2="-7.74" y2="7.74" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M-3.5,3.5 L-5.11,10.37 L-10.37,5.11 Z" fill="#ffffff"/><line x1="13.5" y1="-13.5" x2="7.74" y2="-7.74" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M3.5,-3.5 L5.11,-10.37 L10.37,-5.11 Z" fill="#ffffff"/></g>
+<text x="590" y="95.76" font-size="16" fill="#1f2933" text-anchor="start" font-weight="bold">D</text>
+<g transform="translate(80,205) scale(0.78)"><circle cx="0" cy="0" r="22" fill="#244F83"/><line x1="-3" y1="-3" x2="-9.26" y2="-9.26" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M-13.5,-13.5 L-6.63,-11.89 L-11.89,-6.63 Z" fill="#ffffff"/><line x1="3" y1="3" x2="9.26" y2="9.26" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M13.5,13.5 L6.63,11.89 L11.89,6.63 Z" fill="#ffffff"/><line x1="-13.5" y1="13.5" x2="-7.74" y2="7.74" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M-3.5,3.5 L-5.11,10.37 L-10.37,5.11 Z" fill="#ffffff"/><line x1="13.5" y1="-13.5" x2="7.74" y2="-7.74" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M3.5,-3.5 L5.11,-10.37 L10.37,-5.11 Z" fill="#ffffff"/></g>
+<text x="50" y="210.76" font-size="16" fill="#1f2933" text-anchor="end" font-weight="bold">C</text>
+<g transform="translate(560,205) scale(0.78)"><circle cx="0" cy="0" r="22" fill="#244F83"/><line x1="-3" y1="-3" x2="-9.26" y2="-9.26" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M-13.5,-13.5 L-6.63,-11.89 L-11.89,-6.63 Z" fill="#ffffff"/><line x1="3" y1="3" x2="9.26" y2="9.26" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M13.5,13.5 L6.63,11.89 L11.89,6.63 Z" fill="#ffffff"/><line x1="-13.5" y1="13.5" x2="-7.74" y2="7.74" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M-3.5,3.5 L-5.11,10.37 L-10.37,5.11 Z" fill="#ffffff"/><line x1="13.5" y1="-13.5" x2="7.74" y2="-7.74" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M3.5,-3.5 L5.11,-10.37 L10.37,-5.11 Z" fill="#ffffff"/></g>
+<text x="590" y="210.76" font-size="16" fill="#1f2933" text-anchor="start" font-weight="bold">E</text>
+<line x1="40" y1="254" x2="76" y2="254" stroke="#B77A3E" stroke-width="5"/>
+<text x="86" y="259.04" font-size="14" fill="#1f2933" text-anchor="start">경로 1  A–B–D: 홉 2, 비용 20 → RIP가 선택(홉 수가 적음)</text>
+<line x1="40" y1="284" x2="76" y2="284" stroke="#244F83" stroke-width="5"/>
+<text x="86" y="289.04" font-size="14" fill="#1f2933" text-anchor="start">경로 2  A–C–E–D: 홉 3, 비용 3 → OSPF가 선택(비용이 작음)</text>
+</svg>

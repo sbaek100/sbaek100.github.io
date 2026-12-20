@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 250" width="660" height="250" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="330" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">전처리기(FEP): 호스트 컴퓨터 앞단에서 통신을 전담</text>
+<g transform="translate(60,78) scale(0.66)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<line x1="80" y1="78" x2="236" y2="132" stroke="#5B6B7F" stroke-width="1.6"/>
+<g transform="translate(60,132) scale(0.66)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<line x1="80" y1="132" x2="236" y2="132" stroke="#5B6B7F" stroke-width="1.6"/>
+<g transform="translate(60,186) scale(0.66)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<line x1="80" y1="186" x2="236" y2="132" stroke="#5B6B7F" stroke-width="1.6"/>
+<text x="60" y="220" font-size="13" fill="#1f2933" text-anchor="middle">단말 장치</text>
+<text x="150" y="70" font-size="13" fill="#5B6B7F" text-anchor="middle">통신 회선</text>
+<g transform="translate(270,132) scale(1.1)"><rect x="-26" y="-20" width="52" height="40" rx="5" fill="#244F83"/><line x1="-22" y1="-10" x2="-12" y2="-10" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/><circle cx="-11" cy="-10" r="1.8" fill="#ffffff"/><line x1="-22" y1="0" x2="-12" y2="0" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/><circle cx="-11" cy="0" r="1.8" fill="#ffffff"/><line x1="-22" y1="10" x2="-12" y2="10" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/><circle cx="-11" cy="10" r="1.8" fill="#ffffff"/><circle cx="6" cy="0" r="9" fill="#ffffff"/><rect x="3.8" y="-12" width="4.4" height="5" fill="#ffffff" transform="rotate(0 6 0)"/><rect x="3.8" y="-12" width="4.4" height="5" fill="#ffffff" transform="rotate(45 6 0)"/><rect x="3.8" y="-12" width="4.4" height="5" fill="#ffffff" transform="rotate(90 6 0)"/><rect x="3.8" y="-12" width="4.4" height="5" fill="#ffffff" transform="rotate(135 6 0)"/><rect x="3.8" y="-12" width="4.4" height="5" fill="#ffffff" transform="rotate(180 6 0)"/><rect x="3.8" y="-12" width="4.4" height="5" fill="#ffffff" transform="rotate(225 6 0)"/><rect x="3.8" y="-12" width="4.4" height="5" fill="#ffffff" transform="rotate(270 6 0)"/><rect x="3.8" y="-12" width="4.4" height="5" fill="#ffffff" transform="rotate(315 6 0)"/><circle cx="6" cy="0" r="3.78" fill="#244F83"/></g>
+<text x="270" y="172" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">전처리기(FEP)</text>
+<text x="270" y="188" font-size="13" fill="#5B6B7F" text-anchor="middle">호스트 앞단</text>
+<line x1="301" y1="127" x2="459" y2="127" stroke="#244F83" stroke-width="3"/>
+<line x1="301" y1="137" x2="459" y2="137" stroke="#244F83" stroke-width="3"/>
+<text x="380" y="115" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">고속 통신 회선</text>
+<g transform="translate(500,132) scale(1)"><rect x="-32" y="-24" width="30" height="48" rx="3" fill="#244F83"/><rect x="2" y="-24" width="30" height="48" rx="3" fill="#244F83"/><circle cx="-17" cy="-11" r="8" fill="#ffffff"/><circle cx="-17" cy="-11" r="2.6" fill="#244F83"/><circle cx="-17" cy="9" r="8" fill="#ffffff"/><circle cx="-17" cy="9" r="2.6" fill="#244F83"/><rect x="7" y="-18" width="20" height="10" rx="1.5" fill="#EAF1FB"/><circle cx="11" cy="-1" r="1.7" fill="#B77A3E"/><circle cx="11" cy="5" r="1.7" fill="#ffffff"/><circle cx="17" cy="-1" r="1.7" fill="#ffffff"/><circle cx="17" cy="5" r="1.7" fill="#B77A3E"/><circle cx="23" cy="-1" r="1.7" fill="#B77A3E"/><circle cx="23" cy="5" r="1.7" fill="#ffffff"/><line x1="7" y1="13" x2="27" y2="13" stroke="#ffffff" stroke-width="1.6" opacity="0.8"/><line x1="7" y1="17" x2="27" y2="17" stroke="#ffffff" stroke-width="1.6" opacity="0.8"/></g>
+<text x="500" y="176" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">호스트</text>
+<text x="500" y="192" font-size="13" fill="#5B6B7F" text-anchor="middle">(중앙 컴퓨터)</text>
+<text x="360" y="240" font-size="13" fill="#5B6B7F" text-anchor="middle">FEP가 하는 일: 메시지 조립·분해, 전송 메시지 검사, 통신 회선·단말 장치 제어</text>
+</svg>

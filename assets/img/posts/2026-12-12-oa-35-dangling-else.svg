@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">else는 들여쓰기와 상관없이 가장 가까운 if와 짝이 된다</text>
+  <text xml:space="preserve" x="60" y="76" font-size="15" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">if (a &gt; 3)</text>
+  <text xml:space="preserve" x="60" y="106" font-size="15" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">    if (b &lt; 5)</text>
+  <text xml:space="preserve" x="60" y="136" font-size="15" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">        printf("X\n");</text>
+  <text xml:space="preserve" x="60" y="166" font-size="15" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">    else</text>
+  <text xml:space="preserve" x="60" y="196" font-size="15" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">        printf("Y\n");</text>
+  <text xml:space="preserve" x="60" y="226" font-size="15" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">printf("END\n");</text>
+  <path d="M44,98 C30,98 30,160 44,160" fill="none" stroke="#e03131" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text xml:space="preserve" x="26" y="134" font-size="13" fill="#e03131" text-anchor="end" font-weight="bold">짝</text>
+  <path d="M40,70 L32,70 L32,200 L40,200" fill="none" stroke="#244F83" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text xml:space="preserve" x="300" y="70" font-size="13" fill="#244F83" text-anchor="start">바깥 if 하나에 안쪽 if-else 전체가 속함</text>
+  <rect x="300" y="92" width="366" height="190" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="483" y="116" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">실행 결과</text>
+  <text xml:space="preserve" x="330" y="150" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a = 5, b = 10</text>
+  <text xml:space="preserve" x="330" y="174" font-size="13" fill="#5B6B7F" text-anchor="start">바깥 참 → 안쪽 거짓 → else</text>
+  <text xml:space="preserve" x="640" y="162" font-size="15" fill="#e03131" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">Y, END</text>
+  <line x1="316" y1="194" x2="650" y2="194" stroke="#D5DCE5" stroke-width="1.5"/>
+  <text xml:space="preserve" x="330" y="224" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a = 1, b = 10</text>
+  <text xml:space="preserve" x="330" y="248" font-size="13" fill="#5B6B7F" text-anchor="start">바깥 거짓 → 안쪽 if와 else 모두 건너뜀</text>
+  <text xml:space="preserve" x="640" y="236" font-size="15" fill="#e03131" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">END</text>
+  <text xml:space="preserve" x="170" y="266" font-size="12" fill="#5B6B7F" text-anchor="middle">바깥 if와 짝을 지으려면</text>
+  <text xml:space="preserve" x="170" y="284" font-size="12" fill="#2B8A3E" text-anchor="middle" font-weight="bold">안쪽 if를 { }로 감싼다</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 315" width="680" height="315" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">캡슐화: 계층을 내려가며 헤더를 붙인다</text>
+<text x="20" y="80.68" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold">L7 응용 계층</text>
+<rect x="410" y="60" width="110" height="32" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="465" y="80.68" font-size="13" fill="#1f2933" text-anchor="middle">데이터</text>
+<text x="594" y="81.04" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold">데이터</text>
+<text x="20" y="126.68" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold">L4 전송 계층</text>
+<rect x="410" y="106" width="110" height="32" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="465" y="126.68" font-size="13" fill="#1f2933" text-anchor="middle">데이터</text>
+<rect x="330" y="106" width="80" height="32" rx="0" fill="#f8efe5" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="370" y="126.68" font-size="13" fill="#1f2933" text-anchor="middle">TCP 헤더</text>
+<text x="594" y="127.04" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold">세그먼트</text>
+<text x="20" y="172.68" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold">L3 네트워크 계층</text>
+<rect x="410" y="152" width="110" height="32" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="465" y="172.68" font-size="13" fill="#1f2933" text-anchor="middle">데이터</text>
+<rect x="330" y="152" width="80" height="32" rx="0" fill="#f8efe5" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="370" y="172.68" font-size="13" fill="#1f2933" text-anchor="middle">TCP 헤더</text>
+<rect x="260" y="152" width="70" height="32" rx="0" fill="#e3f2e8" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="295" y="172.68" font-size="13" fill="#1f2933" text-anchor="middle">IP 헤더</text>
+<text x="594" y="173.04" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold">패킷</text>
+<text x="20" y="218.68" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold">L2 데이터 링크 계층</text>
+<rect x="410" y="198" width="110" height="32" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="465" y="218.68" font-size="13" fill="#1f2933" text-anchor="middle">데이터</text>
+<rect x="330" y="198" width="80" height="32" rx="0" fill="#f8efe5" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="370" y="218.68" font-size="13" fill="#1f2933" text-anchor="middle">TCP 헤더</text>
+<rect x="260" y="198" width="70" height="32" rx="0" fill="#e3f2e8" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="295" y="218.68" font-size="13" fill="#1f2933" text-anchor="middle">IP 헤더</text>
+<rect x="200" y="198" width="60" height="32" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="230" y="218.68" font-size="13" fill="#1f2933" text-anchor="middle">헤더</text>
+<rect x="520" y="198" width="60" height="32" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="550" y="218.68" font-size="13" fill="#1f2933" text-anchor="middle">트레일러</text>
+<text x="594" y="219.04" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold">프레임</text>
+<text x="20" y="264.68" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold">L1 물리 계층</text>
+<rect x="200" y="244" width="380" height="32" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2" stroke-dasharray="4,3"/>
+<text x="390" y="265.4" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">0101110…</text>
+<text x="594" y="265.04" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold">비트</text>
+<line x1="180" y1="62" x2="180" y2="274" stroke="#244F83" stroke-width="2" marker-end="url(#m-blue)"/>
+<text x="340" y="302" font-size="13" fill="#5B6B7F" text-anchor="middle">송신 측은 내려가며 헤더를 붙이고(캡슐화), 수신 측은 올라가며 떼어 낸다</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 230" width="680" height="230" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">for (i = 1; i &lt;= 10; i = i + 2): i는 11이 되어서야 멈춘다</text>
+  <line x1="60" y1="110" x2="620" y2="110" stroke="#5B6B7F" stroke-width="1.4"/>
+  <line x1="60" y1="106" x2="60" y2="114" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="60" y="130" font-size="11" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0</text>
+  <line x1="106.667" y1="106" x2="106.667" y2="114" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="106.667" y="130" font-size="11" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">1</text>
+  <line x1="153.333" y1="106" x2="153.333" y2="114" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="153.333" y="130" font-size="11" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">2</text>
+  <line x1="200" y1="106" x2="200" y2="114" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="200" y="130" font-size="11" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">3</text>
+  <line x1="246.667" y1="106" x2="246.667" y2="114" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="246.667" y="130" font-size="11" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">4</text>
+  <line x1="293.333" y1="106" x2="293.333" y2="114" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="293.333" y="130" font-size="11" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">5</text>
+  <line x1="340" y1="106" x2="340" y2="114" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="340" y="130" font-size="11" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">6</text>
+  <line x1="386.667" y1="106" x2="386.667" y2="114" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="386.667" y="130" font-size="11" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">7</text>
+  <line x1="433.333" y1="106" x2="433.333" y2="114" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="433.333" y="130" font-size="11" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">8</text>
+  <line x1="480" y1="106" x2="480" y2="114" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="480" y="130" font-size="11" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">9</text>
+  <line x1="526.667" y1="106" x2="526.667" y2="114" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="526.667" y="130" font-size="11" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">10</text>
+  <line x1="573.333" y1="106" x2="573.333" y2="114" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="573.333" y="130" font-size="11" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">11</text>
+  <line x1="620" y1="106" x2="620" y2="114" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="620" y="130" font-size="11" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">12</text>
+  <circle cx="106.667" cy="110" r="9" fill="#244F83" stroke="#244F83" stroke-width="1.5"/>
+  <path d="M106.667,100 C106.667,72 200,72 200,99" fill="none" stroke="#B77A3E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+  <circle cx="200" cy="110" r="9" fill="#244F83" stroke="#244F83" stroke-width="1.5"/>
+  <path d="M200,100 C200,72 293.333,72 293.333,99" fill="none" stroke="#B77A3E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+  <circle cx="293.333" cy="110" r="9" fill="#244F83" stroke="#244F83" stroke-width="1.5"/>
+  <path d="M293.333,100 C293.333,72 386.667,72 386.667,99" fill="none" stroke="#B77A3E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+  <circle cx="386.667" cy="110" r="9" fill="#244F83" stroke="#244F83" stroke-width="1.5"/>
+  <path d="M386.667,100 C386.667,72 480,72 480,99" fill="none" stroke="#B77A3E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+  <circle cx="480" cy="110" r="9" fill="#244F83" stroke="#244F83" stroke-width="1.5"/>
+  <path d="M480,100 C480,72 573.333,72 573.333,99" fill="none" stroke="#B77A3E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+  <circle cx="573.333" cy="110" r="9" fill="#FFFFFF" stroke="#e03131" stroke-width="2.4"/>
+  <text xml:space="preserve" x="106.667" y="152" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">1</text>
+  <text xml:space="preserve" x="200" y="152" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">4</text>
+  <text xml:space="preserve" x="293.333" y="152" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">9</text>
+  <text xml:space="preserve" x="386.667" y="152" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">16</text>
+  <text xml:space="preserve" x="480" y="152" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">25</text>
+  <text xml:space="preserve" x="26" y="152" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">sum</text>
+  <text xml:space="preserve" x="573.333" y="152" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">종료</text>
+  <text xml:space="preserve" x="573.333" y="76" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">11 &lt;= 10 거짓</text>
+  <text xml:space="preserve" x="153.333" y="72" font-size="12" fill="#B77A3E" text-anchor="middle" font-weight="bold">+2</text>
+  <text xml:space="preserve" x="340" y="200" font-size="15" text-anchor="middle"><tspan fill="#1F2D3D">본문 5번 실행, 최종 sum = </tspan><tspan fill="#e03131" font-weight="bold" font-family="'Consolas','D2Coding',monospace">25</tspan><tspan fill="#1F2D3D">, 반복 후 i = </tspan><tspan fill="#e03131" font-weight="bold" font-family="'Consolas','D2Coding',monospace">11</tspan></text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 584" width="600" height="584" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker></defs>
+<rect x="20" y="16" width="300" height="36" rx="6" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+<text x="36" y="40" font-size="15" font-weight="bold" fill="#222">비정규 릴레이션 <tspan font-size="13" font-weight="normal" fill="#5B6B7F">(Unnormalized relation)</tspan></text>
+<rect x="20" y="102" width="190" height="36" rx="6" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+<text x="36" y="126" font-size="16" font-weight="bold" fill="#244F83">1NF <tspan font-size="14" font-weight="normal" fill="#222">제1정규형</tspan></text>
+<rect x="20" y="188" width="190" height="36" rx="6" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+<text x="36" y="212" font-size="16" font-weight="bold" fill="#244F83">2NF <tspan font-size="14" font-weight="normal" fill="#222">제2정규형</tspan></text>
+<rect x="20" y="274" width="190" height="36" rx="6" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+<text x="36" y="298" font-size="16" font-weight="bold" fill="#244F83">3NF <tspan font-size="14" font-weight="normal" fill="#222">제3정규형</tspan></text>
+<rect x="20" y="360" width="230" height="36" rx="6" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+<text x="36" y="384" font-size="16" font-weight="bold" fill="#244F83">BCNF <tspan font-size="14" font-weight="normal" fill="#222">보이스-코드 정규형</tspan></text>
+<rect x="20" y="446" width="190" height="36" rx="6" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+<text x="36" y="470" font-size="16" font-weight="bold" fill="#244F83">4NF <tspan font-size="14" font-weight="normal" fill="#222">제4정규형</tspan></text>
+<rect x="20" y="532" width="190" height="36" rx="6" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+<text x="36" y="556" font-size="16" font-weight="bold" fill="#244F83">5NF <tspan font-size="14" font-weight="normal" fill="#222">제5정규형</tspan></text>
+<line x1="80" y1="52" x2="80" y2="100" stroke="#5B6B7F" stroke-width="2" marker-end="url(#g)"/>
+<circle cx="52" cy="76" r="12" fill="#e03131"/><text x="52" y="81" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">도</text>
+<text x="100" y="73" font-size="14" font-weight="bold" fill="#222">모든 도메인을 원자값으로 만든다</text>
+<text x="100" y="91" font-size="13" fill="#5B6B7F">make every domain atomic</text>
+<line x1="80" y1="138" x2="80" y2="186" stroke="#5B6B7F" stroke-width="2" marker-end="url(#g)"/>
+<circle cx="52" cy="162" r="12" fill="#e03131"/><text x="52" y="167" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">부</text>
+<text x="100" y="159" font-size="14" font-weight="bold" fill="#222">부분 함수적 종속 제거</text>
+<text x="100" y="177" font-size="13" fill="#5B6B7F">remove partial functional dependency</text>
+<line x1="80" y1="224" x2="80" y2="272" stroke="#5B6B7F" stroke-width="2" marker-end="url(#g)"/>
+<circle cx="52" cy="248" r="12" fill="#e03131"/><text x="52" y="253" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">이</text>
+<text x="100" y="245" font-size="14" font-weight="bold" fill="#222">이행 함수적 종속 제거</text>
+<text x="100" y="263" font-size="13" fill="#5B6B7F">remove transitive functional dependency</text>
+<line x1="80" y1="310" x2="80" y2="358" stroke="#5B6B7F" stroke-width="2" marker-end="url(#g)"/>
+<circle cx="52" cy="334" r="12" fill="#e03131"/><text x="52" y="339" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">결</text>
+<text x="100" y="331" font-size="14" font-weight="bold" fill="#222">결정자이면서 후보키가 아닌 것 제거</text>
+<text x="100" y="349" font-size="13" fill="#5B6B7F">remove FD whose determinant is not a candidate key</text>
+<line x1="80" y1="396" x2="80" y2="444" stroke="#5B6B7F" stroke-width="2" marker-end="url(#g)"/>
+<circle cx="52" cy="420" r="12" fill="#e03131"/><text x="52" y="425" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">다</text>
+<text x="100" y="417" font-size="14" font-weight="bold" fill="#222">다치(다중값) 종속 제거</text>
+<text x="100" y="435" font-size="13" fill="#5B6B7F">remove multi-valued dependency</text>
+<line x1="80" y1="482" x2="80" y2="530" stroke="#5B6B7F" stroke-width="2" marker-end="url(#g)"/>
+<circle cx="52" cy="506" r="12" fill="#e03131"/><text x="52" y="511" font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">조</text>
+<text x="100" y="503" font-size="14" font-weight="bold" fill="#222">후보키를 통하지 않는 조인 종속 제거</text>
+<text x="100" y="521" font-size="13" fill="#5B6B7F">remove join dependency (not implied by candidate keys)</text>
+</svg>

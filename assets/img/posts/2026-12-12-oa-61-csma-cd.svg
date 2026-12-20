@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 445" width="620" height="445" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="310" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">CSMA/CD 동작 순서</text>
+<rect x="170" y="48" width="160" height="34" rx="17" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="250" y="70.04" font-size="14" fill="#1f2933" text-anchor="middle">보낼 데이터 발생</text>
+<line x1="250" y1="82" x2="250" y2="102" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#m-gray)"/>
+<path d="M250,102 L350,140 L250,178 L150,140 Z" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="250" y="144.68" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">① 매체가 비었나?</text>
+<rect x="20" y="122" width="110" height="36" rx="6" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="75" y="144.68" font-size="13" fill="#1f2933" text-anchor="middle">기다렸다가</text>
+<line x1="150" y1="140" x2="132" y2="140" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#m-gray)"/>
+<text x="135" y="162" font-size="13" fill="#5B6B7F" text-anchor="start">아니오</text>
+<path d="M75,122 L75,92 L246,92" fill="none" stroke="#5B6B7F" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#m-gray)"/>
+<text x="80" y="86" font-size="13" fill="#5B6B7F" text-anchor="start">다시 감지</text>
+<line x1="250" y1="178" x2="250" y2="204" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#m-gray)"/>
+<text x="258" y="196" font-size="13" fill="#5B6B7F" text-anchor="start">예</text>
+<rect x="170" y="206" width="160" height="36" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="250" y="229.04" font-size="14" fill="#1f2933" text-anchor="middle">② 전송</text>
+<line x1="250" y1="242" x2="250" y2="262" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#m-gray)"/>
+<path d="M250,262 L350,300 L250,338 L150,300 Z" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5" stroke-linejoin="round"/>
+<text x="250" y="304.68" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">③ 충돌이 났나?</text>
+<line x1="250" y1="338" x2="250" y2="374" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#m-gray)"/>
+<text x="258" y="362" font-size="13" fill="#5B6B7F" text-anchor="start">아니오</text>
+<rect x="170" y="376" width="160" height="36" rx="6" fill="#e3f2e8" stroke="#4f8a63" stroke-width="1.2"/>
+<text x="250" y="399.04" font-size="14" fill="#1f2933" text-anchor="middle">전송 완료</text>
+<line x1="350" y1="300" x2="378" y2="300" stroke="#e03131" stroke-width="1.6" marker-end="url(#m-red)"/>
+<text x="358" y="292" font-size="13" fill="#e03131" text-anchor="start">예</text>
+<rect x="380" y="282" width="180" height="36" rx="6" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="470" y="305.04" font-size="14" fill="#1f2933" text-anchor="middle">즉시 송신 중단</text>
+<line x1="470" y1="318" x2="470" y2="338" stroke="#e03131" stroke-width="1.6" marker-end="url(#m-red)"/>
+<rect x="380" y="340" width="180" height="36" rx="6" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="470" y="363.04" font-size="14" fill="#1f2933" text-anchor="middle">④ 재밍 신호 전송</text>
+<line x1="470" y1="376" x2="470" y2="396" stroke="#e03131" stroke-width="1.6" marker-end="url(#m-red)"/>
+<rect x="380" y="398" width="180" height="36" rx="6" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="470" y="421.04" font-size="14" fill="#1f2933" text-anchor="middle">⑤ 임의 시간 대기(백오프)</text>
+<path d="M560,416 L596,416 L596,140 L354,140" fill="none" stroke="#B77A3E" stroke-width="1.6" stroke-linejoin="round" marker-end="url(#m-org)"/>
+<text x="590" y="132" font-size="13" fill="#B77A3E" text-anchor="end">처음부터 다시 시도</text>
+</svg>

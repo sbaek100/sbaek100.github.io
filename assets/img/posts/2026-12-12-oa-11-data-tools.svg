@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 260" width="690" height="260" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="345" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">데이터 도구: 유효성 검사(목록·범위)와 텍스트 나누기</text>
+  <text xml:space="preserve" x="110" y="60" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">① 목록 — 부서 칸</text>
+  <rect x="40" y="74" width="110" height="28" rx="0" fill="#ffffff" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="95" y="92.68" font-size="13" fill="#1F2D3D" text-anchor="middle">영업</text>
+  <rect x="150" y="74" width="24" height="28" rx="0" fill="#E3E7EC" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="162" y="91.96" font-size="11" fill="#1F2D3D" text-anchor="middle">▼</text>
+  <rect x="40" y="104" width="134" height="26" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="107" y="121.68" font-size="13" fill="#1F2D3D" text-anchor="middle">영업</text>
+  <rect x="40" y="130" width="134" height="26" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="107" y="147.68" font-size="13" fill="#1F2D3D" text-anchor="middle">인사</text>
+  <rect x="40" y="156" width="134" height="26" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="107" y="173.68" font-size="13" fill="#1F2D3D" text-anchor="middle">전산</text>
+  <text xml:space="preserve" x="110" y="204" font-size="12" fill="#5B6B7F" text-anchor="middle">목록에 있는 값만 고를 수 있음</text>
+  <text xml:space="preserve" x="345" y="60" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">② 정수 0~100 — 점수 칸</text>
+  <rect x="270" y="74" width="150" height="28" rx="0" fill="#FDECEC" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="345" y="93.04" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">120</text>
+  <rect x="236" y="116" width="218" height="80" rx="6" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.4"/>
+  <rect x="236" y="116" width="218" height="22" rx="0" fill="#E3E7EC" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="244" y="132" font-size="11" fill="#1F2D3D" text-anchor="start">Microsoft Excel</text>
+  <circle cx="256" cy="162" r="10" fill="#e03131" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="256" y="167" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">✕</text>
+  <text xml:space="preserve" x="274" y="156" font-size="11" fill="#1F2D3D" text-anchor="start">이 값은 이 셀에 정의된</text>
+  <text xml:space="preserve" x="274" y="172" font-size="11" fill="#1F2D3D" text-anchor="start">데이터 유효성 검사 제한에</text>
+  <text xml:space="preserve" x="274" y="188" font-size="11" fill="#1F2D3D" text-anchor="start">맞지 않습니다.</text>
+  <text xml:space="preserve" x="345" y="214" font-size="12" fill="#5B6B7F" text-anchor="middle">범위를 벗어난 값 → 오류 메시지(예시)</text>
+  <text xml:space="preserve" x="580" y="60" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">③ 텍스트 나누기(쉼표)</text>
+  <rect x="520" y="74" width="120" height="28" rx="0" fill="#ffffff" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="580" y="92.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">Kim,Sales</text>
+  <line x1="580" y1="106" x2="580" y2="132" stroke="#B77A3E" stroke-width="2" marker-end="url(#ao)"/>
+  <rect x="520" y="138" width="60" height="28" rx="0" fill="#FFE8CC" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="550" y="156.68" font-size="13" fill="#1F2D3D" text-anchor="middle">Kim</text>
+  <rect x="580" y="138" width="60" height="28" rx="0" fill="#FFE8CC" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="610" y="156.68" font-size="13" fill="#1F2D3D" text-anchor="middle">Sales</text>
+  <text xml:space="preserve" x="580" y="190" font-size="12" fill="#5B6B7F" text-anchor="middle">구분 기호로 여러 열에</text>
+  <text xml:space="preserve" x="345" y="246" font-size="12" fill="#5B6B7F" text-anchor="middle">중복된 항목 제거: 같은 행은 하나만 남김 · 빠른 채우기(Ctrl + E): 예시의 규칙으로 나머지 행 채움</text>
+</svg>

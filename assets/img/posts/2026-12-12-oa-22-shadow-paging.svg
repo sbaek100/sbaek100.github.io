@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker><marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker><marker id="o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker></defs>
+<text x="80" y="30" font-size="14" font-weight="bold" fill="#5B6B7F" text-anchor="middle">그림자 페이지 테이블</text>
+<rect x="30" y="44" width="100" height="36" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/><text x="38" y="66" font-size="12" fill="#5B6B7F">1</text><circle cx="100" cy="62" r="4" fill="#5B6B7F"/>
+<rect x="30" y="80" width="100" height="36" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/><text x="38" y="102" font-size="12" fill="#5B6B7F">2</text><circle cx="100" cy="98" r="4" fill="#5B6B7F"/>
+<rect x="30" y="116" width="100" height="36" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/><text x="38" y="138" font-size="12" fill="#5B6B7F">3</text><circle cx="100" cy="134" r="4" fill="#5B6B7F"/>
+<text x="550" y="30" font-size="14" font-weight="bold" fill="#244F83" text-anchor="middle">현재 페이지 테이블</text>
+<rect x="500" y="44" width="100" height="36" fill="#F4F6F8" stroke="#244F83" stroke-width="1.5"/><text x="508" y="66" font-size="12" fill="#5B6B7F">1</text><circle cx="570" cy="62" r="4" fill="#244F83"/>
+<rect x="500" y="80" width="100" height="36" fill="#F6E7D7" stroke="#244F83" stroke-width="1.5"/><text x="508" y="102" font-size="12" fill="#5B6B7F">2</text><circle cx="570" cy="98" r="4" fill="#244F83"/>
+<rect x="500" y="116" width="100" height="36" fill="#F4F6F8" stroke="#244F83" stroke-width="1.5"/><text x="508" y="138" font-size="12" fill="#5B6B7F">3</text><circle cx="570" cy="134" r="4" fill="#244F83"/>
+<rect x="270" y="44" width="80" height="44" rx="4" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.6"/><text x="310" y="64" font-size="14" font-weight="bold" fill="#222" text-anchor="middle">b1</text><text x="310" y="80" font-size="11" fill="#5B6B7F" text-anchor="middle"></text>
+<rect x="270" y="112" width="80" height="44" rx="4" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.6"/><text x="310" y="132" font-size="14" font-weight="bold" fill="#222" text-anchor="middle">b2</text><text x="310" y="148" font-size="11" fill="#5B6B7F" text-anchor="middle">옛 내용</text>
+<rect x="270" y="180" width="80" height="44" rx="4" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.6"/><text x="310" y="200" font-size="14" font-weight="bold" fill="#222" text-anchor="middle">b3</text><text x="310" y="216" font-size="11" fill="#5B6B7F" text-anchor="middle"></text>
+<rect x="390" y="112" width="80" height="44" rx="4" fill="#FFF8F0" stroke="#B77A3E" stroke-width="1.6"/><text x="430" y="132" font-size="14" font-weight="bold" fill="#222" text-anchor="middle">b7</text><text x="430" y="148" font-size="11" fill="#5B6B7F" text-anchor="middle">새 내용</text>
+<text x="350" y="30" font-size="14" font-weight="bold" fill="#5B6B7F" text-anchor="middle">디스크 블록</text>
+<path d="M100,62 C180,62 200,66 266,66" stroke="#5B6B7F" stroke-width="1.5" fill="none" stroke-dasharray="5 3" marker-end="url(#g)"/>
+<path d="M100,98 C180,98 200,134 266,134" stroke="#5B6B7F" stroke-width="1.5" fill="none" stroke-dasharray="5 3" marker-end="url(#g)"/>
+<path d="M100,134 C180,134 200,202 266,202" stroke="#5B6B7F" stroke-width="1.5" fill="none" stroke-dasharray="5 3" marker-end="url(#g)"/>
+<path d="M570,62 C530,62 510,66 354,66" stroke="#244F83" stroke-width="1.8" fill="none" marker-end="url(#b)"/>
+<path d="M570,98 C530,98 510,134 474,134" stroke="#244F83" stroke-width="1.8" fill="none" marker-end="url(#b)"/>
+<path d="M570,134 C530,134 510,202 354,202" stroke="#244F83" stroke-width="1.8" fill="none" marker-end="url(#b)"/>
+<text x="20" y="262" font-size="13" fill="#5B6B7F">2번 페이지를 고치면 b2를 덮어쓰지 않고 새 블록 b7에 기록</text>
+<text x="20" y="284" font-size="13" fill="#244F83"><tspan font-weight="bold">완료</tspan>: 현재 페이지 테이블을 정식으로 사용</text>
+<text x="20" y="306" font-size="13" fill="#e03131"><tspan font-weight="bold">장애</tspan>: 그림자 페이지 테이블로 되돌림 → 2번 페이지는 b2</text>
+</svg>

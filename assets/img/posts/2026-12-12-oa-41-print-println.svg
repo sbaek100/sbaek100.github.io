@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 290" width="660" height="290" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="330.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">print는 줄을 그대로, println은 출력 뒤 줄을 바꾼다</text>
+  <text xml:space="preserve" x="20" y="64" font-size="12" fill="#5B6B7F" text-anchor="start">System.out. 뒤에 오는 부분</text>
+  <circle cx="30" cy="87" r="11" fill="#244F83" stroke="none" stroke-width="1.5"/>
+  <text xml:space="preserve" x="30" y="92" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+  <text xml:space="preserve" x="50" y="93" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">print("A");</text>
+  <circle cx="30" cy="121" r="11" fill="#244F83" stroke="none" stroke-width="1.5"/>
+  <text xml:space="preserve" x="30" y="126" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">2</text>
+  <text xml:space="preserve" x="50" y="127" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">print("B");</text>
+  <circle cx="30" cy="155" r="11" fill="#244F83" stroke="none" stroke-width="1.5"/>
+  <text xml:space="preserve" x="30" y="160" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">3</text>
+  <text xml:space="preserve" x="50" y="161" font-size="14" fill="#B77A3E" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">println("C");</text>
+  <circle cx="30" cy="189" r="11" fill="#244F83" stroke="none" stroke-width="1.5"/>
+  <text xml:space="preserve" x="30" y="194" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">4</text>
+  <text xml:space="preserve" x="50" y="195" font-size="14" fill="#B77A3E" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">println("D");</text>
+  <circle cx="30" cy="223" r="11" fill="#244F83" stroke="none" stroke-width="1.5"/>
+  <text xml:space="preserve" x="30" y="228" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">5</text>
+  <text xml:space="preserve" x="50" y="229" font-size="14" fill="#B77A3E" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">println();</text>
+  <circle cx="30" cy="257" r="11" fill="#244F83" stroke="none" stroke-width="1.5"/>
+  <text xml:space="preserve" x="30" y="262" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">6</text>
+  <text xml:space="preserve" x="50" y="263" font-size="14" fill="#B77A3E" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">println("E");</text>
+  <rect x="320" y="52" width="320" height="180" rx="8" fill="#1F2D3D" stroke="#1F2D3D" stroke-width="1"/>
+  <text xml:space="preserve" x="330" y="46" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">콘솔(화면)</text>
+  <rect x="330" y="62" width="32" height="36" rx="2" fill="#2B3A4C" stroke="#3B4C60" stroke-width="1"/>
+  <rect x="364" y="62" width="32" height="36" rx="2" fill="#2B3A4C" stroke="#3B4C60" stroke-width="1"/>
+  <rect x="398" y="62" width="32" height="36" rx="2" fill="#2B3A4C" stroke="#3B4C60" stroke-width="1"/>
+  <rect x="432" y="62" width="32" height="36" rx="2" fill="#2B3A4C" stroke="#3B4C60" stroke-width="1"/>
+  <rect x="466" y="62" width="32" height="36" rx="2" fill="#2B3A4C" stroke="#3B4C60" stroke-width="1"/>
+  <rect x="500" y="62" width="32" height="36" rx="2" fill="#2B3A4C" stroke="#3B4C60" stroke-width="1"/>
+  <rect x="534" y="62" width="32" height="36" rx="2" fill="#2B3A4C" stroke="#3B4C60" stroke-width="1"/>
+  <rect x="330" y="102" width="32" height="36" rx="2" fill="#2B3A4C" stroke="#3B4C60" stroke-width="1"/>
+  <rect x="364" y="102" width="32" height="36" rx="2" fill="#2B3A4C" stroke="#3B4C60" stroke-width="1"/>
+  <rect x="398" y="102" width="32" height="36" rx="2" fill="#2B3A4C" stroke="#3B4C60" stroke-width="1"/>
+  <rect x="432" y="102" width="32" height="36" rx="2" fill="#2B3A4C" stroke="#3B4C60" stroke-width="1"/>
+  <rect x="466" y="102" width="32" height="36" rx="2" fill="#2B3A4C" stroke="#3B4C60" stroke-width="1"/>
+  <rect x="500" y="102" width="32" height="36" rx="2" fill="#2B3A4C" stroke="#3B4C60" stroke-width="1"/>
+  <rect x="534" y="102" width="32" height="36" rx="2" fill="#2B3A4C" stroke="#3B4C60" stroke-width="1"/>
+  <rect x="330" y="142" width="32" height="36" rx="2" fill="#2B3A4C" stroke="#3B4C60" stroke-width="1"/>
+  <rect x="364" y="142" width="32" height="36" rx="2" fill="#2B3A4C" stroke="#3B4C60" stroke-width="1"/>
+  <rect x="398" y="142" width="32" height="36" rx="2" fill="#2B3A4C" stroke="#3B4C60" stroke-width="1"/>
+  <rect x="432" y="142" width="32" height="36" rx="2" fill="#2B3A4C" stroke="#3B4C60" stroke-width="1"/>
+  <rect x="466" y="142" width="32" height="36" rx="2" fill="#2B3A4C" stroke="#3B4C60" stroke-width="1"/>
+  <rect x="500" y="142" width="32" height="36" rx="2" fill="#2B3A4C" stroke="#3B4C60" stroke-width="1"/>
+  <rect x="534" y="142" width="32" height="36" rx="2" fill="#2B3A4C" stroke="#3B4C60" stroke-width="1"/>
+  <rect x="330" y="182" width="32" height="36" rx="2" fill="#2B3A4C" stroke="#3B4C60" stroke-width="1"/>
+  <rect x="364" y="182" width="32" height="36" rx="2" fill="#2B3A4C" stroke="#3B4C60" stroke-width="1"/>
+  <rect x="398" y="182" width="32" height="36" rx="2" fill="#2B3A4C" stroke="#3B4C60" stroke-width="1"/>
+  <rect x="432" y="182" width="32" height="36" rx="2" fill="#2B3A4C" stroke="#3B4C60" stroke-width="1"/>
+  <rect x="466" y="182" width="32" height="36" rx="2" fill="#2B3A4C" stroke="#3B4C60" stroke-width="1"/>
+  <rect x="500" y="182" width="32" height="36" rx="2" fill="#2B3A4C" stroke="#3B4C60" stroke-width="1"/>
+  <rect x="534" y="182" width="32" height="36" rx="2" fill="#2B3A4C" stroke="#3B4C60" stroke-width="1"/>
+  <text xml:space="preserve" x="346" y="87" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">A</text>
+  <circle cx="357" cy="69" r="7" fill="#B77A3E" stroke="none" stroke-width="1.5"/>
+  <text xml:space="preserve" x="357" y="73" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+  <text xml:space="preserve" x="380" y="87" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">B</text>
+  <circle cx="391" cy="69" r="7" fill="#B77A3E" stroke="none" stroke-width="1.5"/>
+  <text xml:space="preserve" x="391" y="73" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="bold">2</text>
+  <text xml:space="preserve" x="414" y="87" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">C</text>
+  <circle cx="425" cy="69" r="7" fill="#B77A3E" stroke="none" stroke-width="1.5"/>
+  <text xml:space="preserve" x="425" y="73" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="bold">3</text>
+  <text xml:space="preserve" x="346" y="127" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">D</text>
+  <circle cx="357" cy="109" r="7" fill="#B77A3E" stroke="none" stroke-width="1.5"/>
+  <text xml:space="preserve" x="357" y="113" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="bold">4</text>
+  <text xml:space="preserve" x="346" y="207" font-size="18" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">E</text>
+  <circle cx="357" cy="189" r="7" fill="#B77A3E" stroke="none" stroke-width="1.5"/>
+  <text xml:space="preserve" x="357" y="193" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="bold">6</text>
+  <text xml:space="preserve" x="448" y="88" font-size="18" fill="#7FD1A8" text-anchor="middle" font-weight="bold">↵</text>
+  <text xml:space="preserve" x="380" y="128" font-size="18" fill="#7FD1A8" text-anchor="middle" font-weight="bold">↵</text>
+  <text xml:space="preserve" x="346" y="168" font-size="18" fill="#7FD1A8" text-anchor="middle" font-weight="bold">↵</text>
+  <text xml:space="preserve" x="380" y="208" font-size="18" fill="#7FD1A8" text-anchor="middle" font-weight="bold">↵</text>
+  <text xml:space="preserve" x="480" y="252" font-size="12" fill="#2F7D4F" text-anchor="middle" font-weight="bold">↵ = println이 줄을 바꾼 자리</text>
+  <text xml:space="preserve" x="480" y="272" font-size="12" fill="#5B6B7F" text-anchor="middle">⑤ println()은 빈 줄 하나만 출력</text>
+</svg>

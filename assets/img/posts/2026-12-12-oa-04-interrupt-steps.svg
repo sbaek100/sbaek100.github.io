@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker></defs>
+<rect x="40" y="20" width="380" height="34" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.2" rx="4"/>
+<text x="230.0" y="41.9" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">주 프로그램 실행 중</text>
+<line x1="230" y1="54" x2="230" y2="98" stroke="#e03131" stroke-width="2" marker-end="url(#ahr)"/>
+<text x="244" y="82" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold">① 인터럽트 요청</text>
+<rect x="40" y="100" width="380" height="34" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2" rx="4"/>
+<text x="230.0" y="121.9" font-size="14" fill="#222" text-anchor="middle">② 현재 명령어는 끝까지 실행</text>
+<line x1="230" y1="134" x2="230" y2="150" stroke="#5B6B7F" stroke-width="1.4" marker-end="url(#ah)"/>
+<rect x="40" y="150" width="380" height="34" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2" rx="4"/>
+<text x="230.0" y="171.9" font-size="14" fill="#222" text-anchor="middle">③ 현재 상태(PC, 레지스터) 저장</text>
+<line x1="230" y1="184" x2="230" y2="200" stroke="#5B6B7F" stroke-width="1.4" marker-end="url(#ah)"/>
+<rect x="40" y="200" width="380" height="34" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2" rx="4"/>
+<text x="230.0" y="221.9" font-size="14" fill="#222" text-anchor="middle">④ 인터럽트 원인 판별</text>
+<line x1="230" y1="234" x2="230" y2="250" stroke="#5B6B7F" stroke-width="1.4" marker-end="url(#ah)"/>
+<rect x="40" y="250" width="380" height="34" fill="#244F83" stroke="#244F83" stroke-width="1.2" rx="4"/>
+<text x="230.0" y="271.9" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">⑤ 인터럽트 서비스 루틴(ISR) 실행</text>
+<line x1="230" y1="284" x2="230" y2="300" stroke="#5B6B7F" stroke-width="1.4" marker-end="url(#ah)"/>
+<rect x="40" y="300" width="380" height="34" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2" rx="4"/>
+<text x="230.0" y="321.9" font-size="14" fill="#222" text-anchor="middle">⑥ 저장해 둔 상태 복구</text>
+<line x1="230" y1="334" x2="230" y2="378" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="40" y="380" width="380" height="34" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.2" rx="4"/>
+<text x="230.0" y="401.9" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">⑦ 주 프로그램 이어서 실행</text>
+<rect x="490" y="196" width="130" height="76" fill="#FDF3E8" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="555.0" y="238.9" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">스택 / PCB</text>
+<path d="M420,167.0 H555 V194" fill="none" stroke="#B77A3E" stroke-width="1.8" marker-end="url(#aho)"/>
+<text x="490" y="159.0" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">저장</text>
+<path d="M555,272 V317.0 H422" fill="none" stroke="#B77A3E" stroke-width="1.8" marker-end="url(#aho)"/>
+<text x="490" y="309.0" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">복구</text>
+</svg>

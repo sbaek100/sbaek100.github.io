@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" width="680" height="380" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">전위·후위 증감을 단계별로: 쓰인 값과 변수 값을 따로 본다</text>
+  <text xml:space="preserve" x="20" y="54" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int b = a++ + ++a;   (a = 5)</text>
+  <rect x="20" y="64" width="154" height="126" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="97" y="88" font-size="13" fill="#5B6B7F" text-anchor="middle" font-weight="bold">시작</text>
+  <rect x="67" y="106" width="60" height="38" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="97.0" y="131.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">5</text>
+  <text xml:space="preserve" x="97.0" y="162" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int a</text>
+  <rect x="186" y="64" width="154" height="126" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <circle cx="204" cy="83" r="11" fill="#244F83" stroke="none" stroke-width="1.5"/>
+  <text xml:space="preserve" x="204" y="88" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+  <text xml:space="preserve" x="222" y="88" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a++</text>
+  <rect x="233" y="106" width="60" height="38" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="251.0" y="131.12" font-size="15" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">5</text>
+  <text xml:space="preserve" x="273.8" y="131.12" font-size="17" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">6</text>
+  <text xml:space="preserve" x="263.0" y="162" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int a</text>
+  <text xml:space="preserve" x="263" y="182" font-size="12" fill="#5B6B7F" text-anchor="middle">5를 쓰고 증가</text>
+  <rect x="258" y="72" width="55.816" height="22" rx="4" fill="#B77A3E" stroke="#B77A3E" stroke-width="1"/>
+  <text xml:space="preserve" x="285.908" y="87.32" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">쓴 값 5</text>
+  <rect x="352" y="64" width="154" height="126" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <circle cx="370" cy="83" r="11" fill="#244F83" stroke="none" stroke-width="1.5"/>
+  <text xml:space="preserve" x="370" y="88" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">2</text>
+  <text xml:space="preserve" x="388" y="88" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">++a</text>
+  <rect x="399" y="106" width="60" height="38" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="417.0" y="131.12" font-size="15" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">6</text>
+  <text xml:space="preserve" x="439.8" y="131.12" font-size="17" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">7</text>
+  <text xml:space="preserve" x="429.0" y="162" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int a</text>
+  <text xml:space="preserve" x="429" y="182" font-size="12" fill="#5B6B7F" text-anchor="middle">증가하고 7을 씀</text>
+  <rect x="424" y="72" width="55.816" height="22" rx="4" fill="#B77A3E" stroke="#B77A3E" stroke-width="1"/>
+  <text xml:space="preserve" x="451.908" y="87.32" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">쓴 값 7</text>
+  <rect x="518" y="64" width="154" height="126" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <circle cx="536" cy="83" r="11" fill="#244F83" stroke="none" stroke-width="1.5"/>
+  <text xml:space="preserve" x="536" y="88" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">3</text>
+  <text xml:space="preserve" x="595" y="126" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">5 + 7</text>
+  <text xml:space="preserve" x="595" y="154" font-size="16" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">b = 12</text>
+  <text xml:space="preserve" x="20" y="220" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int d = c-- - --c;   (c = 10)</text>
+  <rect x="20" y="230" width="154" height="126" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="97" y="254" font-size="13" fill="#5B6B7F" text-anchor="middle" font-weight="bold">시작</text>
+  <rect x="67" y="272" width="60" height="38" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="97.0" y="297.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">10</text>
+  <text xml:space="preserve" x="97.0" y="328" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int c</text>
+  <rect x="186" y="230" width="154" height="126" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <circle cx="204" cy="249" r="11" fill="#244F83" stroke="none" stroke-width="1.5"/>
+  <text xml:space="preserve" x="204" y="254" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+  <text xml:space="preserve" x="222" y="254" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">c--</text>
+  <rect x="233" y="272" width="60" height="38" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="251.0" y="297.12" font-size="15" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">10</text>
+  <text xml:space="preserve" x="273.8" y="297.12" font-size="17" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">9</text>
+  <text xml:space="preserve" x="263.0" y="328" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int c</text>
+  <text xml:space="preserve" x="263" y="348" font-size="12" fill="#5B6B7F" text-anchor="middle">10을 쓰고 감소</text>
+  <rect x="258" y="238" width="62.872" height="22" rx="4" fill="#B77A3E" stroke="#B77A3E" stroke-width="1"/>
+  <text xml:space="preserve" x="289.436" y="253.32" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">쓴 값 10</text>
+  <rect x="352" y="230" width="154" height="126" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <circle cx="370" cy="249" r="11" fill="#244F83" stroke="none" stroke-width="1.5"/>
+  <text xml:space="preserve" x="370" y="254" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">2</text>
+  <text xml:space="preserve" x="388" y="254" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">--c</text>
+  <rect x="399" y="272" width="60" height="38" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="417.0" y="297.12" font-size="15" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">9</text>
+  <text xml:space="preserve" x="439.8" y="297.12" font-size="17" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">8</text>
+  <text xml:space="preserve" x="429.0" y="328" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int c</text>
+  <text xml:space="preserve" x="429" y="348" font-size="12" fill="#5B6B7F" text-anchor="middle">감소하고 8을 씀</text>
+  <rect x="424" y="238" width="55.816" height="22" rx="4" fill="#B77A3E" stroke="#B77A3E" stroke-width="1"/>
+  <text xml:space="preserve" x="451.908" y="253.32" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">쓴 값 8</text>
+  <rect x="518" y="230" width="154" height="126" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <circle cx="536" cy="249" r="11" fill="#244F83" stroke="none" stroke-width="1.5"/>
+  <text xml:space="preserve" x="536" y="254" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">3</text>
+  <text xml:space="preserve" x="595" y="292" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">10 - 8</text>
+  <text xml:space="preserve" x="595" y="320" font-size="16" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">d = 2</text>
+  <text xml:space="preserve" x="340" y="372" font-size="12" fill="#5B6B7F" text-anchor="middle">후위(x++)는 지금 값을 먼저 쓰고, 전위(++x)는 먼저 바꾼 뒤 쓴다. 결과: a = 7, b = 12 / c = 8, d = 2</text>
+</svg>

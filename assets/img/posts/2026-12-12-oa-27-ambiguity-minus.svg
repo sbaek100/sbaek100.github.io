@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 346" width="680" height="346" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">8 - 4 - 2 에 대해 만들어지는 두 파스 트리</text>
+  <g transform="translate(0,16)">
+  <rect x="12" y="120" width="160" height="170" rx="10" fill="#FFF6EC" stroke="#B77A3E" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text xml:space="preserve" x="170" y="46" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">왼쪽 - 가 아래(먼저)</text>
+  <text xml:space="preserve" x="170" y="316" font-size="16" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">(8 - 4) - 2 = 2</text>
+  <line x1="170" y1="85" x2="90" y2="125" stroke="#5B6B7F" stroke-width="1.4"/>
+  <line x1="170" y1="85" x2="170" y2="125" stroke="#5B6B7F" stroke-width="1.4"/>
+  <line x1="170" y1="85" x2="250" y2="125" stroke="#5B6B7F" stroke-width="1.4"/>
+  <line x1="90" y1="155" x2="40" y2="195" stroke="#5B6B7F" stroke-width="1.4"/>
+  <line x1="90" y1="155" x2="90" y2="195" stroke="#5B6B7F" stroke-width="1.4"/>
+  <line x1="90" y1="155" x2="140" y2="195" stroke="#5B6B7F" stroke-width="1.4"/>
+  <line x1="40" y1="225" x2="40" y2="255" stroke="#5B6B7F" stroke-width="1.4"/>
+  <line x1="140" y1="225" x2="140" y2="255" stroke="#5B6B7F" stroke-width="1.4"/>
+  <line x1="250" y1="155" x2="250" y2="255" stroke="#5B6B7F" stroke-width="1.4"/>
+  <rect x="149.45" y="55" width="41.1" height="30" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="170" y="75.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">&lt;E&gt;</text>
+  <rect x="69.45" y="125" width="41.1" height="30" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="90" y="145.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">&lt;E&gt;</text>
+  <rect x="153" y="125" width="34" height="30" rx="15" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="170" y="145.4" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">-</text>
+  <rect x="229.45" y="125" width="41.1" height="30" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="250" y="145.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">&lt;E&gt;</text>
+  <rect x="19.45" y="195" width="41.1" height="30" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="40" y="215.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">&lt;E&gt;</text>
+  <rect x="73" y="195" width="34" height="30" rx="15" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="90" y="215.4" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">-</text>
+  <rect x="119.45" y="195" width="41.1" height="30" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="140" y="215.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">&lt;E&gt;</text>
+  <rect x="23" y="255" width="34" height="30" rx="15" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="40" y="275.4" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">8</text>
+  <rect x="123" y="255" width="34" height="30" rx="15" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="140" y="275.4" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">4</text>
+  <rect x="233" y="255" width="34" height="30" rx="15" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="250" y="275.4" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">2</text>
+  <rect x="510" y="120" width="160" height="170" rx="10" fill="#FFF6EC" stroke="#B77A3E" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text xml:space="preserve" x="510" y="46" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">오른쪽 - 가 아래(먼저)</text>
+  <text xml:space="preserve" x="510" y="316" font-size="16" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">8 - (4 - 2) = 6</text>
+  <line x1="510" y1="85" x2="430" y2="125" stroke="#5B6B7F" stroke-width="1.4"/>
+  <line x1="510" y1="85" x2="510" y2="125" stroke="#5B6B7F" stroke-width="1.4"/>
+  <line x1="510" y1="85" x2="590" y2="125" stroke="#5B6B7F" stroke-width="1.4"/>
+  <line x1="430" y1="155" x2="430" y2="255" stroke="#5B6B7F" stroke-width="1.4"/>
+  <line x1="590" y1="155" x2="540" y2="195" stroke="#5B6B7F" stroke-width="1.4"/>
+  <line x1="590" y1="155" x2="590" y2="195" stroke="#5B6B7F" stroke-width="1.4"/>
+  <line x1="590" y1="155" x2="640" y2="195" stroke="#5B6B7F" stroke-width="1.4"/>
+  <line x1="540" y1="225" x2="540" y2="255" stroke="#5B6B7F" stroke-width="1.4"/>
+  <line x1="640" y1="225" x2="640" y2="255" stroke="#5B6B7F" stroke-width="1.4"/>
+  <rect x="489.45" y="55" width="41.1" height="30" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="510" y="75.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">&lt;E&gt;</text>
+  <rect x="409.45" y="125" width="41.1" height="30" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="430" y="145.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">&lt;E&gt;</text>
+  <rect x="493" y="125" width="34" height="30" rx="15" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="510" y="145.4" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">-</text>
+  <rect x="569.45" y="125" width="41.1" height="30" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="590" y="145.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">&lt;E&gt;</text>
+  <rect x="519.45" y="195" width="41.1" height="30" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="540" y="215.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">&lt;E&gt;</text>
+  <rect x="573" y="195" width="34" height="30" rx="15" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="590" y="215.4" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">-</text>
+  <rect x="619.45" y="195" width="41.1" height="30" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="640" y="215.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">&lt;E&gt;</text>
+  <rect x="413" y="255" width="34" height="30" rx="15" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="430" y="275.4" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">8</text>
+  <rect x="523" y="255" width="34" height="30" rx="15" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="540" y="275.4" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">4</text>
+  <rect x="623" y="255" width="34" height="30" rx="15" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="640" y="275.4" font-size="15" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">2</text>
+  <line x1="340" y1="40" x2="340" y2="300" stroke="#9BAABD" stroke-width="1" stroke-dasharray="4 4"/>
+  </g>
+</svg>

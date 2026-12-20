@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 250" width="660" height="250" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="330" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">부프로그램 선언의 다섯 요소</text>
+  <text xml:space="preserve" x="115.5" y="130" font-size="20" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int</text>
+  <text xml:space="preserve" x="148.5" y="130" font-size="20" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace"> </text>
+  <text xml:space="preserve" x="159.5" y="130" font-size="20" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">add</text>
+  <text xml:space="preserve" x="192.5" y="130" font-size="20" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">(</text>
+  <text xml:space="preserve" x="203.5" y="130" font-size="20" fill="#B77A3E" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int a, int b</text>
+  <text xml:space="preserve" x="335.5" y="130" font-size="20" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">)</text>
+  <text xml:space="preserve" x="346.5" y="130" font-size="20" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace"> { return </text>
+  <text xml:space="preserve" x="456.5" y="130" font-size="20" fill="#2B8A3E" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a + b</text>
+  <text xml:space="preserve" x="511.5" y="130" font-size="20" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">; }</text>
+  <path d="M115.5,104 v-6 H148.5 v6" fill="none" stroke="#244F83" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text xml:space="preserve" x="132" y="88" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">반환형(키워드)</text>
+  <path d="M159.5,142 v6 H192.5 v-6" fill="none" stroke="#e03131" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text xml:space="preserve" x="176" y="168" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">이름</text>
+  <path d="M203.5,104 v-6 H335.5 v6" fill="none" stroke="#B77A3E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text xml:space="preserve" x="269.5" y="88" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">인자(매개변수)</text>
+  <path d="M456.5,142 v6 H511.5 v-6" fill="none" stroke="#2B8A3E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text xml:space="preserve" x="484" y="168" font-size="14" fill="#2B8A3E" text-anchor="middle" font-weight="bold">반환값</text>
+  <path d="M352.5,182 v6 H544.5 v-6" fill="none" stroke="#5B6B7F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text xml:space="preserve" x="448.5" y="208" font-size="14" fill="#5B6B7F" text-anchor="middle" font-weight="bold">본문(수행하는 기능)</text>
+  <text xml:space="preserve" x="330" y="236" font-size="13" fill="#5B6B7F" text-anchor="middle">Python은 def, Pascal은 procedure·function이 부프로그램을 나타내는 키워드</text>
+</svg>

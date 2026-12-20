@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" width="680" height="340" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">순서도 기호</text>
+  <rect x="63" y="58" width="100" height="34" rx="17" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/>
+  <text xml:space="preserve" x="113" y="116" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold">단말</text>
+  <text xml:space="preserve" x="113" y="134" font-size="12" fill="#5B6B7F" text-anchor="middle">시작과 끝</text>
+  <rect x="290" y="58" width="100" height="34" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/>
+  <text xml:space="preserve" x="340" y="116" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold">처리</text>
+  <text xml:space="preserve" x="340" y="134" font-size="12" fill="#5B6B7F" text-anchor="middle">계산·대입</text>
+  <polygon points="567,52 623,75 567,98 511,75" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/>
+  <text xml:space="preserve" x="567" y="116" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold">판단</text>
+  <text xml:space="preserve" x="567" y="134" font-size="12" fill="#5B6B7F" text-anchor="middle">조건 비교, 갈림길</text>
+  <polygon points="73,154 169,154 153,188 57,188" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/>
+  <text xml:space="preserve" x="113" y="212" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold">입출력</text>
+  <text xml:space="preserve" x="113" y="230" font-size="12" fill="#5B6B7F" text-anchor="middle">데이터 입력·출력</text>
+  <polygon points="304,154 376,154 394,171 376,188 304,188 286,171" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/>
+  <text xml:space="preserve" x="340" y="212" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold">준비</text>
+  <text xml:space="preserve" x="340" y="230" font-size="12" fill="#5B6B7F" text-anchor="middle">초깃값, 반복 준비</text>
+  <line x1="517" y1="171" x2="617" y2="171" stroke="#244F83" stroke-width="2.4" marker-end="url(#ab)"/>
+  <text xml:space="preserve" x="567" y="212" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold">흐름선</text>
+  <text xml:space="preserve" x="567" y="230" font-size="12" fill="#5B6B7F" text-anchor="middle">처리 순서와 방향</text>
+  <circle cx="113" cy="267" r="16" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/>
+  <text xml:space="preserve" x="113" y="308" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold">연결자</text>
+  <text xml:space="preserve" x="113" y="326" font-size="12" fill="#5B6B7F" text-anchor="middle">흐름을 이어 줌</text>
+  <rect x="288" y="250" width="104" height="34" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/>
+  <line x1="300" y1="250" x2="300" y2="284" stroke="#244F83" stroke-width="1.6"/>
+  <line x1="380" y1="250" x2="380" y2="284" stroke="#244F83" stroke-width="1.6"/>
+  <text xml:space="preserve" x="340" y="308" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold">서브루틴</text>
+  <text xml:space="preserve" x="340" y="326" font-size="12" fill="#5B6B7F" text-anchor="middle">정의된 모듈 호출</text>
+  <path d="M517,248 H617 V278 C592,266 572,292 547,284 C535,280 525,276 517,282 Z" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/>
+  <text xml:space="preserve" x="567" y="308" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold">문서</text>
+  <text xml:space="preserve" x="567" y="326" font-size="12" fill="#5B6B7F" text-anchor="middle">서류로 출력</text>
+</svg>

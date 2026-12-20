@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+  </defs>
+  <text x="320" y="30" text-anchor="middle" font-size="17" font-weight="bold" fill="#244F83">폭포수 모형: 위 단계가 끝나야 아래 단계로</text>
+
+  <g font-size="14" text-anchor="middle">
+    <rect x="20" y="50" width="150" height="36" rx="4" fill="#EAF1FB" stroke="#5B6B7F"/>
+    <text x="95" y="73">타당성 검토·계획</text>
+    <rect x="108" y="106" width="150" height="36" rx="4" fill="#244F83" stroke="#244F83"/>
+    <text x="183" y="129" fill="#ffffff" font-weight="bold">요구사항 분석</text>
+    <rect x="196" y="162" width="150" height="36" rx="4" fill="#244F83" stroke="#244F83"/>
+    <text x="271" y="185" fill="#ffffff" font-weight="bold">설계</text>
+    <rect x="284" y="218" width="150" height="36" rx="4" fill="#244F83" stroke="#244F83"/>
+    <text x="359" y="241" fill="#ffffff" font-weight="bold">구현</text>
+    <rect x="372" y="274" width="150" height="36" rx="4" fill="#244F83" stroke="#244F83"/>
+    <text x="447" y="297" fill="#ffffff" font-weight="bold">테스트</text>
+    <rect x="460" y="330" width="150" height="36" rx="4" fill="#244F83" stroke="#244F83"/>
+    <text x="535" y="353" fill="#ffffff" font-weight="bold">유지보수</text>
+  </g>
+
+  <g fill="none" stroke="#5B6B7F" stroke-width="1.8">
+    <path d="M170,68 H195 V104" marker-end="url(#a)"/>
+    <path d="M258,124 H283 V160" marker-end="url(#a)"/>
+    <path d="M346,180 H371 V216" marker-end="url(#a)"/>
+    <path d="M434,236 H459 V272" marker-end="url(#a)"/>
+    <path d="M522,292 H547 V328" marker-end="url(#a)"/>
+  </g>
+
+  <path d="M372,300 C300,330 220,300 215,202" fill="none" stroke="#e03131" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#r)"/>
+  <text x="40" y="300" font-size="14" fill="#e03131">앞 단계로 되돌아가기</text>
+  <text x="40" y="320" font-size="14" fill="#e03131">어려움(단점)</text>
+  <text x="400" y="80" font-size="14" fill="#5B6B7F">단계마다 산출물(문서)이 남음</text>
+</svg>

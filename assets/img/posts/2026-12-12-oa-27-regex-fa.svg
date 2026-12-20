@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" width="680" height="330" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">a(b|c)*d 를 인식하는 유한 오토마타</text>
+  <line x1="40" y1="120" x2="82" y2="120" stroke="#1F2D3D" stroke-width="1.8" marker-end="url(#ak)"/>
+  <text xml:space="preserve" x="46" y="110" font-size="12" fill="#5B6B7F" text-anchor="start">시작</text>
+  <circle cx="110" cy="120" r="28" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/>
+  <text xml:space="preserve" x="110" y="125" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold">S0</text>
+  <circle cx="330" cy="120" r="28" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/>
+  <text xml:space="preserve" x="330" y="125" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold">S1</text>
+  <circle cx="550" cy="120" r="28" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.8"/>
+  <circle cx="550" cy="120" r="22" fill="none" stroke="#B77A3E" stroke-width="1.6"/>
+  <text xml:space="preserve" x="550" y="125" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold">S2</text>
+  <line x1="138" y1="120" x2="300" y2="120" stroke="#1F2D3D" stroke-width="1.8" marker-end="url(#ak)"/>
+  <text xml:space="preserve" x="220" y="110" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a</text>
+  <line x1="358" y1="120" x2="520" y2="120" stroke="#1F2D3D" stroke-width="1.8" marker-end="url(#ak)"/>
+  <text xml:space="preserve" x="440" y="110" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">d</text>
+  <path d="M314,96 C300,50 360,50 346,96" fill="none" stroke="#1F2D3D" stroke-width="1.8" marker-end="url(#ak)"/>
+  <text xml:space="preserve" x="330" y="58" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">b, c</text>
+  <text xml:space="preserve" x="550" y="172" font-size="12" fill="#B77A3E" text-anchor="middle" font-weight="bold">종료 상태</text>
+  <text xml:space="preserve" x="70" y="208" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">ad</text>
+  <text xml:space="preserve" x="120" y="208" font-size="13" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">S0 → S1 → S2</text>
+  <text xml:space="preserve" x="520" y="208" font-size="16" fill="#2B8A3E" text-anchor="middle" font-weight="bold">○</text>
+  <text xml:space="preserve" x="545" y="208" font-size="12" fill="#2B8A3E" text-anchor="start">종료 상태에서 끝남</text>
+  <text xml:space="preserve" x="70" y="238" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">abcbd</text>
+  <text xml:space="preserve" x="120" y="238" font-size="13" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">S0 → S1 → S1 → S1 → S1 → S2</text>
+  <text xml:space="preserve" x="520" y="238" font-size="16" fill="#2B8A3E" text-anchor="middle" font-weight="bold">○</text>
+  <text xml:space="preserve" x="545" y="238" font-size="12" fill="#2B8A3E" text-anchor="start">b, c 반복 뒤 d</text>
+  <text xml:space="preserve" x="70" y="268" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">abda</text>
+  <text xml:space="preserve" x="120" y="268" font-size="13" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">S0 → S1 → S1 → S2 → (a로 갈 곳 없음)</text>
+  <text xml:space="preserve" x="520" y="268" font-size="16" fill="#e03131" text-anchor="middle" font-weight="bold">✕</text>
+  <text xml:space="preserve" x="545" y="268" font-size="12" fill="#e03131" text-anchor="start">d 뒤에 a</text>
+  <text xml:space="preserve" x="70" y="298" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">bd</text>
+  <text xml:space="preserve" x="120" y="298" font-size="13" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">S0 → (b로 갈 곳 없음)</text>
+  <text xml:space="preserve" x="520" y="298" font-size="16" fill="#e03131" text-anchor="middle" font-weight="bold">✕</text>
+  <text xml:space="preserve" x="545" y="298" font-size="12" fill="#e03131" text-anchor="start">a로 시작해야 함</text>
+</svg>

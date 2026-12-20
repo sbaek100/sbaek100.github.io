@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 300" width="700" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="350.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">구조(DDL)를 다루나, 데이터(DML)를 다루나</text>
+  <rect x="250" y="70" width="50" height="30" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="275.0" y="89.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">sno</text>
+  <rect x="300" y="70" width="60" height="30" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="330.0" y="89.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">name</text>
+  <rect x="360" y="70" width="50" height="30" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="385.0" y="89.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">year</text>
+  <rect x="410" y="70" width="50" height="30" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="435.0" y="89.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">dept</text>
+  <rect x="250" y="100" width="50" height="30" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="275.0" y="119.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">101</text>
+  <rect x="300" y="100" width="60" height="30" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="330.0" y="119.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">Kim</text>
+  <rect x="360" y="100" width="50" height="30" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="385.0" y="119.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">1</text>
+  <rect x="410" y="100" width="50" height="30" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="435.0" y="119.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">CS</text>
+  <rect x="250" y="130" width="50" height="30" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="275.0" y="149.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">102</text>
+  <rect x="300" y="130" width="60" height="30" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="330.0" y="149.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">Lee</text>
+  <rect x="360" y="130" width="50" height="30" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="385.0" y="149.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">2</text>
+  <rect x="410" y="130" width="50" height="30" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="435.0" y="149.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">EE</text>
+  <rect x="244" y="64" width="222" height="42" rx="4" fill="none" stroke="#B77A3E" stroke-width="2.4" stroke-dasharray="6 3"/>
+  <rect x="244" y="106" width="222" height="66" rx="4" fill="none" stroke="#244F83" stroke-width="2.4" stroke-dasharray="6 3"/>
+  <text xml:space="preserve" x="355" y="196" font-size="13" fill="#5B6B7F" text-anchor="middle">테이블 = 구조(틀) + 데이터(행)</text>
+  <text xml:space="preserve" x="110" y="62" font-size="15" fill="#B77A3E" text-anchor="middle" font-weight="bold">DDL — 구조</text>
+  <rect x="30" y="74" width="100" height="32" rx="6" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="80.0" y="94.68" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">CREATE</text>
+  <text xml:space="preserve" x="140" y="95" font-size="13" fill="#1F2D3D" text-anchor="start">만들기</text>
+  <rect x="30" y="114" width="100" height="32" rx="6" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="80.0" y="134.68" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">ALTER</text>
+  <text xml:space="preserve" x="140" y="135" font-size="13" fill="#1F2D3D" text-anchor="start">바꾸기</text>
+  <rect x="30" y="154" width="100" height="32" rx="6" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="80.0" y="174.68" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">DROP</text>
+  <text xml:space="preserve" x="140" y="175" font-size="13" fill="#1F2D3D" text-anchor="start">지우기</text>
+  <line x1="196" y1="85" x2="240" y2="85" stroke="#B77A3E" stroke-width="2" marker-end="url(#ao)"/>
+  <text xml:space="preserve" x="590" y="62" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">DML — 데이터</text>
+  <rect x="540" y="74" width="100" height="32" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="590.0" y="94.68" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">INSERT</text>
+  <text xml:space="preserve" x="648" y="95" font-size="13" fill="#1F2D3D" text-anchor="start">넣기</text>
+  <rect x="540" y="114" width="100" height="32" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="590.0" y="134.68" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">UPDATE</text>
+  <text xml:space="preserve" x="648" y="135" font-size="13" fill="#1F2D3D" text-anchor="start">바꾸기</text>
+  <rect x="540" y="154" width="100" height="32" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="590.0" y="174.68" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">DELETE</text>
+  <text xml:space="preserve" x="648" y="175" font-size="13" fill="#1F2D3D" text-anchor="start">지우기</text>
+  <rect x="540" y="194" width="100" height="32" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="590.0" y="214.68" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">SELECT</text>
+  <text xml:space="preserve" x="648" y="215" font-size="13" fill="#1F2D3D" text-anchor="start">보기</text>
+  <line x1="536" y1="135" x2="470" y2="135" stroke="#244F83" stroke-width="2" marker-end="url(#ab)"/>
+  <text xml:space="preserve" x="350" y="250" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">헷갈리는 짝:  ALTER(구조) ↔ UPDATE(값),   DROP(구조 삭제) ↔ DELETE(행 삭제)</text>
+  <text xml:space="preserve" x="350" y="280" font-size="13" fill="#5B6B7F" text-anchor="middle">DCL(GRANT·REVOKE·COMMIT·ROLLBACK)은 권한·트랜잭션을 제어</text>
+</svg>

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" width="700" height="330" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="350.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">X → Y 확인: X 값이 같은 튜플끼리 Y 값도 같은가?</text>
+  <rect x="30" y="60" width="70" height="28" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="65.0" y="78.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">학번</text>
+  <rect x="100" y="60" width="90" height="28" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="145.0" y="78.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">과목코드</text>
+  <rect x="190" y="60" width="60" height="28" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="220.0" y="78.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">성적</text>
+  <rect x="250" y="60" width="60" height="28" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="280.0" y="78.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">학년</text>
+  <rect x="30" y="88" width="70" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="65.0" y="106.68" font-size="13" fill="#1F2D3D" text-anchor="middle">101</text>
+  <rect x="100" y="88" width="90" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="145.0" y="106.68" font-size="13" fill="#1F2D3D" text-anchor="middle">C11</text>
+  <rect x="190" y="88" width="60" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="220.0" y="106.68" font-size="13" fill="#1F2D3D" text-anchor="middle">A</text>
+  <rect x="250" y="88" width="60" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="280.0" y="106.68" font-size="13" fill="#1F2D3D" text-anchor="middle">4</text>
+  <rect x="30" y="116" width="70" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="65.0" y="134.68" font-size="13" fill="#1F2D3D" text-anchor="middle">102</text>
+  <rect x="100" y="116" width="90" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="145.0" y="134.68" font-size="13" fill="#1F2D3D" text-anchor="middle">C22</text>
+  <rect x="190" y="116" width="60" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="220.0" y="134.68" font-size="13" fill="#1F2D3D" text-anchor="middle">B</text>
+  <rect x="250" y="116" width="60" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="280.0" y="134.68" font-size="13" fill="#1F2D3D" text-anchor="middle">1</text>
+  <rect x="30" y="144" width="70" height="28" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="65.0" y="162.68" font-size="13" fill="#1F2D3D" text-anchor="middle">103</text>
+  <rect x="100" y="144" width="90" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="145.0" y="162.68" font-size="13" fill="#1F2D3D" text-anchor="middle">C33</text>
+  <rect x="190" y="144" width="60" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="220.0" y="162.68" font-size="13" fill="#1F2D3D" text-anchor="middle">B</text>
+  <rect x="250" y="144" width="60" height="28" rx="0" fill="#E6F4EA" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="280.0" y="162.68" font-size="13" fill="#2F7D4F" text-anchor="middle">3</text>
+  <rect x="30" y="172" width="70" height="28" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="65.0" y="190.68" font-size="13" fill="#1F2D3D" text-anchor="middle">103</text>
+  <rect x="100" y="172" width="90" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="145.0" y="190.68" font-size="13" fill="#1F2D3D" text-anchor="middle">C11</text>
+  <rect x="190" y="172" width="60" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="220.0" y="190.68" font-size="13" fill="#1F2D3D" text-anchor="middle">C</text>
+  <rect x="250" y="172" width="60" height="28" rx="0" fill="#E6F4EA" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="280.0" y="190.68" font-size="13" fill="#2F7D4F" text-anchor="middle">3</text>
+  <rect x="30" y="200" width="70" height="28" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="65.0" y="218.68" font-size="13" fill="#1F2D3D" text-anchor="middle">104</text>
+  <rect x="100" y="200" width="90" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="145.0" y="218.68" font-size="13" fill="#1F2D3D" text-anchor="middle">C33</text>
+  <rect x="190" y="200" width="60" height="28" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="220.0" y="218.68" font-size="13" fill="#e03131" text-anchor="middle">A</text>
+  <rect x="250" y="200" width="60" height="28" rx="0" fill="#E6F4EA" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="280.0" y="218.68" font-size="13" fill="#2F7D4F" text-anchor="middle">2</text>
+  <rect x="30" y="228" width="70" height="28" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="65.0" y="246.68" font-size="13" fill="#1F2D3D" text-anchor="middle">104</text>
+  <rect x="100" y="228" width="90" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="145.0" y="246.68" font-size="13" fill="#1F2D3D" text-anchor="middle">C44</text>
+  <rect x="190" y="228" width="60" height="28" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="220.0" y="246.68" font-size="13" fill="#e03131" text-anchor="middle">A</text>
+  <rect x="250" y="228" width="60" height="28" rx="0" fill="#E6F4EA" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="280.0" y="246.68" font-size="13" fill="#2F7D4F" text-anchor="middle">2</text>
+  <rect x="30" y="256" width="70" height="28" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="65.0" y="274.68" font-size="13" fill="#1F2D3D" text-anchor="middle">104</text>
+  <rect x="100" y="256" width="90" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="145.0" y="274.68" font-size="13" fill="#1F2D3D" text-anchor="middle">E55</text>
+  <rect x="190" y="256" width="60" height="28" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="220.0" y="274.68" font-size="13" fill="#e03131" text-anchor="middle">C</text>
+  <rect x="250" y="256" width="60" height="28" rx="0" fill="#E6F4EA" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="280.0" y="274.68" font-size="13" fill="#2F7D4F" text-anchor="middle">2</text>
+  <rect x="380" y="60" width="300" height="100" rx="8" fill="#E6F4EA" stroke="#2F7D4F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="394" y="86" font-size="15" fill="#2F7D4F" text-anchor="start" font-weight="bold">학번 → 학년   성립</text>
+  <text xml:space="preserve" x="394" y="110" font-size="13" fill="#1F2D3D" text-anchor="start">103은 모두 3, 104는 모두 2</text>
+  <text xml:space="preserve" x="394" y="134" font-size="13" fill="#244F83" text-anchor="start">결정자 = 학번,  종속자 = 학년</text>
+  <text xml:space="preserve" x="394" y="152" font-size="11" fill="#5B6B7F" text-anchor="start">(화살표 왼쪽)      (화살표 오른쪽)</text>
+  <rect x="380" y="176" width="300" height="70" rx="8" fill="#FDECEC" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="394" y="202" font-size="15" fill="#e03131" text-anchor="start" font-weight="bold">학번 → 성적   성립 안 함</text>
+  <text xml:space="preserve" x="394" y="226" font-size="13" fill="#1F2D3D" text-anchor="start">104의 성적이 A, A, C로 다름</text>
+  <rect x="380" y="260" width="300" height="56" rx="8" fill="#E6F4EA" stroke="#2F7D4F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="394" y="284" font-size="14" fill="#2F7D4F" text-anchor="start" font-weight="bold">{학번, 과목코드} → 성적   성립</text>
+  <text xml:space="preserve" x="394" y="304" font-size="12" fill="#1F2D3D" text-anchor="start">두 값이 모두 같은 튜플은 하나뿐</text>
+</svg>

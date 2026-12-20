@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 470" width="680" height="470" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3F7D3A"/></marker><marker id="ahp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7A4E9A"/></marker></defs>
+<text x="340" y="26" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">외부 정렬: 나누어 내부 정렬한 뒤 병합(Merge)</text>
+<rect x="14" y="61" width="128" height="34" rx="6" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.3"/><text x="78" y="83" font-size="14" fill="#3A4656" text-anchor="middle" font-weight="bold">보조기억장치</text>
+<text x="256.0" y="83" font-size="13" fill="#5B6B7F" text-anchor="end">큰 파일(정렬 전)</text>
+<rect x="266.0" y="62" width="32" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="282.0" y="83.76" font-size="16" fill="#222" text-anchor="middle">8</text>
+<rect x="298.0" y="62" width="32" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="314.0" y="83.76" font-size="16" fill="#222" text-anchor="middle">3</text>
+<rect x="330.0" y="62" width="32" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="346.0" y="83.76" font-size="16" fill="#222" text-anchor="middle">9</text>
+<rect x="362.0" y="62" width="32" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="378.0" y="83.76" font-size="16" fill="#222" text-anchor="middle">1</text>
+<rect x="394.0" y="62" width="32" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="410.0" y="83.76" font-size="16" fill="#222" text-anchor="middle">7</text>
+<rect x="426.0" y="62" width="32" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="442.0" y="83.76" font-size="16" fill="#222" text-anchor="middle">4</text>
+<rect x="458.0" y="62" width="32" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="474.0" y="83.76" font-size="16" fill="#222" text-anchor="middle">6</text>
+<rect x="490.0" y="62" width="32" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="506.0" y="83.76" font-size="16" fill="#222" text-anchor="middle">2</text>
+<rect x="522.0" y="62" width="32" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="538.0" y="83.76" font-size="16" fill="#222" text-anchor="middle">5</text>
+<line x1="410" y1="102" x2="410" y2="132" stroke="#5B6B7F" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="424" y="122" font-size="13" fill="#5B6B7F" text-anchor="start">① 주기억장치 크기(3개)씩 나누어 읽기</text>
+<rect x="14" y="165" width="128" height="34" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.3"/><text x="78" y="187" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">주기억장치</text>
+<text x="250" y="160" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">조각 1</text>
+<rect x="202.0" y="166" width="32" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1"/><text x="218.0" y="187.76" font-size="16" fill="#222" text-anchor="middle">8</text>
+<rect x="234.0" y="166" width="32" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1"/><text x="250.0" y="187.76" font-size="16" fill="#222" text-anchor="middle">3</text>
+<rect x="266.0" y="166" width="32" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1"/><text x="282.0" y="187.76" font-size="16" fill="#222" text-anchor="middle">9</text>
+<line x1="250" y1="206" x2="250" y2="242" stroke="#5B6B7F" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="410" y="160" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">조각 2</text>
+<rect x="362.0" y="166" width="32" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1"/><text x="378.0" y="187.76" font-size="16" fill="#222" text-anchor="middle">1</text>
+<rect x="394.0" y="166" width="32" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1"/><text x="410.0" y="187.76" font-size="16" fill="#222" text-anchor="middle">7</text>
+<rect x="426.0" y="166" width="32" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1"/><text x="442.0" y="187.76" font-size="16" fill="#222" text-anchor="middle">4</text>
+<line x1="410" y1="206" x2="410" y2="242" stroke="#5B6B7F" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="570" y="160" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">조각 3</text>
+<rect x="522.0" y="166" width="32" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1"/><text x="538.0" y="187.76" font-size="16" fill="#222" text-anchor="middle">6</text>
+<rect x="554.0" y="166" width="32" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1"/><text x="570.0" y="187.76" font-size="16" fill="#222" text-anchor="middle">2</text>
+<rect x="586.0" y="166" width="32" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1"/><text x="602.0" y="187.76" font-size="16" fill="#222" text-anchor="middle">5</text>
+<line x1="570" y1="206" x2="570" y2="242" stroke="#5B6B7F" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="424" y="228" font-size="13" fill="#5B6B7F" text-anchor="start">② 각 조각을 내부 정렬</text>
+<rect x="14" y="275" width="128" height="34" rx="6" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.3"/><text x="78" y="297" font-size="14" fill="#3A4656" text-anchor="middle" font-weight="bold">보조기억장치</text>
+<text x="250" y="270" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">런 1</text>
+<rect x="202.0" y="276" width="32" height="32" rx="0" fill="#F6E7D7" stroke="#B77A3E" stroke-width="1"/><text x="218.0" y="297.76" font-size="16" fill="#222" text-anchor="middle">3</text>
+<rect x="234.0" y="276" width="32" height="32" rx="0" fill="#F6E7D7" stroke="#B77A3E" stroke-width="1"/><text x="250.0" y="297.76" font-size="16" fill="#222" text-anchor="middle">8</text>
+<rect x="266.0" y="276" width="32" height="32" rx="0" fill="#F6E7D7" stroke="#B77A3E" stroke-width="1"/><text x="282.0" y="297.76" font-size="16" fill="#222" text-anchor="middle">9</text>
+<text x="410" y="270" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">런 2</text>
+<rect x="362.0" y="276" width="32" height="32" rx="0" fill="#F6E7D7" stroke="#B77A3E" stroke-width="1"/><text x="378.0" y="297.76" font-size="16" fill="#222" text-anchor="middle">1</text>
+<rect x="394.0" y="276" width="32" height="32" rx="0" fill="#F6E7D7" stroke="#B77A3E" stroke-width="1"/><text x="410.0" y="297.76" font-size="16" fill="#222" text-anchor="middle">4</text>
+<rect x="426.0" y="276" width="32" height="32" rx="0" fill="#F6E7D7" stroke="#B77A3E" stroke-width="1"/><text x="442.0" y="297.76" font-size="16" fill="#222" text-anchor="middle">7</text>
+<text x="570" y="270" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">런 3</text>
+<rect x="522.0" y="276" width="32" height="32" rx="0" fill="#F6E7D7" stroke="#B77A3E" stroke-width="1"/><text x="538.0" y="297.76" font-size="16" fill="#222" text-anchor="middle">2</text>
+<rect x="554.0" y="276" width="32" height="32" rx="0" fill="#F6E7D7" stroke="#B77A3E" stroke-width="1"/><text x="570.0" y="297.76" font-size="16" fill="#222" text-anchor="middle">5</text>
+<rect x="586.0" y="276" width="32" height="32" rx="0" fill="#F6E7D7" stroke="#B77A3E" stroke-width="1"/><text x="602.0" y="297.76" font-size="16" fill="#222" text-anchor="middle">6</text>
+<path d="M250,312 L410,352" stroke="#5B6B7F" stroke-width="1.5" fill="none"/>
+<path d="M410,312 L410,352" stroke="#5B6B7F" stroke-width="1.5" fill="none"/>
+<path d="M570,312 L410,352" stroke="#5B6B7F" stroke-width="1.5" fill="none"/>
+<line x1="410" y1="352" x2="410" y2="384" stroke="#5B6B7F" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="428" y="355" width="150" height="28" rx="14" fill="#FDECEC" stroke="#e03131" stroke-width="1.2"/><text x="503" y="374" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">③ 병합(Merge)</text>
+<rect x="14" y="391" width="128" height="34" rx="6" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.3"/><text x="78" y="413" font-size="14" fill="#3A4656" text-anchor="middle" font-weight="bold">보조기억장치</text>
+<text x="256.0" y="413" font-size="13" fill="#244F83" text-anchor="end" font-weight="bold">정렬된 파일</text>
+<rect x="266.0" y="392" width="32" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.3"/><text x="282.0" y="413.76" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">1</text>
+<rect x="298.0" y="392" width="32" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.3"/><text x="314.0" y="413.76" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">2</text>
+<rect x="330.0" y="392" width="32" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.3"/><text x="346.0" y="413.76" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">3</text>
+<rect x="362.0" y="392" width="32" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.3"/><text x="378.0" y="413.76" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">4</text>
+<rect x="394.0" y="392" width="32" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.3"/><text x="410.0" y="413.76" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">5</text>
+<rect x="426.0" y="392" width="32" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.3"/><text x="442.0" y="413.76" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">6</text>
+<rect x="458.0" y="392" width="32" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.3"/><text x="474.0" y="413.76" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">7</text>
+<rect x="490.0" y="392" width="32" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.3"/><text x="506.0" y="413.76" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">8</text>
+<rect x="522.0" y="392" width="32" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.3"/><text x="538.0" y="413.76" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">9</text>
+<text x="340" y="456" font-size="13" fill="#5B6B7F" text-anchor="middle">예: 주기억장치에 한 번에 3개만 올릴 수 있을 때 9개를 정렬하는 경우</text>
+</svg>

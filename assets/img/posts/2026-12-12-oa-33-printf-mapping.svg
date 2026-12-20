@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 220" width="640" height="220" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="320" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">서식 지정자 자리에 뒤의 값이 차례로 들어간다</text>
+  <text xml:space="preserve" x="166" y="96" font-size="20" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">printf("%c %d\n", 'A', 'A');</text>
+  <rect x="253" y="76" width="24" height="26" rx="3" fill="none" stroke="#e03131" stroke-width="1.6"/>
+  <rect x="286" y="76" width="24" height="26" rx="3" fill="none" stroke="#244F83" stroke-width="1.6"/>
+  <path d="M380.5,70 C380.5,46 265,46 265,72" fill="none" stroke="#e03131" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahr)"/>
+  <path d="M435.5,70 C435.5,40 298,40 298,72" fill="none" stroke="#244F83" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahb)"/>
+  <line x1="320" y1="112" x2="320" y2="140" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ahd)"/>
+  <text xml:space="preserve" x="320" y="128" font-size="12" fill="#1F2D3D" text-anchor="middle"></text>
+  <text xml:space="preserve" x="320" y="170" font-size="22" text-anchor="middle"><tspan fill="#e03131" font-weight="bold" font-family="'Consolas','D2Coding',monospace">A</tspan><tspan fill="#1F2D3D" font-family="'Consolas','D2Coding',monospace"> </tspan><tspan fill="#244F83" font-weight="bold" font-family="'Consolas','D2Coding',monospace">65</tspan></text>
+  <text xml:space="preserve" x="320" y="204" font-size="13" fill="#5B6B7F" text-anchor="middle">%c는 문자로, %d는 같은 값을 10진 정수(ASCII 코드 65)로 출력</text>
+</svg>

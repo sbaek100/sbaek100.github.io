@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 372" width="660" height="372" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="330.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">추상화: 공통 성질만 뽑아 상위 개념으로 (예시)</text>
+  <rect x="255" y="50" width="150" height="107" rx="4" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.5"/>
+  <rect x="255" y="50" width="150" height="28" rx="4" fill="#244F83" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="330.0" y="69" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold">동물</text>
+  <line x1="255" y1="128" x2="405" y2="128" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="265" y="97.75" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">이름</text>
+  <text xml:space="preserve" x="265" y="118.75" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">나이</text>
+  <text xml:space="preserve" x="265" y="147.75" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">먹다()</text>
+  <rect x="40" y="214" width="160" height="128" rx="4" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.5"/>
+  <rect x="40" y="214" width="160" height="28" rx="4" fill="#5B6B7F" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="120.0" y="233" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold">개</text>
+  <line x1="40" y1="292" x2="200" y2="292" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="50" y="261.75" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">이름</text>
+  <text xml:space="preserve" x="50" y="282.75" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">나이</text>
+  <text xml:space="preserve" x="50" y="311.75" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">먹다()</text>
+  <text xml:space="preserve" x="50" y="332.75" font-size="14" fill="#9BAABD" text-anchor="start" font-family="'Consolas','D2Coding',monospace">짖다()</text>
+  <path d="M120,212 C120,186 330,190 330,162" fill="none" stroke="#244F83" stroke-width="2" stroke-linecap="round" marker-end="url(#ab)"/>
+  <rect x="250" y="214" width="160" height="128" rx="4" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.5"/>
+  <rect x="250" y="214" width="160" height="28" rx="4" fill="#5B6B7F" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="330.0" y="233" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold">고양이</text>
+  <line x1="250" y1="292" x2="410" y2="292" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="260" y="261.75" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">이름</text>
+  <text xml:space="preserve" x="260" y="282.75" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">나이</text>
+  <text xml:space="preserve" x="260" y="311.75" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">먹다()</text>
+  <text xml:space="preserve" x="260" y="332.75" font-size="14" fill="#9BAABD" text-anchor="start" font-family="'Consolas','D2Coding',monospace">할퀴다()</text>
+  <path d="M330,212 C330,186 330,190 330,162" fill="none" stroke="#244F83" stroke-width="2" stroke-linecap="round" marker-end="url(#ab)"/>
+  <rect x="460" y="214" width="160" height="128" rx="4" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.5"/>
+  <rect x="460" y="214" width="160" height="28" rx="4" fill="#5B6B7F" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="540.0" y="233" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold">새</text>
+  <line x1="460" y1="292" x2="620" y2="292" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="470" y="261.75" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">이름</text>
+  <text xml:space="preserve" x="470" y="282.75" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">나이</text>
+  <text xml:space="preserve" x="470" y="311.75" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">먹다()</text>
+  <text xml:space="preserve" x="470" y="332.75" font-size="14" fill="#9BAABD" text-anchor="start" font-family="'Consolas','D2Coding',monospace">날다()</text>
+  <path d="M540,212 C540,186 330,190 330,162" fill="none" stroke="#244F83" stroke-width="2" stroke-linecap="round" marker-end="url(#ab)"/>
+  <text xml:space="preserve" x="470" y="190" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">공통 성질만 뽑아냄</text>
+  <text xml:space="preserve" x="30" y="120" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">추상적·핵심만</text>
+  <text xml:space="preserve" x="30" y="140" font-size="12" fill="#5B6B7F" text-anchor="start">(상위 개념)</text>
+  <text xml:space="preserve" x="330" y="362" font-size="13" fill="#5B6B7F" text-anchor="middle">짖다(), 할퀴다(), 날다()처럼 목적에 필요 없는 세부는 생략한다</text>
+</svg>

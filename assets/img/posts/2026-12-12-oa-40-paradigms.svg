@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 276" width="680" height="276" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">프로그램을 보는 단위: 제어 흐름 → 함수 → 객체</text>
+  <rect x="8" y="46" width="216" height="214" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="116" y="72" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">구조적 프로그래밍</text>
+  <text xml:space="preserve" x="116" y="94" font-size="13" fill="#5B6B7F" text-anchor="middle">단위: 제어 흐름</text>
+  <rect x="232" y="46" width="216" height="214" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="340" y="72" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">절차적 프로그래밍</text>
+  <text xml:space="preserve" x="340" y="94" font-size="13" fill="#5B6B7F" text-anchor="middle">단위: 함수</text>
+  <rect x="456" y="46" width="216" height="214" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="564" y="72" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">객체지향 프로그래밍</text>
+  <text xml:space="preserve" x="564" y="94" font-size="13" fill="#5B6B7F" text-anchor="middle">단위: 객체</text>
+  <rect x="22" y="112" width="44" height="22" rx="2" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="44.0" y="127.68" font-size="13" fill="#1F2D3D" text-anchor="middle">A</text>
+  <line x1="44" y1="134" x2="44" y2="152" stroke="#5B6B7F" stroke-width="2" marker-end="url(#ad)"/>
+  <rect x="22" y="154" width="44" height="22" rx="2" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="44.0" y="169.68" font-size="13" fill="#1F2D3D" text-anchor="middle">B</text>
+  <text xml:space="preserve" x="44" y="202" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">순차</text>
+  <polygon points="116,108 138,122 116,136 94,122" fill="#FFF6EC" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="116" y="127" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">?</text>
+  <line x1="102" y1="131" x2="96" y2="154" stroke="#5B6B7F" stroke-width="2" marker-end="url(#ad)"/>
+  <line x1="130" y1="131" x2="136" y2="154" stroke="#5B6B7F" stroke-width="2" marker-end="url(#ad)"/>
+  <rect x="83" y="156" width="26" height="20" rx="2" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="96.0" y="170.32" font-size="12" fill="#1F2D3D" text-anchor="middle">A</text>
+  <rect x="123" y="156" width="26" height="20" rx="2" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="136.0" y="170.32" font-size="12" fill="#1F2D3D" text-anchor="middle">B</text>
+  <text xml:space="preserve" x="116" y="202" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">선택</text>
+  <polygon points="188,108 210,122 188,136 166,122" fill="#FFF6EC" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="188" y="127" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">?</text>
+  <line x1="188" y1="136" x2="188" y2="152" stroke="#5B6B7F" stroke-width="2" marker-end="url(#ad)"/>
+  <rect x="170" y="154" width="36" height="22" rx="2" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="188.0" y="169.68" font-size="13" fill="#1F2D3D" text-anchor="middle">A</text>
+  <path d="M206,165 H218 V122 H212" fill="none" stroke="#5B6B7F" stroke-width="1.5" stroke-linecap="round" marker-end="url(#ad)"/>
+  <text xml:space="preserve" x="188" y="202" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">반복</text>
+  <text xml:space="preserve" x="116" y="232" font-size="13" fill="#e03131" text-anchor="middle">GOTO 없음 · 입구 1, 출구 1</text>
+  <rect x="304" y="108" width="72" height="24" rx="3" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="340.0" y="124.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">main()</text>
+  <line x1="340" y1="132" x2="284" y2="150" stroke="#5B6B7F" stroke-width="1.5" marker-end="url(#ad)"/>
+  <rect x="258" y="152" width="52" height="22" rx="3" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="284.0" y="167.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">f1()</text>
+  <line x1="284" y1="174" x2="340" y2="194" stroke="#9BAABD" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="340" y1="132" x2="340" y2="150" stroke="#5B6B7F" stroke-width="1.5" marker-end="url(#ad)"/>
+  <rect x="314" y="152" width="52" height="22" rx="3" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="340.0" y="167.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">f2()</text>
+  <line x1="340" y1="174" x2="340" y2="194" stroke="#9BAABD" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <line x1="340" y1="132" x2="396" y2="150" stroke="#5B6B7F" stroke-width="1.5" marker-end="url(#ad)"/>
+  <rect x="370" y="152" width="52" height="22" rx="3" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="396.0" y="167.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">f3()</text>
+  <line x1="396" y1="174" x2="340" y2="194" stroke="#9BAABD" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <rect x="270" y="194" width="140" height="24" rx="3" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="340.0" y="210.68" font-size="13" fill="#1F2D3D" text-anchor="middle">공유 데이터(전역)</text>
+  <text xml:space="preserve" x="340" y="252" font-size="13" fill="#e03131" text-anchor="middle">데이터와 함수가 따로 놂</text>
+  <rect x="466" y="118" width="88" height="46" rx="8" fill="#ffffff" stroke="#244F83" stroke-width="1.8"/>
+  <text xml:space="preserve" x="510.0" y="137" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">객체 A</text>
+  <text xml:space="preserve" x="510.0" y="155" font-size="12" fill="#1F2D3D" text-anchor="middle">데이터+메소드</text>
+  <rect x="578" y="118" width="88" height="46" rx="8" fill="#ffffff" stroke="#244F83" stroke-width="1.8"/>
+  <text xml:space="preserve" x="622.0" y="137" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">객체 B</text>
+  <text xml:space="preserve" x="622.0" y="155" font-size="12" fill="#1F2D3D" text-anchor="middle">데이터+메소드</text>
+  <rect x="522" y="186" width="88" height="46" rx="8" fill="#ffffff" stroke="#244F83" stroke-width="1.8"/>
+  <text xml:space="preserve" x="566.0" y="205" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">객체 C</text>
+  <text xml:space="preserve" x="566.0" y="223" font-size="12" fill="#1F2D3D" text-anchor="middle">데이터+메소드</text>
+  <line x1="556" y1="141" x2="576" y2="141" stroke="#B77A3E" stroke-width="2" marker-end="url(#ao)" marker-start="url(#ao)"/>
+  <text xml:space="preserve" x="566" y="113" font-size="12" fill="#B77A3E" text-anchor="middle" font-weight="bold">메시지</text>
+  <line x1="512" y1="166" x2="536" y2="184" stroke="#B77A3E" stroke-width="2" marker-end="url(#ao)" marker-start="url(#ao)"/>
+  <line x1="620" y1="166" x2="596" y2="184" stroke="#B77A3E" stroke-width="2" marker-end="url(#ao)" marker-start="url(#ao)"/>
+  <text xml:space="preserve" x="564" y="252" font-size="13" fill="#e03131" text-anchor="middle">데이터+기능을 묶은 객체가 소통</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="680" height="400" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+</defs>
+<text x="340.0" y="26" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">배열을 함수에 넘기면 첫 요소의 주소만 넘어간다</text>
+<rect x="20" y="44" width="640" height="136" fill="none" stroke="#9BAABD" stroke-width="1.4" rx="8"/>
+<text x="36" y="66" font-size="15" fill="#244F83" font-weight="bold">main 함수</text>
+<text x="60" y="146" font-size="16" fill="#1f2d3d" font-weight="bold" font-family="Consolas,'D2Coding',monospace">int a[3]</text>
+<text x="250.0" y="88" font-size="14" fill="#1f2d3d" text-anchor="middle" font-family="Consolas,'D2Coding',monospace">a[0]</text>
+<text x="250.0" y="106" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="Consolas,'D2Coding',monospace">0x100</text>
+<rect x="200" y="116" width="100" height="48" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+<text x="236.1" y="146.48" font-size="16" fill="#9BAABD" font-family="Consolas,'D2Coding',monospace">1</text>
+<line x1="235.1" y1="141.07999999999998" x2="246.208" y2="141.07999999999998" stroke="#9BAABD" stroke-width="1.4"/>
+<text x="254.0" y="146.48" font-size="18" fill="#e03131" font-weight="bold" font-family="Consolas,'D2Coding',monospace">2</text>
+<text x="350.0" y="88" font-size="14" fill="#1f2d3d" text-anchor="middle" font-family="Consolas,'D2Coding',monospace">a[1]</text>
+<text x="350.0" y="106" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="Consolas,'D2Coding',monospace">0x104</text>
+<rect x="300" y="116" width="100" height="48" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+<text x="336.1" y="146.48" font-size="16" fill="#9BAABD" font-family="Consolas,'D2Coding',monospace">2</text>
+<line x1="335.1" y1="141.07999999999998" x2="346.208" y2="141.07999999999998" stroke="#9BAABD" stroke-width="1.4"/>
+<text x="354.0" y="146.48" font-size="18" fill="#e03131" font-weight="bold" font-family="Consolas,'D2Coding',monospace">3</text>
+<text x="450.0" y="88" font-size="14" fill="#1f2d3d" text-anchor="middle" font-family="Consolas,'D2Coding',monospace">a[2]</text>
+<text x="450.0" y="106" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="Consolas,'D2Coding',monospace">0x108</text>
+<rect x="400" y="116" width="100" height="48" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+<text x="436.1" y="146.48" font-size="16" fill="#9BAABD" font-family="Consolas,'D2Coding',monospace">3</text>
+<line x1="435.1" y1="141.07999999999998" x2="446.208" y2="141.07999999999998" stroke="#9BAABD" stroke-width="1.4"/>
+<text x="454.0" y="146.48" font-size="18" fill="#e03131" font-weight="bold" font-family="Consolas,'D2Coding',monospace">4</text>
+<text x="520" y="136" font-size="14" fill="#5B6B7F">add_one 뒤</text>
+<text x="520" y="156" font-size="14" fill="#e03131" font-weight="bold" font-family="Consolas,'D2Coding',monospace">1 2 3 → 2 3 4</text>
+<text x="330" y="206" font-size="15" fill="#244F83" font-weight="bold" font-family="Consolas,'D2Coding',monospace">add_one(a, 3);</text>
+<text x="480" y="206" font-size="14" fill="#5B6B7F">a의 값(0x100)만 복사</text>
+<rect x="20" y="222" width="640" height="116" fill="none" stroke="#9BAABD" stroke-width="1.4" rx="8"/>
+<text x="36" y="244" font-size="15" fill="#244F83" font-weight="bold">add_one 함수</text>
+<text x="256" y="244" font-size="14" fill="#1f2d3d"><tspan font-family="Consolas,'D2Coding',monospace">arr[i]++</tspan>가 원래 배열 a를 바꾼다</text>
+<rect x="200" y="278" width="110" height="44" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.4"/>
+<text x="255.0" y="305.76" font-size="16" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="Consolas,'D2Coding',monospace">0x100</text>
+<text x="322" y="296" font-size="14" fill="#1f2d3d" font-weight="bold" font-family="Consolas,'D2Coding',monospace">int arr[]</text>
+<text x="322" y="316" font-size="14" fill="#1f2d3d" font-weight="bold" font-family="Consolas,'D2Coding',monospace">= int *arr</text>
+<path d="M224,278 C224,240 224,200 224,170" fill="none" stroke="#B77A3E" stroke-width="2.6" marker-end="url(#ao)"/>
+<text x="234" y="196" font-size="14" fill="#B77A3E" font-weight="bold">가리킴</text>
+<text x="470" y="270" font-size="14" fill="#1f2d3d" font-weight="bold" font-family="Consolas,'D2Coding',monospace">int n</text>
+<rect x="470" y="278" width="70" height="44" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.4"/>
+<text x="505.0" y="306.48" font-size="18" fill="#1f2d3d" text-anchor="middle" font-weight="bold" font-family="Consolas,'D2Coding',monospace">3</text>
+<rect x="20" y="348" width="640" height="46" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1" rx="6"/>
+<text x="36" y="368" font-size="14" fill="#1f2d3d"><tspan font-family="Consolas,'D2Coding',monospace">sizeof(arr)</tspan> = 8(포인터 크기) → 배열 길이를 모르므로 n을 따로 넘긴다</text>
+<text x="36" y="388" font-size="14" fill="#1f2d3d"><tspan font-family="Consolas,'D2Coding',monospace">total(a, 3)</tspan> = 2 + 3 + 4 = 9</text>
+</svg>

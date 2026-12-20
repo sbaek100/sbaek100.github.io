@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 316" width="680" height="316" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">자기 참조 구조체: next 칸에 다음 노드의 주소를 담아 줄줄이 잇는다</text>
+  <text xml:space="preserve" x="340" y="58" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">struct node { int data; struct node *next; };</text>
+  <rect x="20" y="82" width="168" height="124" rx="6" fill="#FBFCFD" stroke="#244F83" stroke-width="2"/>
+  <path d="M20,103 V88 Q20,82 26,82 H143.8 V103 Z" fill="#DCE6F3" stroke="#244F83" stroke-width="1"/>
+  <text xml:space="preserve" x="81.9" y="97.5" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">struct node n1</text>
+  <rect x="30" y="134" width="64" height="42" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="62" y="161.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">10</text>
+  <text xml:space="preserve" x="62" y="127" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x100</text>
+  <text xml:space="preserve" x="62" y="195" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">data</text>
+  <rect x="94" y="134" width="84" height="42" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="136" y="160.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0x200</text>
+  <text xml:space="preserve" x="136" y="195" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">next</text>
+  <path d="M178,155 C205,155 220,150 228,150" fill="none" stroke="#B77A3E" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/>
+  <rect x="232" y="82" width="168" height="124" rx="6" fill="#FBFCFD" stroke="#244F83" stroke-width="2"/>
+  <path d="M232,103 V88 Q232,82 238,82 H355.8 V103 Z" fill="#DCE6F3" stroke="#244F83" stroke-width="1"/>
+  <text xml:space="preserve" x="293.9" y="97.5" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">struct node n2</text>
+  <rect x="242" y="134" width="64" height="42" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="274" y="161.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">20</text>
+  <text xml:space="preserve" x="274" y="127" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x200</text>
+  <text xml:space="preserve" x="274" y="195" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">data</text>
+  <rect x="306" y="134" width="84" height="42" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="348" y="160.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0x300</text>
+  <text xml:space="preserve" x="348" y="195" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">next</text>
+  <path d="M390,155 C417,155 432,150 440,150" fill="none" stroke="#B77A3E" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/>
+  <rect x="444" y="82" width="168" height="124" rx="6" fill="#FBFCFD" stroke="#244F83" stroke-width="2"/>
+  <path d="M444,103 V88 Q444,82 450,82 H567.8 V103 Z" fill="#DCE6F3" stroke="#244F83" stroke-width="1"/>
+  <text xml:space="preserve" x="505.9" y="97.5" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">struct node n3</text>
+  <rect x="454" y="134" width="64" height="42" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="486" y="161.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">30</text>
+  <text xml:space="preserve" x="486" y="127" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x300</text>
+  <text xml:space="preserve" x="486" y="195" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">data</text>
+  <rect x="451" y="131" width="70" height="48" rx="0" fill="none" stroke="#e03131" stroke-width="3"/>
+  <rect x="518" y="134" width="84" height="42" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="560" y="160.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">NULL</text>
+  <text xml:space="preserve" x="560" y="195" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">next</text>
+  <line x1="602" y1="155" x2="642" y2="155" stroke="#1F2D3D" stroke-width="2"/>
+  <line x1="642" y1="155" x2="642" y2="169" stroke="#1F2D3D" stroke-width="2"/>
+  <line x1="629" y1="169" x2="655" y2="169" stroke="#1F2D3D" stroke-width="2"/>
+  <line x1="634" y1="174" x2="650" y2="174" stroke="#1F2D3D" stroke-width="2"/>
+  <line x1="638.5" y1="179" x2="645.5" y2="179" stroke="#1F2D3D" stroke-width="2"/>
+  <text xml:space="preserve" x="642" y="224" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">NULL = 끝</text>
+  <text xml:space="preserve" x="340" y="246" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">n1.next-&gt;next-&gt;data = 30</text>
+  <text xml:space="preserve" x="340" y="270" font-size="14" fill="#e03131" text-anchor="middle">n1에서 next 화살표를 두 번 따라가면(n1 → n2 → n3) n3의 data</text>
+  <text xml:space="preserve" x="340" y="300" font-size="14" fill="#5B6B7F" text-anchor="middle">주소는 예시.  주황 칸(next) = 다음 노드의 주소,  마지막 노드의 next는 NULL</text>
+</svg>

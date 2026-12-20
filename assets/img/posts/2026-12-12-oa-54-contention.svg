@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 250" width="680" height="250" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">경쟁(Contention) 방식 — 먼저 요청한 쪽이 송신 권한</text>
+<rect x="10" y="46" width="324" height="192" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<rect x="346" y="46" width="324" height="192" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="172" y="70" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">먼저 요청한 A가 회선을 차지</text>
+<g transform="translate(60,120) scale(0.75)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g><text x="60" y="151.75" font-size="13" fill="#1f2933" text-anchor="middle">A</text>
+<g transform="translate(60,196) scale(0.75)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g><text x="60" y="227.75" font-size="13" fill="#1f2933" text-anchor="middle">B</text>
+<g transform="translate(290,158) scale(0.75)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g><text x="290" y="189.75" font-size="13" fill="#1f2933" text-anchor="middle">상대 장치</text>
+<line x1="90" y1="120" x2="256" y2="154" stroke="#244F83" stroke-width="3" marker-end="url(#m-blue)"/>
+<text x="176" y="120" font-size="12" fill="#244F83" text-anchor="middle">먼저 요청 → 전송</text>
+<line x1="90" y1="194" x2="256" y2="166" stroke="#9BAABD" stroke-width="1.6" stroke-dasharray="4,3"/>
+<text x="150" y="208" font-size="12" fill="#5B6B7F" text-anchor="middle">전송이 끝날 때까지 대기</text>
+<text x="508" y="70" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">동시에 보내면 충돌</text>
+<g transform="translate(396,120) scale(0.75)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g><text x="396" y="151.75" font-size="13" fill="#1f2933" text-anchor="middle">A</text>
+<g transform="translate(396,196) scale(0.75)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g><text x="396" y="227.75" font-size="13" fill="#1f2933" text-anchor="middle">B</text>
+<g transform="translate(626,158) scale(0.75)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g><text x="626" y="189.75" font-size="13" fill="#1f2933" text-anchor="middle">상대 장치</text>
+<line x1="426" y1="122" x2="500" y2="152" stroke="#244F83" stroke-width="2.4"/>
+<line x1="426" y1="194" x2="500" y2="164" stroke="#B77A3E" stroke-width="2.4"/>
+<polygon points="534.0,158.0 523.4,161.1 528.7,170.7 519.1,165.4 516.0,176.0 512.9,165.4 503.3,170.7 508.6,161.1 498.0,158.0 508.6,154.9 503.3,145.3 512.9,150.6 516.0,140.0 519.1,150.6 528.7,145.3 523.4,154.9" fill="#e03131"/>
+<text x="516" y="198" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">충돌!</text>
+<text x="508" y="226" font-size="12" fill="#5B6B7F" text-anchor="middle">예: ALOHA, LAN의 CSMA/CD</text>
+</svg>

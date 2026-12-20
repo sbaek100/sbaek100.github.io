@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 310" width="620" height="310" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+  </defs>
+  <text x="310" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#244F83">재귀 호출 fact(4): 내려가며 호출, 올라오며 계산</text>
+
+  <g fill="#EAF1FB" stroke="#244F83" stroke-width="1.5">
+    <rect x="30" y="52" width="220" height="34" rx="4"/>
+    <rect x="75" y="107" width="220" height="34" rx="4"/>
+    <rect x="120" y="162" width="220" height="34" rx="4"/>
+  </g>
+  <rect x="165" y="217" width="220" height="34" rx="4" fill="#244F83"/>
+  <g font-family="Consolas,'Courier New',monospace" font-size="14" fill="#1f2d3d">
+    <text x="44" y="74">fact(4) = 4 * fact(3)</text>
+    <text x="89" y="129">fact(3) = 3 * fact(2)</text>
+    <text x="134" y="184">fact(2) = 2 * fact(1)</text>
+    <text x="179" y="239" fill="#ffffff" font-weight="bold">fact(1) = 1</text>
+  </g>
+  <text x="290" y="239" font-size="13" fill="#ffffff">기저 조건</text>
+
+  <g fill="none" stroke="#244F83" stroke-width="1.8">
+    <path d="M50,86 V124 H73" marker-end="url(#b)"/>
+    <path d="M95,141 V179 H118" marker-end="url(#b)"/>
+    <path d="M140,196 V234 H163" marker-end="url(#b)"/>
+  </g>
+  <text x="20" y="160" font-size="13" font-weight="bold" fill="#244F83">호출</text>
+
+  <g font-family="Consolas,'Courier New',monospace" font-size="15" text-anchor="end">
+    <text x="530" y="74" font-weight="bold" fill="#e03131">4 * 6 = 24</text>
+    <text x="530" y="129" fill="#B77A3E">3 * 2 = 6</text>
+    <text x="530" y="184" fill="#B77A3E">2 * 1 = 2</text>
+    <text x="530" y="239" fill="#B77A3E">1</text>
+  </g>
+  <g fill="none" stroke="#B77A3E" stroke-width="1.8">
+    <line x1="560" y1="228" x2="560" y2="200" marker-end="url(#o)"/>
+    <line x1="560" y1="173" x2="560" y2="145" marker-end="url(#o)"/>
+    <line x1="560" y1="118" x2="560" y2="90" marker-end="url(#o)"/>
+  </g>
+  <text x="572" y="160" font-size="13" font-weight="bold" fill="#B77A3E">복귀</text>
+  <line x1="390" y1="234" x2="512" y2="234" stroke="#9BAABD" stroke-dasharray="3 3"/>
+
+  <text x="310" y="285" text-anchor="middle" font-size="13" fill="#5B6B7F">호출할 때마다 새 활성화 레코드가 스택에 쌓이고, 나중에 호출된 것부터 먼저 끝난다(LIFO)</text>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 290" width="680" height="290" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker></defs>
+<text x="30" y="26" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold">처음 상태</text>
+<rect x="30" y="36" width="60" height="40" fill="#5B6B7F" stroke="#244F83" stroke-width="1.4"/>
+<text x="60.0" y="61" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">OS</text>
+<rect x="90" y="36" width="70" height="40" fill="#C9DAF0" stroke="#244F83" stroke-width="1.4"/>
+<text x="125.0" y="61" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">A</text>
+<rect x="160" y="36" width="90" height="40" fill="#ffffff" stroke="#e03131" stroke-width="1.4" stroke-dasharray="5 3"/>
+<text x="205.0" y="61" font-size="14" fill="#e03131" text-anchor="middle">빈 공간 10K</text>
+<rect x="250" y="36" width="70" height="40" fill="#C9DAF0" stroke="#244F83" stroke-width="1.4"/>
+<text x="285.0" y="61" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">B</text>
+<rect x="320" y="36" width="120" height="40" fill="#ffffff" stroke="#e03131" stroke-width="1.4" stroke-dasharray="5 3"/>
+<text x="380.0" y="61" font-size="14" fill="#e03131" text-anchor="middle">빈 공간 20K</text>
+<rect x="440" y="36" width="70" height="40" fill="#C9DAF0" stroke="#244F83" stroke-width="1.4"/>
+<text x="475.0" y="61" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">C</text>
+<rect x="510" y="36" width="100" height="40" fill="#ffffff" stroke="#e03131" stroke-width="1.4" stroke-dasharray="5 3"/>
+<text x="560.0" y="61" font-size="14" fill="#e03131" text-anchor="middle">빈 공간 15K</text>
+<text x="30" y="118" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold">통합(Coalescing) — B가 끝나면 이웃한 빈 공간을 하나로</text>
+<rect x="30" y="128" width="60" height="40" fill="#5B6B7F" stroke="#244F83" stroke-width="1.4"/>
+<text x="60.0" y="153" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">OS</text>
+<rect x="90" y="128" width="70" height="40" fill="#C9DAF0" stroke="#244F83" stroke-width="1.4"/>
+<text x="125.0" y="153" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">A</text>
+<rect x="160" y="128" width="280" height="40" fill="#ffffff" stroke="#e03131" stroke-width="1.4" stroke-dasharray="5 3"/>
+<text x="300.0" y="153" font-size="14" fill="#e03131" text-anchor="middle">빈 공간 10K + B + 20K</text>
+<rect x="440" y="128" width="70" height="40" fill="#C9DAF0" stroke="#244F83" stroke-width="1.4"/>
+<text x="475.0" y="153" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">C</text>
+<rect x="510" y="128" width="100" height="40" fill="#ffffff" stroke="#e03131" stroke-width="1.4" stroke-dasharray="5 3"/>
+<text x="560.0" y="153" font-size="14" fill="#e03131" text-anchor="middle">빈 공간 15K</text>
+<text x="30" y="210" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold">압축(Compaction) — 흩어진 빈 공간을 한쪽으로 모음</text>
+<rect x="30" y="220" width="60" height="40" fill="#5B6B7F" stroke="#244F83" stroke-width="1.4"/>
+<text x="60.0" y="245" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">OS</text>
+<rect x="90" y="220" width="70" height="40" fill="#C9DAF0" stroke="#244F83" stroke-width="1.4"/>
+<text x="125.0" y="245" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">A</text>
+<rect x="160" y="220" width="70" height="40" fill="#C9DAF0" stroke="#244F83" stroke-width="1.4"/>
+<text x="195.0" y="245" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">B</text>
+<rect x="230" y="220" width="70" height="40" fill="#C9DAF0" stroke="#244F83" stroke-width="1.4"/>
+<text x="265.0" y="245" font-size="14" fill="#222" text-anchor="middle" font-weight="bold">C</text>
+<rect x="300" y="220" width="310" height="40" fill="#ffffff" stroke="#e03131" stroke-width="1.4" stroke-dasharray="5 3"/>
+<text x="455.0" y="245" font-size="14" fill="#e03131" text-anchor="middle">빈 공간 45K</text>
+<text x="30" y="282" font-size="12" fill="#5B6B7F" text-anchor="start">점선 상자: 빈 공간</text>
+</svg>

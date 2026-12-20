@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" width="680" height="320" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">IGMP: 멀티캐스트 그룹에 가입한 호스트에게만 전달</text>
+<g transform="translate(70,166) scale(1)"><rect x="-16" y="-24" width="32" height="48" rx="3" fill="#244F83"/><rect x="-11" y="-17" width="22" height="6" rx="1" fill="#ffffff" opacity="0.9"/><circle cx="7" cy="-14" r="1.6" fill="#B77A3E"/><rect x="-11" y="-7" width="22" height="6" rx="1" fill="#ffffff" opacity="0.9"/><circle cx="7" cy="-4" r="1.6" fill="#B77A3E"/><rect x="-11" y="3" width="22" height="6" rx="1" fill="#ffffff" opacity="0.9"/><circle cx="7" cy="6" r="1.6" fill="#B77A3E"/><circle cx="0" cy="16" r="2.4" fill="#EAF1FB"/></g><text x="70" y="206" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">송신 호스트</text><text x="70" y="222" font-size="13" fill="#5B6B7F" text-anchor="middle">(시작지 1개)</text>
+<g transform="translate(250,166) scale(1)"><circle cx="0" cy="0" r="22" fill="#244F83"/><line x1="-3" y1="-3" x2="-9.26" y2="-9.26" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M-13.5,-13.5 L-6.63,-11.89 L-11.89,-6.63 Z" fill="#ffffff"/><line x1="3" y1="3" x2="9.26" y2="9.26" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M13.5,13.5 L6.63,11.89 L11.89,6.63 Z" fill="#ffffff"/><line x1="-13.5" y1="13.5" x2="-7.74" y2="7.74" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M-3.5,3.5 L-5.11,10.37 L-10.37,5.11 Z" fill="#ffffff"/><line x1="13.5" y1="-13.5" x2="7.74" y2="-7.74" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M3.5,-3.5 L5.11,-10.37 L10.37,-5.11 Z" fill="#ffffff"/></g><text x="250" y="204" font-size="13" fill="#1f2933" text-anchor="middle">라우터</text>
+<line x1="88" y1="166" x2="226" y2="166" stroke="#244F83" stroke-width="3"/>
+<line x1="272" y1="166" x2="444" y2="70" stroke="#244F83" stroke-width="2.6"/>
+<g transform="translate(470,70) scale(0.8)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="498" y="68" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold">호스트 1</text>
+<text x="498" y="86" font-size="12" fill="#244F83" text-anchor="start">그룹 회원(가입)</text>
+<line x1="272" y1="166" x2="444" y2="136" stroke="#244F83" stroke-width="2.6"/>
+<g transform="translate(470,136) scale(0.8)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="498" y="134" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold">호스트 2</text>
+<text x="498" y="152" font-size="12" fill="#244F83" text-anchor="start">그룹 회원(가입)</text>
+<line x1="272" y1="166" x2="444" y2="202" stroke="#9BAABD" stroke-width="1.6" stroke-dasharray="5,4"/>
+<g transform="translate(470,202) scale(0.8)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="498" y="200" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold">호스트 3</text>
+<text x="498" y="218" font-size="12" fill="#5B6B7F" text-anchor="start">비회원 → 받지 않음</text>
+<line x1="272" y1="166" x2="444" y2="268" stroke="#244F83" stroke-width="2.6"/>
+<g transform="translate(470,268) scale(0.8)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="498" y="266" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold">호스트 4</text>
+<text x="498" y="284" font-size="12" fill="#244F83" text-anchor="start">그룹 회원(가입)</text>
+<text x="150" y="154" font-size="12" fill="#5B6B7F" text-anchor="middle">그룹 주소</text>
+<text x="150" y="186" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">224.1.1.1</text>
+<rect x="110" y="232" width="246" height="66" rx="6" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="233" y="254.68" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">IGMP가 하는 일</text>
+<text x="233" y="274.32" font-size="12" fill="#1f2933" text-anchor="middle">호스트 → 라우터: 가입·탈퇴 알림</text>
+<text x="233" y="292.32" font-size="12" fill="#1f2933" text-anchor="middle">라우터 → 호스트: 회원 있나 주기 질의</text>
+<text x="340" y="312" font-size="1" fill="#1f2933" text-anchor="middle"></text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" width="640" height="260" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="320" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">자동 필터: 매출 ≥ 500인 행만 보이고 나머지 행은 숨겨진다</text>
+  <rect x="30" y="54" width="34" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="64" y="54" width="80" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="104" y="72.04" font-size="13" fill="#5B6B7F" text-anchor="middle">A</text>
+  <rect x="144" y="54" width="80" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="184" y="72.04" font-size="13" fill="#5B6B7F" text-anchor="middle">B</text>
+  <rect x="224" y="54" width="90" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="269" y="72.04" font-size="13" fill="#5B6B7F" text-anchor="middle">C</text>
+  <rect x="30" y="80" width="34" height="32" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="47" y="101.04" font-size="13" fill="#5B6B7F" text-anchor="middle">1</text>
+  <rect x="64" y="80" width="80" height="32" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="104" y="101.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">이름</text>
+  <rect x="144" y="80" width="80" height="32" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="184" y="101.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">부서</text>
+  <rect x="224" y="80" width="90" height="32" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="269" y="101.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">매출 ▼</text>
+  <rect x="30" y="112" width="34" height="32" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="47" y="133.04" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">2</text>
+  <rect x="64" y="112" width="80" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="104" y="133.04" font-size="14" fill="#1F2D3D" text-anchor="middle">Kim</text>
+  <rect x="144" y="112" width="80" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="184" y="133.04" font-size="14" fill="#1F2D3D" text-anchor="middle">영업</text>
+  <rect x="224" y="112" width="90" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="269" y="133.04" font-size="14" fill="#1F2D3D" text-anchor="middle">500</text>
+  <rect x="30" y="144" width="34" height="32" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="47" y="165.04" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">4</text>
+  <rect x="64" y="144" width="80" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="104" y="165.04" font-size="14" fill="#1F2D3D" text-anchor="middle">Park</text>
+  <rect x="144" y="144" width="80" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="184" y="165.04" font-size="14" fill="#1F2D3D" text-anchor="middle">영업</text>
+  <rect x="224" y="144" width="90" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="269" y="165.04" font-size="14" fill="#1F2D3D" text-anchor="middle">700</text>
+  <rect x="30" y="176" width="34" height="32" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="47" y="197.04" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">6</text>
+  <rect x="64" y="176" width="80" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="104" y="197.04" font-size="14" fill="#1F2D3D" text-anchor="middle">Jung</text>
+  <rect x="144" y="176" width="80" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="184" y="197.04" font-size="14" fill="#1F2D3D" text-anchor="middle">영업</text>
+  <rect x="224" y="176" width="90" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="269" y="197.04" font-size="14" fill="#1F2D3D" text-anchor="middle">600</text>
+  <rect x="224" y="80" width="90" height="32" fill="none" stroke="#244F83" stroke-width="2.4"/>
+  <text xml:space="preserve" x="330" y="90" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">행 번호 2 → 4 → 6 (파란색)</text>
+  <text xml:space="preserve" x="330" y="114" font-size="14" fill="#1F2D3D" text-anchor="start">3행 Lee(300), 5행 Choi(400)는 숨김</text>
+  <text xml:space="preserve" x="330" y="138" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold">→ 지워진 것이 아니다</text>
+  <text xml:space="preserve" x="330" y="178" font-size="13" fill="#5B6B7F" text-anchor="start">여러 열에 조건을 걸면 항상 AND</text>
+  <text xml:space="preserve" x="330" y="200" font-size="13" fill="#5B6B7F" text-anchor="start">결과는 원래 자리에서만 표시</text>
+  <text xml:space="preserve" x="30" y="240" font-size="12" fill="#5B6B7F" text-anchor="start">[데이터] → [필터] (Ctrl + Shift + L) → 매출 ▼ → [숫자 필터] → [크거나 같음] 500</text>
+</svg>

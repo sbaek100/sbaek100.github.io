@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 262" width="680" height="262" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">단위 신호 하나에 싣는 비트 수 = 상태(위상) 수가 2ⁿ</text>
+<rect x="10" y="46" width="156" height="204" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="88" y="68" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">모노비트</text>
+<circle cx="88" cy="140" r="38" fill="none" stroke="#9BAABD" stroke-width="1"/>
+<line x1="42" y1="140" x2="134" y2="140" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="88" y1="94" x2="88" y2="186" stroke="#9BAABD" stroke-width="0.8"/>
+<circle cx="126" cy="140" r="4" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<text x="142" y="144.32" font-size="12" fill="#1f2933" text-anchor="middle">0</text>
+<circle cx="50" cy="140" r="4" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<text x="34" y="144.32" font-size="12" fill="#1f2933" text-anchor="middle">1</text>
+<text x="88" y="214" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">2위상 → 1비트</text>
+<text x="88" y="236" font-size="13" fill="#1f2933" text-anchor="middle">bps = 1 × baud</text>
+<rect x="176" y="46" width="156" height="204" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="254" y="68" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">디비트</text>
+<circle cx="254" cy="140" r="38" fill="none" stroke="#9BAABD" stroke-width="1"/>
+<line x1="208" y1="140" x2="300" y2="140" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="254" y1="94" x2="254" y2="186" stroke="#9BAABD" stroke-width="0.8"/>
+<circle cx="292" cy="140" r="4" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<text x="308" y="144.32" font-size="12" fill="#1f2933" text-anchor="middle">00</text>
+<circle cx="254" cy="102" r="4" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<text x="254" y="90.32" font-size="12" fill="#1f2933" text-anchor="middle">01</text>
+<circle cx="216" cy="140" r="4" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<text x="200" y="144.32" font-size="12" fill="#1f2933" text-anchor="middle">11</text>
+<circle cx="254" cy="178" r="4" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<text x="254" y="198.32" font-size="12" fill="#1f2933" text-anchor="middle">10</text>
+<text x="254" y="214" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">4위상 → 2비트</text>
+<text x="254" y="236" font-size="13" fill="#1f2933" text-anchor="middle">bps = 2 × baud</text>
+<rect x="342" y="46" width="156" height="204" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="420" y="68" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">트리비트</text>
+<circle cx="420" cy="140" r="38" fill="none" stroke="#9BAABD" stroke-width="1"/>
+<line x1="374" y1="140" x2="466" y2="140" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="420" y1="94" x2="420" y2="186" stroke="#9BAABD" stroke-width="0.8"/>
+<circle cx="458" cy="140" r="4" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<text x="474" y="143.96" font-size="11" fill="#1f2933" text-anchor="middle">000</text>
+<circle cx="446.87" cy="113.13" r="4" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<text x="458.18" y="105.78" font-size="11" fill="#1f2933" text-anchor="middle">001</text>
+<circle cx="420" cy="102" r="4" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<text x="420" y="89.96" font-size="11" fill="#1f2933" text-anchor="middle">011</text>
+<circle cx="393.13" cy="113.13" r="4" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<text x="381.82" y="105.78" font-size="11" fill="#1f2933" text-anchor="middle">010</text>
+<circle cx="382" cy="140" r="4" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<text x="366" y="143.96" font-size="11" fill="#1f2933" text-anchor="middle">110</text>
+<circle cx="393.13" cy="166.87" r="4" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<text x="381.82" y="182.14" font-size="11" fill="#1f2933" text-anchor="middle">111</text>
+<circle cx="420" cy="178" r="4" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<text x="420" y="197.96" font-size="11" fill="#1f2933" text-anchor="middle">101</text>
+<circle cx="446.87" cy="166.87" r="4" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<text x="458.18" y="182.14" font-size="11" fill="#1f2933" text-anchor="middle">100</text>
+<text x="420" y="214" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">8위상 → 3비트</text>
+<text x="420" y="236" font-size="13" fill="#1f2933" text-anchor="middle">bps = 3 × baud</text>
+<rect x="508" y="46" width="156" height="204" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="586" y="68" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">쿼드비트</text>
+<circle cx="586" cy="140" r="38" fill="none" stroke="#9BAABD" stroke-width="1"/>
+<line x1="540" y1="140" x2="632" y2="140" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="586" y1="94" x2="586" y2="186" stroke="#9BAABD" stroke-width="0.8"/>
+<circle cx="624" cy="140" r="3.2" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<circle cx="621.11" cy="125.46" r="3.2" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<circle cx="612.87" cy="113.13" r="3.2" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<circle cx="600.54" cy="104.89" r="3.2" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<circle cx="586" cy="102" r="3.2" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<circle cx="571.46" cy="104.89" r="3.2" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<circle cx="559.13" cy="113.13" r="3.2" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<circle cx="550.89" cy="125.46" r="3.2" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<circle cx="548" cy="140" r="3.2" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<circle cx="550.89" cy="154.54" r="3.2" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<circle cx="559.13" cy="166.87" r="3.2" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<circle cx="571.46" cy="175.11" r="3.2" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<circle cx="586" cy="178" r="3.2" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<circle cx="600.54" cy="175.11" r="3.2" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<circle cx="612.87" cy="166.87" r="3.2" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<circle cx="621.11" cy="154.54" r="3.2" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+<text x="586" y="214" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">16위상 → 4비트</text>
+<text x="586" y="236" font-size="13" fill="#1f2933" text-anchor="middle">bps = 4 × baud</text>
+</svg>

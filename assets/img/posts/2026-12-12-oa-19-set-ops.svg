@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 220" width="660" height="220" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="115" y="24" font-size="15" font-weight="bold" fill="#244F83" text-anchor="middle">합집합 R ∪ S</text>
+<defs><clipPath id="c115L"><circle cx="83" cy="110" r="62"/></clipPath><clipPath id="c115R"><circle cx="147" cy="110" r="62"/></clipPath></defs>
+<circle cx="83" cy="110" r="62" fill="#F6E7D7"/><circle cx="147" cy="110" r="62" fill="#F6E7D7"/>
+<circle cx="83" cy="110" r="62" fill="none" stroke="#244F83" stroke-width="1.8"/><circle cx="147" cy="110" r="62" fill="none" stroke="#244F83" stroke-width="1.8"/>
+<text x="21" y="60" font-size="14" font-weight="bold" fill="#244F83" text-anchor="middle">R</text><text x="209" y="60" font-size="14" font-weight="bold" fill="#244F83" text-anchor="middle">S</text>
+<text x="53" y="104" font-size="12" fill="#222" text-anchor="middle" font-weight="bold">s101</text>
+<text x="53" y="126" font-size="12" fill="#222" text-anchor="middle" font-weight="bold">s103</text>
+<text x="115" y="115" font-size="12" fill="#222" text-anchor="middle" font-weight="bold">s102</text>
+<text x="177" y="115" font-size="12" fill="#222" text-anchor="middle" font-weight="bold">s104</text>
+<text x="115" y="200" font-size="13" fill="#e03131" text-anchor="middle">s101, s102, s103, s104 → 4개</text>
+<text x="330" y="24" font-size="15" font-weight="bold" fill="#244F83" text-anchor="middle">교집합 R ∩ S</text>
+<defs><clipPath id="c330L"><circle cx="298" cy="110" r="62"/></clipPath><clipPath id="c330R"><circle cx="362" cy="110" r="62"/></clipPath></defs>
+<circle cx="362" cy="110" r="62" fill="#F6E7D7" clip-path="url(#c330L)"/>
+<circle cx="298" cy="110" r="62" fill="none" stroke="#244F83" stroke-width="1.8"/><circle cx="362" cy="110" r="62" fill="none" stroke="#244F83" stroke-width="1.8"/>
+<text x="236" y="60" font-size="14" font-weight="bold" fill="#244F83" text-anchor="middle">R</text><text x="424" y="60" font-size="14" font-weight="bold" fill="#244F83" text-anchor="middle">S</text>
+<text x="268" y="104" font-size="12" fill="#B8C2CE" text-anchor="middle" >s101</text>
+<text x="268" y="126" font-size="12" fill="#B8C2CE" text-anchor="middle" >s103</text>
+<text x="330" y="115" font-size="12" fill="#222" text-anchor="middle" font-weight="bold">s102</text>
+<text x="392" y="115" font-size="12" fill="#B8C2CE" text-anchor="middle" >s104</text>
+<text x="330" y="200" font-size="13" fill="#e03131" text-anchor="middle">s102 → 1개</text>
+<text x="545" y="24" font-size="15" font-weight="bold" fill="#244F83" text-anchor="middle">차집합 R − S</text>
+<defs><clipPath id="c545L"><circle cx="513" cy="110" r="62"/></clipPath><clipPath id="c545R"><circle cx="577" cy="110" r="62"/></clipPath></defs>
+<circle cx="513" cy="110" r="62" fill="#F6E7D7"/><circle cx="577" cy="110" r="62" fill="#ffffff" />
+<circle cx="513" cy="110" r="62" fill="none" stroke="#244F83" stroke-width="1.8"/><circle cx="577" cy="110" r="62" fill="none" stroke="#244F83" stroke-width="1.8"/>
+<text x="451" y="60" font-size="14" font-weight="bold" fill="#244F83" text-anchor="middle">R</text><text x="639" y="60" font-size="14" font-weight="bold" fill="#244F83" text-anchor="middle">S</text>
+<text x="483" y="104" font-size="12" fill="#222" text-anchor="middle" font-weight="bold">s101</text>
+<text x="483" y="126" font-size="12" fill="#222" text-anchor="middle" font-weight="bold">s103</text>
+<text x="545" y="115" font-size="12" fill="#B8C2CE" text-anchor="middle" >s102</text>
+<text x="607" y="115" font-size="12" fill="#B8C2CE" text-anchor="middle" >s104</text>
+<text x="545" y="200" font-size="13" fill="#e03131" text-anchor="middle">s101, s103 → 2개</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 350" width="660" height="350" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="330.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">추상 클래스 Shape: area()는 자식이 반드시 구현한다</text>
+  <rect x="220" y="48" width="220" height="100" rx="4" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.5"/>
+  <rect x="220" y="48" width="220" height="44" rx="4" fill="#244F83" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="330.0" y="65" font-size="12" fill="#ffffff" text-anchor="middle">«abstract»</text>
+  <text xml:space="preserve" x="330.0" y="84" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace" font-style="italic">Shape</text>
+  <line x1="220" y1="100" x2="440" y2="100" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="230" y="119.0" font-size="14" fill="#e03131" text-anchor="start" font-family="'Consolas','D2Coding',monospace" font-style="italic">abstract int area();</text>
+  <text xml:space="preserve" x="230" y="139.0" font-size="14" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">void print()</text>
+  <text xml:space="preserve" x="452" y="76" font-size="13" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">new Shape() ✕</text>
+  <text xml:space="preserve" x="452" y="96" font-size="12" fill="#5B6B7F" text-anchor="start">몸체 없는 메소드가 있음</text>
+  <rect x="60" y="196" width="200" height="84" rx="4" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.5"/>
+  <rect x="60" y="196" width="200" height="28" rx="4" fill="#244F83" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="160.0" y="215" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">Rect</text>
+  <line x1="60" y1="252" x2="260" y2="252" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="70" y="243.0" font-size="14" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">int w, h</text>
+  <text xml:space="preserve" x="70" y="271.0" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int area() → w * h</text>
+  <rect x="400" y="196" width="200" height="84" rx="4" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.5"/>
+  <rect x="400" y="196" width="200" height="28" rx="4" fill="#244F83" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="500.0" y="215" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">Tri</text>
+  <line x1="400" y1="252" x2="600" y2="252" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="410" y="243.0" font-size="14" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">int b, h</text>
+  <text xml:space="preserve" x="410" y="271.0" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int area() → b * h / 2</text>
+  <line x1="160" y1="196" x2="300" y2="146" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#tri)"/>
+  <line x1="500" y1="196" x2="360" y2="146" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#tri)"/>
+  <text xml:space="preserve" x="330" y="308" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">Shape[] list = { new Rect(3, 4), new Tri(5, 3) };</text>
+  <text xml:space="preserve" x="160" y="336" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">print() → area=12</text>
+  <text xml:space="preserve" x="500" y="336" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">print() → area=7 (15/2)</text>
+</svg>

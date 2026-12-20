@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">성적 처리 프로그램의 네 가지 설계(예시)</text>
+  <rect x="12" y="46" width="155" height="240" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="20" y="54" width="139" height="30" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="89.5" y="74.04" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">자료 설계</text>
+  <rect x="179" y="46" width="155" height="240" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="187" y="54" width="139" height="30" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="256.5" y="74.04" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">구조 설계</text>
+  <rect x="346" y="46" width="155" height="240" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="354" y="54" width="139" height="30" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="423.5" y="74.04" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">인터페이스 설계</text>
+  <rect x="513" y="46" width="155" height="240" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="521" y="54" width="139" height="30" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="590.5" y="74.04" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">절차 설계</text>
+  <text xml:space="preserve" x="89.5" y="108" font-size="12" fill="#5B6B7F" text-anchor="middle">학생 한 명 = 묶음</text>
+  <rect x="24" y="116" width="44" height="28" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="46" y="134.32" font-size="12" fill="#1F2D3D" text-anchor="middle">학번</text>
+  <rect x="68" y="116" width="44" height="28" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="90" y="134.32" font-size="12" fill="#1F2D3D" text-anchor="middle">이름</text>
+  <rect x="112" y="116" width="44" height="28" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="134" y="134.32" font-size="12" fill="#1F2D3D" text-anchor="middle">점수</text>
+  <text xml:space="preserve" x="89.5" y="168" font-size="12" fill="#5B6B7F" text-anchor="middle">전체 = 배열</text>
+  <rect x="24" y="176" width="44" height="24" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="68" y="176" width="44" height="24" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="112" y="176" width="44" height="24" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="18" y="193" font-size="11" fill="#5B6B7F" text-anchor="end">0</text>
+  <rect x="24" y="200" width="44" height="24" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="68" y="200" width="44" height="24" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="112" y="200" width="44" height="24" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="18" y="217" font-size="11" fill="#5B6B7F" text-anchor="end">1</text>
+  <rect x="24" y="224" width="44" height="24" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="68" y="224" width="44" height="24" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="112" y="224" width="44" height="24" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="18" y="241" font-size="11" fill="#5B6B7F" text-anchor="end">2</text>
+  <rect x="207" y="100" width="99" height="34" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="256.5" y="121.68" font-size="13" fill="#1F2D3D" text-anchor="middle">입력 모듈</text>
+  <rect x="207" y="156" width="99" height="34" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="256.5" y="177.68" font-size="13" fill="#1F2D3D" text-anchor="middle">계산 모듈</text>
+  <line x1="256.5" y1="134" x2="256.5" y2="154" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <rect x="207" y="212" width="99" height="34" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="256.5" y="233.68" font-size="13" fill="#1F2D3D" text-anchor="middle">출력 모듈</text>
+  <line x1="256.5" y1="190" x2="256.5" y2="210" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <text xml:space="preserve" x="256.5" y="276" font-size="12" fill="#5B6B7F" text-anchor="middle">모듈 간 호출 관계</text>
+  <rect x="360" y="100" width="127" height="150" rx="6" fill="#FFFFFF" stroke="#1F2D3D" stroke-width="1.4"/>
+  <rect x="360" y="100" width="127" height="20" rx="0" fill="#D5DCE5" stroke="#1F2D3D" stroke-width="1.4"/>
+  <text xml:space="preserve" x="372" y="148" font-size="12" fill="#1F2D3D" text-anchor="start">점수 입력</text>
+  <rect x="432" y="134" width="44" height="22" rx="2" fill="#FFFFFF" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="454" y="150" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">85</text>
+  <rect x="392" y="168" width="60" height="24" rx="4" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="422" y="184.32" font-size="12" fill="#FFFFFF" text-anchor="middle">확인</text>
+  <text xml:space="preserve" x="372" y="228" font-size="12" fill="#1F2D3D" text-anchor="start">평균: 85.0</text>
+  <text xml:space="preserve" x="423.5" y="276" font-size="12" fill="#5B6B7F" text-anchor="middle">사용자와 주고받는 방법</text>
+  <rect x="525" y="100" width="131" height="28" rx="4" fill="#FFFFFF" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="590.5" y="118.32" font-size="12" fill="#1F2D3D" text-anchor="middle">합계 = 0</text>
+  <rect x="525" y="142" width="131" height="28" rx="4" fill="#FFFFFF" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="590.5" y="160.32" font-size="12" fill="#1F2D3D" text-anchor="middle">합계 += 점수(반복)</text>
+  <line x1="590.5" y1="128" x2="590.5" y2="141" stroke="#5B6B7F" stroke-width="1.4" marker-end="url(#ad)"/>
+  <rect x="525" y="184" width="131" height="28" rx="4" fill="#FFFFFF" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="590.5" y="202.32" font-size="12" fill="#1F2D3D" text-anchor="middle">평균 = 합계 / 인원</text>
+  <line x1="590.5" y1="170" x2="590.5" y2="183" stroke="#5B6B7F" stroke-width="1.4" marker-end="url(#ad)"/>
+  <rect x="525" y="226" width="131" height="28" rx="4" fill="#FFFFFF" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="590.5" y="244.32" font-size="12" fill="#1F2D3D" text-anchor="middle">평균 출력</text>
+  <line x1="590.5" y1="212" x2="590.5" y2="225" stroke="#5B6B7F" stroke-width="1.4" marker-end="url(#ad)"/>
+  <text xml:space="preserve" x="590.5" y="276" font-size="12" fill="#5B6B7F" text-anchor="middle">순서도·N-S 차트로</text>
+</svg>

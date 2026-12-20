@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 196" width="680" height="196" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">BSC 프레임 — 전송 제어 문자로 구역을 나눈다</text>
+<rect x="15" y="70" width="56" height="40" rx="0" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="43" y="94.68" font-size="13" fill="#B77A3E" text-anchor="middle">SYN</text>
+<rect x="71" y="70" width="56" height="40" rx="0" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="99" y="94.68" font-size="13" fill="#B77A3E" text-anchor="middle">SYN</text>
+<rect x="127" y="70" width="56" height="40" rx="0" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="155" y="94.68" font-size="13" fill="#B77A3E" text-anchor="middle">SOH</text>
+<rect x="183" y="70" width="100" height="40" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="233" y="94.68" font-size="13" fill="#1f2933" text-anchor="middle">헤딩</text>
+<rect x="283" y="70" width="56" height="40" rx="0" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="311" y="94.68" font-size="13" fill="#B77A3E" text-anchor="middle">STX</text>
+<rect x="339" y="70" width="150" height="40" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="414" y="94.68" font-size="13" fill="#1f2933" text-anchor="middle">본문(Text)</text>
+<rect x="489" y="70" width="80" height="40" rx="0" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="529" y="94.68" font-size="13" fill="#B77A3E" text-anchor="middle">ETX/ETB</text>
+<rect x="569" y="70" width="56" height="40" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="597" y="94.68" font-size="13" fill="#1f2933" text-anchor="middle">BCC</text>
+<path d="M15,112 L15,118 L127,118 L127,112" fill="none" stroke="#B77A3E" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="71" y="135" font-size="13" fill="#B77A3E" text-anchor="middle">동기 문자</text>
+<path d="M127,112 L127,118 L283,118 L283,112" fill="none" stroke="#5B6B7F" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="205" y="135" font-size="13" fill="#1f2933" text-anchor="middle">헤딩(SOH로 시작)</text>
+<path d="M283,112 L283,118 L569,118 L569,112" fill="none" stroke="#5B6B7F" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="426" y="135" font-size="13" fill="#1f2933" text-anchor="middle">본문(STX ~ ETX/ETB)</text>
+<path d="M569,112 L569,118 L625,118 L625,112" fill="none" stroke="#244F83" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="597" y="135" font-size="13" fill="#244F83" text-anchor="middle">오류 검사</text>
+<rect x="200" y="168" width="14" height="12" rx="0" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="220" y="179" font-size="13" fill="#1f2933" text-anchor="start">전송 제어 문자</text>
+<rect x="350" y="168" width="14" height="12" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="370" y="179" font-size="13" fill="#1f2933" text-anchor="start">블록 검사 문자(BCC)</text>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 240" width="660" height="240" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="330.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">3NF — 이행 종속의 중간 다리(등급)를 기준으로 분리</text>
+  <text xml:space="preserve" x="20" y="62" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">고객등급 (2NF)</text>
+  <rect x="20" y="70" width="86" height="30" rx="0" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="63.0" y="89.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">고객아이디</text>
+  <rect x="106" y="70" width="64" height="30" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="138.0" y="89.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">등급</text>
+  <rect x="170" y="70" width="60" height="30" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="200.0" y="89.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">할인율</text>
+  <rect x="20" y="100" width="86" height="30" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="63.0" y="119.68" font-size="13" fill="#1F2D3D" text-anchor="middle">kim01</text>
+  <rect x="106" y="100" width="64" height="30" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="138.0" y="119.68" font-size="13" fill="#1F2D3D" text-anchor="middle">Gold</text>
+  <rect x="170" y="100" width="60" height="30" rx="0" fill="#FCE8D8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="200.0" y="119.68" font-size="13" fill="#1F2D3D" text-anchor="middle">10%</text>
+  <rect x="20" y="130" width="86" height="30" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="63.0" y="149.68" font-size="13" fill="#1F2D3D" text-anchor="middle">lee02</text>
+  <rect x="106" y="130" width="64" height="30" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="138.0" y="149.68" font-size="13" fill="#1F2D3D" text-anchor="middle">Silver</text>
+  <rect x="170" y="130" width="60" height="30" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="200.0" y="149.68" font-size="13" fill="#1F2D3D" text-anchor="middle">5%</text>
+  <rect x="20" y="160" width="86" height="30" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="63.0" y="179.68" font-size="13" fill="#1F2D3D" text-anchor="middle">park03</text>
+  <rect x="106" y="160" width="64" height="30" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="138.0" y="179.68" font-size="13" fill="#1F2D3D" text-anchor="middle">Gold</text>
+  <rect x="170" y="160" width="60" height="30" rx="0" fill="#FCE8D8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="200.0" y="179.68" font-size="13" fill="#1F2D3D" text-anchor="middle">10%</text>
+  <text xml:space="preserve" x="125" y="210" font-size="12" fill="#B77A3E" text-anchor="middle">Gold의 10%가 두 번 저장</text>
+  <line x1="240" y1="130" x2="300" y2="130" stroke="#244F83" stroke-width="2.5" marker-end="url(#ab)"/>
+  <text xml:space="preserve" x="320" y="62" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">고객</text>
+  <rect x="320" y="70" width="86" height="30" rx="0" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="363.0" y="89.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">고객아이디</text>
+  <rect x="406" y="70" width="64" height="30" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="438.0" y="89.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">등급</text>
+  <rect x="320" y="100" width="86" height="30" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="363.0" y="119.68" font-size="13" fill="#1F2D3D" text-anchor="middle">kim01</text>
+  <rect x="406" y="100" width="64" height="30" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="438.0" y="119.68" font-size="13" fill="#1F2D3D" text-anchor="middle">Gold</text>
+  <rect x="320" y="130" width="86" height="30" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="363.0" y="149.68" font-size="13" fill="#1F2D3D" text-anchor="middle">lee02</text>
+  <rect x="406" y="130" width="64" height="30" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="438.0" y="149.68" font-size="13" fill="#1F2D3D" text-anchor="middle">Silver</text>
+  <rect x="320" y="160" width="86" height="30" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="363.0" y="179.68" font-size="13" fill="#1F2D3D" text-anchor="middle">park03</text>
+  <rect x="406" y="160" width="64" height="30" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="438.0" y="179.68" font-size="13" fill="#1F2D3D" text-anchor="middle">Gold</text>
+  <text xml:space="preserve" x="500" y="62" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">할인율</text>
+  <rect x="500" y="70" width="64" height="30" rx="0" fill="#e03131" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="532.0" y="89.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">등급</text>
+  <rect x="564" y="70" width="64" height="30" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="596.0" y="89.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">할인율</text>
+  <rect x="500" y="100" width="64" height="30" rx="0" fill="#E6F4EA" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="532.0" y="119.68" font-size="13" fill="#1F2D3D" text-anchor="middle">Gold</text>
+  <rect x="564" y="100" width="64" height="30" rx="0" fill="#E6F4EA" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="596.0" y="119.68" font-size="13" fill="#1F2D3D" text-anchor="middle">10%</text>
+  <rect x="500" y="130" width="64" height="30" rx="0" fill="#E6F4EA" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="532.0" y="149.68" font-size="13" fill="#1F2D3D" text-anchor="middle">Silver</text>
+  <rect x="564" y="130" width="64" height="30" rx="0" fill="#E6F4EA" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="596.0" y="149.68" font-size="13" fill="#1F2D3D" text-anchor="middle">5%</text>
+  <text xml:space="preserve" x="564" y="180" font-size="12" fill="#2F7D4F" text-anchor="middle" font-weight="bold">할인율은 한 곳에만</text>
+</svg>

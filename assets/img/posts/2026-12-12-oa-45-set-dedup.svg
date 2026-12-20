@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" width="640" height="210" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="320.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">세트는 중복을 지우고 순서를 버린다</text>
+  <text xml:space="preserve" x="20" y="70" font-size="15" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">{3, 1, 2, 3, 1}</text>
+  <rect x="20" y="84" width="38" height="34" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="39.0" y="106.0" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">3</text>
+  <rect x="58" y="84" width="38" height="34" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="77.0" y="106.0" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">1</text>
+  <rect x="96" y="84" width="38" height="34" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="115.0" y="106.0" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">2</text>
+  <rect x="134" y="84" width="38" height="34" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text xml:space="preserve" x="153.0" y="106.0" font-size="15" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">3</text>
+  <rect x="172" y="84" width="38" height="34" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text xml:space="preserve" x="191.0" y="106.0" font-size="15" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">1</text>
+  <line x1="214" y1="101" x2="260" y2="101" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#ad)"/>
+  <ellipse cx="330" cy="101" rx="60" ry="28" fill="#E6F4EA" stroke="#2F7D4F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="330" y="107" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">1 2 3</text>
+  <text xml:space="preserve" x="410" y="107" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">len = 3</text>
+  <text xml:space="preserve" x="20" y="150" font-size="15" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">set("hello")</text>
+  <rect x="20" y="162" width="38" height="34" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="39.0" y="184.0" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">h</text>
+  <rect x="58" y="162" width="38" height="34" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="77.0" y="184.0" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">e</text>
+  <rect x="96" y="162" width="38" height="34" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="115.0" y="184.0" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">l</text>
+  <rect x="134" y="162" width="38" height="34" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text xml:space="preserve" x="153.0" y="184.0" font-size="15" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace" text-decoration="line-through">l</text>
+  <rect x="172" y="162" width="38" height="34" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="191.0" y="184.0" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">o</text>
+  <line x1="214" y1="179" x2="260" y2="179" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#ad)"/>
+  <ellipse cx="330" cy="179" rx="60" ry="26" fill="#E6F4EA" stroke="#2F7D4F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="330" y="185" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">h e l o</text>
+  <text xml:space="preserve" x="410" y="185" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">len = 4</text>
+  <text xml:space="preserve" x="500" y="140" font-size="12" fill="#5B6B7F" text-anchor="start">점선 = 중복이라</text>
+  <text xml:space="preserve" x="500" y="158" font-size="12" fill="#5B6B7F" text-anchor="start">버려진 값</text>
+</svg>

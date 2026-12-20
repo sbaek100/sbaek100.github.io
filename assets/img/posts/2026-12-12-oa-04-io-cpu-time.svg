@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 300" width="690" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="345" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">입출력 동안 CPU가 하는 일 (구간 길이는 예시)</text>
+  <text xml:space="preserve" x="160" y="81" font-size="13" fill="#1F2D3D" text-anchor="end" font-weight="bold">프로그램 제어</text>
+  <rect x="170" y="60" width="480" height="30" rx="0" fill="#FDECEC" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="410" y="80" font-size="11" fill="#e03131" text-anchor="middle" font-weight="bold">상태 검사(바쁜 대기)·직접 전송</text>
+  <text xml:space="preserve" x="160" y="131" font-size="13" fill="#1F2D3D" text-anchor="end" font-weight="bold">인터럽트</text>
+  <rect x="170" y="110" width="86.4" height="30" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="213.2" y="130" font-size="11" fill="#244F83" text-anchor="middle">다른 일</text>
+  <rect x="256.4" y="110" width="33.6" height="30" rx="0" fill="#FFE8CC" stroke="#B77A3E" stroke-width="1.4"/>
+  <rect x="290" y="110" width="86.4" height="30" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="333.2" y="130" font-size="11" fill="#244F83" text-anchor="middle">다른 일</text>
+  <rect x="376.4" y="110" width="33.6" height="30" rx="0" fill="#FFE8CC" stroke="#B77A3E" stroke-width="1.4"/>
+  <rect x="410" y="110" width="86.4" height="30" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="453.2" y="130" font-size="11" fill="#244F83" text-anchor="middle">다른 일</text>
+  <rect x="496.4" y="110" width="33.6" height="30" rx="0" fill="#FFE8CC" stroke="#B77A3E" stroke-width="1.4"/>
+  <rect x="530" y="110" width="120" height="30" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="590" y="130" font-size="11" fill="#244F83" text-anchor="middle">다른 일</text>
+  <text xml:space="preserve" x="160" y="181" font-size="13" fill="#1F2D3D" text-anchor="end" font-weight="bold">DMA</text>
+  <rect x="170" y="160" width="28.8" height="30" rx="0" fill="#FFE8CC" stroke="#B77A3E" stroke-width="1.4"/>
+  <rect x="198.8" y="160" width="422.4" height="30" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="410" y="180" font-size="11" fill="#244F83" text-anchor="middle">다른 일 (DMA 제어기가 블록 전송)</text>
+  <rect x="621.2" y="160" width="28.8" height="30" rx="0" fill="#FFE8CC" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="160" y="231" font-size="13" fill="#1F2D3D" text-anchor="end" font-weight="bold">채널</text>
+  <rect x="170" y="210" width="19.2" height="30" rx="0" fill="#FFE8CC" stroke="#B77A3E" stroke-width="1.4"/>
+  <rect x="189.2" y="210" width="441.6" height="30" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="410" y="230" font-size="11" fill="#244F83" text-anchor="middle">다른 일 (채널이 입출력 프로그램 실행)</text>
+  <rect x="630.8" y="210" width="19.2" height="30" rx="0" fill="#FFE8CC" stroke="#B77A3E" stroke-width="1.4"/>
+  <rect x="170" y="266" width="14" height="14" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="190" y="278" font-size="11" fill="#1F2D3D" text-anchor="start">CPU가 다른 일</text>
+  <rect x="300" y="266" width="14" height="14" rx="0" fill="#FFE8CC" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="320" y="278" font-size="11" fill="#1F2D3D" text-anchor="start">CPU가 입출력에 관여</text>
+  <rect x="470" y="266" width="14" height="14" rx="0" fill="#FDECEC" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="490" y="278" font-size="11" fill="#1F2D3D" text-anchor="start">CPU가 묶여 있음</text>
+</svg>

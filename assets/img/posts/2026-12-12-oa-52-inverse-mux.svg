@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 250" width="680" height="250" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">역다중화기 — 고속 데이터 하나를 음성 대역 회선 2개로 나누어 보냄</text>
+<g transform="translate(40,120) scale(0.85)"><rect x="-16" y="-24" width="32" height="48" rx="3" fill="#244F83"/><rect x="-11" y="-17" width="22" height="6" rx="1" fill="#ffffff" opacity="0.9"/><circle cx="7" cy="-14" r="1.6" fill="#B77A3E"/><rect x="-11" y="-7" width="22" height="6" rx="1" fill="#ffffff" opacity="0.9"/><circle cx="7" cy="-4" r="1.6" fill="#B77A3E"/><rect x="-11" y="3" width="22" height="6" rx="1" fill="#ffffff" opacity="0.9"/><circle cx="7" cy="6" r="1.6" fill="#B77A3E"/><circle cx="0" cy="16" r="2.4" fill="#EAF1FB"/></g>
+<line x1="60" y1="120" x2="120" y2="120" stroke="#244F83" stroke-width="4"/>
+<text x="90" y="108" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">고속</text>
+<rect x="120" y="86" width="90" height="68" rx="6" fill="#244F83"/>
+<text x="165" y="124.68" font-size="13" fill="#ffffff" text-anchor="middle">역다중화기</text>
+<rect x="470" y="86" width="90" height="68" rx="6" fill="#244F83"/>
+<text x="515" y="124.68" font-size="13" fill="#ffffff" text-anchor="middle">역다중화기</text>
+<line x1="210" y1="98" x2="470" y2="98" stroke="#B77A3E" stroke-width="2.2"/>
+<text x="340" y="91" font-size="12" fill="#B77A3E" text-anchor="middle" font-weight="bold">음성 대역 회선 1</text>
+<line x1="210" y1="142" x2="470" y2="142" stroke="#B77A3E" stroke-width="2.2"/>
+<text x="340" y="135" font-size="12" fill="#B77A3E" text-anchor="middle" font-weight="bold">음성 대역 회선 2</text>
+<line x1="560" y1="120" x2="620" y2="120" stroke="#244F83" stroke-width="4"/>
+<text x="590" y="108" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">고속</text>
+<g transform="translate(640,120) scale(0.85)"><rect x="-16" y="-24" width="32" height="48" rx="3" fill="#244F83"/><rect x="-11" y="-17" width="22" height="6" rx="1" fill="#ffffff" opacity="0.9"/><circle cx="7" cy="-14" r="1.6" fill="#B77A3E"/><rect x="-11" y="-7" width="22" height="6" rx="1" fill="#ffffff" opacity="0.9"/><circle cx="7" cy="-4" r="1.6" fill="#B77A3E"/><rect x="-11" y="3" width="22" height="6" rx="1" fill="#ffffff" opacity="0.9"/><circle cx="7" cy="6" r="1.6" fill="#B77A3E"/><circle cx="0" cy="16" r="2.4" fill="#EAF1FB"/></g>
+<text x="90" y="170" font-size="12" fill="#1f2933" text-anchor="middle">광대역 속도</text>
+<text x="90" y="186" font-size="12" fill="#5B6B7F" text-anchor="middle">(9,600bps 이상)</text>
+<text x="590" y="170" font-size="12" fill="#1f2933" text-anchor="middle">다시 합침</text>
+<rect x="100" y="196" width="220" height="40" rx="6" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="210" y="212.32" font-size="12" fill="#1f2933" text-anchor="middle">비싼 광대역 전용 회선 대신</text>
+<text x="210" y="228.32" font-size="12" fill="#1f2933" text-anchor="middle">일반 회선 2개 → 비용 절감</text>
+<rect x="360" y="196" width="220" height="40" rx="6" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="470" y="212.32" font-size="12" fill="#1f2933" text-anchor="middle">한 회선이 고장 나도</text>
+<text x="470" y="228.32" font-size="12" fill="#1f2933" text-anchor="middle">나머지 1개로 1/2 속도 운영</text>
+</svg>

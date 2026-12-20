@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 500" width="680" height="500" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#EEF1F4"/><line x1="0" y1="0" x2="0" y2="7" stroke="#B9C3CF" stroke-width="2.4"/></pattern>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">같은 멤버(int i, char c, double d): 구조체 16바이트, 공용체 8바이트</text>
+  <text xml:space="preserve" x="20" y="56" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold">struct: 멤버마다 자기 자리 (패딩 포함 16 bytes)</text>
+  <text xml:space="preserve" x="56" y="94" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x100</text>
+  <line x1="56" y1="98" x2="56" y2="104" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="200" y="94" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x104</text>
+  <line x1="200" y1="98" x2="200" y2="104" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="236" y="78" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x105</text>
+  <line x1="236" y1="82" x2="236" y2="104" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="344" y="94" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x108</text>
+  <line x1="344" y1="98" x2="344" y2="104" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="632" y="94" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x110</text>
+  <line x1="632" y1="98" x2="632" y2="104" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="56" y="104" width="144" height="46" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <rect x="200" y="104" width="36" height="46" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <rect x="236" y="104" width="108" height="46" rx="0" fill="url(#hatch)" stroke="#9BAABD" stroke-width="1.5"/>
+  <rect x="344" y="104" width="288" height="46" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <line x1="92" y1="109" x2="92" y2="145" stroke="#9BAABD" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="128" y1="109" x2="128" y2="145" stroke="#9BAABD" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="164" y1="109" x2="164" y2="145" stroke="#9BAABD" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="380" y1="109" x2="380" y2="145" stroke="#9BAABD" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="416" y1="109" x2="416" y2="145" stroke="#9BAABD" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="452" y1="109" x2="452" y2="145" stroke="#9BAABD" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="488" y1="109" x2="488" y2="145" stroke="#9BAABD" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="524" y1="109" x2="524" y2="145" stroke="#9BAABD" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="560" y1="109" x2="560" y2="145" stroke="#9BAABD" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="596" y1="109" x2="596" y2="145" stroke="#9BAABD" stroke-width="1" stroke-dasharray="3 3"/>
+  <text xml:space="preserve" x="128" y="133" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int i</text>
+  <text xml:space="preserve" x="218" y="133" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">c</text>
+  <rect x="254" y="117" width="72" height="21" rx="3" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+  <text xml:space="preserve" x="290" y="132" font-size="14" fill="#5B6B7F" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">padding</text>
+  <text xml:space="preserve" x="488" y="133" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">double d</text>
+  <text xml:space="preserve" x="128" y="170" font-size="14" fill="#5B6B7F" text-anchor="middle">4 bytes</text>
+  <text xml:space="preserve" x="218" y="170" font-size="14" fill="#5B6B7F" text-anchor="middle">char c</text>
+  <text xml:space="preserve" x="218" y="188" font-size="14" fill="#5B6B7F" text-anchor="middle">1 byte</text>
+  <text xml:space="preserve" x="298" y="170" font-size="14" fill="#5B6B7F" text-anchor="middle">패딩 3 bytes</text>
+  <text xml:space="preserve" x="488" y="170" font-size="14" fill="#5B6B7F" text-anchor="middle">8 bytes</text>
+  <path d="M56,196 v8 H632 v-8 M344,204 v8" fill="none" stroke="#244F83" stroke-width="1.6"/>
+  <text xml:space="preserve" x="344" y="230" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">sizeof = 4 + 1 + 3(패딩) + 8 = 16 bytes</text>
+  <line x1="20" y1="252" x2="660" y2="252" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="20" y="280" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold">union: 모든 멤버가 0x100에서 시작하는 같은 자리를 함께 쓴다</text>
+  <text xml:space="preserve" x="56" y="308" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x100</text>
+  <text xml:space="preserve" x="200" y="308" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x104</text>
+  <text xml:space="preserve" x="344" y="308" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x108</text>
+  <rect x="56" y="318" width="288" height="40" rx="0" fill="#F4F6F8" stroke="#244F83" stroke-width="2"/>
+  <line x1="92" y1="323" x2="92" y2="353" stroke="#9BAABD" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="128" y1="323" x2="128" y2="353" stroke="#9BAABD" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="164" y1="323" x2="164" y2="353" stroke="#9BAABD" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="200" y1="323" x2="200" y2="353" stroke="#9BAABD" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="236" y1="323" x2="236" y2="353" stroke="#9BAABD" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="272" y1="323" x2="272" y2="353" stroke="#9BAABD" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="308" y1="323" x2="308" y2="353" stroke="#9BAABD" stroke-width="1" stroke-dasharray="3 3"/>
+  <text xml:space="preserve" x="200" y="344" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">공유 메모리 (union data u)</text>
+  <text xml:space="preserve" x="358" y="336" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold">크기 = 가장 큰 멤버(double d)</text>
+  <text xml:space="preserve" x="358" y="356" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold">= 8 bytes</text>
+  <rect x="56" y="370" width="288" height="26" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="200" y="388" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">double d (8)</text>
+  <rect x="56" y="404" width="144" height="26" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="128" y="422" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int i</text>
+  <text xml:space="preserve" x="210" y="422" font-size="14" fill="#5B6B7F" text-anchor="start">(4 bytes)</text>
+  <rect x="56" y="438" width="36" height="26" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="74" y="456" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">c</text>
+  <text xml:space="preserve" x="102" y="456" font-size="14" fill="#5B6B7F" text-anchor="start">char c (1 byte)</text>
+  <line x1="56" y1="314" x2="56" y2="470" stroke="#e03131" stroke-width="2" stroke-dasharray="5 3"/>
+  <text xml:space="preserve" x="60" y="488" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold">i, c, d all begin at the same address 0x100  (i, c, d 모두 같은 시작 주소)</text>
+  <text xml:space="preserve" x="470" y="434" font-size="14" fill="#5B6B7F" text-anchor="start">한 번에 한 멤버 값만 저장</text>
+  <text xml:space="preserve" x="470" y="456" font-size="14" fill="#5B6B7F" text-anchor="start">(1 + 4 + 8 = 13이 아님)</text>
+</svg>

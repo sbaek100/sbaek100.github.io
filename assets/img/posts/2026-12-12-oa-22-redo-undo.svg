@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 300" width="700" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="350.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">Commit·Rollback과 회복의 Redo·Undo</text>
+  <rect x="30" y="60" width="150" height="44" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="105.0" y="77.905" font-size="13" fill="#1F2D3D" text-anchor="middle">트랜잭션 실행</text>
+  <text xml:space="preserve" x="105.0" y="95.455" font-size="13" fill="#1F2D3D" text-anchor="middle">A: 1000 → 900</text>
+  <line x1="182" y1="72" x2="300" y2="66" stroke="#2F7D4F" stroke-width="2" marker-end="url(#agr)"/>
+  <line x1="182" y1="94" x2="300" y2="108" stroke="#e03131" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="304" y="46" width="120" height="36" rx="6" fill="#2F7D4F" stroke="#2F7D4F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="364.0" y="69.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">Commit</text>
+  <rect x="304" y="92" width="120" height="36" rx="6" fill="#e03131" stroke="#e03131" stroke-width="1.5"/>
+  <text xml:space="preserve" x="364.0" y="115.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">Rollback</text>
+  <text xml:space="preserve" x="440" y="70" font-size="13" fill="#2F7D4F" text-anchor="start" font-weight="bold">A = 900 영구 반영 → 완료</text>
+  <text xml:space="preserve" x="440" y="116" font-size="13" fill="#e03131" text-anchor="start" font-weight="bold">A = 1000으로 취소 → 철회</text>
+  <line x1="20" y1="150" x2="680" y2="150" stroke="#9BAABD" stroke-width="1" stroke-dasharray="4 3"/>
+  <text xml:space="preserve" x="350" y="174" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">장애 뒤 회복(Recovery) — 로그 &lt;T1, A, 1000, 900&gt; 를 이용</text>
+  <rect x="250" y="194" width="200" height="40" rx="6" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="350.0" y="219.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">&lt;T1, A, 1000, 900&gt;</text>
+  <text xml:space="preserve" x="312" y="250" font-size="12" fill="#B77A3E" text-anchor="middle" font-weight="bold">옛 값</text>
+  <text xml:space="preserve" x="398" y="250" font-size="12" fill="#2F7D4F" text-anchor="middle" font-weight="bold">새 값</text>
+  <line x1="250" y1="214" x2="150" y2="214" stroke="#B77A3E" stroke-width="2" marker-end="url(#ao)"/>
+  <line x1="450" y1="214" x2="550" y2="214" stroke="#2F7D4F" stroke-width="2" marker-end="url(#agr)"/>
+  <rect x="30" y="196" width="118" height="36" rx="6" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="89.0" y="218.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">Undo → 1000</text>
+  <rect x="552" y="196" width="118" height="36" rx="6" fill="#E6F4EA" stroke="#2F7D4F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="611.0" y="218.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">Redo → 900</text>
+  <text xml:space="preserve" x="89" y="260" font-size="12" fill="#B77A3E" text-anchor="middle">Commit 안 된 트랜잭션</text>
+  <text xml:space="preserve" x="611" y="260" font-size="12" fill="#2F7D4F" text-anchor="middle">Commit된 트랜잭션</text>
+  <text xml:space="preserve" x="350" y="288" font-size="13" fill="#5B6B7F" text-anchor="middle">Undo는 옛 값으로 되돌리고, Redo는 새 값으로 다시 쓴다</text>
+</svg>

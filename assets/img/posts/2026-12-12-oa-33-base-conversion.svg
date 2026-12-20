@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">나눗셈으로 진법 바꾸기: 나머지를 아래에서 위로 읽는다</text>
+  <text xml:space="preserve" x="84" y="64" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">26 → 8진수</text>
+  <text xml:space="preserve" x="40" y="102" font-size="15" fill="#5B6B7F" text-anchor="end" font-family="'Consolas','D2Coding',monospace">8</text>
+  <path d="M46,80 V110 H124" fill="none" stroke="#5B6B7F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text xml:space="preserve" x="84" y="102" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">26</text>
+  <text xml:space="preserve" x="138" y="102" font-size="15" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">… 2</text>
+  <text xml:space="preserve" x="40" y="142" font-size="15" fill="#5B6B7F" text-anchor="end" font-family="'Consolas','D2Coding',monospace">8</text>
+  <path d="M46,120 V150 H124" fill="none" stroke="#5B6B7F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text xml:space="preserve" x="84" y="142" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">3</text>
+  <text xml:space="preserve" x="138" y="142" font-size="15" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">… 3</text>
+  <text xml:space="preserve" x="84" y="182" font-size="16" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0</text>
+  <line x1="218" y1="142" x2="218" y2="90" stroke="#e03131" stroke-width="2" marker-end="url(#ahr)"/>
+  <text xml:space="preserve" x="90" y="210" font-size="16" text-anchor="middle"><tspan fill="#1F2D3D">%o → </tspan><tspan fill="#e03131" font-weight="bold" font-family="'Consolas','D2Coding',monospace">32</tspan></text>
+  <text xml:space="preserve" x="304" y="64" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">26 → 16진수</text>
+  <text xml:space="preserve" x="260" y="102" font-size="15" fill="#5B6B7F" text-anchor="end" font-family="'Consolas','D2Coding',monospace">16</text>
+  <path d="M266,80 V110 H344" fill="none" stroke="#5B6B7F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text xml:space="preserve" x="304" y="102" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">26</text>
+  <text xml:space="preserve" x="358" y="102" font-size="15" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">… 10 (a)</text>
+  <text xml:space="preserve" x="260" y="142" font-size="15" fill="#5B6B7F" text-anchor="end" font-family="'Consolas','D2Coding',monospace">16</text>
+  <path d="M266,120 V150 H344" fill="none" stroke="#5B6B7F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text xml:space="preserve" x="304" y="142" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">1</text>
+  <text xml:space="preserve" x="358" y="142" font-size="15" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">… 1</text>
+  <text xml:space="preserve" x="304" y="182" font-size="16" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0</text>
+  <line x1="438" y1="142" x2="438" y2="90" stroke="#e03131" stroke-width="2" marker-end="url(#ahr)"/>
+  <text xml:space="preserve" x="310" y="210" font-size="16" text-anchor="middle"><tspan fill="#1F2D3D">%x → </tspan><tspan fill="#e03131" font-weight="bold" font-family="'Consolas','D2Coding',monospace">1a</tspan></text>
+  <text xml:space="preserve" x="526" y="64" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">255 → 16진수</text>
+  <text xml:space="preserve" x="482" y="102" font-size="15" fill="#5B6B7F" text-anchor="end" font-family="'Consolas','D2Coding',monospace">16</text>
+  <path d="M488,80 V110 H566" fill="none" stroke="#5B6B7F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text xml:space="preserve" x="526" y="102" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">255</text>
+  <text xml:space="preserve" x="580" y="102" font-size="15" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">… 15 (f)</text>
+  <text xml:space="preserve" x="482" y="142" font-size="15" fill="#5B6B7F" text-anchor="end" font-family="'Consolas','D2Coding',monospace">16</text>
+  <path d="M488,120 V150 H566" fill="none" stroke="#5B6B7F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text xml:space="preserve" x="526" y="142" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">15</text>
+  <text xml:space="preserve" x="580" y="142" font-size="15" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">… 15 (f)</text>
+  <text xml:space="preserve" x="526" y="182" font-size="16" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0</text>
+  <line x1="660" y1="142" x2="660" y2="90" stroke="#e03131" stroke-width="2" marker-end="url(#ahr)"/>
+  <text xml:space="preserve" x="530" y="210" font-size="16" text-anchor="middle"><tspan fill="#1F2D3D">%x → </tspan><tspan fill="#e03131" font-weight="bold" font-family="'Consolas','D2Coding',monospace">ff</tspan></text>
+  <text xml:space="preserve" x="340" y="260" font-size="13" fill="#5B6B7F" text-anchor="middle">16진수의 10~15는 a~f(%X면 A~F). 255를 8진수로 바꾸면 377</text>
+  <text xml:space="preserve" x="340" y="282" font-size="13" fill="#5B6B7F" text-anchor="middle">(255 ÷ 8 = 31 … 7, 31 ÷ 8 = 3 … 7, 3 ÷ 8 = 0 … 3)</text>
+</svg>

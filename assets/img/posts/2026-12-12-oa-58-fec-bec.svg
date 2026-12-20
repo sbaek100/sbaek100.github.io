@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">FEC는 받는 쪽이 스스로 고치고, BEC는 다시 보내 달라고 한다</text>
+<rect x="10" y="60" width="660" height="106" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="22" y="82" font-size="14" fill="#B77A3E" text-anchor="start" font-weight="bold">FEC (전진 오류 수정)</text>
+<g transform="translate(70,122) scale(0.75)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="70" y="156" font-size="12" fill="#5B6B7F" text-anchor="middle">송신</text>
+<g transform="translate(560,122) scale(0.75)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="560" y="156" font-size="12" fill="#5B6B7F" text-anchor="middle">수신</text>
+<rect x="10" y="176" width="660" height="106" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="22" y="198" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold">BEC (후진 오류 수정)</text>
+<g transform="translate(70,238) scale(0.75)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="70" y="272" font-size="12" fill="#5B6B7F" text-anchor="middle">송신</text>
+<g transform="translate(560,238) scale(0.75)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="560" y="272" font-size="12" fill="#5B6B7F" text-anchor="middle">수신</text>
+<line x1="100" y1="116" x2="528" y2="116" stroke="#5B6B7F" stroke-width="2.2" marker-end="url(#m-gray)"/>
+<rect x="180" y="98" width="160" height="30" rx="3" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="236" y="117.32" font-size="12" fill="#1f2933" text-anchor="middle">데이터</text>
+<rect x="280" y="100" width="58" height="26" rx="3" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="309" y="116.96" font-size="11" fill="#B77A3E" text-anchor="middle" font-weight="bold">정정 비트</text>
+<rect x="588" y="70" width="78" height="64" rx="6" fill="#ffffff" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="627" y="92.32" font-size="12" fill="#B77A3E" text-anchor="middle" font-weight="bold">스스로</text>
+<text x="627" y="108.32" font-size="12" fill="#B77A3E" text-anchor="middle" font-weight="bold">검출 +</text>
+<text x="627" y="124.32" font-size="12" fill="#B77A3E" text-anchor="middle" font-weight="bold">수정</text>
+<text x="300" y="152" font-size="12" fill="#1f2933" text-anchor="middle">역채널 필요 없음 · 연속 전송 · 해밍·상승·길쌈 부호</text>
+<line x1="100" y1="222" x2="528" y2="222" stroke="#5B6B7F" stroke-width="2.2" marker-end="url(#m-gray)"/>
+<text x="250" y="214" font-size="12" fill="#1f2933" text-anchor="middle">① 데이터 (패리티·CRC 포함)</text>
+<line x1="464" y1="216" x2="476" y2="228" stroke="#e03131" stroke-width="2.6"/>
+<line x1="464" y1="228" x2="476" y2="216" stroke="#e03131" stroke-width="2.6"/>
+<line x1="528" y1="246" x2="100" y2="246" stroke="#e03131" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#m-red)"/>
+<text x="300" y="266" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">② NAK: 다시 보내 주세요 (역채널 필요)</text>
+<rect x="588" y="196" width="78" height="50" rx="6" fill="#ffffff" stroke="#e03131" stroke-width="1.2"/>
+<text x="627" y="217.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">검출만</text>
+<text x="627" y="234.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">→ ARQ</text>
+<text x="340" y="296" font-size="1" fill="#1f2933" text-anchor="middle"></text>
+</svg>

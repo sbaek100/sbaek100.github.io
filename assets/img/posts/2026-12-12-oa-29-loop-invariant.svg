@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 270" width="680" height="270" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">반복문 최적화: 상수 계산과 루프 불변 코드 이동</text>
+  <text xml:space="preserve" x="170" y="56" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">before</text>
+  <rect x="20" y="70" width="300" height="110" rx="6" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.6"/>
+  <text xml:space="preserve" x="32" y="92" font-size="13" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">for (i = 0; i &lt; 100; i++)</text>
+  <text xml:space="preserve" x="48" y="124" font-size="13" text-anchor="start" font-family="'Consolas','D2Coding',monospace"><tspan fill="#1F2D3D">s = s + i * </tspan><tspan fill="#e03131" font-weight="bold">(60 * 60)</tspan></text>
+  <path d="M300,90 C330,110 330,150 300,170" fill="none" stroke="#B77A3E" stroke-width="1.6" marker-end="url(#ao)"/>
+  <text xml:space="preserve" x="170" y="160" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">반복할 때마다 60 * 60 을 곱함</text>
+  <text xml:space="preserve" x="170" y="206" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">곱셈 60 * 60 : 100번</text>
+  <line x1="338" y1="125" x2="372" y2="125" stroke="#5B6B7F" stroke-width="2" marker-end="url(#ad)"/>
+  <text xml:space="preserve" x="520" y="56" font-size="14" fill="#2B8A3E" text-anchor="middle" font-weight="bold">after</text>
+  <rect x="380" y="70" width="280" height="30" rx="3" fill="#E6F4EA" stroke="#2B8A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="520" y="89.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">k = 3600;</text>
+  <rect x="380" y="110" width="280" height="70" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+  <text xml:space="preserve" x="392" y="132" font-size="13" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">for (i = 0; i &lt; 100; i++)</text>
+  <text xml:space="preserve" x="408" y="162" font-size="13" text-anchor="start" font-family="'Consolas','D2Coding',monospace"><tspan fill="#1F2D3D">s = s + i * </tspan><tspan fill="#2B8A3E" font-weight="bold">k</tspan></text>
+  <text xml:space="preserve" x="520" y="206" font-size="14" fill="#2B8A3E" text-anchor="middle" font-weight="bold">60 * 60 은 컴파일할 때 한 번(3600)</text>
+  <text xml:space="preserve" x="340" y="250" font-size="12" fill="#5B6B7F" text-anchor="middle">상수 폴딩으로 3600을 미리 계산하고, 반복마다 같은 값은 반복문 밖으로 옮김</text>
+</svg>

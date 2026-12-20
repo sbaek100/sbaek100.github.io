@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 450" width="680" height="450" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">폭포수는 막바지에 한 번, 애자일은 짧은 반복마다 결과물</text>
+  <text xml:space="preserve" x="20" y="78" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold">폭포수</text>
+  <rect x="100" y="58" width="120" height="32" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="160" y="78.68" font-size="13" fill="#1F2D3D" text-anchor="middle">요구사항 분석</text>
+  <rect x="220" y="58" width="120" height="32" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="280" y="78.68" font-size="13" fill="#1F2D3D" text-anchor="middle">설계</text>
+  <rect x="340" y="58" width="120" height="32" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="400" y="78.68" font-size="13" fill="#1F2D3D" text-anchor="middle">구현</text>
+  <rect x="460" y="58" width="120" height="32" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="520" y="78.68" font-size="13" fill="#1F2D3D" text-anchor="middle">테스트</text>
+  <line x1="580" y1="74" x2="600" y2="74" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#ad)"/>
+  <rect x="602" y="56" width="64" height="36" rx="6" fill="#E6F4EA" stroke="#2B8A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="634" y="78.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">결과물</text>
+  <text xml:space="preserve" x="660" y="112" font-size="13" fill="#e03131" text-anchor="end">막바지에야 결과물을 봄</text>
+  <text xml:space="preserve" x="20" y="170" font-size="15" fill="#B77A3E" text-anchor="start" font-weight="bold">애자일</text>
+  <rect x="100" y="146" width="112" height="46" rx="6" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="156" y="164.94" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">반복 1</text>
+  <text xml:space="preserve" x="156" y="183.14" font-size="12" fill="#5B6B7F" text-anchor="middle" font-weight="bold">1~4주</text>
+  <line x1="156" y1="192" x2="156" y2="210" stroke="#2B8A3E" stroke-width="1.6" marker-end="url(#aG)"/>
+  <rect x="106" y="212" width="100" height="30" rx="6" fill="#E6F4EA" stroke="#2B8A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="156" y="231.32" font-size="12" fill="#1F2D3D" text-anchor="middle">동작하는 SW</text>
+  <path d="M206,227 C228,227 226,170 240,170" fill="none" stroke="#B77A3E" stroke-width="1.6" marker-end="url(#ao)"/>
+  <rect x="242" y="146" width="112" height="46" rx="6" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="298" y="164.94" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">반복 2</text>
+  <text xml:space="preserve" x="298" y="183.14" font-size="12" fill="#5B6B7F" text-anchor="middle" font-weight="bold">1~4주</text>
+  <line x1="298" y1="192" x2="298" y2="210" stroke="#2B8A3E" stroke-width="1.6" marker-end="url(#aG)"/>
+  <rect x="248" y="212" width="100" height="30" rx="6" fill="#E6F4EA" stroke="#2B8A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="298" y="231.32" font-size="12" fill="#1F2D3D" text-anchor="middle">동작하는 SW</text>
+  <path d="M348,227 C370,227 368,170 382,170" fill="none" stroke="#B77A3E" stroke-width="1.6" marker-end="url(#ao)"/>
+  <rect x="384" y="146" width="112" height="46" rx="6" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="440" y="164.94" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">반복 3</text>
+  <text xml:space="preserve" x="440" y="183.14" font-size="12" fill="#5B6B7F" text-anchor="middle" font-weight="bold">1~4주</text>
+  <line x1="440" y1="192" x2="440" y2="210" stroke="#2B8A3E" stroke-width="1.6" marker-end="url(#aG)"/>
+  <rect x="390" y="212" width="100" height="30" rx="6" fill="#E6F4EA" stroke="#2B8A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="440" y="231.32" font-size="12" fill="#1F2D3D" text-anchor="middle">동작하는 SW</text>
+  <path d="M490,227 C512,227 510,170 524,170" fill="none" stroke="#B77A3E" stroke-width="1.6" marker-end="url(#ao)"/>
+  <rect x="526" y="146" width="112" height="46" rx="6" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="582" y="164.94" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">반복 4</text>
+  <text xml:space="preserve" x="582" y="183.14" font-size="12" fill="#5B6B7F" text-anchor="middle" font-weight="bold">1~4주</text>
+  <line x1="582" y1="192" x2="582" y2="210" stroke="#2B8A3E" stroke-width="1.6" marker-end="url(#aG)"/>
+  <rect x="532" y="212" width="100" height="30" rx="6" fill="#E6F4EA" stroke="#2B8A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="582" y="231.32" font-size="12" fill="#1F2D3D" text-anchor="middle">동작하는 SW</text>
+  <text xml:space="preserve" x="390" y="266" font-size="13" fill="#B77A3E" text-anchor="middle">반복마다 고객에게 보여 주고 피드백을 다음 반복에 반영(변화에 대응)</text>
+  <line x1="20" y1="286" x2="660" y2="286" stroke="#9BAABD" stroke-width="1" stroke-dasharray="4 4"/>
+  <text xml:space="preserve" x="20" y="312" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold">스크럼</text>
+  <rect x="20" y="328" width="120" height="92" rx="6" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="80" y="361.78" font-size="13" fill="#1F2D3D" text-anchor="middle">제품 책임자</text>
+  <text xml:space="preserve" x="80" y="378.68" font-size="13" fill="#1F2D3D" text-anchor="middle">스크럼 마스터</text>
+  <text xml:space="preserve" x="80" y="395.58" font-size="13" fill="#1F2D3D" text-anchor="middle">개발팀</text>
+  <line x1="142" y1="374" x2="220" y2="374" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#ad)"/>
+  <circle cx="300" cy="374" r="58" fill="#EAF1FB" stroke="#244F83" stroke-width="2"/>
+  <text xml:space="preserve" x="300" y="370" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">스프린트</text>
+  <text xml:space="preserve" x="300" y="390" font-size="13" fill="#244F83" text-anchor="middle">2~4주</text>
+  <circle cx="350" cy="322" r="24" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.6"/>
+  <text xml:space="preserve" x="350" y="327" font-size="12" fill="#B77A3E" text-anchor="middle" font-weight="bold">매일</text>
+  <text xml:space="preserve" x="382" y="316" font-size="13" fill="#B77A3E" text-anchor="start" font-weight="bold">데일리 스크럼</text>
+  <text xml:space="preserve" x="382" y="334" font-size="12" fill="#B77A3E" text-anchor="start">(매일 짧은 회의)</text>
+  <line x1="358" y1="374" x2="470" y2="374" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#ad)"/>
+  <rect x="472" y="352" width="160" height="44" rx="6" fill="#E6F4EA" stroke="#2B8A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="552" y="379.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">동작하는 소프트웨어</text>
+  <path d="M552,396 C552,436 400,444 346,418" fill="none" stroke="#5B6B7F" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#ad)"/>
+  <text xml:space="preserve" x="560" y="436" font-size="12" fill="#5B6B7F" text-anchor="start">다음 스프린트</text>
+</svg>

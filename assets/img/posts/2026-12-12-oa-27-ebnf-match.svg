@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" width="680" height="330" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">&lt;snum&gt; ::= [ (+ | -) ] &lt;digit&gt; {&lt;digit&gt;} 에 문자열 맞춰 보기</text>
+  <rect x="85" y="52" width="130" height="34" rx="6" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="150" y="74.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">[ (+ | -) ]</text>
+  <text xml:space="preserve" x="150" y="104" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">부호: 0개 또는 1개</text>
+  <rect x="235" y="52" width="130" height="34" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="300" y="74.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">&lt;digit&gt;</text>
+  <text xml:space="preserve" x="300" y="104" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">숫자 1개(필수)</text>
+  <rect x="385" y="52" width="130" height="34" rx="6" fill="#E6F4EA" stroke="#2B8A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="450" y="74.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">{&lt;digit&gt;}</text>
+  <text xml:space="preserve" x="450" y="104" font-size="13" fill="#2B8A3E" text-anchor="middle" font-weight="bold">숫자 0개 이상</text>
+  <text xml:space="preserve" x="590" y="72" font-size="14" fill="#5B6B7F" text-anchor="middle" font-weight="bold">판별</text>
+  <text xml:space="preserve" x="40" y="146" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">-42</text>
+  <rect x="95" y="126" width="110" height="30" rx="6" fill="#FFFFFF" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="150" y="146.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">-</text>
+  <rect x="245" y="126" width="110" height="30" rx="6" fill="#FFFFFF" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="300" y="146.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">4</text>
+  <rect x="395" y="126" width="110" height="30" rx="6" fill="#FFFFFF" stroke="#2B8A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="450" y="146.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">2</text>
+  <text xml:space="preserve" x="590" y="147" font-size="18" fill="#2B8A3E" text-anchor="middle" font-weight="bold">○</text>
+  <text xml:space="preserve" x="40" y="190" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">007</text>
+  <rect x="95" y="170" width="110" height="30" rx="6" fill="#FFFFFF" stroke="#B77A3E" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text xml:space="preserve" x="150" y="189.68" font-size="13" fill="#5B6B7F" text-anchor="middle">(생략)</text>
+  <rect x="245" y="170" width="110" height="30" rx="6" fill="#FFFFFF" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="300" y="190.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0</text>
+  <rect x="395" y="170" width="110" height="30" rx="6" fill="#FFFFFF" stroke="#2B8A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="450" y="190.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0 7</text>
+  <text xml:space="preserve" x="590" y="191" font-size="18" fill="#2B8A3E" text-anchor="middle" font-weight="bold">○</text>
+  <text xml:space="preserve" x="40" y="234" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">+</text>
+  <rect x="95" y="214" width="110" height="30" rx="6" fill="#FFFFFF" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="150" y="234.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">+</text>
+  <rect x="245" y="214" width="110" height="30" rx="6" fill="#FDECEC" stroke="#e03131" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text xml:space="preserve" x="300" y="234.4" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold">없음</text>
+  <text xml:space="preserve" x="590" y="235" font-size="18" fill="#e03131" text-anchor="middle" font-weight="bold">✕</text>
+  <text xml:space="preserve" x="590" y="254" font-size="11" fill="#e03131" text-anchor="middle">숫자가 최소 1개 필요</text>
+  <text xml:space="preserve" x="40" y="278" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">4-2</text>
+  <rect x="95" y="258" width="110" height="30" rx="6" fill="#FFFFFF" stroke="#B77A3E" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text xml:space="preserve" x="150" y="277.68" font-size="13" fill="#5B6B7F" text-anchor="middle">(생략)</text>
+  <rect x="245" y="258" width="110" height="30" rx="6" fill="#FFFFFF" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="300" y="278.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">4</text>
+  <rect x="395" y="258" width="110" height="30" rx="6" fill="#FDECEC" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="450" y="278.4" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">- 2</text>
+  <text xml:space="preserve" x="590" y="279" font-size="18" fill="#e03131" text-anchor="middle" font-weight="bold">✕</text>
+  <text xml:space="preserve" x="590" y="298" font-size="11" fill="#e03131" text-anchor="middle">-는 숫자가 아님</text>
+</svg>

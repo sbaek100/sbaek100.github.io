@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" width="640" height="210" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g stroke="#244F83" stroke-width="1.5" fill="none"><path d="M30,66 V58 H291 V66"/><path d="M291,66 V58 H320 V66"/></g>
+<text x="160" y="50" font-size="15" font-weight="bold" fill="#244F83" text-anchor="middle">MTBF = 90시간 <tspan font-weight="normal" fill="#5B6B7F">(정상 작동)</tspan></text>
+<text x="306" y="50" font-size="15" font-weight="bold" fill="#B77A3E" text-anchor="start" dx="-20">MTTR = 10시간</text>
+<rect x="30" y="72" width="261" height="40" fill="#EAF1FB" stroke="#244F83"/>
+<rect x="291" y="72" width="29" height="40" fill="#F6E7D7" stroke="#B77A3E"/>
+<rect x="320" y="72" width="261" height="40" fill="#EAF1FB" stroke="#244F83"/>
+<rect x="581" y="72" width="29" height="40" fill="#F6E7D7" stroke="#B77A3E"/>
+<g font-size="15" fill="#244F83" text-anchor="middle"><text x="160" y="97">정상 작동</text><text x="450" y="97">정상 작동</text></g>
+<g font-size="13" fill="#B77A3E" text-anchor="middle"><text x="305" y="96">수리</text><text x="595" y="96">수리</text></g>
+<g fill="#e03131"><path d="M291,118 l-6,10 h12 z"/><path d="M581,118 l-6,10 h12 z"/></g>
+<g font-size="13" text-anchor="middle"><text x="291" y="144" fill="#e03131">고장</text><text x="581" y="144" fill="#e03131">고장</text>
+<text x="30" y="132" fill="#5B6B7F" text-anchor="start">시작</text></g>
+<rect x="30" y="160" width="580" height="36" rx="6" fill="#F4F6F8" stroke="#9BAABD"/>
+<text x="320" y="184" font-size="15" fill="#222" text-anchor="middle">가용성 = MTBF ÷ (MTBF + MTTR) = 90 ÷ (90 + 10) = <tspan font-weight="bold" fill="#e03131">0.9 (90%)</tspan></text>
+</svg>

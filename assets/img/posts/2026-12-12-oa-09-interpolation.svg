@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 222" width="680" height="222" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker></defs>
+<text x="20" y="26" font-size="16" fill="#244F83" text-anchor="start" font-weight="bold">보간 검색 — 자료 10, 20, …, 100(10개)에서 키 70 찾기</text>
+<rect x="150" y="60" width="200" height="32" fill="#ECEEF1" stroke="#9BAABD" stroke-width="1.2" rx="4"/>
+<text x="250" y="81" font-size="13" fill="#7A8594" text-anchor="middle">이진 검색 첫 비교: 5번째 = 50</text>
+<line x1="312" y1="92" x2="312" y2="122" stroke="#9BAABD" stroke-width="1.6" marker-end="url(#ahg)" stroke-dasharray="4 3"/>
+<rect x="360" y="42" width="300" height="58" fill="#FDECEC" stroke="#e03131" stroke-width="1.4" rx="4"/>
+<text x="510" y="65" font-size="13" fill="#222" text-anchor="middle">위치 = 1 + (70−10) × (10−1) ÷ (100−10)</text>
+<text x="510" y="88" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">= 1 + 60 × 9 ÷ 90 = 1 + 6 = 7</text>
+<line x1="424" y1="100" x2="424" y2="122" stroke="#e03131" stroke-width="2" marker-end="url(#ahr)"/>
+<text x="52" y="150" font-size="13" fill="#5B6B7F" text-anchor="end">자료</text>
+<text x="52" y="183" font-size="13" fill="#5B6B7F" text-anchor="end">위치</text>
+<rect x="60" y="125" width="56" height="40" fill="#fff" stroke="#9BAABD" stroke-width="1.2" rx="0"/>
+<text x="88" y="150" font-size="15" fill="#222" text-anchor="middle">10</text>
+<text x="88" y="183" font-size="13" fill="#5B6B7F" text-anchor="middle">1</text>
+<rect x="116" y="125" width="56" height="40" fill="#fff" stroke="#9BAABD" stroke-width="1.2" rx="0"/>
+<text x="144" y="150" font-size="15" fill="#222" text-anchor="middle">20</text>
+<text x="144" y="183" font-size="13" fill="#5B6B7F" text-anchor="middle">2</text>
+<rect x="172" y="125" width="56" height="40" fill="#fff" stroke="#9BAABD" stroke-width="1.2" rx="0"/>
+<text x="200" y="150" font-size="15" fill="#222" text-anchor="middle">30</text>
+<text x="200" y="183" font-size="13" fill="#5B6B7F" text-anchor="middle">3</text>
+<rect x="228" y="125" width="56" height="40" fill="#fff" stroke="#9BAABD" stroke-width="1.2" rx="0"/>
+<text x="256" y="150" font-size="15" fill="#222" text-anchor="middle">40</text>
+<text x="256" y="183" font-size="13" fill="#5B6B7F" text-anchor="middle">4</text>
+<rect x="284" y="125" width="56" height="40" fill="#E9ECEF" stroke="#9BAABD" stroke-width="1.2" rx="0"/>
+<text x="312" y="150" font-size="15" fill="#7A8594" text-anchor="middle">50</text>
+<text x="312" y="183" font-size="13" fill="#5B6B7F" text-anchor="middle">5</text>
+<rect x="340" y="125" width="56" height="40" fill="#fff" stroke="#9BAABD" stroke-width="1.2" rx="0"/>
+<text x="368" y="150" font-size="15" fill="#222" text-anchor="middle">60</text>
+<text x="368" y="183" font-size="13" fill="#5B6B7F" text-anchor="middle">6</text>
+<rect x="396" y="125" width="56" height="40" fill="#FDECEC" stroke="#e03131" stroke-width="2" rx="0"/>
+<text x="424" y="150" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold">70</text>
+<text x="424" y="183" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">7</text>
+<rect x="452" y="125" width="56" height="40" fill="#fff" stroke="#9BAABD" stroke-width="1.2" rx="0"/>
+<text x="480" y="150" font-size="15" fill="#222" text-anchor="middle">80</text>
+<text x="480" y="183" font-size="13" fill="#5B6B7F" text-anchor="middle">8</text>
+<rect x="508" y="125" width="56" height="40" fill="#fff" stroke="#9BAABD" stroke-width="1.2" rx="0"/>
+<text x="536" y="150" font-size="15" fill="#222" text-anchor="middle">90</text>
+<text x="536" y="183" font-size="13" fill="#5B6B7F" text-anchor="middle">9</text>
+<rect x="564" y="125" width="56" height="40" fill="#fff" stroke="#9BAABD" stroke-width="1.2" rx="0"/>
+<text x="592" y="150" font-size="15" fill="#222" text-anchor="middle">100</text>
+<text x="592" y="183" font-size="13" fill="#5B6B7F" text-anchor="middle">10</text>
+<text x="88" y="207" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">low = 1</text>
+<text x="592" y="207" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">high = 10</text>
+<text x="424" y="207" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">7번째 = 70 → 1번 만에 발견</text>
+</svg>

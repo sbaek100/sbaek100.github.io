@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 330" width="690" height="330" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="345" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">인터럽트를 일으킨 장치를 찾는 세 가지 방법</text>
+  <text xml:space="preserve" x="110" y="60" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">폴링</text>
+  <rect x="70" y="74" width="80" height="36" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="110" y="96.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">CPU</text>
+  <rect x="20" y="170" width="54" height="32" rx="6" fill="#ffffff" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="47" y="189.96" font-size="11" fill="#1F2D3D" text-anchor="middle">장치1</text>
+  <line x1="110" y1="112" x2="47" y2="168" stroke="#244F83" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ab)"/>
+  <text xml:space="preserve" x="47" y="150" font-size="11" fill="#244F83" text-anchor="middle" font-weight="bold">1?</text>
+  <rect x="82" y="170" width="54" height="32" rx="6" fill="#ffffff" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="109" y="189.96" font-size="11" fill="#1F2D3D" text-anchor="middle">장치2</text>
+  <line x1="110" y1="112" x2="109" y2="168" stroke="#244F83" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ab)"/>
+  <text xml:space="preserve" x="121" y="144" font-size="11" fill="#244F83" text-anchor="middle" font-weight="bold">2?</text>
+  <rect x="144" y="170" width="54" height="32" rx="6" fill="#ffffff" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="171" y="189.96" font-size="11" fill="#1F2D3D" text-anchor="middle">장치3</text>
+  <line x1="110" y1="112" x2="171" y2="168" stroke="#244F83" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#ab)"/>
+  <text xml:space="preserve" x="171" y="150" font-size="11" fill="#244F83" text-anchor="middle" font-weight="bold">3?</text>
+  <text xml:space="preserve" x="110" y="232" font-size="12" fill="#1F2D3D" text-anchor="middle">차례로 물어봄</text>
+  <text xml:space="preserve" x="110" y="252" font-size="11" fill="#5B6B7F" text-anchor="middle">HW 불필요 · 느림</text>
+  <text xml:space="preserve" x="345" y="60" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">데이지 체인</text>
+  <rect x="305" y="74" width="80" height="36" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="345" y="96.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">CPU</text>
+  <rect x="250" y="170" width="56" height="32" rx="6" fill="#FFF4E6" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="278" y="189.96" font-size="11" fill="#1F2D3D" text-anchor="middle">장치1</text>
+  <line x1="307" y1="186" x2="314" y2="186" stroke="#B77A3E" stroke-width="1.8"/>
+  <rect x="316" y="170" width="56" height="32" rx="6" fill="#ffffff" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="344" y="189.96" font-size="11" fill="#1F2D3D" text-anchor="middle">장치2</text>
+  <line x1="373" y1="186" x2="380" y2="186" stroke="#B77A3E" stroke-width="1.8"/>
+  <rect x="382" y="170" width="56" height="32" rx="6" fill="#ffffff" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="410" y="189.96" font-size="11" fill="#1F2D3D" text-anchor="middle">장치3</text>
+  <path d="M345,112 V140 H278 V168" fill="none" stroke="#B77A3E" stroke-width="1.8" marker-end="url(#ao)"/>
+  <text xml:space="preserve" x="345" y="232" font-size="12" fill="#1F2D3D" text-anchor="middle">한 줄로 연결(직렬)</text>
+  <text xml:space="preserve" x="345" y="252" font-size="11" fill="#5B6B7F" text-anchor="middle">CPU에 가까울수록 우선</text>
+  <text xml:space="preserve" x="286" y="160" font-size="10" fill="#B77A3E" text-anchor="start" font-weight="bold">1순위</text>
+  <text xml:space="preserve" x="580" y="60" font-size="14" fill="#2B8A3E" text-anchor="middle" font-weight="bold">병렬 우선순위</text>
+  <rect x="540" y="74" width="80" height="36" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="580" y="96.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">CPU</text>
+  <rect x="520" y="124" width="120" height="26" rx="6" fill="#E6F4EA" stroke="#2B8A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="580" y="140.96" font-size="11" fill="#2B8A3E" text-anchor="middle" font-weight="bold">마스크 레지스터</text>
+  <line x1="580" y1="112" x2="580" y2="122" stroke="#2B8A3E" stroke-width="1.4"/>
+  <rect x="490" y="170" width="54" height="32" rx="6" fill="#ffffff" stroke="#2B8A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="517" y="189.96" font-size="11" fill="#1F2D3D" text-anchor="middle">장치1</text>
+  <line x1="517" y1="168" x2="540" y2="152" stroke="#2B8A3E" stroke-width="1.6"/>
+  <rect x="552" y="170" width="54" height="32" rx="6" fill="#ffffff" stroke="#2B8A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="579" y="189.96" font-size="11" fill="#1F2D3D" text-anchor="middle">장치2</text>
+  <line x1="579" y1="168" x2="580" y2="152" stroke="#2B8A3E" stroke-width="1.6"/>
+  <rect x="614" y="170" width="54" height="32" rx="6" fill="#ffffff" stroke="#2B8A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="641" y="189.96" font-size="11" fill="#1F2D3D" text-anchor="middle">장치3</text>
+  <line x1="641" y1="168" x2="620" y2="152" stroke="#2B8A3E" stroke-width="1.6"/>
+  <text xml:space="preserve" x="580" y="232" font-size="12" fill="#1F2D3D" text-anchor="middle">장치마다 별도의 선</text>
+  <text xml:space="preserve" x="580" y="252" font-size="11" fill="#5B6B7F" text-anchor="middle">빠름</text>
+  <line x1="228" y1="50" x2="228" y2="270" stroke="#9BAABD" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="462" y1="50" x2="462" y2="270" stroke="#9BAABD" stroke-width="1" stroke-dasharray="4 4"/>
+  <text xml:space="preserve" x="345" y="304" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">처리 순서: 현재 명령어 완료 → 상태(PC) 저장 → 원인 판별 → ISR → 상태 복구 → 재개</text>
+</svg>

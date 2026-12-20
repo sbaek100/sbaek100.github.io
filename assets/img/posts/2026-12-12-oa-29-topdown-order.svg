@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 350" width="680" height="350" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">하향식(좌측 유도): 가장 왼쪽 비단말부터 위에서 아래로 펼침</text>
+  <line x1="240" y1="84" x2="120" y2="116" stroke="#5B6B7F" stroke-width="1.3"/>
+  <line x1="240" y1="84" x2="240" y2="116" stroke="#5B6B7F" stroke-width="1.3"/>
+  <line x1="240" y1="84" x2="360" y2="116" stroke="#5B6B7F" stroke-width="1.3"/>
+  <line x1="120" y1="144" x2="120" y2="176" stroke="#5B6B7F" stroke-width="1.3"/>
+  <line x1="120" y1="204" x2="120" y2="236" stroke="#5B6B7F" stroke-width="1.3"/>
+  <line x1="120" y1="264" x2="120" y2="291" stroke="#5B6B7F" stroke-width="1.3"/>
+  <line x1="360" y1="144" x2="300" y2="176" stroke="#5B6B7F" stroke-width="1.3"/>
+  <line x1="360" y1="144" x2="370" y2="176" stroke="#5B6B7F" stroke-width="1.3"/>
+  <line x1="360" y1="144" x2="440" y2="176" stroke="#5B6B7F" stroke-width="1.3"/>
+  <line x1="300" y1="204" x2="300" y2="236" stroke="#5B6B7F" stroke-width="1.3"/>
+  <line x1="300" y1="264" x2="300" y2="291" stroke="#5B6B7F" stroke-width="1.3"/>
+  <line x1="440" y1="204" x2="440" y2="236" stroke="#5B6B7F" stroke-width="1.3"/>
+  <rect x="223" y="56" width="34" height="28" rx="5" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="240" y="74.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">E</text>
+  <circle cx="262" cy="56" r="10" fill="#B77A3E" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="262" y="60.32" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
+  <rect x="103" y="116" width="34" height="28" rx="5" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="120" y="134.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">E</text>
+  <circle cx="142" cy="116" r="10" fill="#B77A3E" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="142" y="120.32" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+  <rect x="225" y="116" width="30" height="28" rx="14" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="240" y="134.68" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">+</text>
+  <rect x="343" y="116" width="34" height="28" rx="5" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="360" y="134.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">T</text>
+  <circle cx="382" cy="116" r="10" fill="#B77A3E" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="382" y="120.32" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">5</text>
+  <rect x="103" y="176" width="34" height="28" rx="5" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="120" y="194.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">T</text>
+  <circle cx="142" cy="176" r="10" fill="#B77A3E" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="142" y="180.32" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <rect x="283" y="176" width="34" height="28" rx="5" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="300" y="194.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">T</text>
+  <circle cx="322" cy="176" r="10" fill="#B77A3E" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="322" y="180.32" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">6</text>
+  <rect x="355" y="176" width="30" height="28" rx="14" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="370" y="194.68" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">*</text>
+  <rect x="423" y="176" width="34" height="28" rx="5" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="440" y="194.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">F</text>
+  <circle cx="462" cy="176" r="10" fill="#B77A3E" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="462" y="180.32" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">8</text>
+  <rect x="103" y="236" width="34" height="28" rx="5" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="120" y="254.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">F</text>
+  <circle cx="142" cy="236" r="10" fill="#B77A3E" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="142" y="240.32" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">4</text>
+  <rect x="283" y="236" width="34" height="28" rx="5" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="300" y="254.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">F</text>
+  <circle cx="322" cy="236" r="10" fill="#B77A3E" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="322" y="240.32" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">7</text>
+  <rect x="425" y="236" width="30" height="28" rx="14" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="440" y="254.68" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">id</text>
+  <rect x="105" y="291" width="30" height="28" rx="14" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="120" y="309.68" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">id</text>
+  <rect x="285" y="291" width="30" height="28" rx="14" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="300" y="309.68" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">id</text>
+  <rect x="500" y="60" width="166" height="250" rx="6" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="583" y="82" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">펼치는 순서</text>
+  <text xml:space="preserve" x="516" y="110" font-size="13" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">① E → E + T</text>
+  <text xml:space="preserve" x="516" y="135" font-size="13" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">② E → T</text>
+  <text xml:space="preserve" x="516" y="160" font-size="13" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">③ T → F</text>
+  <text xml:space="preserve" x="516" y="185" font-size="13" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">④ F → id</text>
+  <text xml:space="preserve" x="516" y="210" font-size="13" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">⑤ T → T * F</text>
+  <text xml:space="preserve" x="516" y="235" font-size="13" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">⑥ T → F</text>
+  <text xml:space="preserve" x="516" y="260" font-size="13" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">⑦ F → id</text>
+  <text xml:space="preserve" x="516" y="285" font-size="13" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">⑧ F → id</text>
+  <text xml:space="preserve" x="250" y="342" font-size="12" fill="#B77A3E" text-anchor="middle">주황 번호 = 본문 표의 단계(전위 순회 순서)</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 290" width="660" height="290" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="330" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">USB 버전별 최대 전송 속도 (막대는 로그 눈금)</text>
+  <text xml:space="preserve" x="110" y="76" font-size="13" fill="#1F2D3D" text-anchor="end" font-weight="bold">USB 1.1</text>
+  <rect x="120" y="60" width="93.7998" height="24" rx="0" fill="#9BAABD" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="221.8" y="77" font-size="13" fill="#1F2D3D" text-anchor="start" font-weight="bold">12Mbps</text>
+  <text xml:space="preserve" x="110" y="116" font-size="13" fill="#1F2D3D" text-anchor="end" font-weight="bold">USB 2.0</text>
+  <rect x="120" y="100" width="233.047" height="24" rx="0" fill="#9BAABD" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="361.047" y="117" font-size="13" fill="#1F2D3D" text-anchor="start" font-weight="bold">480Mbps</text>
+  <text xml:space="preserve" x="110" y="156" font-size="13" fill="#1F2D3D" text-anchor="end" font-weight="bold">USB 3.0</text>
+  <rect x="120" y="140" width="321.506" height="24" rx="0" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="449.506" y="157" font-size="13" fill="#1F2D3D" text-anchor="start" font-weight="bold">5Gbps</text>
+  <text xml:space="preserve" x="110" y="196" font-size="13" fill="#1F2D3D" text-anchor="end" font-weight="bold">USB 3.1</text>
+  <rect x="120" y="180" width="347.67" height="24" rx="0" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="475.67" y="197" font-size="13" fill="#1F2D3D" text-anchor="start" font-weight="bold">10Gbps</text>
+  <text xml:space="preserve" x="110" y="236" font-size="13" fill="#1F2D3D" text-anchor="end" font-weight="bold">USB4</text>
+  <rect x="120" y="220" width="400" height="24" rx="0" fill="#e03131" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="528" y="237" font-size="13" fill="#1F2D3D" text-anchor="start" font-weight="bold">40Gbps</text>
+  <text xml:space="preserve" x="330" y="280" font-size="12" fill="#5B6B7F" text-anchor="middle">허브로 최대 127대 · 핫 플러그 · PnP · 전원 공급</text>
+</svg>

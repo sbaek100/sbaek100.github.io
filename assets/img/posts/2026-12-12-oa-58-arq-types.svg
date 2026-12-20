@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" width="680" height="330" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">정지-대기 ARQ와 적응적 ARQ</text>
+<rect x="10" y="44" width="346" height="276" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="183" y="66" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">정지-대기 ARQ: 하나 보내고 기다림</text>
+<text x="60" y="90" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">송신</text>
+<text x="300" y="90" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">수신</text>
+<line x1="60" y1="98" x2="60" y2="306" stroke="#9BAABD" stroke-width="1.4" stroke-dasharray="5,4"/>
+<line x1="300" y1="98" x2="300" y2="306" stroke="#9BAABD" stroke-width="1.4" stroke-dasharray="5,4"/>
+<line x1="62" y1="108" x2="298" y2="124" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#m-gray)"/>
+<text x="140" y="106" font-size="12" fill="#1f2933" text-anchor="middle">블록 0</text>
+<line x1="298" y1="132" x2="62" y2="148" stroke="#244F83" stroke-width="1.8" marker-end="url(#m-blue)"/>
+<text x="240" y="158" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">ACK</text>
+<rect x="46" y="110" width="10" height="38" rx="2" fill="#f8efe5"/>
+<line x1="62" y1="166" x2="298" y2="182" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#m-gray)"/>
+<text x="140" y="164" font-size="12" fill="#1f2933" text-anchor="middle">블록 1</text>
+<line x1="273" y1="177" x2="283" y2="187" stroke="#e03131" stroke-width="2.6"/>
+<line x1="273" y1="187" x2="283" y2="177" stroke="#e03131" stroke-width="2.6"/>
+<line x1="298" y1="190" x2="62" y2="206" stroke="#e03131" stroke-width="1.8" marker-end="url(#m-red)"/>
+<text x="240" y="216" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">NAK</text>
+<rect x="46" y="168" width="10" height="38" rx="2" fill="#f8efe5"/>
+<line x1="62" y1="224" x2="298" y2="240" stroke="#e03131" stroke-width="1.8" marker-end="url(#m-red)"/>
+<text x="140" y="222" font-size="12" fill="#e03131" text-anchor="middle">블록 1 재전송</text>
+<line x1="298" y1="248" x2="62" y2="264" stroke="#244F83" stroke-width="1.8" marker-end="url(#m-blue)"/>
+<text x="240" y="274" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">ACK</text>
+<rect x="46" y="226" width="10" height="38" rx="2" fill="#f8efe5"/>
+<text x="20" y="296" font-size="12" fill="#B77A3E" text-anchor="start">■ 응답을 기다리는 시간 → 오버헤드 가장 큼</text>
+<rect x="364" y="44" width="306" height="276" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="517" y="66" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">적응적 ARQ: 블록 길이를 바꿈</text>
+<text x="380" y="98" font-size="13" fill="#2f7d4f" text-anchor="start" font-weight="bold">채널 상태 좋음 → 긴 블록</text>
+<rect x="380" y="110" width="132" height="34" rx="3" fill="#e6f2ea" stroke="#2f7d4f" stroke-width="1.2"/>
+<text x="446" y="131.68" font-size="13" fill="#2f7d4f" text-anchor="middle">블록 1</text>
+<rect x="520" y="110" width="132" height="34" rx="3" fill="#e6f2ea" stroke="#2f7d4f" stroke-width="1.2"/>
+<text x="586" y="131.68" font-size="13" fill="#2f7d4f" text-anchor="middle">블록 2</text>
+<text x="380" y="180" font-size="13" fill="#e03131" text-anchor="start" font-weight="bold">채널 상태 나쁨 → 짧은 블록</text>
+<rect x="380" y="192" width="42" height="34" rx="3" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="401" y="213.68" font-size="13" fill="#e03131" text-anchor="middle">1</text>
+<rect x="427" y="192" width="42" height="34" rx="3" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="448" y="213.68" font-size="13" fill="#e03131" text-anchor="middle">2</text>
+<rect x="474" y="192" width="42" height="34" rx="3" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="495" y="213.68" font-size="13" fill="#e03131" text-anchor="middle">3</text>
+<rect x="521" y="192" width="42" height="34" rx="3" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="542" y="213.68" font-size="13" fill="#e03131" text-anchor="middle">4</text>
+<rect x="568" y="192" width="42" height="34" rx="3" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="589" y="213.68" font-size="13" fill="#e03131" text-anchor="middle">5</text>
+<rect x="615" y="192" width="42" height="34" rx="3" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="636" y="213.68" font-size="13" fill="#e03131" text-anchor="middle">6</text>
+<text x="517" y="258" font-size="12" fill="#1f2933" text-anchor="middle">짧으면 오류 난 블록만 적게 다시 보냄</text>
+<text x="517" y="278" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">→ 채널 효율 최대, 제어 회로는 복잡</text>
+</svg>

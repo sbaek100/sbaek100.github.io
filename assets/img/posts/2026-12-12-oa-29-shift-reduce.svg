@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 360" width="700" height="360" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="350" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">Shift-Reduce 추적: id + id * id 의 스택 변화</text>
+  <rect x="20" y="252" width="44" height="28" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="42" y="270.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">$</text>
+  <text xml:space="preserve" x="42" y="298" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">1</text>
+  <text xml:space="preserve" x="42" y="316" font-size="11" fill="#244F83" text-anchor="middle" font-weight="bold">이동</text>
+  <rect x="68" y="252" width="44" height="28" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="90" y="270.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">$</text>
+  <rect x="68" y="224" width="44" height="28" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="90" y="242.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">id</text>
+  <text xml:space="preserve" x="90" y="298" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">2</text>
+  <text xml:space="preserve" x="90" y="316" font-size="11" fill="#B77A3E" text-anchor="middle" font-weight="bold">축약</text>
+  <rect x="116" y="252" width="44" height="28" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="138" y="270.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">$</text>
+  <rect x="116" y="224" width="44" height="28" rx="0" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="138" y="242.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">F</text>
+  <text xml:space="preserve" x="138" y="298" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">3</text>
+  <text xml:space="preserve" x="138" y="316" font-size="11" fill="#B77A3E" text-anchor="middle" font-weight="bold">축약</text>
+  <rect x="164" y="252" width="44" height="28" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="186" y="270.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">$</text>
+  <rect x="164" y="224" width="44" height="28" rx="0" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="186" y="242.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">T</text>
+  <text xml:space="preserve" x="186" y="298" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">4</text>
+  <text xml:space="preserve" x="186" y="316" font-size="11" fill="#B77A3E" text-anchor="middle" font-weight="bold">축약</text>
+  <rect x="212" y="252" width="44" height="28" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="234" y="270.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">$</text>
+  <rect x="212" y="224" width="44" height="28" rx="0" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="234" y="242.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">E</text>
+  <text xml:space="preserve" x="234" y="298" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">5</text>
+  <text xml:space="preserve" x="234" y="316" font-size="11" fill="#244F83" text-anchor="middle" font-weight="bold">이동</text>
+  <rect x="260" y="252" width="44" height="28" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="282" y="270.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">$</text>
+  <rect x="260" y="224" width="44" height="28" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="282" y="242.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">E</text>
+  <rect x="260" y="196" width="44" height="28" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="282" y="214.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">+</text>
+  <text xml:space="preserve" x="282" y="298" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">6</text>
+  <text xml:space="preserve" x="282" y="316" font-size="11" fill="#244F83" text-anchor="middle" font-weight="bold">이동</text>
+  <rect x="308" y="252" width="44" height="28" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="330" y="270.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">$</text>
+  <rect x="308" y="224" width="44" height="28" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="330" y="242.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">E</text>
+  <rect x="308" y="196" width="44" height="28" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="330" y="214.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">+</text>
+  <rect x="308" y="168" width="44" height="28" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="330" y="186.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">id</text>
+  <text xml:space="preserve" x="330" y="298" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">7</text>
+  <text xml:space="preserve" x="330" y="316" font-size="11" fill="#B77A3E" text-anchor="middle" font-weight="bold">축약</text>
+  <rect x="356" y="252" width="44" height="28" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="378" y="270.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">$</text>
+  <rect x="356" y="224" width="44" height="28" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="378" y="242.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">E</text>
+  <rect x="356" y="196" width="44" height="28" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="378" y="214.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">+</text>
+  <rect x="356" y="168" width="44" height="28" rx="0" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="378" y="186.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">F</text>
+  <text xml:space="preserve" x="378" y="298" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">8</text>
+  <text xml:space="preserve" x="378" y="316" font-size="11" fill="#B77A3E" text-anchor="middle" font-weight="bold">축약</text>
+  <rect x="404" y="252" width="44" height="28" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="426" y="270.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">$</text>
+  <rect x="404" y="224" width="44" height="28" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="426" y="242.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">E</text>
+  <rect x="404" y="196" width="44" height="28" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="426" y="214.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">+</text>
+  <rect x="404" y="168" width="44" height="28" rx="0" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="426" y="186.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">T</text>
+  <text xml:space="preserve" x="426" y="298" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">9</text>
+  <text xml:space="preserve" x="426" y="316" font-size="11" fill="#244F83" text-anchor="middle" font-weight="bold">이동</text>
+  <rect x="452" y="252" width="44" height="28" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="474" y="270.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">$</text>
+  <rect x="452" y="224" width="44" height="28" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="474" y="242.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">E</text>
+  <rect x="452" y="196" width="44" height="28" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="474" y="214.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">+</text>
+  <rect x="452" y="168" width="44" height="28" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="474" y="186.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">T</text>
+  <rect x="452" y="140" width="44" height="28" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="474" y="158.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">*</text>
+  <text xml:space="preserve" x="474" y="298" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">10</text>
+  <text xml:space="preserve" x="474" y="316" font-size="11" fill="#244F83" text-anchor="middle" font-weight="bold">이동</text>
+  <rect x="500" y="252" width="44" height="28" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="522" y="270.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">$</text>
+  <rect x="500" y="224" width="44" height="28" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="522" y="242.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">E</text>
+  <rect x="500" y="196" width="44" height="28" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="522" y="214.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">+</text>
+  <rect x="500" y="168" width="44" height="28" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="522" y="186.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">T</text>
+  <rect x="500" y="140" width="44" height="28" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="522" y="158.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">*</text>
+  <rect x="500" y="112" width="44" height="28" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="522" y="130.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">id</text>
+  <text xml:space="preserve" x="522" y="298" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">11</text>
+  <text xml:space="preserve" x="522" y="316" font-size="11" fill="#B77A3E" text-anchor="middle" font-weight="bold">축약</text>
+  <rect x="548" y="252" width="44" height="28" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="570" y="270.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">$</text>
+  <rect x="548" y="224" width="44" height="28" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="570" y="242.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">E</text>
+  <rect x="548" y="196" width="44" height="28" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="570" y="214.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">+</text>
+  <rect x="548" y="168" width="44" height="28" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="570" y="186.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">T</text>
+  <rect x="548" y="140" width="44" height="28" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="570" y="158.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">*</text>
+  <rect x="548" y="112" width="44" height="28" rx="0" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="570" y="130.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">F</text>
+  <text xml:space="preserve" x="570" y="298" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">12</text>
+  <text xml:space="preserve" x="570" y="316" font-size="11" fill="#B77A3E" text-anchor="middle" font-weight="bold">축약</text>
+  <rect x="596" y="252" width="44" height="28" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="618" y="270.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">$</text>
+  <rect x="596" y="224" width="44" height="28" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="618" y="242.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">E</text>
+  <rect x="596" y="196" width="44" height="28" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="618" y="214.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">+</text>
+  <rect x="596" y="168" width="44" height="28" rx="0" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="618" y="186.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">T</text>
+  <text xml:space="preserve" x="618" y="298" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">13</text>
+  <text xml:space="preserve" x="618" y="316" font-size="11" fill="#B77A3E" text-anchor="middle" font-weight="bold">축약</text>
+  <rect x="644" y="252" width="44" height="28" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="666" y="270.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">$</text>
+  <rect x="644" y="224" width="44" height="28" rx="0" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="666" y="242.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">E</text>
+  <text xml:space="preserve" x="666" y="298" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">14</text>
+  <text xml:space="preserve" x="666" y="316" font-size="11" fill="#2B8A3E" text-anchor="middle" font-weight="bold">수락</text>
+  <text xml:space="preserve" x="4" y="298" font-size="11" fill="#5B6B7F" text-anchor="middle"></text>
+  <text xml:space="preserve" x="350" y="340" font-size="12" fill="#5B6B7F" text-anchor="middle">굵은 숫자 = 본문 표의 단계, 그 아래 = 그 단계에서 할 동작</text>
+  <text xml:space="preserve" x="350" y="358" font-size="12" fill="#5B6B7F" text-anchor="middle">맨 위 칸: 파랑 = 이동(Shift)으로 올라온 토큰, 주황 = 축약(Reduce)으로 바뀐 기호</text>
+  <text xml:space="preserve" x="426" y="92" font-size="11" fill="#e03131" text-anchor="middle" font-weight="bold">* 가 우선이라</text>
+  <text xml:space="preserve" x="426" y="106" font-size="11" fill="#e03131" text-anchor="middle" font-weight="bold">E + T 축약 안 함</text>
+  <line x1="426" y1="112" x2="426" y2="164" stroke="#e03131" stroke-width="1.2" marker-end="url(#ar)"/>
+  <text xml:space="preserve" x="666" y="200" font-size="12" fill="#2B8A3E" text-anchor="middle" font-weight="bold">E 하나</text>
+  <text xml:space="preserve" x="666" y="216" font-size="12" fill="#2B8A3E" text-anchor="middle" font-weight="bold">→ 수락</text>
+</svg>

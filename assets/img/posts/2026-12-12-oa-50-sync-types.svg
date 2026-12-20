@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 262" width="680" height="262" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">동기식 전송 — 프레임 구성에 따른 3가지 방식</text>
+<rect x="16" y="56" width="104" height="40" rx="6" fill="#244F83"/>
+<text x="68" y="81.04" font-size="14" fill="#ffffff" text-anchor="middle">문자 동기</text>
+<rect x="140" y="56" width="56" height="40" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="168" y="80.68" font-size="13" fill="#1f2933" text-anchor="middle">SYN</text>
+<rect x="196" y="56" width="56" height="40" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="224" y="80.68" font-size="13" fill="#1f2933" text-anchor="middle">SYN</text>
+<rect x="252" y="56" width="300" height="40" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="402" y="80.68" font-size="13" fill="#1f2933" text-anchor="middle">데이터 블록(문자들)</text>
+<text x="566" y="82" font-size="13" fill="#B77A3E" text-anchor="start" font-weight="bold">예: BSC</text>
+<rect x="16" y="122" width="104" height="40" rx="6" fill="#244F83"/>
+<text x="68" y="147.04" font-size="14" fill="#ffffff" text-anchor="middle">비트 동기</text>
+<rect x="140" y="122" width="96" height="40" rx="0" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="188" y="146.68" font-size="13" fill="#e03131" text-anchor="middle">01111110</text>
+<rect x="236" y="122" width="260" height="40" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="366" y="146.68" font-size="13" fill="#1f2933" text-anchor="middle">데이터 블록(비트열)</text>
+<rect x="496" y="122" width="96" height="40" rx="0" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="544" y="146.68" font-size="13" fill="#e03131" text-anchor="middle">01111110</text>
+<text x="606" y="148" font-size="13" fill="#B77A3E" text-anchor="start" font-weight="bold">예: HDLC</text>
+<rect x="16" y="188" width="104" height="40" rx="6" fill="#244F83"/>
+<text x="68" y="213.04" font-size="14" fill="#ffffff" text-anchor="middle">프레임 동기</text>
+<rect x="140" y="188" width="76" height="40" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="178" y="212.68" font-size="13" fill="#1f2933" text-anchor="middle">동기 신호</text>
+<rect x="216" y="188" width="150" height="40" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="291" y="212.68" font-size="13" fill="#1f2933" text-anchor="middle">프레임 1</text>
+<rect x="366" y="188" width="76" height="40" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="404" y="212.68" font-size="13" fill="#1f2933" text-anchor="middle">동기 신호</text>
+<rect x="442" y="188" width="150" height="40" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="517" y="212.68" font-size="13" fill="#1f2933" text-anchor="middle">프레임 2</text>
+<text x="340" y="252" font-size="13" fill="#5B6B7F" text-anchor="middle">블록 앞에 동기 문자(SYN) / 앞뒤에 플래그(01111110) / 프레임마다 동기 신호</text>
+</svg>

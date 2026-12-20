@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 290" width="700" height="290" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="350.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">ETL — 업무 시스템에서 데이터 웨어하우스로</text>
+  <path d="M20.0,57 V95 A46.0,7 0 0 0 112.0,95 V57" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.6"/>
+  <ellipse cx="66" cy="57" rx="46.0" ry="7" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.6"/>
+  <text xml:space="preserve" x="66" y="83.82" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold">판매 시스템</text>
+  <path d="M20.0,123 V161 A46.0,7 0 0 0 112.0,161 V123" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.6"/>
+  <ellipse cx="66" cy="123" rx="46.0" ry="7" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.6"/>
+  <text xml:space="preserve" x="66" y="149.82" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold">회계 시스템</text>
+  <path d="M20.0,189 V227 A46.0,7 0 0 0 112.0,227 V189" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.6"/>
+  <ellipse cx="66" cy="189" rx="46.0" ry="7" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.6"/>
+  <text xml:space="preserve" x="66" y="215.82" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold">인사 시스템</text>
+  <text xml:space="preserve" x="66" y="262" font-size="12" fill="#5B6B7F" text-anchor="middle">원천(기간 업무) 시스템</text>
+  <rect x="150" y="104" width="84" height="64" rx="8" fill="#B77A3E" stroke="#B77A3E" stroke-width="1"/>
+  <text xml:space="preserve" x="192" y="130" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold">E · 추출</text>
+  <text xml:space="preserve" x="192" y="152" font-size="12" fill="#ffffff" text-anchor="middle">Extract</text>
+  <line x1="236" y1="136" x2="248" y2="136" stroke="#5B6B7F" stroke-width="2" marker-end="url(#ad)"/>
+  <rect x="250" y="104" width="84" height="64" rx="8" fill="#B77A3E" stroke="#B77A3E" stroke-width="1"/>
+  <text xml:space="preserve" x="292" y="130" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold">T · 변환</text>
+  <text xml:space="preserve" x="292" y="152" font-size="12" fill="#ffffff" text-anchor="middle">Transform</text>
+  <line x1="336" y1="136" x2="348" y2="136" stroke="#5B6B7F" stroke-width="2" marker-end="url(#ad)"/>
+  <rect x="350" y="104" width="84" height="64" rx="8" fill="#B77A3E" stroke="#B77A3E" stroke-width="1"/>
+  <text xml:space="preserve" x="392" y="130" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold">L · 적재</text>
+  <text xml:space="preserve" x="392" y="152" font-size="12" fill="#ffffff" text-anchor="middle">Load</text>
+  <line x1="114" y1="76" x2="148" y2="136" stroke="#5B6B7F" stroke-width="2" marker-end="url(#ad)"/>
+  <line x1="114" y1="142" x2="148" y2="136" stroke="#5B6B7F" stroke-width="2" marker-end="url(#ad)"/>
+  <line x1="114" y1="208" x2="148" y2="136" stroke="#5B6B7F" stroke-width="2" marker-end="url(#ad)"/>
+  <text xml:space="preserve" x="242" y="190" font-size="12" fill="#B77A3E" text-anchor="middle">형식 통일 · 오류 정제</text>
+  <text xml:space="preserve" x="242" y="210" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">도구 예: Pentaho</text>
+  <line x1="436" y1="136" x2="466" y2="136" stroke="#5B6B7F" stroke-width="2" marker-end="url(#ad)"/>
+  <path d="M470.0,86.48 V191.52 A52.0,12.48 0 0 0 574.0,191.52 V86.48" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+  <ellipse cx="522" cy="86.48" rx="52.0" ry="12.48" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+  <text xml:space="preserve" x="522" y="141.18" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">데이터</text>
+  <text xml:space="preserve" x="522" y="159.38" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">웨어하우스</text>
+  <text xml:space="preserve" x="522" y="228" font-size="12" fill="#e03131" text-anchor="middle">주제 지향·통합·</text>
+  <text xml:space="preserve" x="522" y="246" font-size="12" fill="#e03131" text-anchor="middle">시계열·비휘발</text>
+  <line x1="576" y1="136" x2="590" y2="80" stroke="#5B6B7F" stroke-width="2" marker-end="url(#ad)"/>
+  <rect x="592" y="64" width="98" height="32" rx="6" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="641.0" y="84.32" font-size="12" fill="#1F2D3D" text-anchor="middle">OLAP 분석</text>
+  <line x1="576" y1="136" x2="590" y2="136" stroke="#5B6B7F" stroke-width="2" marker-end="url(#ad)"/>
+  <rect x="592" y="120" width="98" height="32" rx="6" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="641.0" y="140.32" font-size="12" fill="#1F2D3D" text-anchor="middle">데이터 마이닝</text>
+  <line x1="576" y1="136" x2="590" y2="192" stroke="#5B6B7F" stroke-width="2" marker-end="url(#ad)"/>
+  <rect x="592" y="176" width="98" height="32" rx="6" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="641.0" y="196.32" font-size="12" fill="#1F2D3D" text-anchor="middle">BI 시각화</text>
+  <text xml:space="preserve" x="641" y="246" font-size="12" fill="#5B6B7F" text-anchor="middle">(Tableau 등)</text>
+  <text xml:space="preserve" x="350" y="278" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">목적: 의사 결정 지원</text>
+</svg>

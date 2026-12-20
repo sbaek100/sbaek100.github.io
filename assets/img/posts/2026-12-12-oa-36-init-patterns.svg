@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 404" width="690" height="404" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="345" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">배열 초기화: 모자란 칸은 0, 초기값이 없으면 지역 배열은 쓰레기값</text>
+  <text xml:space="preserve" x="16" y="74" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int a[3] = {1, 2, 3};</text>
+  <rect x="270" y="54" width="48" height="32" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="294" y="75.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">1</text>
+  <rect x="318" y="54" width="48" height="32" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="342" y="75.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">2</text>
+  <rect x="366" y="54" width="48" height="32" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="390" y="75.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">3</text>
+  <text xml:space="preserve" x="530" y="76" font-size="13" fill="#5B6B7F" text-anchor="start" font-weight="bold">차례로</text>
+  <text xml:space="preserve" x="16" y="120" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int b[] = {10, 20, 30};</text>
+  <rect x="270" y="100" width="48" height="32" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="294" y="121.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">10</text>
+  <rect x="318" y="100" width="48" height="32" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="342" y="121.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">20</text>
+  <rect x="366" y="100" width="48" height="32" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="390" y="121.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">30</text>
+  <text xml:space="preserve" x="530" y="122" font-size="13" fill="#5B6B7F" text-anchor="start" font-weight="bold">개수 생략 → 3칸</text>
+  <text xml:space="preserve" x="16" y="166" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">static int c[5] = {11, 12};</text>
+  <rect x="270" y="146" width="48" height="32" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="294" y="167.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">11</text>
+  <rect x="318" y="146" width="48" height="32" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="342" y="167.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">12</text>
+  <rect x="366" y="146" width="48" height="32" rx="0" fill="#FDECEC" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="390" y="167.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0</text>
+  <rect x="414" y="146" width="48" height="32" rx="0" fill="#FDECEC" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="438" y="167.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0</text>
+  <rect x="462" y="146" width="48" height="32" rx="0" fill="#FDECEC" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="486" y="167.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0</text>
+  <text xml:space="preserve" x="530" y="168" font-size="13" fill="#e03131" text-anchor="start" font-weight="bold">나머지 0</text>
+  <text xml:space="preserve" x="16" y="212" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int d[5] = {0};</text>
+  <rect x="270" y="192" width="48" height="32" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="294" y="213.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0</text>
+  <rect x="318" y="192" width="48" height="32" rx="0" fill="#FDECEC" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="342" y="213.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0</text>
+  <rect x="366" y="192" width="48" height="32" rx="0" fill="#FDECEC" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="390" y="213.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0</text>
+  <rect x="414" y="192" width="48" height="32" rx="0" fill="#FDECEC" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="438" y="213.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0</text>
+  <rect x="462" y="192" width="48" height="32" rx="0" fill="#FDECEC" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="486" y="213.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0</text>
+  <text xml:space="preserve" x="530" y="214" font-size="13" fill="#e03131" text-anchor="start" font-weight="bold">전부 0</text>
+  <text xml:space="preserve" x="16" y="258" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">static int e[5];</text>
+  <rect x="270" y="238" width="48" height="32" rx="0" fill="#FDECEC" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="294" y="259.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0</text>
+  <rect x="318" y="238" width="48" height="32" rx="0" fill="#FDECEC" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="342" y="259.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0</text>
+  <rect x="366" y="238" width="48" height="32" rx="0" fill="#FDECEC" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="390" y="259.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0</text>
+  <rect x="414" y="238" width="48" height="32" rx="0" fill="#FDECEC" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="438" y="259.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0</text>
+  <rect x="462" y="238" width="48" height="32" rx="0" fill="#FDECEC" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="486" y="259.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0</text>
+  <text xml:space="preserve" x="530" y="260" font-size="13" fill="#e03131" text-anchor="start" font-weight="bold">static은 0</text>
+  <text xml:space="preserve" x="16" y="304" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int f[5];</text>
+  <rect x="270" y="284" width="48" height="32" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="294" y="305.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">?</text>
+  <rect x="318" y="284" width="48" height="32" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="342" y="305.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">?</text>
+  <rect x="366" y="284" width="48" height="32" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="390" y="305.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">?</text>
+  <rect x="414" y="284" width="48" height="32" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="438" y="305.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">?</text>
+  <rect x="462" y="284" width="48" height="32" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="486" y="305.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">?</text>
+  <text xml:space="preserve" x="530" y="306" font-size="13" fill="#5B6B7F" text-anchor="start" font-weight="bold">지역: 쓰레기값</text>
+  <text xml:space="preserve" x="16" y="350" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int g[2] = {1, 2, 3};</text>
+  <rect x="270" y="330" width="48" height="32" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="294" y="351.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">1</text>
+  <rect x="318" y="330" width="48" height="32" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="342" y="351.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">2</text>
+  <rect x="370" y="330" width="48" height="32" rx="0" fill="#FFFFFF" stroke="#e03131" stroke-width="1.6" stroke-dasharray="5 3"/>
+  <text xml:space="preserve" x="394" y="352" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">3</text>
+  <line x1="372" y1="332" x2="416" y2="360" stroke="#e03131" stroke-width="1.6"/>
+  <text xml:space="preserve" x="530" y="352" font-size="13" fill="#e03131" text-anchor="start" font-weight="bold">오류: 값이 더 많음</text>
+  <text xml:space="preserve" x="345" y="396" font-size="12" fill="#5B6B7F" text-anchor="middle">분홍 칸 = 자동으로 0이 채워진 칸</text>
+</svg>

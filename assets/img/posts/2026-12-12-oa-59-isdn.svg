@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 250" width="680" height="250" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">ISDN: 음성·데이터·영상을 하나의 디지털 망으로</text>
+<g transform="translate(70,80) scale(0.7)"><path d="M-20,-2 L20,-2 L24,18 L-24,18 Z" fill="#5B6B7F"/><path d="M-24,-10 Q-24,-18 -16,-18 L16,-18 Q24,-18 24,-10 L24,-6 L13,-6 L13,-10 L-13,-10 L-13,-6 L-24,-6 Z" fill="#244F83"/><circle cx="0" cy="8" r="7" fill="#ffffff"/><circle cx="0" cy="8" r="2.2" fill="#5B6B7F"/><circle cx="2.5" cy="3.67" r="0.9" fill="#5B6B7F"/><circle cx="4.33" cy="5.5" r="0.9" fill="#5B6B7F"/><circle cx="5" cy="8" r="0.9" fill="#5B6B7F"/><circle cx="4.33" cy="10.5" r="0.9" fill="#5B6B7F"/><circle cx="2.5" cy="12.33" r="0.9" fill="#5B6B7F"/><circle cx="0" cy="13" r="0.9" fill="#5B6B7F"/><circle cx="-2.5" cy="12.33" r="0.9" fill="#5B6B7F"/><circle cx="-4.33" cy="10.5" r="0.9" fill="#5B6B7F"/></g>
+<text x="100" y="85" font-size="12" fill="#1f2933" text-anchor="start">전화</text>
+<line x1="176" y1="80" x2="236" y2="146" stroke="#9BAABD" stroke-width="1.8"/>
+<g transform="translate(70,146) scale(0.7)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="100" y="151" font-size="12" fill="#1f2933" text-anchor="start">데이터 (PC)</text>
+<line x1="176" y1="146" x2="236" y2="146" stroke="#9BAABD" stroke-width="1.8"/>
+<g transform="translate(70,212) scale(0.7)"><rect x="-20" y="-18" width="40" height="27" rx="3" fill="#244F83"/><rect x="-16" y="-14" width="32" height="19" rx="1" fill="#EAF1FB"/><path d="M-24,10 L24,10 L28,18 L-28,18 Z" fill="#5B6B7F"/><rect x="-6" y="12" width="12" height="2.5" rx="1" fill="#9BAABD"/></g>
+<text x="100" y="217" font-size="12" fill="#1f2933" text-anchor="start">영상 회의</text>
+<line x1="176" y1="212" x2="236" y2="146" stroke="#9BAABD" stroke-width="1.8"/>
+<rect x="236" y="124" width="80" height="44" rx="6" fill="#244F83"/>
+<text x="276" y="144.32" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">가입자</text>
+<text x="276" y="160.32" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">단말 장치</text>
+<line x1="316" y1="146" x2="448" y2="146" stroke="#e03131" stroke-width="4"/>
+<text x="382" y="136" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">디지털 회선 1개</text>
+<text x="382" y="168" font-size="12" fill="#e03131" text-anchor="middle">(B + B + D)</text>
+<g transform="translate(476,146) scale(1)"><rect x="-24" y="-21" width="48" height="42" rx="5" fill="#5B6B7F"/><line x1="-17" y1="-10" x2="17" y2="-10" stroke="#ffffff" stroke-width="1.5"/><line x1="-10" y1="-15" x2="-10" y2="15" stroke="#ffffff" stroke-width="1.5"/><line x1="-17" y1="0" x2="17" y2="0" stroke="#ffffff" stroke-width="1.5"/><line x1="0" y1="-15" x2="0" y2="15" stroke="#ffffff" stroke-width="1.5"/><line x1="-17" y1="10" x2="17" y2="10" stroke="#ffffff" stroke-width="1.5"/><line x1="10" y1="-15" x2="10" y2="15" stroke="#ffffff" stroke-width="1.5"/><circle cx="-10" cy="-10" r="3.4" fill="#B77A3E" stroke="#ffffff" stroke-width="1"/><circle cx="0" cy="10" r="3.4" fill="#B77A3E" stroke="#ffffff" stroke-width="1"/><circle cx="10" cy="0" r="3.4" fill="#B77A3E" stroke="#ffffff" stroke-width="1"/></g><text x="476" y="183" font-size="13" fill="#1f2933" text-anchor="middle">ISDN 교환기</text>
+<line x1="500" y1="136" x2="548" y2="96" stroke="#9BAABD" stroke-width="2"/>
+<line x1="500" y1="156" x2="548" y2="196" stroke="#9BAABD" stroke-width="2"/>
+<g transform="translate(604,88) scale(0.86)"><path d="M-29,18 A12,12 0 0 1 -31,-3 A14,14 0 0 1 -8,-16 A15,15 0 0 1 20,-12 A16,16 0 0 1 29,18 Z" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5" stroke-linejoin="round" transform="scale(1.22,1)"/></g><text x="604" y="94.9" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">회선 교환망</text>
+<g transform="translate(604,200) scale(0.86)"><path d="M-29,18 A12,12 0 0 1 -31,-3 A14,14 0 0 1 -8,-16 A15,15 0 0 1 20,-12 A16,16 0 0 1 29,18 Z" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5" stroke-linejoin="round" transform="scale(1.22,1)"/></g><text x="604" y="206.9" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">패킷 교환망</text>
+<text x="340" y="238" font-size="12" fill="#244F83" text-anchor="middle">가입자 구간부터 전송·교환을 모두 디지털로 처리</text>
+</svg>

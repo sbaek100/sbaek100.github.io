@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 356" width="680" height="356" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">오류 제어 방식의 분류</text>
+<rect x="280" y="44" width="120" height="30" rx="6" fill="#244F83"/>
+<text x="340" y="63.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">오류 제어</text>
+<path d="M340,74 L340,86 L120,86 L120,98" fill="none" stroke="#5B6B7F" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M340,86 L470,86 L470,98" fill="none" stroke="#5B6B7F" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="35" y="98" width="170" height="30" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="120" y="117.68" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">오류 검출 (찾기만)</text>
+<rect x="385" y="98" width="170" height="30" rx="6" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="470" y="117.68" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">오류 정정 (고치기)</text>
+<line x1="120" y1="128" x2="120" y2="140" stroke="#5B6B7F" stroke-width="1.5"/>
+<path d="M120,140 L45,140" fill="none" stroke="#9BAABD" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M45.0,161 L59.0,161" fill="none" stroke="#9BAABD" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="59" y="146" width="150" height="30" rx="5" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="134" y="165.68" font-size="13" fill="#1f2933" text-anchor="middle">패리티 검사</text>
+<path d="M45.0,199 L59.0,199" fill="none" stroke="#9BAABD" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="59" y="184" width="150" height="30" rx="5" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="134" y="203.68" font-size="13" fill="#1f2933" text-anchor="middle">블록 합 검사</text>
+<path d="M45.0,237 L59.0,237" fill="none" stroke="#9BAABD" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="59" y="222" width="150" height="30" rx="5" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="134" y="241.68" font-size="13" fill="#1f2933" text-anchor="middle">CRC (가장 우수)</text>
+<path d="M45.0,275 L59.0,275" fill="none" stroke="#9BAABD" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="59" y="260" width="150" height="30" rx="5" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="134" y="279.68" font-size="13" fill="#1f2933" text-anchor="middle">체크섬</text>
+<line x1="45" y1="140" x2="45" y2="275" stroke="#9BAABD" stroke-width="1.2"/>
+<path d="M470,128 L470,140 L370,140 L370,152" fill="none" stroke="#5B6B7F" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M470,140 L580,140 L580,152" fill="none" stroke="#5B6B7F" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="285" y="152" width="170" height="30" rx="6" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="370" y="171.32" font-size="12" fill="#B77A3E" text-anchor="middle" font-weight="bold">FEC (전진, 수신 측 수정)</text>
+<rect x="495" y="152" width="170" height="30" rx="6" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="580" y="171.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">BEC (후진, 재전송)</text>
+<path d="M300.0,215 L314.0,215" fill="none" stroke="#9BAABD" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="314" y="200" width="140" height="30" rx="5" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="384" y="219.68" font-size="13" fill="#1f2933" text-anchor="middle">해밍 코드</text>
+<path d="M300.0,253 L314.0,253" fill="none" stroke="#9BAABD" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="314" y="238" width="140" height="30" rx="5" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="384" y="257.68" font-size="13" fill="#1f2933" text-anchor="middle">상승 코드</text>
+<path d="M300.0,291 L314.0,291" fill="none" stroke="#9BAABD" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="314" y="276" width="140" height="30" rx="5" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="384" y="295.68" font-size="13" fill="#1f2933" text-anchor="middle">길쌈 부호</text>
+<line x1="300" y1="194" x2="300" y2="291" stroke="#9BAABD" stroke-width="1.2"/>
+<path d="M510.0,215 L524.0,215" fill="none" stroke="#9BAABD" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="524" y="200" width="140" height="30" rx="5" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="594" y="219.68" font-size="13" fill="#1f2933" text-anchor="middle">ARQ: 정지-대기</text>
+<path d="M510.0,253 L524.0,253" fill="none" stroke="#9BAABD" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="524" y="238" width="140" height="30" rx="5" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="594" y="257.68" font-size="13" fill="#1f2933" text-anchor="middle">Go-Back-N</text>
+<path d="M510.0,291 L524.0,291" fill="none" stroke="#9BAABD" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="524" y="276" width="140" height="30" rx="5" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="594" y="295.68" font-size="13" fill="#1f2933" text-anchor="middle">선택적 재전송</text>
+<path d="M510.0,329 L524.0,329" fill="none" stroke="#9BAABD" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="524" y="314" width="140" height="30" rx="5" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="594" y="333.68" font-size="13" fill="#1f2933" text-anchor="middle">적응적 ARQ</text>
+<line x1="510" y1="194" x2="510" y2="329" stroke="#9BAABD" stroke-width="1.2"/>
+<line x1="370" y1="182" x2="370" y2="194" stroke="#5B6B7F" stroke-width="1.5"/>
+<line x1="580" y1="182" x2="580" y2="194" stroke="#5B6B7F" stroke-width="1.5"/>
+<line x1="300" y1="194" x2="370" y2="194" stroke="#9BAABD" stroke-width="1.5"/>
+<line x1="510" y1="194" x2="580" y2="194" stroke="#9BAABD" stroke-width="1.5"/>
+<text x="565" y="334" font-size="1" fill="#1f2933" text-anchor="middle"></text>
+</svg>

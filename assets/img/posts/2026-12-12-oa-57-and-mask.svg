@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">192.168.10.130 AND 255.255.255.192(/26) = 네트워크 주소</text>
+<text x="116" y="89" font-size="14" fill="#1f2933" text-anchor="end" font-weight="bold">IP 주소</text>
+<rect x="130" y="70" width="56" height="28" rx="4" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="158" y="89.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">192</text>
+<text x="192" y="92" font-size="16" fill="#1f2933" text-anchor="middle">.</text>
+<rect x="196" y="70" width="56" height="28" rx="4" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="224" y="89.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">168</text>
+<text x="258" y="92" font-size="16" fill="#1f2933" text-anchor="middle">.</text>
+<rect x="262" y="70" width="56" height="28" rx="4" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="290" y="89.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">10</text>
+<text x="324" y="92" font-size="16" fill="#1f2933" text-anchor="middle">.</text>
+<rect x="346" y="70" width="32" height="28" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="362" y="89.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">1</text>
+<rect x="378" y="70" width="32" height="28" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="394" y="89.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">0</text>
+<rect x="410" y="70" width="32" height="28" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="426" y="89.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">0</text>
+<rect x="442" y="70" width="32" height="28" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="458" y="89.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">0</text>
+<rect x="474" y="70" width="32" height="28" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="490" y="89.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">0</text>
+<rect x="506" y="70" width="32" height="28" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="522" y="89.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">0</text>
+<rect x="538" y="70" width="32" height="28" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="554" y="89.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">1</text>
+<rect x="570" y="70" width="32" height="28" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="586" y="89.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">0</text>
+<text x="616" y="89" font-size="14" fill="#5B6B7F" text-anchor="middle">=</text>
+<rect x="630" y="70" width="50" height="28" rx="4" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="655" y="89.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">130</text>
+<text x="116" y="141" font-size="14" fill="#1f2933" text-anchor="end" font-weight="bold">서브넷 마스크</text>
+<rect x="130" y="122" width="56" height="28" rx="4" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="158" y="141.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">255</text>
+<text x="192" y="144" font-size="16" fill="#1f2933" text-anchor="middle">.</text>
+<rect x="196" y="122" width="56" height="28" rx="4" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="224" y="141.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">255</text>
+<text x="258" y="144" font-size="16" fill="#1f2933" text-anchor="middle">.</text>
+<rect x="262" y="122" width="56" height="28" rx="4" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="290" y="141.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">255</text>
+<text x="324" y="144" font-size="16" fill="#1f2933" text-anchor="middle">.</text>
+<rect x="346" y="122" width="32" height="28" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1"/>
+<text x="362" y="141.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">1</text>
+<rect x="378" y="122" width="32" height="28" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1"/>
+<text x="394" y="141.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">1</text>
+<rect x="410" y="122" width="32" height="28" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="426" y="141.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">0</text>
+<rect x="442" y="122" width="32" height="28" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="458" y="141.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">0</text>
+<rect x="474" y="122" width="32" height="28" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="490" y="141.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">0</text>
+<rect x="506" y="122" width="32" height="28" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="522" y="141.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">0</text>
+<rect x="538" y="122" width="32" height="28" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="554" y="141.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">0</text>
+<rect x="570" y="122" width="32" height="28" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="586" y="141.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">0</text>
+<text x="616" y="141" font-size="14" fill="#5B6B7F" text-anchor="middle">=</text>
+<rect x="630" y="122" width="50" height="28" rx="4" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="655" y="141.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">192</text>
+<text x="116" y="207" font-size="14" fill="#e03131" text-anchor="end" font-weight="bold">AND 결과</text>
+<rect x="130" y="188" width="56" height="28" rx="4" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="158" y="207.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">192</text>
+<text x="192" y="210" font-size="16" fill="#1f2933" text-anchor="middle">.</text>
+<rect x="196" y="188" width="56" height="28" rx="4" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="224" y="207.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">168</text>
+<text x="258" y="210" font-size="16" fill="#1f2933" text-anchor="middle">.</text>
+<rect x="262" y="188" width="56" height="28" rx="4" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="290" y="207.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">10</text>
+<text x="324" y="210" font-size="16" fill="#1f2933" text-anchor="middle">.</text>
+<rect x="346" y="188" width="32" height="28" rx="0" fill="#fdecec" stroke="#5B6B7F" stroke-width="1"/>
+<text x="362" y="207.04" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">1</text>
+<rect x="378" y="188" width="32" height="28" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="394" y="207.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">0</text>
+<rect x="410" y="188" width="32" height="28" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="426" y="207.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">0</text>
+<rect x="442" y="188" width="32" height="28" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="458" y="207.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">0</text>
+<rect x="474" y="188" width="32" height="28" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="490" y="207.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">0</text>
+<rect x="506" y="188" width="32" height="28" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="522" y="207.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">0</text>
+<rect x="538" y="188" width="32" height="28" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="554" y="207.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">0</text>
+<rect x="570" y="188" width="32" height="28" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1"/>
+<text x="586" y="207.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">0</text>
+<text x="616" y="207" font-size="14" fill="#5B6B7F" text-anchor="middle">=</text>
+<rect x="630" y="188" width="50" height="28" rx="4" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="655" y="207.04" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">128</text>
+<line x1="20" y1="170" x2="670" y2="170" stroke="#1f2933" stroke-width="1.4"/>
+<text x="200" y="56" font-size="12" fill="#5B6B7F" text-anchor="middle">앞 세 칸 (마스크 255)</text>
+<text x="474" y="56" font-size="12" fill="#5B6B7F" text-anchor="middle">마지막 칸만 2진수로 계산</text>
+<line x1="410" y1="64" x2="410" y2="216" stroke="#e03131" stroke-width="1.6" stroke-dasharray="4,3"/>
+<path d="M130,230 L130,236 L318,236 L318,230" fill="none" stroke="#5B6B7F" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="224" y="252" font-size="12" fill="#1f2933" text-anchor="middle">1과 AND → 그대로</text>
+<path d="M348,230 L348,236 L408,236 L408,230" fill="none" stroke="#244F83" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="378" y="252" font-size="12" fill="#244F83" text-anchor="middle">네트워크 2비트</text>
+<path d="M412,230 L412,236 L600,236 L600,230" fill="none" stroke="#B77A3E" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="506" y="252" font-size="12" fill="#B77A3E" text-anchor="middle">호스트 6비트 → 0</text>
+<text x="340" y="288" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold">네트워크 주소 = 192.168.10.128 (/26 = 24 + 2비트)</text>
+</svg>

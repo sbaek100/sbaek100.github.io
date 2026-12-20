@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 280" width="680" height="280" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">int()는 반올림이 아니라 소수점 이하를 버린다</text>
+  <line x1="40" y1="120" x2="640" y2="120" stroke="#5B6B7F" stroke-width="1.6"/>
+  <line x1="60" y1="114" x2="60" y2="126" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="60" y="144" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">-4</text>
+  <line x1="130" y1="114" x2="130" y2="126" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="130" y="144" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">-3</text>
+  <line x1="200" y1="114" x2="200" y2="126" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="200" y="144" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">-2</text>
+  <line x1="270" y1="114" x2="270" y2="126" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="270" y="144" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">-1</text>
+  <line x1="340" y1="114" x2="340" y2="126" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="340" y="144" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0</text>
+  <line x1="410" y1="114" x2="410" y2="126" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="410" y="144" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">1</text>
+  <line x1="480" y1="114" x2="480" y2="126" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="480" y="144" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">2</text>
+  <line x1="550" y1="114" x2="550" y2="126" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="550" y="144" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">3</text>
+  <line x1="620" y1="114" x2="620" y2="126" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="620" y="144" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">4</text>
+  <circle cx="619.3" cy="120" r="6" fill="#B77A3E" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="619.3" y="164" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">3.99</text>
+  <path d="M619,106 C619,60 550,60 550,108" fill="none" stroke="#B77A3E" stroke-width="1.8" marker-end="url(#ao)"/>
+  <text xml:space="preserve" x="584.65" y="58" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int(3.99) = 3</text>
+  <circle cx="60.7" cy="120" r="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="60.7" y="164" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">-3.99</text>
+  <path d="M61,106 C61,60 130,60 130,108" fill="none" stroke="#244F83" stroke-width="1.8" marker-end="url(#ab)"/>
+  <text xml:space="preserve" x="95.35" y="58" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int(-3.99) = -3</text>
+  <text xml:space="preserve" x="340" y="182" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">둘 다 0 쪽으로 잘림(-3.99도 -4가 아니라 -3)</text>
+  <rect x="110" y="200" width="460" height="66" rx="6" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="140" y="226" font-size="15" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">7 / 2</text>
+  <text xml:space="preserve" x="230" y="226" font-size="15" fill="#2B8A3E" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">→  3.5</text>
+  <text xml:space="preserve" x="340" y="226" font-size="13" fill="#5B6B7F" text-anchor="start">실수 나눗셈</text>
+  <text xml:space="preserve" x="140" y="252" font-size="15" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">7 // 2</text>
+  <text xml:space="preserve" x="230" y="252" font-size="15" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">→  3</text>
+  <text xml:space="preserve" x="340" y="252" font-size="13" fill="#5B6B7F" text-anchor="start">몫만 남김(정수 나눗셈)</text>
+</svg>

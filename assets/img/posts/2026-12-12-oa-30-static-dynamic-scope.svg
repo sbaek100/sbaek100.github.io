@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 320" width="660" height="320" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+  </defs>
+  <text x="330" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#244F83">show() 안의 x는 어느 x인가?</text>
+  <line x1="332" y1="44" x2="332" y2="310" stroke="#9BAABD" stroke-dasharray="5 4"/>
+
+  <text x="170" y="58" text-anchor="middle" font-size="15" font-weight="bold" fill="#244F83">정적 영역: 소스 구조로 결정</text>
+  <text x="496" y="58" text-anchor="middle" font-size="15" font-weight="bold" fill="#e03131">동적 영역: 호출 순서로 결정</text>
+
+  <!-- static: source nesting -->
+  <rect x="25" y="72" width="290" height="200" rx="6" fill="#F4F6F8" stroke="#5B6B7F"/>
+  <text x="38" y="94" font-size="13" fill="#5B6B7F">전역</text>
+  <text x="74" y="94" font-family="Consolas,'Courier New',monospace" font-size="14" font-weight="bold" fill="#244F83">x = 1</text>
+  <rect x="45" y="108" width="250" height="56" rx="5" fill="#EAF1FB" stroke="#244F83"/>
+  <rect x="45" y="178" width="250" height="80" rx="5" fill="#ffffff" stroke="#9BAABD"/>
+  <g font-family="Consolas,'Courier New',monospace" font-size="14" fill="#1f2d3d">
+    <text x="58" y="130">def show():</text>
+    <text x="78" y="152">print(x)</text>
+    <text x="58" y="200">def run():</text>
+    <text x="78" y="222" fill="#9BAABD">x = 2</text>
+    <text x="78" y="244">show()</text>
+  </g>
+  <path d="M146,140 C200,128 190,96 124,90" fill="none" stroke="#244F83" stroke-width="2" marker-end="url(#b)"/>
+  <text x="175" y="222" font-size="13" fill="#9BAABD">← 보지 않음</text>
+  <text x="170" y="298" text-anchor="middle" font-size="14" fill="#1f2d3d">쓰여 있는 곳의 바깥 x → 출력 <tspan font-weight="bold" fill="#244F83">1</tspan></text>
+
+  <!-- dynamic: call stack -->
+  <text x="360" y="88" font-size="13" fill="#5B6B7F">실행 중 스택(위가 가장 최근 호출)</text>
+  <rect x="360" y="98" width="230" height="44" rx="5" fill="#FDECEC" stroke="#e03131"/>
+  <rect x="360" y="150" width="230" height="44" rx="5" fill="#EAF1FB" stroke="#244F83"/>
+  <rect x="360" y="202" width="230" height="44" rx="5" fill="#F4F6F8" stroke="#5B6B7F"/>
+  <g font-family="Consolas,'Courier New',monospace" font-size="14" fill="#1f2d3d">
+    <text x="374" y="125">show(): echo $x</text>
+    <text x="374" y="177">run():  local <tspan font-weight="bold" fill="#e03131">x=2</tspan></text>
+    <text x="374" y="229">전역:   x=1</text>
+  </g>
+  <text x="530" y="125" font-size="13" fill="#e03131">x 없음</text>
+  <path d="M590,120 C630,128 630,160 594,170" fill="none" stroke="#e03131" stroke-width="2" marker-end="url(#r)"/>
+  <text x="600" y="98" font-size="13" fill="#e03131">호출한</text>
+  <text x="600" y="113" font-size="13" fill="#e03131">쪽에서</text>
+  <text x="496" y="298" text-anchor="middle" font-size="14" fill="#1f2d3d">호출한 run()의 x → 출력 <tspan font-weight="bold" fill="#e03131">2</tspan></text>
+</svg>

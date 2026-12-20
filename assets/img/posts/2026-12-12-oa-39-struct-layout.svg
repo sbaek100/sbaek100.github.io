@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" width="640" height="330" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+  </defs>
+  <text xml:space="preserve" x="320" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">구조체 변수 pt = 멤버 칸 x, y를 선언 순서대로 붙여 놓은 한 묶음</text>
+  <text xml:space="preserve" x="320" y="60" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">struct point { int x; int y; } pt = {3, 4};</text>
+  <rect x="170" y="82" width="300" height="144" rx="6" fill="#FBFCFD" stroke="#244F83" stroke-width="2"/>
+  <path d="M170,103 V88 Q170,82 176,82 H301.5 V103 Z" fill="#DCE6F3" stroke="#244F83" stroke-width="1"/>
+  <text xml:space="preserve" x="235.75" y="97.5" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">struct point pt</text>
+  <text xml:space="preserve" x="462" y="97.5" font-size="14" fill="#5B6B7F" text-anchor="end">8 bytes</text>
+  <rect x="180" y="134" width="140" height="42" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="250" y="161.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">3</text>
+  <text xml:space="preserve" x="250" y="127" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x100</text>
+  <text xml:space="preserve" x="250" y="195" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">pt.x</text>
+  <text xml:space="preserve" x="250" y="214" font-size="14" fill="#5B6B7F" text-anchor="middle">int, 4 bytes</text>
+  <rect x="320" y="134" width="140" height="42" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="390" y="161.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">4</text>
+  <text xml:space="preserve" x="390" y="127" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x104</text>
+  <text xml:space="preserve" x="390" y="195" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">pt.y</text>
+  <text xml:space="preserve" x="390" y="214" font-size="14" fill="#5B6B7F" text-anchor="middle">int, 4 bytes</text>
+  <text xml:space="preserve" x="156" y="140" font-size="14" fill="#5B6B7F" text-anchor="end">address</text>
+  <path d="M180,238 v8 H460 v-8 M320,246 v8" fill="none" stroke="#244F83" stroke-width="1.6"/>
+  <text xml:space="preserve" x="320" y="276" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">pt (8 bytes) = x 4바이트 + y 4바이트</text>
+  <text xml:space="preserve" x="320" y="308" font-size="14" fill="#5B6B7F" text-anchor="middle">&amp;pt = 0x100 = 첫 멤버 x의 주소,  y는 4바이트 뒤인 0x104에서 시작</text>
+</svg>

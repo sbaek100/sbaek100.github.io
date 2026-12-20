@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" width="700" height="330" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker><marker id="o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker><marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker></defs>
+<text x="20" y="22" font-size="14" font-weight="bold" fill="#244F83">학생 (학년 열 생략)</text>
+<rect x="20" y="30" width="56" height="26" fill="#244F83" stroke="#ffffff"/><text x="48" y="48" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">학번</text>
+<rect x="76" y="30" width="64" height="26" fill="#244F83" stroke="#ffffff"/><text x="108" y="48" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">이름</text>
+<rect x="140" y="30" width="64" height="26" fill="#244F83" stroke="#ffffff"/><text x="172" y="48" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">학과</text>
+<rect x="20" y="56" width="56" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="48" y="74" font-size="13" fill="#222" text-anchor="middle">s101</text>
+<rect x="76" y="56" width="64" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="108" y="74" font-size="13" fill="#222" text-anchor="middle">김하나</text>
+<rect x="140" y="56" width="64" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="172" y="74" font-size="13" fill="#222" text-anchor="middle">국문과</text>
+<rect x="20" y="82" width="56" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="48" y="100" font-size="13" fill="#222" text-anchor="middle">s102</text>
+<rect x="76" y="82" width="64" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="108" y="100" font-size="13" fill="#222" text-anchor="middle">이두리</text>
+<rect x="140" y="82" width="64" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="172" y="100" font-size="13" fill="#222" text-anchor="middle">전자과</text>
+<rect x="20" y="108" width="56" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="48" y="126" font-size="13" fill="#222" text-anchor="middle">s103</text>
+<rect x="76" y="108" width="64" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="108" y="126" font-size="13" fill="#222" text-anchor="middle">박세찬</text>
+<rect x="140" y="108" width="64" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="172" y="126" font-size="13" fill="#222" text-anchor="middle">전자과</text>
+<rect x="20" y="134" width="56" height="26" fill="#F4F6F8" stroke="#9BAABD"/><text x="48" y="152" font-size="13" fill="#B8C2CE" text-anchor="middle">s104</text>
+<rect x="76" y="134" width="64" height="26" fill="#F4F6F8" stroke="#9BAABD"/><text x="108" y="152" font-size="13" fill="#B8C2CE" text-anchor="middle">최네모</text>
+<rect x="140" y="134" width="64" height="26" fill="#F4F6F8" stroke="#9BAABD"/><text x="172" y="152" font-size="13" fill="#B8C2CE" text-anchor="middle">영문과</text>
+<text x="330" y="22" font-size="14" font-weight="bold" fill="#244F83">학과</text>
+<rect x="330" y="30" width="64" height="26" fill="#244F83" stroke="#ffffff"/><text x="362" y="48" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">학과</text>
+<rect x="394" y="30" width="56" height="26" fill="#244F83" stroke="#ffffff"/><text x="422" y="48" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">건물</text>
+<rect x="330" y="56" width="64" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="362" y="74" font-size="13" fill="#222" text-anchor="middle">국문과</text>
+<rect x="394" y="56" width="56" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="422" y="74" font-size="13" fill="#222" text-anchor="middle">A동</text>
+<rect x="330" y="82" width="64" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="362" y="100" font-size="13" fill="#222" text-anchor="middle">전자과</text>
+<rect x="394" y="82" width="56" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="422" y="100" font-size="13" fill="#222" text-anchor="middle">B동</text>
+<rect x="330" y="108" width="64" height="26" fill="#F4F6F8" stroke="#9BAABD"/><text x="362" y="126" font-size="13" fill="#B8C2CE" text-anchor="middle">경영과</text>
+<rect x="394" y="108" width="56" height="26" fill="#F4F6F8" stroke="#9BAABD"/><text x="422" y="126" font-size="13" fill="#B8C2CE" text-anchor="middle">C동</text>
+<path d="M204,69 L330,69" stroke="#244F83" stroke-width="1.6"/>
+<path d="M204,95 L330,95" stroke="#244F83" stroke-width="1.6"/>
+<path d="M204,121 L330,95" stroke="#244F83" stroke-width="1.6"/>
+<text x="210" y="152" font-size="12" fill="#e03131">영문과: 짝 없음</text>
+<text x="456" y="126" font-size="12" fill="#e03131">경영과: 짝 없음</text>
+<path d="M260,170 V188" stroke="#5B6B7F" stroke-width="2" marker-end="url(#g)"/>
+<text x="20" y="204" font-size="14" font-weight="bold" fill="#244F83">학생 ⋈ 학과 (자연 조인)</text>
+<rect x="20" y="212" width="60" height="26" fill="#244F83" stroke="#ffffff"/><text x="50" y="230" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">학번</text>
+<rect x="80" y="212" width="70" height="26" fill="#244F83" stroke="#ffffff"/><text x="115" y="230" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">이름</text>
+<rect x="150" y="212" width="70" height="26" fill="#244F83" stroke="#ffffff"/><text x="185" y="230" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">학과</text>
+<rect x="220" y="212" width="50" height="26" fill="#244F83" stroke="#ffffff"/><text x="245" y="230" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">학년</text>
+<rect x="270" y="212" width="56" height="26" fill="#244F83" stroke="#ffffff"/><text x="298" y="230" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">건물</text>
+<rect x="20" y="238" width="60" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="50" y="256" font-size="13" fill="#222" text-anchor="middle">s101</text>
+<rect x="80" y="238" width="70" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="115" y="256" font-size="13" fill="#222" text-anchor="middle">김하나</text>
+<rect x="150" y="238" width="70" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="185" y="256" font-size="13" fill="#222" text-anchor="middle">국문과</text>
+<rect x="220" y="238" width="50" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="245" y="256" font-size="13" fill="#222" text-anchor="middle">1</text>
+<rect x="270" y="238" width="56" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="298" y="256" font-size="13" fill="#222" text-anchor="middle">A동</text>
+<rect x="20" y="264" width="60" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="50" y="282" font-size="13" fill="#222" text-anchor="middle">s102</text>
+<rect x="80" y="264" width="70" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="115" y="282" font-size="13" fill="#222" text-anchor="middle">이두리</text>
+<rect x="150" y="264" width="70" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="185" y="282" font-size="13" fill="#222" text-anchor="middle">전자과</text>
+<rect x="220" y="264" width="50" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="245" y="282" font-size="13" fill="#222" text-anchor="middle">2</text>
+<rect x="270" y="264" width="56" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="298" y="282" font-size="13" fill="#222" text-anchor="middle">B동</text>
+<rect x="20" y="290" width="60" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="50" y="308" font-size="13" fill="#222" text-anchor="middle">s103</text>
+<rect x="80" y="290" width="70" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="115" y="308" font-size="13" fill="#222" text-anchor="middle">박세찬</text>
+<rect x="150" y="290" width="70" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="185" y="308" font-size="13" fill="#222" text-anchor="middle">전자과</text>
+<rect x="220" y="290" width="50" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="245" y="308" font-size="13" fill="#222" text-anchor="middle">3</text>
+<rect x="270" y="290" width="56" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="298" y="308" font-size="13" fill="#222" text-anchor="middle">B동</text>
+<text x="350" y="250" font-size="13" fill="#222">공통 속성 학과의 값이 같은 튜플끼리 연결</text>
+<text x="350" y="272" font-size="13" fill="#222">학과 열은 <tspan font-weight="bold" fill="#e03131">한 번만</tspan> 남김</text>
+<text x="350" y="294" font-size="13" fill="#222">차수 = 4 + 2 − 1 = <tspan font-weight="bold" fill="#e03131">5</tspan></text>
+</svg>

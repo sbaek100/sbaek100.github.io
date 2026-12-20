@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 296" width="680" height="296" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">응용 계층 프로토콜과 기본 포트 번호</text>
+<rect x="20" y="50" width="88" height="50" rx="6" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="64" y="72.04" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">FTP</text>
+<text x="64" y="90.68" font-size="13" fill="#e03131" text-anchor="middle">20·21</text>
+<rect x="116" y="50" width="88" height="50" rx="6" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="160" y="72.04" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">SSH</text>
+<text x="160" y="90.68" font-size="13" fill="#e03131" text-anchor="middle">22</text>
+<rect x="212" y="50" width="88" height="50" rx="6" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="256" y="72.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">Telnet</text>
+<text x="256" y="90.68" font-size="13" fill="#244F83" text-anchor="middle">23</text>
+<rect x="308" y="50" width="88" height="50" rx="6" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="352" y="72.04" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">SMTP</text>
+<text x="352" y="90.68" font-size="13" fill="#e03131" text-anchor="middle">25</text>
+<rect x="20" y="110" width="88" height="50" rx="6" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="64" y="132.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">HTTP</text>
+<text x="64" y="150.68" font-size="13" fill="#244F83" text-anchor="middle">80</text>
+<rect x="116" y="110" width="88" height="50" rx="6" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="160" y="132.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">POP3</text>
+<text x="160" y="150.68" font-size="13" fill="#244F83" text-anchor="middle">110</text>
+<rect x="212" y="110" width="88" height="50" rx="6" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="256" y="132.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">IMAP</text>
+<text x="256" y="150.68" font-size="13" fill="#244F83" text-anchor="middle">143</text>
+<rect x="308" y="110" width="88" height="50" rx="6" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="352" y="132.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">HTTPS</text>
+<text x="352" y="150.68" font-size="13" fill="#244F83" text-anchor="middle">443</text>
+<rect x="424" y="50" width="112" height="50" rx="6" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="480" y="72.04" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">DNS</text>
+<text x="480" y="90.68" font-size="13" fill="#e03131" text-anchor="middle">53</text>
+<rect x="546" y="50" width="112" height="50" rx="6" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="602" y="72.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">TFTP</text>
+<text x="602" y="90.68" font-size="13" fill="#244F83" text-anchor="middle">69</text>
+<rect x="424" y="110" width="112" height="50" rx="6" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="480" y="132.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">DHCP</text>
+<text x="480" y="150.68" font-size="13" fill="#244F83" text-anchor="middle">67·68</text>
+<rect x="546" y="110" width="112" height="50" rx="6" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="602" y="132.04" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">SNMP</text>
+<text x="602" y="150.68" font-size="13" fill="#e03131" text-anchor="middle">161</text>
+<rect x="20" y="176" width="376" height="38" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="208" y="200.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">TCP (연결형 · 신뢰성)</text>
+<rect x="424" y="176" width="234" height="38" rx="6" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="541" y="200.04" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">UDP (비연결형 · 빠름)</text>
+<rect x="20" y="224" width="638" height="34" rx="6" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="339" y="246.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">IP (인터넷 계층)</text>
+<text x="339" y="282" font-size="12" fill="#5B6B7F" text-anchor="middle">DNS는 주로 UDP 53을 쓰고 필요하면 TCP 53도 쓴다 / 붉은 상자는 기출 키워드</text>
+</svg>

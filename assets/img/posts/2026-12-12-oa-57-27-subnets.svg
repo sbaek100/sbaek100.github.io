@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 270" width="680" height="270" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">200.10.5.0/24를 /27(255.255.255.224)로 나눈 8개 서브넷</text>
+<rect x="40" y="64" width="75" height="52" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/>
+<text x="77.5" y="86.32" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">서브넷 1</text>
+<text x="77.5" y="106.32" font-size="12" fill="#5B6B7F" text-anchor="middle">.0~.31</text>
+<text x="40" y="132" font-size="11" fill="#5B6B7F" text-anchor="middle">0</text>
+<rect x="115" y="64" width="75" height="52" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+<text x="152.5" y="86.32" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">서브넷 2</text>
+<text x="152.5" y="106.32" font-size="12" fill="#5B6B7F" text-anchor="middle">.32~.63</text>
+<text x="115" y="132" font-size="11" fill="#5B6B7F" text-anchor="middle">32</text>
+<rect x="190" y="64" width="75" height="52" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+<text x="227.5" y="86.32" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">서브넷 3</text>
+<text x="227.5" y="106.32" font-size="12" fill="#5B6B7F" text-anchor="middle">.64~.95</text>
+<text x="190" y="132" font-size="11" fill="#5B6B7F" text-anchor="middle">64</text>
+<rect x="265" y="64" width="75" height="52" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+<text x="302.5" y="86.32" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">서브넷 4</text>
+<text x="302.5" y="106.32" font-size="12" fill="#5B6B7F" text-anchor="middle">.96~.127</text>
+<text x="265" y="132" font-size="11" fill="#5B6B7F" text-anchor="middle">96</text>
+<rect x="340" y="64" width="75" height="52" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+<text x="377.5" y="86.32" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">서브넷 5</text>
+<text x="377.5" y="106.32" font-size="12" fill="#5B6B7F" text-anchor="middle">.128~.159</text>
+<text x="340" y="132" font-size="11" fill="#5B6B7F" text-anchor="middle">128</text>
+<rect x="415" y="64" width="75" height="52" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+<text x="452.5" y="86.32" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">서브넷 6</text>
+<text x="452.5" y="106.32" font-size="12" fill="#5B6B7F" text-anchor="middle">.160~.191</text>
+<text x="415" y="132" font-size="11" fill="#5B6B7F" text-anchor="middle">160</text>
+<rect x="490" y="64" width="75" height="52" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+<text x="527.5" y="86.32" font-size="12" fill="#1f2933" text-anchor="middle" font-weight="bold">서브넷 7</text>
+<text x="527.5" y="106.32" font-size="12" fill="#5B6B7F" text-anchor="middle">.192~.223</text>
+<text x="490" y="132" font-size="11" fill="#5B6B7F" text-anchor="middle">192</text>
+<rect x="565" y="64" width="75" height="52" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/>
+<text x="602.5" y="86.32" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">서브넷 8</text>
+<text x="602.5" y="106.32" font-size="12" fill="#5B6B7F" text-anchor="middle">.224~.255</text>
+<text x="565" y="132" font-size="11" fill="#5B6B7F" text-anchor="middle">224</text>
+<text x="640" y="132" font-size="11" fill="#5B6B7F" text-anchor="middle">255</text>
+<rect x="40" y="148" width="248" height="84" rx="6" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<text x="164" y="168.68" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">첫 서브넷</text>
+<text x="164" y="188.32" font-size="12" fill="#1f2933" text-anchor="middle">200.10.5.0 네트워크</text>
+<text x="164" y="205.32" font-size="12" fill="#1f2933" text-anchor="middle">.1 ~ .30 호스트(30대)</text>
+<text x="164" y="222.32" font-size="12" fill="#1f2933" text-anchor="middle">.31 브로드캐스트</text>
+<rect x="392" y="148" width="248" height="84" rx="6" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<text x="516" y="168.68" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">마지막 서브넷</text>
+<text x="516" y="188.32" font-size="12" fill="#1f2933" text-anchor="middle">200.10.5.224 네트워크</text>
+<text x="516" y="205.32" font-size="12" fill="#1f2933" text-anchor="middle">.225 ~ .254 호스트(30대)</text>
+<text x="516" y="222.32" font-size="12" fill="#1f2933" text-anchor="middle">.255 브로드캐스트</text>
+<line x1="77" y1="116" x2="77" y2="148" stroke="#244F83" stroke-width="1.2" stroke-dasharray="3,3"/>
+<line x1="602" y1="116" x2="602" y2="148" stroke="#244F83" stroke-width="1.2" stroke-dasharray="3,3"/>
+<text x="340" y="256" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">필요 25대 → 호스트 비트 5(2^5 − 2 = 30) → /27, 빌린 비트 3 → 2^3 = 8개</text>
+</svg>

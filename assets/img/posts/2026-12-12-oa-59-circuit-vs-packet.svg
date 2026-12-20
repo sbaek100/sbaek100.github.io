@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 305" width="680" height="305" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">회선 교환과 패킷 교환(축적 교환)</text>
+<text x="20" y="58" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold">회선 교환</text>
+<line x1="140" y1="100" x2="600" y2="100" stroke="#244F83" stroke-width="8"/>
+<text x="370" y="72" font-size="13" fill="#244F83" text-anchor="middle">연결된 동안 이 경로를 독점 (고정 대역폭)</text>
+<g transform="translate(140,100) scale(0.72)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="140" y="133" font-size="14" fill="#1f2933" text-anchor="middle">A</text>
+<g transform="translate(290,100) scale(0.74)"><rect x="-24" y="-21" width="48" height="42" rx="5" fill="#5B6B7F"/><line x1="-17" y1="-10" x2="17" y2="-10" stroke="#ffffff" stroke-width="1.5"/><line x1="-10" y1="-15" x2="-10" y2="15" stroke="#ffffff" stroke-width="1.5"/><line x1="-17" y1="0" x2="17" y2="0" stroke="#ffffff" stroke-width="1.5"/><line x1="0" y1="-15" x2="0" y2="15" stroke="#ffffff" stroke-width="1.5"/><line x1="-17" y1="10" x2="17" y2="10" stroke="#ffffff" stroke-width="1.5"/><line x1="10" y1="-15" x2="10" y2="15" stroke="#ffffff" stroke-width="1.5"/><circle cx="-10" cy="-10" r="3.4" fill="#B77A3E" stroke="#ffffff" stroke-width="1"/><circle cx="0" cy="10" r="3.4" fill="#B77A3E" stroke="#ffffff" stroke-width="1"/><circle cx="10" cy="0" r="3.4" fill="#B77A3E" stroke="#ffffff" stroke-width="1"/></g>
+<text x="290" y="133" font-size="14" fill="#1f2933" text-anchor="middle">교환기 1</text>
+<g transform="translate(450,100) scale(0.74)"><rect x="-24" y="-21" width="48" height="42" rx="5" fill="#5B6B7F"/><line x1="-17" y1="-10" x2="17" y2="-10" stroke="#ffffff" stroke-width="1.5"/><line x1="-10" y1="-15" x2="-10" y2="15" stroke="#ffffff" stroke-width="1.5"/><line x1="-17" y1="0" x2="17" y2="0" stroke="#ffffff" stroke-width="1.5"/><line x1="0" y1="-15" x2="0" y2="15" stroke="#ffffff" stroke-width="1.5"/><line x1="-17" y1="10" x2="17" y2="10" stroke="#ffffff" stroke-width="1.5"/><line x1="10" y1="-15" x2="10" y2="15" stroke="#ffffff" stroke-width="1.5"/><circle cx="-10" cy="-10" r="3.4" fill="#B77A3E" stroke="#ffffff" stroke-width="1"/><circle cx="0" cy="10" r="3.4" fill="#B77A3E" stroke="#ffffff" stroke-width="1"/><circle cx="10" cy="0" r="3.4" fill="#B77A3E" stroke="#ffffff" stroke-width="1"/></g>
+<text x="450" y="133" font-size="14" fill="#1f2933" text-anchor="middle">교환기 2</text>
+<g transform="translate(600,100) scale(0.72)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="600" y="133" font-size="14" fill="#1f2933" text-anchor="middle">B</text>
+<text x="370" y="154" font-size="13" fill="#5B6B7F" text-anchor="middle">호 설정 → 데이터 전송 → 호 해제</text>
+<line x1="20" y1="166" x2="660" y2="166" stroke="#9BAABD" stroke-width="1" stroke-dasharray="4,4"/>
+<text x="20" y="190" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold">패킷 교환(축적 교환)</text>
+<line x1="140" y1="220" x2="290" y2="220" stroke="#5B6B7F" stroke-width="1.8"/>
+<line x1="290" y1="220" x2="450" y2="220" stroke="#5B6B7F" stroke-width="1.8"/>
+<line x1="450" y1="220" x2="600" y2="220" stroke="#5B6B7F" stroke-width="1.8"/>
+<g transform="translate(140,220) scale(0.72)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="140" y="253" font-size="14" fill="#1f2933" text-anchor="middle">A</text>
+<g transform="translate(290,220) scale(0.74)"><rect x="-24" y="-21" width="48" height="42" rx="5" fill="#5B6B7F"/><line x1="-17" y1="-10" x2="17" y2="-10" stroke="#ffffff" stroke-width="1.5"/><line x1="-10" y1="-15" x2="-10" y2="15" stroke="#ffffff" stroke-width="1.5"/><line x1="-17" y1="0" x2="17" y2="0" stroke="#ffffff" stroke-width="1.5"/><line x1="0" y1="-15" x2="0" y2="15" stroke="#ffffff" stroke-width="1.5"/><line x1="-17" y1="10" x2="17" y2="10" stroke="#ffffff" stroke-width="1.5"/><line x1="10" y1="-15" x2="10" y2="15" stroke="#ffffff" stroke-width="1.5"/><circle cx="-10" cy="-10" r="3.4" fill="#B77A3E" stroke="#ffffff" stroke-width="1"/><circle cx="0" cy="10" r="3.4" fill="#B77A3E" stroke="#ffffff" stroke-width="1"/><circle cx="10" cy="0" r="3.4" fill="#B77A3E" stroke="#ffffff" stroke-width="1"/></g>
+<text x="290" y="253" font-size="14" fill="#1f2933" text-anchor="middle">교환기 1</text>
+<g transform="translate(450,220) scale(0.74)"><rect x="-24" y="-21" width="48" height="42" rx="5" fill="#5B6B7F"/><line x1="-17" y1="-10" x2="17" y2="-10" stroke="#ffffff" stroke-width="1.5"/><line x1="-10" y1="-15" x2="-10" y2="15" stroke="#ffffff" stroke-width="1.5"/><line x1="-17" y1="0" x2="17" y2="0" stroke="#ffffff" stroke-width="1.5"/><line x1="0" y1="-15" x2="0" y2="15" stroke="#ffffff" stroke-width="1.5"/><line x1="-17" y1="10" x2="17" y2="10" stroke="#ffffff" stroke-width="1.5"/><line x1="10" y1="-15" x2="10" y2="15" stroke="#ffffff" stroke-width="1.5"/><circle cx="-10" cy="-10" r="3.4" fill="#B77A3E" stroke="#ffffff" stroke-width="1"/><circle cx="0" cy="10" r="3.4" fill="#B77A3E" stroke="#ffffff" stroke-width="1"/><circle cx="10" cy="0" r="3.4" fill="#B77A3E" stroke="#ffffff" stroke-width="1"/></g>
+<text x="450" y="253" font-size="14" fill="#1f2933" text-anchor="middle">교환기 2</text>
+<g transform="translate(600,220) scale(0.72)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="600" y="253" font-size="14" fill="#1f2933" text-anchor="middle">B</text>
+<rect x="196" y="210" width="32" height="20" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="212" y="224.68" font-size="13" fill="#1f2933" text-anchor="middle">P3</text>
+<rect x="510" y="210" width="32" height="20" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="526" y="224.68" font-size="13" fill="#1f2933" text-anchor="middle">P1</text>
+<rect x="332" y="238" width="72" height="24" rx="3" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2" stroke-dasharray="3,2"/>
+<text x="368" y="254.68" font-size="13" fill="#1f2933" text-anchor="middle">P2 저장</text>
+<line x1="332" y1="244" x2="308" y2="234" stroke="#B77A3E" stroke-width="1.3"/>
+<text x="370" y="292" font-size="13" fill="#5B6B7F" text-anchor="middle">교환기(노드)가 패킷을 저장했다가 다음 노드로 전달</text>
+</svg>

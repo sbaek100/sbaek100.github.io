@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 250" width="700" height="250" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<pattern id="h" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#E3E7EC"/><path d="M0,0 V8" stroke="#9BAABD" stroke-width="2"/></pattern>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+</defs>
+<rect x="20" y="14" width="60" height="28" fill="#F6E7D7" stroke="#B77A3E" stroke-width="1.5"/>
+<text x="50" y="33" font-size="14" font-weight="bold" fill="#B77A3E" text-anchor="middle">12K</text>
+<text x="92" y="33" font-size="14" fill="#222">배치할 프로그램 (앞에서부터 빈 공간 A·B·C·D, 빗금은 사용 중)</text>
+<g stroke="#5B6B7F" stroke-width="1.2">
+<rect x="20" y="62" width="30" height="64" fill="url(#h)"/>
+<rect x="50" y="62" width="75" height="64" fill="#ffffff"/>
+<rect x="125" y="62" width="30" height="64" fill="url(#h)"/>
+<rect x="155" y="62" width="150" height="64" fill="#ffffff"/>
+<rect x="305" y="62" width="30" height="64" fill="url(#h)"/>
+<rect x="335" y="62" width="65" height="64" fill="#ffffff"/>
+<rect x="400" y="62" width="30" height="64" fill="url(#h)"/>
+<rect x="430" y="62" width="250" height="64" fill="#ffffff"/>
+</g>
+<g font-size="14" font-weight="bold" fill="#244F83" text-anchor="middle">
+<text x="87" y="84">A 15K</text><text x="230" y="84">B 30K</text><text x="367" y="84">C 13K</text><text x="555" y="84">D 50K</text>
+</g>
+<g fill="#F6E7D7" stroke="#B77A3E" stroke-width="1.2" stroke-dasharray="4 2">
+<rect x="52" y="94" width="60" height="30"/><rect x="337" y="94" width="60" height="30"/><rect x="432" y="94" width="60" height="30"/>
+</g>
+<g font-size="13" fill="#B77A3E" text-anchor="middle"><text x="82" y="114">12K</text><text x="367" y="114">12K</text><text x="462" y="114">12K</text></g>
+<text x="585" y="114" font-size="13" fill="#5B6B7F" text-anchor="middle">← 남는 38K</text>
+<g stroke="#244F83" stroke-width="2" marker-end="url(#a)"><path d="M87,165 V132"/><path d="M367,165 V132"/><path d="M555,165 V132"/></g>
+<g font-size="15" font-weight="bold" text-anchor="middle" fill="#244F83">
+<text x="87" y="186">최초 적합</text><text x="367" y="186">최적 적합</text><text x="555" y="186">최악 적합</text>
+</g>
+<g font-size="13" text-anchor="middle" fill="#222">
+<text x="87" y="206">처음 들어가는 A</text><text x="87" y="224" fill="#e03131">남는 3K</text>
+<text x="367" y="206">남는 공간 가장 작은 C</text><text x="367" y="224" fill="#e03131">남는 1K</text>
+<text x="555" y="206">남는 공간 가장 큰 D</text><text x="555" y="224" fill="#e03131">남는 38K</text>
+</g>
+</svg>

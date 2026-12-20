@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 272" width="690" height="272" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="345" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">strlen은 널 문자 앞까지의 글자 수, sizeof는 배열 전체 크기</text>
+  <text xml:space="preserve" x="16" y="68" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">char s[] = "abc";</text>
+  <rect x="16" y="78" width="26" height="28" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="29" y="97" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a</text>
+  <rect x="42" y="78" width="26" height="28" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="55" y="97" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">b</text>
+  <rect x="68" y="78" width="26" height="28" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="81" y="97" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">c</text>
+  <rect x="94" y="78" width="26" height="28" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="107" y="97" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">\0</text>
+  <text xml:space="preserve" x="560" y="98" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">strlen 3</text>
+  <text xml:space="preserve" x="560" y="70" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">sizeof 4</text>
+  <text xml:space="preserve" x="16" y="134" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">char t[20] = "abc";</text>
+  <rect x="16" y="144" width="26" height="28" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="29" y="163" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a</text>
+  <rect x="42" y="144" width="26" height="28" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="55" y="163" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">b</text>
+  <rect x="68" y="144" width="26" height="28" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="81" y="163" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">c</text>
+  <rect x="94" y="144" width="26" height="28" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="107" y="163" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">\0</text>
+  <rect x="120" y="144" width="26" height="28" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="146" y="144" width="26" height="28" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="172" y="144" width="26" height="28" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="198" y="144" width="26" height="28" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="224" y="144" width="26" height="28" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="250" y="144" width="26" height="28" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="276" y="144" width="26" height="28" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="302" y="144" width="26" height="28" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="328" y="144" width="26" height="28" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="354" y="144" width="26" height="28" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="380" y="144" width="26" height="28" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="406" y="144" width="26" height="28" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="432" y="144" width="26" height="28" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="458" y="144" width="26" height="28" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="484" y="144" width="26" height="28" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="510" y="144" width="26" height="28" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="560" y="164" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">strlen 3</text>
+  <text xml:space="preserve" x="560" y="136" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">sizeof 20</text>
+  <text xml:space="preserve" x="16" y="200" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">char u[] = "";</text>
+  <rect x="16" y="210" width="26" height="28" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="29" y="229" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">\0</text>
+  <text xml:space="preserve" x="560" y="230" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">strlen 0</text>
+  <text xml:space="preserve" x="560" y="202" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">sizeof 1</text>
+  <text xml:space="preserve" x="345" y="264" font-size="12" fill="#5B6B7F" text-anchor="middle">파랑 칸 = strlen이 세는 글자, 분홍 칸 = 널 문자(세지 않음)</text>
+</svg>

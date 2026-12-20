@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 278" width="680" height="278" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">슈퍼네팅: 200.1.0.0/24 ~ 200.1.3.0/24 네 개를 /22 하나로</text>
+<text x="284" y="58" font-size="12" fill="#5B6B7F" text-anchor="middle">3번째 칸 (2진수)</text>
+<rect x="40" y="66" width="120" height="30" rx="4" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="100" y="86.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">200.1.</text>
+<rect x="170" y="68" width="28" height="26" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1"/>
+<text x="184" y="86.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">0</text>
+<rect x="198" y="68" width="28" height="26" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1"/>
+<text x="212" y="86.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">0</text>
+<rect x="226" y="68" width="28" height="26" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1"/>
+<text x="240" y="86.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">0</text>
+<rect x="254" y="68" width="28" height="26" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1"/>
+<text x="268" y="86.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">0</text>
+<rect x="282" y="68" width="28" height="26" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1"/>
+<text x="296" y="86.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">0</text>
+<rect x="310" y="68" width="28" height="26" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1"/>
+<text x="324" y="86.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">0</text>
+<rect x="338" y="68" width="28" height="26" rx="0" fill="#f8efe5" stroke="#5B6B7F" stroke-width="1"/>
+<text x="352" y="86.04" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">0</text>
+<rect x="366" y="68" width="28" height="26" rx="0" fill="#f8efe5" stroke="#5B6B7F" stroke-width="1"/>
+<text x="380" y="86.04" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">0</text>
+<text x="404" y="86" font-size="14" fill="#1f2933" text-anchor="start">= 0   →  200.1.0.0/24</text>
+<rect x="40" y="104" width="120" height="30" rx="4" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="100" y="124.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">200.1.</text>
+<rect x="170" y="106" width="28" height="26" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1"/>
+<text x="184" y="124.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">0</text>
+<rect x="198" y="106" width="28" height="26" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1"/>
+<text x="212" y="124.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">0</text>
+<rect x="226" y="106" width="28" height="26" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1"/>
+<text x="240" y="124.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">0</text>
+<rect x="254" y="106" width="28" height="26" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1"/>
+<text x="268" y="124.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">0</text>
+<rect x="282" y="106" width="28" height="26" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1"/>
+<text x="296" y="124.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">0</text>
+<rect x="310" y="106" width="28" height="26" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1"/>
+<text x="324" y="124.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">0</text>
+<rect x="338" y="106" width="28" height="26" rx="0" fill="#f8efe5" stroke="#5B6B7F" stroke-width="1"/>
+<text x="352" y="124.04" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">0</text>
+<rect x="366" y="106" width="28" height="26" rx="0" fill="#f8efe5" stroke="#5B6B7F" stroke-width="1"/>
+<text x="380" y="124.04" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">1</text>
+<text x="404" y="124" font-size="14" fill="#1f2933" text-anchor="start">= 1   →  200.1.1.0/24</text>
+<rect x="40" y="142" width="120" height="30" rx="4" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="100" y="162.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">200.1.</text>
+<rect x="170" y="144" width="28" height="26" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1"/>
+<text x="184" y="162.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">0</text>
+<rect x="198" y="144" width="28" height="26" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1"/>
+<text x="212" y="162.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">0</text>
+<rect x="226" y="144" width="28" height="26" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1"/>
+<text x="240" y="162.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">0</text>
+<rect x="254" y="144" width="28" height="26" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1"/>
+<text x="268" y="162.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">0</text>
+<rect x="282" y="144" width="28" height="26" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1"/>
+<text x="296" y="162.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">0</text>
+<rect x="310" y="144" width="28" height="26" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1"/>
+<text x="324" y="162.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">0</text>
+<rect x="338" y="144" width="28" height="26" rx="0" fill="#f8efe5" stroke="#5B6B7F" stroke-width="1"/>
+<text x="352" y="162.04" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">1</text>
+<rect x="366" y="144" width="28" height="26" rx="0" fill="#f8efe5" stroke="#5B6B7F" stroke-width="1"/>
+<text x="380" y="162.04" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">0</text>
+<text x="404" y="162" font-size="14" fill="#1f2933" text-anchor="start">= 2   →  200.1.2.0/24</text>
+<rect x="40" y="180" width="120" height="30" rx="4" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="100" y="200.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">200.1.</text>
+<rect x="170" y="182" width="28" height="26" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1"/>
+<text x="184" y="200.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">0</text>
+<rect x="198" y="182" width="28" height="26" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1"/>
+<text x="212" y="200.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">0</text>
+<rect x="226" y="182" width="28" height="26" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1"/>
+<text x="240" y="200.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">0</text>
+<rect x="254" y="182" width="28" height="26" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1"/>
+<text x="268" y="200.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">0</text>
+<rect x="282" y="182" width="28" height="26" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1"/>
+<text x="296" y="200.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">0</text>
+<rect x="310" y="182" width="28" height="26" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1"/>
+<text x="324" y="200.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">0</text>
+<rect x="338" y="182" width="28" height="26" rx="0" fill="#f8efe5" stroke="#5B6B7F" stroke-width="1"/>
+<text x="352" y="200.04" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">1</text>
+<rect x="366" y="182" width="28" height="26" rx="0" fill="#f8efe5" stroke="#5B6B7F" stroke-width="1"/>
+<text x="380" y="200.04" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">1</text>
+<text x="404" y="200" font-size="14" fill="#1f2933" text-anchor="start">= 3   →  200.1.3.0/24</text>
+<path d="M172,216 L172,222 L336,222 L336,216" fill="none" stroke="#244F83" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="254" y="239" font-size="13" fill="#244F83" text-anchor="middle">공통 6비트</text>
+<path d="M340,216 L340,222 L392,222 L392,216" fill="none" stroke="#B77A3E" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="366" y="238" font-size="12" fill="#B77A3E" text-anchor="middle"></text>
+<text x="366" y="246" font-size="12" fill="#B77A3E" text-anchor="middle">서로 다름</text>
+<path d="M556,70 L562,70 L562,214 L556,214" fill="none" stroke="#e03131" stroke-width="1.3" stroke-linejoin="round"/>
+<rect x="574" y="112" width="98" height="62" rx="6" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="623" y="136.68" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">200.1.0.0</text>
+<text x="623" y="159.76" font-size="16" fill="#e03131" text-anchor="middle" font-weight="bold">/22</text>
+<text x="340" y="270" font-size="12" fill="#1f2933" text-anchor="middle">공통 비트 = 8 + 8 + 6 = 22 → 마스크 255.255.252.0, 호스트 2^10 − 2 = 1,022대</text>
+</svg>

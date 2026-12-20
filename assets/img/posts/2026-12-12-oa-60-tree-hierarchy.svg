@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 262" width="680" height="262" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">계층형(트리형): 위에서 아래로 나누어 맡는 분산 구조</text>
+<line x1="300" y1="80" x2="180" y2="150" stroke="#244F83" stroke-width="2.4"/>
+<line x1="300" y1="80" x2="420" y2="150" stroke="#244F83" stroke-width="2.4"/>
+<line x1="180" y1="150" x2="120" y2="220" stroke="#9BAABD" stroke-width="2" stroke-dasharray="4,3"/>
+<line x1="180" y1="150" x2="240" y2="220" stroke="#9BAABD" stroke-width="2" stroke-dasharray="4,3"/>
+<line x1="420" y1="150" x2="360" y2="220" stroke="#244F83" stroke-width="2"/>
+<line x1="420" y1="150" x2="480" y2="220" stroke="#244F83" stroke-width="2"/>
+<g transform="translate(300,80) scale(0.65)"><rect x="-32" y="-24" width="30" height="48" rx="3" fill="#244F83"/><rect x="2" y="-24" width="30" height="48" rx="3" fill="#244F83"/><circle cx="-17" cy="-11" r="8" fill="#ffffff"/><circle cx="-17" cy="-11" r="2.6" fill="#244F83"/><circle cx="-17" cy="9" r="8" fill="#ffffff"/><circle cx="-17" cy="9" r="2.6" fill="#244F83"/><rect x="7" y="-18" width="20" height="10" rx="1.5" fill="#EAF1FB"/><circle cx="11" cy="-1" r="1.7" fill="#B77A3E"/><circle cx="11" cy="5" r="1.7" fill="#ffffff"/><circle cx="17" cy="-1" r="1.7" fill="#ffffff"/><circle cx="17" cy="5" r="1.7" fill="#B77A3E"/><circle cx="23" cy="-1" r="1.7" fill="#B77A3E"/><circle cx="23" cy="5" r="1.7" fill="#ffffff"/><line x1="7" y1="13" x2="27" y2="13" stroke="#ffffff" stroke-width="1.6" opacity="0.8"/><line x1="7" y1="17" x2="27" y2="17" stroke="#ffffff" stroke-width="1.6" opacity="0.8"/></g>
+<text x="330" y="85" font-size="12" fill="#1f2933" text-anchor="start" font-weight="bold">HOST (중앙)</text>
+<g transform="translate(180,150) scale(0.6)"><rect x="-16" y="-24" width="32" height="48" rx="3" fill="#244F83"/><rect x="-11" y="-17" width="22" height="6" rx="1" fill="#ffffff" opacity="0.9"/><circle cx="7" cy="-14" r="1.6" fill="#B77A3E"/><rect x="-11" y="-7" width="22" height="6" rx="1" fill="#ffffff" opacity="0.9"/><circle cx="7" cy="-4" r="1.6" fill="#B77A3E"/><rect x="-11" y="3" width="22" height="6" rx="1" fill="#ffffff" opacity="0.9"/><circle cx="7" cy="6" r="1.6" fill="#B77A3E"/><circle cx="0" cy="16" r="2.4" fill="#EAF1FB"/></g>
+<text x="198" y="155" font-size="12" fill="#1f2933" text-anchor="start">N1 (중간 노드)</text>
+<g transform="translate(420,150) scale(0.6)"><rect x="-16" y="-24" width="32" height="48" rx="3" fill="#244F83"/><rect x="-11" y="-17" width="22" height="6" rx="1" fill="#ffffff" opacity="0.9"/><circle cx="7" cy="-14" r="1.6" fill="#B77A3E"/><rect x="-11" y="-7" width="22" height="6" rx="1" fill="#ffffff" opacity="0.9"/><circle cx="7" cy="-4" r="1.6" fill="#B77A3E"/><rect x="-11" y="3" width="22" height="6" rx="1" fill="#ffffff" opacity="0.9"/><circle cx="7" cy="6" r="1.6" fill="#B77A3E"/><circle cx="0" cy="16" r="2.4" fill="#EAF1FB"/></g>
+<text x="438" y="155" font-size="12" fill="#1f2933" text-anchor="start">N2 (중간 노드)</text>
+<g transform="translate(120,220) scale(0.55)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="120" y="250" font-size="12" fill="#1f2933" text-anchor="middle">T1</text>
+<g transform="translate(240,220) scale(0.55)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="240" y="250" font-size="12" fill="#1f2933" text-anchor="middle">T2</text>
+<g transform="translate(360,220) scale(0.55)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="360" y="250" font-size="12" fill="#1f2933" text-anchor="middle">T3</text>
+<g transform="translate(480,220) scale(0.55)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="480" y="250" font-size="12" fill="#1f2933" text-anchor="middle">T4</text>
+<line x1="166" y1="136" x2="194" y2="164" stroke="#e03131" stroke-width="3.4"/>
+<line x1="166" y1="164" x2="194" y2="136" stroke="#e03131" stroke-width="3.4"/>
+<rect x="540" y="100" width="130" height="92" rx="6" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="605" y="124.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">N1 고장 시</text>
+<text x="605" y="144.32" font-size="12" fill="#1f2933" text-anchor="middle">아래의 T1·T2도</text>
+<text x="605" y="162.32" font-size="12" fill="#1f2933" text-anchor="middle">통신 불가</text>
+<text x="605" y="182.32" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">회선 수 n − 1</text>
+</svg>

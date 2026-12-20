@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 646" width="660" height="646" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="13" markerHeight="13" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+  </defs>
+  <text xml:space="preserve" x="330" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">구조체 포인터 p로 멤버 바꾸기: p-&gt;x는 (*p).x와 같다</text>
+  <rect x="8" y="44" width="644" height="170" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <circle cx="30" cy="65" r="12" fill="#244F83"/>
+  <text xml:space="preserve" x="30" y="70" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
+  <text xml:space="preserve" x="50" y="70" font-size="15" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">struct point *p = &amp;pt;</text>
+  <text xml:space="preserve" x="330" y="70" font-size="14" fill="#5B6B7F" text-anchor="start">p에 pt의 주소 0x100을 저장</text>
+  <rect x="40" y="136" width="118" height="42" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="99" y="162.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0x100</text>
+  <text xml:space="preserve" x="99" y="129" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x200</text>
+  <text xml:space="preserve" x="99" y="197" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">struct point *p</text>
+  <rect x="300" y="84" width="324" height="124" rx="6" fill="#FBFCFD" stroke="#244F83" stroke-width="2"/>
+  <path d="M300,105 V90 Q300,84 306,84 H431.5 V105 Z" fill="#DCE6F3" stroke="#244F83" stroke-width="1"/>
+  <text xml:space="preserve" x="365.75" y="99.5" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">struct point pt</text>
+  <text xml:space="preserve" x="616" y="99.5" font-size="14" fill="#5B6B7F" text-anchor="end">0x100</text>
+  <rect x="312" y="136" width="150" height="42" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="387" y="163.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">3</text>
+  <text xml:space="preserve" x="387" y="129" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x100</text>
+  <text xml:space="preserve" x="387" y="197" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">pt.x = p-&gt;x</text>
+  <rect x="462" y="136" width="150" height="42" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="537" y="163.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">4</text>
+  <text xml:space="preserve" x="537" y="129" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x104</text>
+  <text xml:space="preserve" x="537" y="197" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">pt.y = p-&gt;y</text>
+  <path d="M160,157 C215,157 240,148 296,148" fill="none" stroke="#B77A3E" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/>
+  <text xml:space="preserve" x="229" y="138" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">가리킴</text>
+  <rect x="8" y="222" width="644" height="170" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <circle cx="30" cy="243" r="12" fill="#244F83"/>
+  <text xml:space="preserve" x="30" y="248" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+  <text xml:space="preserve" x="50" y="248" font-size="15" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">p-&gt;x = 10;</text>
+  <text xml:space="preserve" x="330" y="248" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold">p-&gt;x = (*p).x = pt.x ← 10</text>
+  <rect x="40" y="314" width="118" height="42" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="99" y="340.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0x100</text>
+  <text xml:space="preserve" x="99" y="307" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x200</text>
+  <text xml:space="preserve" x="99" y="375" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">struct point *p</text>
+  <rect x="300" y="262" width="324" height="124" rx="6" fill="#FBFCFD" stroke="#244F83" stroke-width="2"/>
+  <path d="M300,283 V268 Q300,262 306,262 H431.5 V283 Z" fill="#DCE6F3" stroke="#244F83" stroke-width="1"/>
+  <text xml:space="preserve" x="365.75" y="277.5" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">struct point pt</text>
+  <text xml:space="preserve" x="616" y="277.5" font-size="14" fill="#5B6B7F" text-anchor="end">0x100</text>
+  <rect x="312" y="314" width="150" height="42" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="349.5" y="341.12" font-size="14" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">3</text>
+  <line x1="343.65" y1="336.64" x2="355.35" y2="336.64" stroke="#8A96A6" stroke-width="1.6"/>
+  <text xml:space="preserve" x="417" y="341.12" font-size="17" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">10</text>
+  <text xml:space="preserve" x="387" y="307" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x100</text>
+  <text xml:space="preserve" x="387" y="375" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">pt.x = p-&gt;x</text>
+  <rect x="309" y="311" width="156" height="48" rx="0" fill="none" stroke="#e03131" stroke-width="3"/>
+  <rect x="462" y="314" width="150" height="42" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="537" y="341.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">4</text>
+  <text xml:space="preserve" x="537" y="307" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x104</text>
+  <text xml:space="preserve" x="537" y="375" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">pt.y = p-&gt;y</text>
+  <path d="M160,335 C215,335 240,326 296,326" fill="none" stroke="#B77A3E" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/>
+  <text xml:space="preserve" x="229" y="316" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">가리킴</text>
+  <rect x="8" y="400" width="644" height="170" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <circle cx="30" cy="421" r="12" fill="#244F83"/>
+  <text xml:space="preserve" x="30" y="426" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <text xml:space="preserve" x="50" y="426" font-size="15" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">(*p).y += 5;</text>
+  <text xml:space="preserve" x="330" y="426" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold">(*p).y = p-&gt;y = pt.y ← 4 + 5 = 9</text>
+  <rect x="40" y="492" width="118" height="42" rx="0" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="99" y="518.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0x100</text>
+  <text xml:space="preserve" x="99" y="485" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x200</text>
+  <text xml:space="preserve" x="99" y="553" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">struct point *p</text>
+  <rect x="300" y="440" width="324" height="124" rx="6" fill="#FBFCFD" stroke="#244F83" stroke-width="2"/>
+  <path d="M300,461 V446 Q300,440 306,440 H431.5 V461 Z" fill="#DCE6F3" stroke="#244F83" stroke-width="1"/>
+  <text xml:space="preserve" x="365.75" y="455.5" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">struct point pt</text>
+  <text xml:space="preserve" x="616" y="455.5" font-size="14" fill="#5B6B7F" text-anchor="end">0x100</text>
+  <rect x="312" y="492" width="150" height="42" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="387" y="519.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">10</text>
+  <text xml:space="preserve" x="387" y="485" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x100</text>
+  <text xml:space="preserve" x="387" y="553" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">pt.x = p-&gt;x</text>
+  <rect x="462" y="492" width="150" height="42" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="499.5" y="519.12" font-size="14" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">4</text>
+  <line x1="493.65" y1="514.64" x2="505.35" y2="514.64" stroke="#8A96A6" stroke-width="1.6"/>
+  <text xml:space="preserve" x="567" y="519.12" font-size="17" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">9</text>
+  <text xml:space="preserve" x="537" y="485" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">0x104</text>
+  <text xml:space="preserve" x="537" y="553" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">pt.y = p-&gt;y</text>
+  <rect x="459" y="489" width="156" height="48" rx="0" fill="none" stroke="#e03131" stroke-width="3"/>
+  <path d="M160,513 C215,513 240,504 296,504" fill="none" stroke="#B77A3E" stroke-width="3" stroke-linecap="round" marker-end="url(#ah)"/>
+  <text xml:space="preserve" x="229" y="494" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">가리킴</text>
+  <text xml:space="preserve" x="330" y="604" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold">출력: 10 9   (pt.x = 10, p-&gt;y = 9)</text>
+  <text xml:space="preserve" x="330" y="630" font-size="14" fill="#5B6B7F" text-anchor="middle">주황 화살표 = 가리킴.  변수에는 점(.), 포인터에는 화살표(-&gt;)</text>
+</svg>

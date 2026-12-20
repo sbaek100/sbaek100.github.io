@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">통합 문서 ⊃ 워크시트 ⊃ 셀·범위</text>
+  <rect x="20" y="50" width="640" height="235" rx="8" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="36" y="74" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">통합 문서(Workbook) = 파일 1개  예: 매출.xlsx</text>
+  <rect x="40" y="252" width="52" height="24" rx="3" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="66" y="268.32" font-size="12" fill="#1F2D3D" text-anchor="middle">Jan</text>
+  <rect x="96" y="252" width="52" height="24" rx="3" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="122" y="268.32" font-size="12" fill="#1F2D3D" text-anchor="middle">Feb</text>
+  <rect x="152" y="252" width="52" height="24" rx="3" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="178" y="268.32" font-size="12" fill="#1F2D3D" text-anchor="middle">…</text>
+  <rect x="208" y="252" width="52" height="24" rx="3" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="234" y="268.32" font-size="12" fill="#1F2D3D" text-anchor="middle">Dec</text>
+  <rect x="264" y="252" width="84" height="24" rx="3" fill="#ffffff" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="306" y="268.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold">연간 요약</text>
+  <text xml:space="preserve" x="358" y="269" font-size="12" fill="#5B6B7F" text-anchor="start">← 시트 탭 = 워크시트(Worksheet)들</text>
+  <rect x="40" y="88" width="34" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="74" y="88" width="62" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="105" y="105.68" font-size="12" fill="#5B6B7F" text-anchor="middle">A</text>
+  <rect x="136" y="88" width="62" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="167" y="105.68" font-size="12" fill="#5B6B7F" text-anchor="middle">B</text>
+  <rect x="198" y="88" width="62" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="229" y="105.68" font-size="12" fill="#5B6B7F" text-anchor="middle">C</text>
+  <rect x="260" y="88" width="62" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="291" y="105.68" font-size="12" fill="#5B6B7F" text-anchor="middle">D</text>
+  <rect x="40" y="114" width="34" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="57" y="131.68" font-size="12" fill="#5B6B7F" text-anchor="middle">1</text>
+  <rect x="74" y="114" width="62" height="26" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="105" y="131.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="136" y="114" width="62" height="26" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="167" y="131.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="198" y="114" width="62" height="26" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="229" y="131.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="260" y="114" width="62" height="26" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="291" y="131.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="40" y="140" width="34" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="57" y="157.68" font-size="12" fill="#5B6B7F" text-anchor="middle">2</text>
+  <rect x="74" y="140" width="62" height="26" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="105" y="157.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="136" y="140" width="62" height="26" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="167" y="157.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="198" y="140" width="62" height="26" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="229" y="157.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="260" y="140" width="62" height="26" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="291" y="157.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="40" y="166" width="34" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="57" y="183.68" font-size="12" fill="#5B6B7F" text-anchor="middle">3</text>
+  <rect x="74" y="166" width="62" height="26" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="105" y="183.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="136" y="166" width="62" height="26" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="167" y="183.68" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">B3</text>
+  <rect x="198" y="166" width="62" height="26" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="229" y="183.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="260" y="166" width="62" height="26" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="291" y="183.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="40" y="192" width="34" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="57" y="209.68" font-size="12" fill="#5B6B7F" text-anchor="middle">4</text>
+  <rect x="74" y="192" width="62" height="26" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="105" y="209.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="136" y="192" width="62" height="26" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="167" y="209.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="198" y="192" width="62" height="26" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="229" y="209.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="260" y="192" width="62" height="26" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="291" y="209.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="40" y="218" width="34" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="57" y="235.68" font-size="12" fill="#5B6B7F" text-anchor="middle">5</text>
+  <rect x="74" y="218" width="62" height="26" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="105" y="235.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="136" y="218" width="62" height="26" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="167" y="235.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="198" y="218" width="62" height="26" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="229" y="235.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="260" y="218" width="62" height="26" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="291" y="235.68" font-size="13" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="136" y="166" width="62" height="26" fill="none" stroke="#e03131" stroke-width="2.4"/>
+  <rect x="74" y="114" width="186" height="130" rx="0" fill="none" stroke="#B77A3E" stroke-width="2" stroke-dasharray="6 3"/>
+  <text xml:space="preserve" x="330" y="112" font-size="13" fill="#e03131" text-anchor="start" font-weight="bold">셀(Cell): 열 문자 + 행 번호</text>
+  <text xml:space="preserve" x="330" y="130" font-size="13" fill="#e03131" text-anchor="start">예: B3</text>
+  <text xml:space="preserve" x="330" y="158" font-size="13" fill="#B77A3E" text-anchor="start" font-weight="bold">범위(Range): 첫 셀:끝 셀</text>
+  <text xml:space="preserve" x="330" y="176" font-size="13" fill="#B77A3E" text-anchor="start">예: A1:C5 (점선)</text>
+  <text xml:space="preserve" x="330" y="206" font-size="13" fill="#1F2D3D" text-anchor="start" font-weight="bold">다른 시트의 셀 참조:</text>
+  <text xml:space="preserve" x="330" y="226" font-size="13" fill="#244F83" text-anchor="start" font-family="'Consolas','D2Coding',monospace">=Jan!C10  (시트이름!셀주소)</text>
+</svg>

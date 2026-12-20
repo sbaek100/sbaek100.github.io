@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="680" height="400" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">score = 85: 다중 if는 두 번째 조건에서 멈추고, switch는 case 'B'로 간다</text>
+  <rect x="14" y="44" width="320" height="340" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="174" y="68" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">다중 if</text>
+  <line x1="120" y1="78" x2="120" y2="94" stroke="#e03131" stroke-width="2.4" marker-end="url(#ahr)"/>
+  <path d="M120,95 L195,120 L120,145 L45,120 Z" fill="#FFF6EC" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="120" y="124.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">score &gt;= 90?</text>
+  <line x1="120" y1="145" x2="120" y2="176" stroke="#e03131" stroke-width="2.4" marker-end="url(#ahr)"/>
+  <text xml:space="preserve" x="126" y="166" font-size="12" fill="#e03131" text-anchor="start" font-weight="bold">거짓</text>
+  <path d="M120,177 L195,202 L120,227 L45,202 Z" fill="#FFF6EC" stroke="#e03131" stroke-width="2.4"/>
+  <text xml:space="preserve" x="120" y="206.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">score &gt;= 80?</text>
+  <line x1="120" y1="227" x2="120" y2="262" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ahd)"/>
+  <text xml:space="preserve" x="126" y="250" font-size="12" fill="#5B6B7F" text-anchor="start" font-weight="bold">거짓</text>
+  <rect x="60" y="263" width="120" height="30" rx="4" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.5"/>
+  <text xml:space="preserve" x="120" y="282.68" font-size="13" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">grade = 'C'</text>
+  <path d="M195,120 L220,120" fill="none" stroke="#5B6B7F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahd)"/>
+  <rect x="221" y="105" width="96" height="30" rx="4" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.5"/>
+  <text xml:space="preserve" x="269" y="124.32" font-size="12" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">grade = 'A'</text>
+  <text xml:space="preserve" x="202" y="112" font-size="12" fill="#5B6B7F" text-anchor="middle" font-weight="bold">참</text>
+  <path d="M195,202 L220,202" fill="none" stroke="#e03131" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahr)"/>
+  <rect x="221" y="187" width="96" height="30" rx="4" fill="#FCE8D8" stroke="#e03131" stroke-width="1.5"/>
+  <text xml:space="preserve" x="269" y="206.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">grade = 'B'</text>
+  <text xml:space="preserve" x="202" y="194" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">참</text>
+  <text xml:space="preserve" x="269" y="238" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">85 &gt;= 80 참</text>
+  <text xml:space="preserve" x="174" y="330" font-size="13" fill="#5B6B7F" text-anchor="middle">처음 참인 곳에서 멈추므로</text>
+  <text xml:space="preserve" x="174" y="352" font-size="13" text-anchor="middle"><tspan fill="#1F2D3D">grade = </tspan><tspan fill="#e03131" font-weight="bold" font-family="'Consolas','D2Coding',monospace">'B'</tspan><tspan fill="#1F2D3D"> → grade B 출력</tspan></text>
+  <rect x="346" y="44" width="320" height="340" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="506" y="68" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">switch (grade), grade = 'B'</text>
+  <text xml:space="preserve" x="374" y="110" font-size="14" fill="#9BAABD" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">case 'A':</text>
+  <rect x="462" y="92" width="186" height="28" rx="4" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.5"/>
+  <text xml:space="preserve" x="555" y="110.32" font-size="12" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">printf("excellent")</text>
+  <rect x="462" y="126" width="70" height="24" rx="4" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.5"/>
+  <text xml:space="preserve" x="497" y="142.32" font-size="12" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">break;</text>
+  <text xml:space="preserve" x="374" y="188" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">case 'B':</text>
+  <rect x="462" y="170" width="186" height="28" rx="4" fill="#FCE8D8" stroke="#e03131" stroke-width="1.5"/>
+  <text xml:space="preserve" x="555" y="188.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">printf("good")</text>
+  <rect x="462" y="204" width="70" height="24" rx="4" fill="#FFFFFF" stroke="#e03131" stroke-width="1.5"/>
+  <text xml:space="preserve" x="497" y="220.32" font-size="12" fill="#e03131" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">break;</text>
+  <text xml:space="preserve" x="374" y="266" font-size="14" fill="#9BAABD" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">default:</text>
+  <rect x="462" y="248" width="186" height="28" rx="4" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.5"/>
+  <text xml:space="preserve" x="555" y="266.32" font-size="12" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">printf("try again")</text>
+  <path d="M356,84 L356,183 L370,183" fill="none" stroke="#e03131" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahr)"/>
+  <text xml:space="preserve" x="358" y="100" font-size="12" fill="#1F2D3D" text-anchor="middle"></text>
+  <path d="M532,216 L656,216 L656,336 L600,336" fill="none" stroke="#e03131" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahr)"/>
+  <text xml:space="preserve" x="588" y="340" font-size="13" fill="#e03131" text-anchor="end" font-weight="bold">끝</text>
+  <text xml:space="preserve" x="594" y="236" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">break로 빠져나감</text>
+  <text xml:space="preserve" x="470" y="306" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">출력: good</text>
+</svg>

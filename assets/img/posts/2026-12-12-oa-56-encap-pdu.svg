@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 350" width="680" height="350" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">캡슐화: 계층을 내려갈 때마다 헤더가 붙고 PDU 이름이 바뀐다</text>
+<rect x="14" y="56" width="114" height="44" rx="6" fill="#244F83"/>
+<text x="71" y="76.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">응용 계층</text>
+<text x="71" y="91.96" font-size="11" fill="#dbe6f5" text-anchor="middle">Application</text>
+<rect x="390" y="60" width="120" height="36" rx="3" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="450" y="82.68" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">DATA</text>
+<rect x="570" y="60" width="100" height="36" rx="14" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="620" y="83.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">메시지</text>
+<line x1="450" y1="98" x2="450" y2="115" stroke="#5B6B7F" stroke-width="1.2" marker-end="url(#m-gray)"/>
+<rect x="14" y="112" width="114" height="44" rx="6" fill="#244F83"/>
+<text x="71" y="132.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">전송 계층</text>
+<text x="71" y="147.96" font-size="11" fill="#dbe6f5" text-anchor="middle">Transport</text>
+<rect x="304" y="116" width="86" height="36" rx="3" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="347" y="138.68" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">TCP 헤더</text>
+<rect x="390" y="116" width="120" height="36" rx="3" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="450" y="138.68" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">DATA</text>
+<rect x="570" y="116" width="100" height="36" rx="14" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="620" y="139.04" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">세그먼트</text>
+<line x1="450" y1="154" x2="450" y2="171" stroke="#5B6B7F" stroke-width="1.2" marker-end="url(#m-gray)"/>
+<rect x="14" y="168" width="114" height="44" rx="6" fill="#244F83"/>
+<text x="71" y="188.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">인터넷 계층</text>
+<text x="71" y="203.96" font-size="11" fill="#dbe6f5" text-anchor="middle">Internet</text>
+<rect x="230" y="172" width="74" height="36" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="267" y="194.68" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">IP 헤더</text>
+<rect x="304" y="172" width="86" height="36" rx="3" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="347" y="194.68" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">TCP 헤더</text>
+<rect x="390" y="172" width="120" height="36" rx="3" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="450" y="194.68" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">DATA</text>
+<rect x="570" y="172" width="100" height="36" rx="14" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="620" y="195.04" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">패킷</text>
+<line x1="450" y1="210" x2="450" y2="227" stroke="#5B6B7F" stroke-width="1.2" marker-end="url(#m-gray)"/>
+<rect x="14" y="224" width="114" height="44" rx="6" fill="#244F83"/>
+<text x="71" y="244.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">링크 계층</text>
+<text x="71" y="259.96" font-size="11" fill="#dbe6f5" text-anchor="middle">Link</text>
+<rect x="140" y="228" width="90" height="36" rx="3" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="185" y="250.68" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">프레임 헤더</text>
+<rect x="230" y="228" width="74" height="36" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="267" y="250.68" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">IP 헤더</text>
+<rect x="304" y="228" width="86" height="36" rx="3" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="347" y="250.68" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">TCP 헤더</text>
+<rect x="510" y="228" width="50" height="36" rx="3" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="535" y="250.68" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">FCS</text>
+<rect x="390" y="228" width="120" height="36" rx="3" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="450" y="250.68" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">DATA</text>
+<rect x="570" y="228" width="100" height="36" rx="14" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="620" y="251.04" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">프레임</text>
+<text x="620" y="48" font-size="12" fill="#5B6B7F" text-anchor="middle">PDU 이름</text>
+<line x1="150" y1="286" x2="150" y2="308" stroke="#244F83" stroke-width="2" marker-end="url(#m-blue)"/>
+<text x="162" y="302" font-size="13" fill="#244F83" text-anchor="start">보내는 쪽: 위에서 아래로 헤더를 붙임(캡슐화)</text>
+<line x1="150" y1="338" x2="150" y2="316" stroke="#B77A3E" stroke-width="2" marker-end="url(#m-org)"/>
+<text x="162" y="332" font-size="13" fill="#B77A3E" text-anchor="start">받는 쪽: 아래에서 위로 헤더를 뗌(역캡슐화)</text>
+</svg>

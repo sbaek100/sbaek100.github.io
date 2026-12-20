@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 346" width="660" height="346" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="330.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">Java 기본 자료형 8가지의 크기 (1칸 = 1바이트)</text>
+  <text xml:space="preserve" x="16" y="70" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">정수형</text>
+  <text xml:space="preserve" x="150" y="70" font-size="15" fill="#1F2D3D" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">byte</text>
+  <rect x="160" y="50" width="50" height="28" rx="3" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="220" y="69" font-size="13" fill="#1F2D3D" text-anchor="start" font-weight="bold">1바이트</text>
+  <text xml:space="preserve" x="150" y="104" font-size="15" fill="#1F2D3D" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">short</text>
+  <rect x="160" y="84" width="100" height="28" rx="3" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <line x1="210" y1="87" x2="210" y2="109" stroke="#C9D3DE" stroke-width="1"/>
+  <text xml:space="preserve" x="210.0" y="103" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">2바이트</text>
+  <text xml:space="preserve" x="150" y="138" font-size="15" fill="#1F2D3D" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int</text>
+  <rect x="160" y="118" width="200" height="28" rx="3" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <line x1="210" y1="121" x2="210" y2="143" stroke="#C9D3DE" stroke-width="1"/>
+  <line x1="260" y1="121" x2="260" y2="143" stroke="#C9D3DE" stroke-width="1"/>
+  <line x1="310" y1="121" x2="310" y2="143" stroke="#C9D3DE" stroke-width="1"/>
+  <text xml:space="preserve" x="260.0" y="137" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">4바이트</text>
+  <text xml:space="preserve" x="370" y="137" font-size="13" fill="#5B6B7F" text-anchor="start">정수의 기본형</text>
+  <text xml:space="preserve" x="150" y="172" font-size="15" fill="#1F2D3D" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">long</text>
+  <rect x="160" y="152" width="400" height="28" rx="3" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <line x1="210" y1="155" x2="210" y2="177" stroke="#C9D3DE" stroke-width="1"/>
+  <line x1="260" y1="155" x2="260" y2="177" stroke="#C9D3DE" stroke-width="1"/>
+  <line x1="310" y1="155" x2="310" y2="177" stroke="#C9D3DE" stroke-width="1"/>
+  <line x1="360" y1="155" x2="360" y2="177" stroke="#C9D3DE" stroke-width="1"/>
+  <line x1="410" y1="155" x2="410" y2="177" stroke="#C9D3DE" stroke-width="1"/>
+  <line x1="460" y1="155" x2="460" y2="177" stroke="#C9D3DE" stroke-width="1"/>
+  <line x1="510" y1="155" x2="510" y2="177" stroke="#C9D3DE" stroke-width="1"/>
+  <text xml:space="preserve" x="360.0" y="171" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">8바이트</text>
+  <text xml:space="preserve" x="16" y="206" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">실수형</text>
+  <text xml:space="preserve" x="150" y="206" font-size="15" fill="#1F2D3D" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">float</text>
+  <rect x="160" y="186" width="200" height="28" rx="3" fill="#E6F4EA" stroke="#5B6B7F" stroke-width="1.5"/>
+  <line x1="210" y1="189" x2="210" y2="211" stroke="#C9D3DE" stroke-width="1"/>
+  <line x1="260" y1="189" x2="260" y2="211" stroke="#C9D3DE" stroke-width="1"/>
+  <line x1="310" y1="189" x2="310" y2="211" stroke="#C9D3DE" stroke-width="1"/>
+  <text xml:space="preserve" x="260.0" y="205" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">4바이트</text>
+  <text xml:space="preserve" x="150" y="240" font-size="15" fill="#1F2D3D" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">double</text>
+  <rect x="160" y="220" width="400" height="28" rx="3" fill="#E6F4EA" stroke="#5B6B7F" stroke-width="1.5"/>
+  <line x1="210" y1="223" x2="210" y2="245" stroke="#C9D3DE" stroke-width="1"/>
+  <line x1="260" y1="223" x2="260" y2="245" stroke="#C9D3DE" stroke-width="1"/>
+  <line x1="310" y1="223" x2="310" y2="245" stroke="#C9D3DE" stroke-width="1"/>
+  <line x1="360" y1="223" x2="360" y2="245" stroke="#C9D3DE" stroke-width="1"/>
+  <line x1="410" y1="223" x2="410" y2="245" stroke="#C9D3DE" stroke-width="1"/>
+  <line x1="460" y1="223" x2="460" y2="245" stroke="#C9D3DE" stroke-width="1"/>
+  <line x1="510" y1="223" x2="510" y2="245" stroke="#C9D3DE" stroke-width="1"/>
+  <text xml:space="preserve" x="360.0" y="239" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">8바이트</text>
+  <text xml:space="preserve" x="570" y="239" font-size="13" fill="#5B6B7F" text-anchor="start">실수의 기본형</text>
+  <text xml:space="preserve" x="16" y="274" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">문자형</text>
+  <text xml:space="preserve" x="150" y="274" font-size="15" fill="#e03131" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">char</text>
+  <rect x="160" y="254" width="100" height="28" rx="3" fill="#FFF3D6" stroke="#5B6B7F" stroke-width="1.5"/>
+  <line x1="210" y1="257" x2="210" y2="279" stroke="#C9D3DE" stroke-width="1"/>
+  <text xml:space="preserve" x="210.0" y="273" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">2바이트</text>
+  <text xml:space="preserve" x="270" y="273" font-size="13" fill="#e03131" text-anchor="start" font-weight="bold">유니코드 1글자 (C는 1바이트)</text>
+  <text xml:space="preserve" x="16" y="308" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">논리형</text>
+  <text xml:space="preserve" x="150" y="308" font-size="15" fill="#1F2D3D" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">boolean</text>
+  <rect x="160" y="288" width="300" height="28" rx="3" fill="#ffffff" stroke="#9BAABD" stroke-width="1.5" stroke-dasharray="5 3"/>
+  <text xml:space="preserve" x="310" y="307" font-size="13" fill="#5B6B7F" text-anchor="middle">크기 정의 안 함 · true / false만</text>
+  <text xml:space="preserve" x="330" y="334" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">외우기: 정수 1·2·4·8 / 실수 4·8 / char 2</text>
+</svg>

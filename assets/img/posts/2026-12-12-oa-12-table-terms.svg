@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 270" width="690" height="270" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="345" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">테이블 = 필드(열) × 레코드(행), 기본 키로 레코드를 구별</text>
+  <rect x="40" y="70" width="110" height="34" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="95" y="92.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">학번(PK)</text>
+  <rect x="150" y="70" width="90" height="34" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="195" y="92.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">이름</text>
+  <rect x="240" y="70" width="80" height="34" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="280" y="92.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">학과</text>
+  <rect x="320" y="70" width="120" height="34" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="380" y="92.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">생년월일</text>
+  <rect x="40" y="104" width="110" height="34" fill="#FFE8CC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="95" y="126.04" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">20261001</text>
+  <rect x="150" y="104" width="90" height="34" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="195" y="126.04" font-size="14" fill="#1F2D3D" text-anchor="middle">Kim</text>
+  <rect x="240" y="104" width="80" height="34" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="280" y="126.04" font-size="14" fill="#1F2D3D" text-anchor="middle">IT</text>
+  <rect x="320" y="104" width="120" height="34" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="380" y="126.04" font-size="14" fill="#1F2D3D" text-anchor="middle">2007-03-02</text>
+  <rect x="40" y="138" width="110" height="34" fill="#FFE8CC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="95" y="160.04" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">20261002</text>
+  <rect x="150" y="138" width="90" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="195" y="160.04" font-size="14" fill="#1F2D3D" text-anchor="middle">Lee</text>
+  <rect x="240" y="138" width="80" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="280" y="160.04" font-size="14" fill="#1F2D3D" text-anchor="middle">경영</text>
+  <rect x="320" y="138" width="120" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="380" y="160.04" font-size="14" fill="#1F2D3D" text-anchor="middle">2007-08-15</text>
+  <rect x="40" y="172" width="110" height="34" fill="#FFE8CC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="95" y="194.04" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">20261003</text>
+  <rect x="150" y="172" width="90" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="195" y="194.04" font-size="14" fill="#1F2D3D" text-anchor="middle">Park</text>
+  <rect x="240" y="172" width="80" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="280" y="194.04" font-size="14" fill="#1F2D3D" text-anchor="middle">IT</text>
+  <rect x="320" y="172" width="120" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="380" y="194.04" font-size="14" fill="#1F2D3D" text-anchor="middle">2006-12-01</text>
+  <rect x="240" y="66" width="80" height="144" rx="4" fill="none" stroke="#2B8A3E" stroke-width="2.2"/>
+  <text xml:space="preserve" x="280" y="60" font-size="13" fill="#2B8A3E" text-anchor="middle" font-weight="bold">필드(열)</text>
+  <rect x="36" y="101" width="408" height="40" rx="4" fill="none" stroke="#244F83" stroke-width="2.2"/>
+  <text xml:space="preserve" x="456" y="128" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">← 레코드(행) 하나</text>
+  <text xml:space="preserve" x="456" y="150" font-size="12" fill="#244F83" text-anchor="start">20261001, Kim, IT, 2007-03-02</text>
+  <text xml:space="preserve" x="95" y="238" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">기본 키: 중복·빈 값 불가</text>
+  <text xml:space="preserve" x="456" y="200" font-size="12" fill="#5B6B7F" text-anchor="start">데이터시트 보기: 레코드 입력·수정</text>
+  <text xml:space="preserve" x="456" y="220" font-size="12" fill="#5B6B7F" text-anchor="start">디자인 보기: 필드·형식·키 설계</text>
+  <text xml:space="preserve" x="456" y="60" font-size="1" fill="#1F2D3D" text-anchor="middle"></text>
+</svg>

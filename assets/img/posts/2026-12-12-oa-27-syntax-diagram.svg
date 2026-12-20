@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" width="640" height="250" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+  </defs>
+  <text x="320" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#244F83">구문 도표: &lt;snum&gt; ::= [ (+ | -) ] &lt;digit&gt; {&lt;digit&gt;}</text>
+
+  <g fill="none" stroke="#244F83" stroke-width="2">
+    <!-- start -->
+    <line x1="20" y1="120" x2="80" y2="120"/>
+    <!-- middle: minus -->
+    <line x1="80" y1="120" x2="138" y2="120" marker-end="url(#a)"/>
+    <line x1="182" y1="120" x2="260" y2="120"/>
+    <!-- upper: plus -->
+    <path d="M80,120 Q80,72 110,72 H138" marker-end="url(#a)"/>
+    <path d="M182,72 H230 Q260,72 260,120"/>
+    <!-- lower: skip sign -->
+    <path d="M80,120 Q80,170 110,170 H230 Q260,170 260,120"/>
+    <!-- to digit -->
+    <line x1="260" y1="120" x2="318" y2="120" marker-end="url(#a)"/>
+    <!-- after digit to end -->
+    <line x1="400" y1="120" x2="590" y2="120" marker-end="url(#a)"/>
+    <!-- repeat loop -->
+    <path d="M440,120 Q440,170 410,170 H310 Q290,170 290,124" marker-end="url(#a)"/>
+  </g>
+  <path d="M160,170 l-8,-5 v10 z" fill="#244F83"/>
+  <path d="M366,170 l9,-5 v10 z" fill="#244F83"/>
+
+  <!-- terminals (ellipse) -->
+  <g fill="#EAF1FB" stroke="#244F83" stroke-width="1.8">
+    <ellipse cx="160" cy="72" rx="22" ry="16"/>
+    <ellipse cx="160" cy="120" rx="22" ry="16"/>
+  </g>
+  <g font-size="18" font-weight="bold" text-anchor="middle" fill="#1f2d3d">
+    <text x="160" y="78">+</text>
+    <text x="160" y="126">-</text>
+  </g>
+  <!-- non-terminal (rect) -->
+  <rect x="320" y="102" width="80" height="36" fill="#244F83" stroke="#244F83"/>
+  <text x="360" y="125" text-anchor="middle" font-size="15" fill="#ffffff" font-weight="bold">digit</text>
+
+  <g font-size="13" fill="#B77A3E" text-anchor="middle">
+    <text x="170" y="192">부호 건너뜀</text>
+    <text x="365" y="192">digit 반복</text>
+  </g>
+  <text x="605" y="125" font-size="13" fill="#5B6B7F">끝</text>
+  <text x="20" y="108" font-size="13" fill="#5B6B7F">시작</text>
+
+  <g font-size="13" fill="#5B6B7F">
+    <ellipse cx="40" cy="228" rx="14" ry="10" fill="#EAF1FB" stroke="#244F83"/>
+    <text x="62" y="233">타원 = 종단 기호</text>
+    <rect x="200" y="218" width="28" height="20" fill="#244F83"/>
+    <text x="238" y="233">사각형 = 비종단 기호</text>
+    <text x="410" y="233">화살표를 따라가며 기호를 적는다</text>
+  </g>
+</svg>

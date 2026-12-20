@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 280" width="660" height="280" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="330" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">동기식 TDM과 비동기식(통계적) TDM — A·C만 보낼 데이터가 있을 때</text>
+<rect x="24" y="64" width="110" height="34" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="79" y="85.68" font-size="13" fill="#1f2933" text-anchor="middle">A 데이터 있음</text>
+<rect x="24" y="110" width="110" height="34" rx="6" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="79" y="131.68" font-size="13" fill="#5B6B7F" text-anchor="middle">B 쉼</text>
+<rect x="24" y="156" width="110" height="34" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="79" y="177.68" font-size="13" fill="#1f2933" text-anchor="middle">C 데이터 있음</text>
+<rect x="24" y="202" width="110" height="34" rx="6" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="79" y="223.68" font-size="13" fill="#5B6B7F" text-anchor="middle">D 쉼</text>
+<line x1="146" y1="150" x2="182" y2="150" stroke="#5B6B7F" stroke-width="2" marker-end="url(#m-gray)"/>
+<text x="200" y="78" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">동기식 TDM (STDM): 모든 단말에 고정 할당</text>
+<rect x="200" y="90" width="106" height="36" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="253" y="113.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">A</text>
+<rect x="306" y="90" width="106" height="36" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2" stroke-dasharray="4,3"/>
+<text x="359" y="113.04" font-size="14" fill="#9BAABD" text-anchor="middle">빈칸</text>
+<rect x="412" y="90" width="106" height="36" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="465" y="113.04" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">C</text>
+<rect x="518" y="90" width="106" height="36" rx="0" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2" stroke-dasharray="4,3"/>
+<text x="571" y="113.04" font-size="14" fill="#9BAABD" text-anchor="middle">빈칸</text>
+<text x="200" y="148" font-size="13" fill="#e03131" text-anchor="start">4칸 중 2칸 사용 → 이용률 50%, 빈 슬롯 낭비</text>
+<text x="200" y="186" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">비동기식 TDM (ATDM): 데이터가 있는 단말에만</text>
+<rect x="200" y="198" width="70" height="36" rx="0" fill="#f8efe5" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="235" y="220.68" font-size="13" fill="#1f2933" text-anchor="middle">주소 A</text>
+<rect x="270" y="198" width="100" height="36" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="320" y="220.68" font-size="13" fill="#1f2933" text-anchor="middle">데이터</text>
+<rect x="370" y="198" width="70" height="36" rx="0" fill="#f8efe5" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="405" y="220.68" font-size="13" fill="#1f2933" text-anchor="middle">주소 C</text>
+<rect x="440" y="198" width="100" height="36" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+<text x="490" y="220.68" font-size="13" fill="#1f2933" text-anchor="middle">데이터</text>
+<text x="200" y="258" font-size="13" fill="#B77A3E" text-anchor="start">빈 슬롯 없음, 대신 누구 것인지 주소를 붙임</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 350" width="680" height="350" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">예 1 A+B*C: 괄호로 묶고 연산자를 괄호 앞·뒤로 옮긴다</text>
+  <rect x="10" y="44" width="320" height="292" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="170" y="68" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">중위 → 전위: 연산자를 자기 괄호의 앞으로</text>
+  <text xml:space="preserve" x="22" y="100" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">① 괄호로 묶기</text>
+  <text xml:space="preserve" x="22" y="222" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">② 연산자 이동</text>
+  <text xml:space="preserve" x="22" y="292" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">③ 괄호 없애기</text>
+  <text xml:space="preserve" x="94" y="134" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">(</text>
+  <text xml:space="preserve" x="115" y="134" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">A</text>
+  <text xml:space="preserve" x="136" y="134" font-size="19" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">+</text>
+  <text xml:space="preserve" x="157" y="134" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">(</text>
+  <text xml:space="preserve" x="178" y="134" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">B</text>
+  <text xml:space="preserve" x="199" y="134" font-size="19" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">*</text>
+  <text xml:space="preserve" x="220" y="134" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">C</text>
+  <text xml:space="preserve" x="241" y="134" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">)</text>
+  <text xml:space="preserve" x="262" y="134" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">)</text>
+  <path d="M136,144 C136,169 94,169 94,150" fill="none" stroke="#e03131" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahr)"/>
+  <path d="M199,144 C199,169 157,169 157,150" fill="none" stroke="#e03131" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahr)"/>
+  <text xml:space="preserve" x="94" y="254" font-size="19" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">+</text>
+  <text xml:space="preserve" x="115" y="254" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">(</text>
+  <text xml:space="preserve" x="136" y="254" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">A</text>
+  <text xml:space="preserve" x="157" y="254" font-size="19" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">*</text>
+  <text xml:space="preserve" x="178" y="254" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">(</text>
+  <text xml:space="preserve" x="199" y="254" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">B</text>
+  <text xml:space="preserve" x="220" y="254" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">C</text>
+  <text xml:space="preserve" x="241" y="254" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">)</text>
+  <text xml:space="preserve" x="262" y="254" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">)</text>
+  <text xml:space="preserve" x="170" y="322" font-size="22" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">+A*BC</text>
+  <rect x="350" y="44" width="320" height="292" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="510" y="68" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">중위 → 후위: 연산자를 자기 괄호의 뒤로</text>
+  <text xml:space="preserve" x="362" y="100" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">① 괄호로 묶기</text>
+  <text xml:space="preserve" x="362" y="222" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">② 연산자 이동</text>
+  <text xml:space="preserve" x="362" y="292" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">③ 괄호 없애기</text>
+  <text xml:space="preserve" x="434" y="134" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">(</text>
+  <text xml:space="preserve" x="455" y="134" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">A</text>
+  <text xml:space="preserve" x="476" y="134" font-size="19" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">+</text>
+  <text xml:space="preserve" x="497" y="134" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">(</text>
+  <text xml:space="preserve" x="518" y="134" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">B</text>
+  <text xml:space="preserve" x="539" y="134" font-size="19" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">*</text>
+  <text xml:space="preserve" x="560" y="134" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">C</text>
+  <text xml:space="preserve" x="581" y="134" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">)</text>
+  <text xml:space="preserve" x="602" y="134" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">)</text>
+  <path d="M476,144 C476,187 602,187 602,150" fill="none" stroke="#e03131" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahr)"/>
+  <path d="M539,144 C539,169 581,169 581,150" fill="none" stroke="#e03131" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahr)"/>
+  <text xml:space="preserve" x="434" y="254" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">(</text>
+  <text xml:space="preserve" x="455" y="254" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">A</text>
+  <text xml:space="preserve" x="476" y="254" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">(</text>
+  <text xml:space="preserve" x="497" y="254" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">B</text>
+  <text xml:space="preserve" x="518" y="254" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">C</text>
+  <text xml:space="preserve" x="539" y="254" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">)</text>
+  <text xml:space="preserve" x="560" y="254" font-size="19" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">*</text>
+  <text xml:space="preserve" x="581" y="254" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">)</text>
+  <text xml:space="preserve" x="602" y="254" font-size="19" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">+</text>
+  <text xml:space="preserve" x="510" y="322" font-size="22" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">ABC*+</text>
+</svg>

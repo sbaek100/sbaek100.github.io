@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 240" width="660" height="240" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="330" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">%s는 배열 이름(첫 칸의 주소)부터 널 문자 바로 앞까지 출력한다</text>
+  <text xml:space="preserve" x="118" y="92" font-size="15" fill="#244F83" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">str</text>
+  <rect x="130" y="70" width="56" height="38" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="158" y="94.76" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">h</text>
+  <rect x="186" y="70" width="56" height="38" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="214" y="94.76" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">r</text>
+  <rect x="242" y="70" width="56" height="38" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="270" y="94.76" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">d</text>
+  <rect x="298" y="70" width="56" height="38" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="326" y="94.76" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">k</text>
+  <rect x="354" y="70" width="56" height="38" rx="0" fill="#FDECEC" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="382" y="94.76" font-size="16" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">\0</text>
+  <line x1="132" y1="124" x2="350" y2="124" stroke="#2B8A3E" stroke-width="2.2" marker-end="url(#ahn)"/>
+  <text xml:space="preserve" x="242" y="144" font-size="13" fill="#2B8A3E" text-anchor="middle" font-weight="bold">출력 hrdk</text>
+  <text xml:space="preserve" x="382" y="62" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">멈춤</text>
+  <text xml:space="preserve" x="470" y="86" font-size="14" fill="#B77A3E" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">str == &amp;str[0]</text>
+  <text xml:space="preserve" x="118" y="192" font-size="15" fill="#244F83" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">ch</text>
+  <rect x="130" y="170" width="56" height="38" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="158" y="194.76" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">H</text>
+  <rect x="186" y="170" width="56" height="38" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="214" y="194.76" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">R</text>
+  <rect x="242" y="170" width="56" height="38" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="270" y="194.76" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">D</text>
+  <rect x="298" y="170" width="56" height="38" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="326" y="194.76" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">K</text>
+  <rect x="354" y="170" width="56" height="38" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1" stroke-dasharray="4 3"/>
+  <text xml:space="preserve" x="382" y="195" font-size="15" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">?</text>
+  <rect x="410" y="170" width="56" height="38" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1" stroke-dasharray="4 3"/>
+  <text xml:space="preserve" x="438" y="195" font-size="15" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">?</text>
+  <rect x="466" y="170" width="56" height="38" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1" stroke-dasharray="4 3"/>
+  <text xml:space="preserve" x="494" y="195" font-size="15" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">?</text>
+  <line x1="132" y1="228" x2="532" y2="228" stroke="#e03131" stroke-width="2" stroke-dasharray="5 3" marker-end="url(#ahr)"/>
+  <text xml:space="preserve" x="560" y="184" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">끝을 모름</text>
+  <text xml:space="preserve" x="560" y="202" font-size="12" fill="#e03131" text-anchor="middle">%s로 쓰면 안 됨</text>
+</svg>

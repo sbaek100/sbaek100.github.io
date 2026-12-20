@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 200" width="660" height="200" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="330.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">+는 왼쪽부터: 문자열을 만나는 순간부터 이어 붙이기</text>
+  <rect x="30" y="60" width="52.50000000000001" height="30" rx="4" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="56.25" y="80.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">5 + 3</text>
+  <text xml:space="preserve" x="93.35" y="80.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">+</text>
+  <rect x="104.2" y="60" width="37.1" height="30" rx="4" fill="#FFF3D6" stroke="#C9A227" stroke-width="1.4"/>
+  <text xml:space="preserve" x="122.75" y="80.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">"1"</text>
+  <line x1="151.3" y1="75" x2="175.3" y2="75" stroke="#5B6B7F" stroke-width="1.5" marker-end="url(#ad)"/>
+  <rect x="181.3" y="60" width="21.700000000000003" height="30" rx="4" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="192.15" y="80.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">8</text>
+  <text xml:space="preserve" x="213.85" y="80.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">+</text>
+  <rect x="224.7" y="60" width="37.1" height="30" rx="4" fill="#FFF3D6" stroke="#C9A227" stroke-width="1.4"/>
+  <text xml:space="preserve" x="243.25" y="80.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">"1"</text>
+  <line x1="271.8" y1="75" x2="295.8" y2="75" stroke="#5B6B7F" stroke-width="1.5" marker-end="url(#ad)"/>
+  <rect x="301.8" y="60" width="44.800000000000004" height="30" rx="4" fill="#ffffff" stroke="#e03131" stroke-width="2"/>
+  <text xml:space="preserve" x="324.2" y="80.04" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">"81"</text>
+  <text xml:space="preserve" x="368.6" y="80" font-size="12" fill="#5B6B7F" text-anchor="start">숫자 + 숫자 먼저 → 8, 그다음 연결</text>
+  <rect x="30" y="124" width="67.9" height="30" rx="4" fill="#FFF3D6" stroke="#C9A227" stroke-width="1.4"/>
+  <text xml:space="preserve" x="63.95" y="144.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">"1" + 5</text>
+  <text xml:space="preserve" x="108.75" y="144.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">+</text>
+  <rect x="119.60000000000001" y="124" width="21.700000000000003" height="30" rx="4" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="130.45000000000002" y="144.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">3</text>
+  <line x1="151.3" y1="139" x2="175.3" y2="139" stroke="#5B6B7F" stroke-width="1.5" marker-end="url(#ad)"/>
+  <rect x="181.3" y="124" width="44.800000000000004" height="30" rx="4" fill="#FFF3D6" stroke="#C9A227" stroke-width="1.4"/>
+  <text xml:space="preserve" x="203.70000000000002" y="144.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">"15"</text>
+  <text xml:space="preserve" x="236.95000000000002" y="144.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">+</text>
+  <rect x="247.8" y="124" width="21.700000000000003" height="30" rx="4" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="258.65000000000003" y="144.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">3</text>
+  <line x1="279.5" y1="139" x2="303.5" y2="139" stroke="#5B6B7F" stroke-width="1.5" marker-end="url(#ad)"/>
+  <rect x="309.5" y="124" width="52.50000000000001" height="30" rx="4" fill="#ffffff" stroke="#e03131" stroke-width="2"/>
+  <text xml:space="preserve" x="335.75" y="144.04" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">"153"</text>
+  <text xml:space="preserve" x="384.0" y="144" font-size="12" fill="#5B6B7F" text-anchor="start">문자열이 먼저 → 끝까지 연결</text>
+  <text xml:space="preserve" x="330" y="190" font-size="12" fill="#5B6B7F" text-anchor="middle">"5" - 3 = 2 처럼 -, *, /는 문자열을 숫자로 바꿔 계산한다</text>
+</svg>

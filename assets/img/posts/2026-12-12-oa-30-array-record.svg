@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 250" width="680" height="250" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">배열은 같은 형끼리, 레코드(구조체)는 다른 형끼리</text>
+  <text xml:space="preserve" x="160" y="58" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">배열  int score[5];</text>
+  <rect x="30" y="76" width="52" height="42" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="56" y="101.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">int</text>
+  <text xml:space="preserve" x="56" y="138" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">[0]</text>
+  <rect x="82" y="76" width="52" height="42" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="108" y="101.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">int</text>
+  <text xml:space="preserve" x="108" y="138" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">[1]</text>
+  <rect x="134" y="76" width="52" height="42" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="160" y="101.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">int</text>
+  <text xml:space="preserve" x="160" y="138" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">[2]</text>
+  <rect x="186" y="76" width="52" height="42" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="212" y="101.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">int</text>
+  <text xml:space="preserve" x="212" y="138" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">[3]</text>
+  <rect x="238" y="76" width="52" height="42" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="264" y="101.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">int</text>
+  <text xml:space="preserve" x="264" y="138" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">[4]</text>
+  <text xml:space="preserve" x="160" y="168" font-size="13" fill="#1F2D3D" text-anchor="middle">모든 칸이 같은 자료형,</text>
+  <text xml:space="preserve" x="160" y="188" font-size="13" fill="#1F2D3D" text-anchor="middle">첨자(인덱스)로 접근</text>
+  <line x1="340" y1="50" x2="340" y2="230" stroke="#9BAABD" stroke-width="1" stroke-dasharray="4 4"/>
+  <text xml:space="preserve" x="510" y="58" font-size="15" fill="#B77A3E" text-anchor="middle" font-weight="bold">레코드(구조체) 학생 한 명</text>
+  <rect x="370" y="76" width="90" height="42" rx="0" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="415" y="102.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">학번</text>
+  <text xml:space="preserve" x="415" y="138" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">정수</text>
+  <rect x="460" y="76" width="110" height="42" rx="0" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="515" y="102.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">이름</text>
+  <text xml:space="preserve" x="515" y="138" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">문자열</text>
+  <rect x="570" y="76" width="90" height="42" rx="0" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="615" y="102.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">점수</text>
+  <text xml:space="preserve" x="615" y="138" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">실수</text>
+  <text xml:space="preserve" x="510" y="168" font-size="13" fill="#1F2D3D" text-anchor="middle">칸마다 자료형이 다를 수 있음,</text>
+  <text xml:space="preserve" x="510" y="188" font-size="13" fill="#1F2D3D" text-anchor="middle">필드 이름으로 접근</text>
+  <text xml:space="preserve" x="340" y="236" font-size="11" fill="#5B6B7F" text-anchor="middle">(각 필드의 자료형은 예시)</text>
+</svg>

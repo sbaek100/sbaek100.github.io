@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 300" width="700" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="350.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">자료 처리 시스템의 세 가지 방식</text>
+  <rect x="20" y="46" width="200" height="236" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="30" y="56" width="180" height="30" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="120.0" y="76.4" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold">일괄 처리</text>
+  <text xml:space="preserve" x="120" y="108" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">모았다가 한꺼번에</text>
+  <rect x="250" y="46" width="200" height="236" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="260" y="56" width="180" height="30" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="350.0" y="76.4" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold">온라인 처리</text>
+  <text xml:space="preserve" x="350" y="108" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">발생 즉시 처리</text>
+  <rect x="480" y="46" width="200" height="236" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <rect x="490" y="56" width="180" height="30" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="580.0" y="76.4" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold">분산 처리</text>
+  <text xml:space="preserve" x="580" y="108" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">여러 컴퓨터를 하나처럼</text>
+  <path d="M42,126 H58 L64,132 V152 H42 Z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/>
+  <path d="M58,126 V132 H64" fill="none" stroke="#5B6B7F" stroke-width="1.3"/>
+  <path d="M50,132 H66 L72,138 V158 H50 Z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/>
+  <path d="M66,132 V138 H72" fill="none" stroke="#5B6B7F" stroke-width="1.3"/>
+  <path d="M58,138 H74 L80,144 V164 H58 Z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/>
+  <path d="M74,138 V144 H80" fill="none" stroke="#5B6B7F" stroke-width="1.3"/>
+  <path d="M66,144 H82 L88,150 V170 H66 Z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/>
+  <path d="M82,144 V150 H88" fill="none" stroke="#5B6B7F" stroke-width="1.3"/>
+  <text xml:space="preserve" x="70" y="194" font-size="13" fill="#5B6B7F" text-anchor="middle">변동 자료 누적</text>
+  <line x1="102" y1="145" x2="132" y2="145" stroke="#5B6B7F" stroke-width="2" marker-end="url(#ad)"/>
+  <rect x="134" y="126" width="74" height="40" rx="6" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="171.0" y="141.905" font-size="13" fill="#1F2D3D" text-anchor="middle">한꺼번에</text>
+  <text xml:space="preserve" x="171.0" y="159.455" font-size="13" fill="#1F2D3D" text-anchor="middle">처리</text>
+  <text xml:space="preserve" x="171" y="194" font-size="13" fill="#5B6B7F" text-anchor="middle">(필요한 시점)</text>
+  <text xml:space="preserve" x="120" y="215" font-size="13" fill="#1F2D3D" text-anchor="middle">예: 급여 관리, 세무 관리,</text>
+  <text xml:space="preserve" x="120" y="235" font-size="13" fill="#1F2D3D" text-anchor="middle">성적 처리</text>
+  <path d="M276,118 H292 L298,124 V144 H276 Z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/>
+  <path d="M292,118 V124 H298" fill="none" stroke="#5B6B7F" stroke-width="1.3"/>
+  <line x1="302" y1="131" x2="354" y2="131" stroke="#e03131" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="356" y="119" width="66" height="24" rx="6" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="389.0" y="135.68" font-size="13" fill="#1F2D3D" text-anchor="middle">즉시 처리</text>
+  <path d="M276,146 H292 L298,152 V172 H276 Z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/>
+  <path d="M292,146 V152 H298" fill="none" stroke="#5B6B7F" stroke-width="1.3"/>
+  <line x1="302" y1="159" x2="354" y2="159" stroke="#e03131" stroke-width="2" marker-end="url(#ar)"/>
+  <rect x="356" y="147" width="66" height="24" rx="6" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="389.0" y="163.68" font-size="13" fill="#1F2D3D" text-anchor="middle">즉시 처리</text>
+  <text xml:space="preserve" x="350" y="196" font-size="13" fill="#5B6B7F" text-anchor="middle">자료 발생 → 바로 결과</text>
+  <text xml:space="preserve" x="350" y="215" font-size="13" fill="#1F2D3D" text-anchor="middle">예: 좌석 예약, 주식 거래,</text>
+  <text xml:space="preserve" x="350" y="235" font-size="13" fill="#1F2D3D" text-anchor="middle">은행 업무</text>
+  <rect x="494" y="116" width="172" height="82" rx="8" fill="none" stroke="#e03131" stroke-width="1.6" stroke-dasharray="5 4"/>
+  <rect x="506.0" y="128" width="40" height="26" rx="3" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <rect x="518" y="154" width="16" height="6" rx="0" fill="#5B6B7F" stroke="#5B6B7F" stroke-width="1"/>
+  <rect x="510" y="160" width="32" height="3" rx="1" fill="#5B6B7F" stroke="#5B6B7F" stroke-width="1"/>
+  <rect x="560.0" y="128" width="40" height="26" rx="3" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <rect x="572" y="154" width="16" height="6" rx="0" fill="#5B6B7F" stroke="#5B6B7F" stroke-width="1"/>
+  <rect x="564" y="160" width="32" height="3" rx="1" fill="#5B6B7F" stroke="#5B6B7F" stroke-width="1"/>
+  <rect x="614.0" y="128" width="40" height="26" rx="3" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <rect x="626" y="154" width="16" height="6" rx="0" fill="#5B6B7F" stroke="#5B6B7F" stroke-width="1"/>
+  <rect x="618" y="160" width="32" height="3" rx="1" fill="#5B6B7F" stroke="#5B6B7F" stroke-width="1"/>
+  <line x1="546" y1="141" x2="560" y2="141" stroke="#5B6B7F" stroke-width="2"/>
+  <line x1="600" y1="141" x2="614" y2="141" stroke="#5B6B7F" stroke-width="2"/>
+  <text xml:space="preserve" x="580" y="188" font-size="12" fill="#e03131" text-anchor="middle">사용자에게는 하나의 시스템</text>
+  <text xml:space="preserve" x="580" y="215" font-size="13" fill="#1F2D3D" text-anchor="middle">예: 은행 지점망,</text>
+  <text xml:space="preserve" x="580" y="235" font-size="13" fill="#1F2D3D" text-anchor="middle">클라우드 서비스</text>
+</svg>

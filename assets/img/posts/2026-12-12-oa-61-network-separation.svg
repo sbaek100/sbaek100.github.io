@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">망분리 방식</text>
+<rect x="12" y="42" width="210" height="252" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="117" y="66" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">물리적 망분리</text>
+<text x="117" y="256" font-size="13" fill="#1f2933" text-anchor="middle">PC·네트워크를 두 벌</text>
+<text x="117" y="278" font-size="13" fill="#5B6B7F" text-anchor="middle">보안성 높음, 비용 큼</text>
+<rect x="235" y="42" width="210" height="252" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="340" y="66" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">논리적 망분리(CBC)</text>
+<text x="340" y="256" font-size="13" fill="#1f2933" text-anchor="middle">PC에 가상화 SW 설치</text>
+<text x="340" y="278" font-size="13" fill="#5B6B7F" text-anchor="middle">PC 한 대 안에서 두 영역</text>
+<rect x="458" y="42" width="210" height="252" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="563" y="66" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">논리적 망분리(SBC·VDI)</text>
+<text x="563" y="256" font-size="13" fill="#1f2933" text-anchor="middle">서버에서 가상화</text>
+<text x="563" y="278" font-size="13" fill="#5B6B7F" text-anchor="middle">사용자는 화면만 받아 씀</text>
+<line x1="72" y1="104" x2="136" y2="104" stroke="#5B6B7F" stroke-width="1.8"/>
+<g transform="translate(64,104) scale(0.78)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="64" y="138" font-size="13" fill="#1f2933" text-anchor="middle">업무용 PC</text>
+<g transform="translate(172,104) scale(0.86)"><path d="M-29,18 A12,12 0 0 1 -31,-3 A14,14 0 0 1 -8,-16 A15,15 0 0 1 20,-12 A16,16 0 0 1 29,18 Z" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5" stroke-linejoin="round" transform="scale(1.22,1)"/></g><text x="172" y="111.26" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">업무망</text>
+<line x1="72" y1="186" x2="136" y2="186" stroke="#5B6B7F" stroke-width="1.8"/>
+<g transform="translate(64,186) scale(0.78)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="64" y="220" font-size="13" fill="#1f2933" text-anchor="middle">인터넷용 PC</text>
+<g transform="translate(172,186) scale(0.86)"><path d="M-29,18 A12,12 0 0 1 -31,-3 A14,14 0 0 1 -8,-16 A15,15 0 0 1 20,-12 A16,16 0 0 1 29,18 Z" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.5" stroke-linejoin="round" transform="scale(1.22,1)"/></g><text x="172" y="193.26" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">인터넷</text>
+<rect x="245" y="80" width="110" height="138" rx="6" fill="#244F83"/>
+<rect x="251" y="86" width="98" height="126" rx="3" fill="#ffffff"/>
+<rect x="292" y="218" width="16" height="8" rx="0" fill="#5B6B7F"/>
+<rect x="275" y="226" width="50" height="6" rx="2" fill="#5B6B7F"/>
+<text x="300" y="104" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">사용자 PC</text>
+<rect x="256" y="114" width="88" height="40" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="300" y="138.68" font-size="13" fill="#1f2933" text-anchor="middle">업무 영역</text>
+<rect x="256" y="164" width="88" height="40" rx="6" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="300" y="188.68" font-size="13" fill="#1f2933" text-anchor="middle">인터넷 영역</text>
+<line x1="344" y1="134" x2="375" y2="134" stroke="#5B6B7F" stroke-width="1.8"/>
+<g transform="translate(407,134) scale(0.76)"><path d="M-29,18 A12,12 0 0 1 -31,-3 A14,14 0 0 1 -8,-16 A15,15 0 0 1 20,-12 A16,16 0 0 1 29,18 Z" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5" stroke-linejoin="round" transform="scale(1.22,1)"/></g><text x="407" y="140.6" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">업무망</text>
+<line x1="344" y1="184" x2="375" y2="184" stroke="#5B6B7F" stroke-width="1.8"/>
+<g transform="translate(407,184) scale(0.76)"><path d="M-29,18 A12,12 0 0 1 -31,-3 A14,14 0 0 1 -8,-16 A15,15 0 0 1 20,-12 A16,16 0 0 1 29,18 Z" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.5" stroke-linejoin="round" transform="scale(1.22,1)"/></g><text x="407" y="190.6" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">인터넷</text>
+<g transform="translate(616,96) scale(0.78)"><path d="M-29,18 A12,12 0 0 1 -31,-3 A14,14 0 0 1 -8,-16 A15,15 0 0 1 20,-12 A16,16 0 0 1 29,18 Z" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.5" stroke-linejoin="round" transform="scale(1.22,1)"/></g><text x="616" y="102.66" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">인터넷</text>
+<line x1="616" y1="112" x2="616" y2="130" stroke="#5B6B7F" stroke-width="1.8"/>
+<g transform="translate(616,152) scale(0.8)"><rect x="-16" y="-24" width="32" height="48" rx="3" fill="#244F83"/><rect x="-11" y="-17" width="22" height="6" rx="1" fill="#ffffff" opacity="0.9"/><circle cx="7" cy="-14" r="1.6" fill="#B77A3E"/><rect x="-11" y="-7" width="22" height="6" rx="1" fill="#ffffff" opacity="0.9"/><circle cx="7" cy="-4" r="1.6" fill="#B77A3E"/><rect x="-11" y="3" width="22" height="6" rx="1" fill="#ffffff" opacity="0.9"/><circle cx="7" cy="6" r="1.6" fill="#B77A3E"/><circle cx="0" cy="16" r="2.4" fill="#EAF1FB"/></g>
+<text x="616" y="192" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">서버</text>
+<text x="616" y="208" font-size="13" fill="#5B6B7F" text-anchor="middle">가상 데스크톱</text>
+<g transform="translate(496,146) scale(0.72)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="496" y="178" font-size="13" fill="#1f2933" text-anchor="middle">사용자 PC</text>
+<line x1="516" y1="146" x2="598" y2="146" stroke="#244F83" stroke-width="1.8" marker-end="url(#m-blue)" marker-start="url(#m-blue)"/>
+<text x="557" y="138" font-size="13" fill="#244F83" text-anchor="middle">화면</text>
+<line x1="496" y1="184" x2="496" y2="210" stroke="#5B6B7F" stroke-width="1.8"/>
+<g transform="translate(498,226) scale(0.74)"><path d="M-29,18 A12,12 0 0 1 -31,-3 A14,14 0 0 1 -8,-16 A15,15 0 0 1 20,-12 A16,16 0 0 1 29,18 Z" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5" stroke-linejoin="round" transform="scale(1.22,1)"/></g><text x="498" y="232.54" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">업무망</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 330" width="690" height="330" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="345" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">참조 무결성 유지: 짝 없는 외래 키 입력과 기본 레코드 삭제를 막는다</text>
+  <text xml:space="preserve" x="120" y="62" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">고객(1쪽)</text>
+  <rect x="30" y="72" width="100" height="32" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="80" y="93.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">고객ID(PK)</text>
+  <rect x="130" y="72" width="80" height="32" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="170" y="93.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">이름</text>
+  <rect x="30" y="104" width="100" height="32" fill="#FFE8CC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="80" y="125.04" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">C01</text>
+  <rect x="130" y="104" width="80" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="170" y="125.04" font-size="14" fill="#1F2D3D" text-anchor="middle">Kim</text>
+  <rect x="30" y="136" width="100" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="80" y="157.04" font-size="14" fill="#1F2D3D" text-anchor="middle">C02</text>
+  <rect x="130" y="136" width="80" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="170" y="157.04" font-size="14" fill="#1F2D3D" text-anchor="middle">Lee</text>
+  <rect x="30" y="104" width="100" height="32" fill="none" stroke="#e03131" stroke-width="2.4"/>
+  <text xml:space="preserve" x="400" y="62" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">주문(다쪽)</text>
+  <rect x="310" y="72" width="80" height="32" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="350" y="93.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">주문번호</text>
+  <rect x="390" y="72" width="100" height="32" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="440" y="93.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">고객ID(FK)</text>
+  <rect x="310" y="104" width="80" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="350" y="125.04" font-size="14" fill="#1F2D3D" text-anchor="middle">1</text>
+  <rect x="390" y="104" width="100" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="440" y="125.04" font-size="14" fill="#1F2D3D" text-anchor="middle">C01</text>
+  <rect x="310" y="136" width="80" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="350" y="157.04" font-size="14" fill="#1F2D3D" text-anchor="middle">2</text>
+  <rect x="390" y="136" width="100" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="440" y="157.04" font-size="14" fill="#1F2D3D" text-anchor="middle">C01</text>
+  <rect x="310" y="168" width="80" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="350" y="189.04" font-size="14" fill="#1F2D3D" text-anchor="middle">3</text>
+  <rect x="390" y="168" width="100" height="32" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="440" y="189.04" font-size="14" fill="#1F2D3D" text-anchor="middle">C02</text>
+  <rect x="310" y="200" width="80" height="32" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="350" y="221.04" font-size="14" fill="#1F2D3D" text-anchor="middle">4</text>
+  <rect x="390" y="200" width="100" height="32" fill="#FDECEC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="440" y="221.04" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">C09</text>
+  <rect x="390" y="200" width="100" height="32" fill="none" stroke="#e03131" stroke-width="2.4"/>
+  <line x1="308" y1="120" x2="212" y2="120" stroke="#9BAABD" stroke-width="1.2" marker-end="url(#ag)"/>
+  <line x1="308" y1="152" x2="212" y2="120" stroke="#9BAABD" stroke-width="1.2" marker-end="url(#ag)"/>
+  <text xml:space="preserve" x="510" y="225" font-size="12" fill="#e03131" text-anchor="start" font-weight="bold">C09는 고객 테이블에 없음</text>
+  <text xml:space="preserve" x="510" y="243" font-size="12" fill="#e03131" text-anchor="start" font-weight="bold">→ 입력 거부</text>
+  <text xml:space="preserve" x="30" y="270" font-size="12" fill="#e03131" text-anchor="start" font-weight="bold">C01 삭제 시도 → 주문 1·2가 있으므로 거부</text>
+  <text xml:space="preserve" x="30" y="292" font-size="12" fill="#5B6B7F" text-anchor="start">관련 레코드 모두 삭제를 고르면 주문 1·2도 함께 삭제</text>
+  <text xml:space="preserve" x="30" y="312" font-size="12" fill="#5B6B7F" text-anchor="start">관련 필드 모두 업데이트를 고르면 C01 변경이 주문에도 반영</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 220" width="690" height="220" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="345" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">교착 상태 해결: 생기기 전에 막고 → 피하고 → 찾고 → 되돌린다</text>
+  <rect x="20" y="60" width="148" height="56" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="94" y="82.04" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">예방</text>
+  <text xml:space="preserve" x="94" y="104.04" font-size="11" fill="#ffffff" text-anchor="middle">Prevention</text>
+  <text xml:space="preserve" x="94" y="140" font-size="12" fill="#1F2D3D" text-anchor="middle">네 조건 중 하나 제거</text>
+  <text xml:space="preserve" x="94" y="162" font-size="11" fill="#5B6B7F" text-anchor="middle">자원 낭비 가장 심함</text>
+  <line x1="170" y1="88" x2="186" y2="88" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <rect x="188" y="60" width="148" height="56" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="262" y="82.04" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">회피</text>
+  <text xml:space="preserve" x="262" y="104.04" font-size="11" fill="#ffffff" text-anchor="middle">Avoidance</text>
+  <text xml:space="preserve" x="262" y="140" font-size="12" fill="#1F2D3D" text-anchor="middle">안전할 때만 할당</text>
+  <text xml:space="preserve" x="262" y="162" font-size="11" fill="#e03131" text-anchor="middle" font-weight="bold">은행원 알고리즘</text>
+  <line x1="338" y1="88" x2="354" y2="88" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <rect x="356" y="60" width="148" height="56" rx="6" fill="#B77A3E" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="430" y="82.04" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">발견</text>
+  <text xml:space="preserve" x="430" y="104.04" font-size="11" fill="#ffffff" text-anchor="middle">Detection</text>
+  <text xml:space="preserve" x="430" y="140" font-size="12" fill="#1F2D3D" text-anchor="middle">발생 여부 검사</text>
+  <text xml:space="preserve" x="430" y="162" font-size="11" fill="#5B6B7F" text-anchor="middle">자원 할당 그래프</text>
+  <line x1="506" y1="88" x2="522" y2="88" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <rect x="524" y="60" width="148" height="56" rx="6" fill="#B77A3E" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="598" y="82.04" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="bold">회복</text>
+  <text xml:space="preserve" x="598" y="104.04" font-size="11" fill="#ffffff" text-anchor="middle">Recovery</text>
+  <text xml:space="preserve" x="598" y="140" font-size="12" fill="#1F2D3D" text-anchor="middle">프로세스 종료·자원 선점</text>
+  <text xml:space="preserve" x="598" y="162" font-size="11" fill="#5B6B7F" text-anchor="middle">발견 다음 단계</text>
+  <rect x="20" y="184" width="316" height="22" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="178" y="200" font-size="11" fill="#244F83" text-anchor="middle" font-weight="bold">교착 발생 전</text>
+  <rect x="356" y="184" width="316" height="22" rx="4" fill="#FFF4E6" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="514" y="200" font-size="11" fill="#B77A3E" text-anchor="middle" font-weight="bold">교착 발생 후</text>
+</svg>

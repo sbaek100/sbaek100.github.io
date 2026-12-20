@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 270" width="660" height="270" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="330" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">s[3][2]: 바깥이 행이면 학생별 합, 바깥이 열이면 과목별 합</text>
+  <text xml:space="preserve" x="148" y="96" font-size="13" fill="#5B6B7F" text-anchor="end" font-family="'Consolas','D2Coding',monospace">student 1</text>
+  <rect x="160" y="70" width="70" height="40" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="195" y="95.76" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">10</text>
+  <rect x="230" y="70" width="70" height="40" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="265" y="95.76" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">20</text>
+  <line x1="306" y1="90" x2="350" y2="90" stroke="#244F83" stroke-width="1.8" marker-end="url(#ahb)"/>
+  <text xml:space="preserve" x="360" y="96" font-size="16" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">30</text>
+  <text xml:space="preserve" x="148" y="136" font-size="13" fill="#5B6B7F" text-anchor="end" font-family="'Consolas','D2Coding',monospace">student 2</text>
+  <rect x="160" y="110" width="70" height="40" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="195" y="135.76" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">30</text>
+  <rect x="230" y="110" width="70" height="40" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="265" y="135.76" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">40</text>
+  <line x1="306" y1="130" x2="350" y2="130" stroke="#244F83" stroke-width="1.8" marker-end="url(#ahb)"/>
+  <text xml:space="preserve" x="360" y="136" font-size="16" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">70</text>
+  <text xml:space="preserve" x="148" y="176" font-size="13" fill="#5B6B7F" text-anchor="end" font-family="'Consolas','D2Coding',monospace">student 3</text>
+  <rect x="160" y="150" width="70" height="40" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="195" y="175.76" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">50</text>
+  <rect x="230" y="150" width="70" height="40" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="265" y="175.76" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">60</text>
+  <line x1="306" y1="170" x2="350" y2="170" stroke="#244F83" stroke-width="1.8" marker-end="url(#ahb)"/>
+  <text xml:space="preserve" x="360" y="176" font-size="16" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">110</text>
+  <line x1="195" y1="196" x2="195" y2="226" stroke="#e03131" stroke-width="1.8" marker-end="url(#ahr)"/>
+  <text xml:space="preserve" x="195" y="248" font-size="16" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">90</text>
+  <line x1="265" y1="196" x2="265" y2="226" stroke="#e03131" stroke-width="1.8" marker-end="url(#ahr)"/>
+  <text xml:space="preserve" x="265" y="248" font-size="16" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">120</text>
+  <text xml:space="preserve" x="230" y="60" font-size="12" fill="#5B6B7F" text-anchor="middle">0열        1열</text>
+  <text xml:space="preserve" x="500" y="100" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">행 합(i 바깥)</text>
+  <text xml:space="preserve" x="500" y="122" font-size="14" fill="#244F83" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">30, 70, 110</text>
+  <text xml:space="preserve" x="500" y="168" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">열 합(j 바깥)</text>
+  <text xml:space="preserve" x="500" y="190" font-size="14" fill="#e03131" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">90, 120</text>
+  <text xml:space="preserve" x="500" y="236" font-size="12" fill="#5B6B7F" text-anchor="middle">sub_total = 0을 반복 밖에 두면</text>
+  <text xml:space="preserve" x="500" y="254" font-size="12" fill="#5B6B7F" text-anchor="middle">30, 100, 210으로 누적</text>
+</svg>

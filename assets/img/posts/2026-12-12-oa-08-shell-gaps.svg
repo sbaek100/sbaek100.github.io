@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 392" width="700" height="392" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#3F7D3A"/></marker><marker id="ahp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#7A4E9A"/></marker></defs>
+<text x="350" y="26" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">셸 정렬 7, 2, 9, 4, 3, 8, 6, 1 — 간격 4 → 2 → 1</text>
+<text x="136.0" y="54" font-size="11" fill="#9BAABD" text-anchor="middle">1</text>
+<text x="168.0" y="54" font-size="11" fill="#9BAABD" text-anchor="middle">2</text>
+<text x="200.0" y="54" font-size="11" fill="#9BAABD" text-anchor="middle">3</text>
+<text x="232.0" y="54" font-size="11" fill="#9BAABD" text-anchor="middle">4</text>
+<text x="264.0" y="54" font-size="11" fill="#9BAABD" text-anchor="middle">5</text>
+<text x="296.0" y="54" font-size="11" fill="#9BAABD" text-anchor="middle">6</text>
+<text x="328.0" y="54" font-size="11" fill="#9BAABD" text-anchor="middle">7</text>
+<text x="360.0" y="54" font-size="11" fill="#9BAABD" text-anchor="middle">8</text>
+<text x="112" y="54" font-size="11" fill="#9BAABD" text-anchor="end">자리</text>
+<text x="58" y="114" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">간격 4</text><text x="58" y="132" font-size="11" fill="#5B6B7F" text-anchor="middle">1·5, 2·6, 3·7, 4·8</text>
+<rect x="120" y="100" width="32" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/><text x="136.0" y="121.76" font-size="16" fill="#222" text-anchor="middle">7</text>
+<rect x="152" y="100" width="32" height="32" rx="0" fill="#F6E7D7" stroke="#B77A3E" stroke-width="1.5"/><text x="168.0" y="121.76" font-size="16" fill="#222" text-anchor="middle">2</text>
+<rect x="184" y="100" width="32" height="32" rx="0" fill="#E3F2E1" stroke="#3F7D3A" stroke-width="1.5"/><text x="200.0" y="121.76" font-size="16" fill="#222" text-anchor="middle">9</text>
+<rect x="216" y="100" width="32" height="32" rx="0" fill="#EEE5F5" stroke="#7A4E9A" stroke-width="1.5"/><text x="232.0" y="121.76" font-size="16" fill="#222" text-anchor="middle">4</text>
+<rect x="248" y="100" width="32" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/><text x="264.0" y="121.76" font-size="16" fill="#222" text-anchor="middle">3</text>
+<rect x="280" y="100" width="32" height="32" rx="0" fill="#F6E7D7" stroke="#B77A3E" stroke-width="1.5"/><text x="296.0" y="121.76" font-size="16" fill="#222" text-anchor="middle">8</text>
+<rect x="312" y="100" width="32" height="32" rx="0" fill="#E3F2E1" stroke="#3F7D3A" stroke-width="1.5"/><text x="328.0" y="121.76" font-size="16" fill="#222" text-anchor="middle">6</text>
+<rect x="344" y="100" width="32" height="32" rx="0" fill="#EEE5F5" stroke="#7A4E9A" stroke-width="1.5"/><text x="360.0" y="121.76" font-size="16" fill="#222" text-anchor="middle">1</text>
+<path d="M136.0,98 V90 H264.0 V98" stroke="#244F83" stroke-width="1.5" fill="none"/>
+<path d="M168.0,98 V82 H296.0 V98" stroke="#B77A3E" stroke-width="1.5" fill="none"/>
+<path d="M200.0,98 V74 H328.0 V98" stroke="#3F7D3A" stroke-width="1.5" fill="none"/>
+<path d="M232.0,98 V66 H360.0 V98" stroke="#7A4E9A" stroke-width="1.5" fill="none"/>
+<line x1="390" y1="116" x2="418" y2="116" stroke="#5B6B7F" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="432" y="100" width="32" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/><text x="448.0" y="121.76" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">3</text>
+<rect x="464" y="100" width="32" height="32" rx="0" fill="#F6E7D7" stroke="#B77A3E" stroke-width="1.5"/><text x="480.0" y="121.76" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">2</text>
+<rect x="496" y="100" width="32" height="32" rx="0" fill="#E3F2E1" stroke="#3F7D3A" stroke-width="1.5"/><text x="512.0" y="121.76" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">6</text>
+<rect x="528" y="100" width="32" height="32" rx="0" fill="#EEE5F5" stroke="#7A4E9A" stroke-width="1.5"/><text x="544.0" y="121.76" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">1</text>
+<rect x="560" y="100" width="32" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/><text x="576.0" y="121.76" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">7</text>
+<rect x="592" y="100" width="32" height="32" rx="0" fill="#F6E7D7" stroke="#B77A3E" stroke-width="1.5"/><text x="608.0" y="121.76" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">8</text>
+<rect x="624" y="100" width="32" height="32" rx="0" fill="#E3F2E1" stroke="#3F7D3A" stroke-width="1.5"/><text x="640.0" y="121.76" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">9</text>
+<rect x="656" y="100" width="32" height="32" rx="0" fill="#EEE5F5" stroke="#7A4E9A" stroke-width="1.5"/><text x="672.0" y="121.76" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">4</text>
+<text x="540" y="154" font-size="12" fill="#5B6B7F" text-anchor="middle">(7,3)→(3,7)  (2,8) 그대로  (9,6)→(6,9)  (4,1)→(1,4)</text>
+<text x="58" y="224" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">간격 2</text><text x="58" y="242" font-size="11" fill="#5B6B7F" text-anchor="middle">홀수·짝수 자리</text>
+<rect x="120" y="210" width="32" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/><text x="136.0" y="231.76" font-size="16" fill="#222" text-anchor="middle">3</text>
+<rect x="152" y="210" width="32" height="32" rx="0" fill="#F6E7D7" stroke="#B77A3E" stroke-width="1.5"/><text x="168.0" y="231.76" font-size="16" fill="#222" text-anchor="middle">2</text>
+<rect x="184" y="210" width="32" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/><text x="200.0" y="231.76" font-size="16" fill="#222" text-anchor="middle">6</text>
+<rect x="216" y="210" width="32" height="32" rx="0" fill="#F6E7D7" stroke="#B77A3E" stroke-width="1.5"/><text x="232.0" y="231.76" font-size="16" fill="#222" text-anchor="middle">1</text>
+<rect x="248" y="210" width="32" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/><text x="264.0" y="231.76" font-size="16" fill="#222" text-anchor="middle">7</text>
+<rect x="280" y="210" width="32" height="32" rx="0" fill="#F6E7D7" stroke="#B77A3E" stroke-width="1.5"/><text x="296.0" y="231.76" font-size="16" fill="#222" text-anchor="middle">8</text>
+<rect x="312" y="210" width="32" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/><text x="328.0" y="231.76" font-size="16" fill="#222" text-anchor="middle">9</text>
+<rect x="344" y="210" width="32" height="32" rx="0" fill="#F6E7D7" stroke="#B77A3E" stroke-width="1.5"/><text x="360.0" y="231.76" font-size="16" fill="#222" text-anchor="middle">4</text>
+<path d="M136.0,208 V200 H200.0 V208" stroke="#244F83" stroke-width="1.5" fill="none"/>
+<path d="M200.0,208 V200 H264.0 V208" stroke="#244F83" stroke-width="1.5" fill="none"/>
+<path d="M264.0,208 V200 H328.0 V208" stroke="#244F83" stroke-width="1.5" fill="none"/>
+<path d="M168.0,244 V252 H232.0 V244" stroke="#B77A3E" stroke-width="1.5" fill="none"/>
+<path d="M232.0,244 V252 H296.0 V244" stroke="#B77A3E" stroke-width="1.5" fill="none"/>
+<path d="M296.0,244 V252 H360.0 V244" stroke="#B77A3E" stroke-width="1.5" fill="none"/>
+<line x1="390" y1="226" x2="418" y2="226" stroke="#5B6B7F" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="432" y="210" width="32" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/><text x="448.0" y="231.76" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">3</text>
+<rect x="464" y="210" width="32" height="32" rx="0" fill="#F6E7D7" stroke="#B77A3E" stroke-width="1.5"/><text x="480.0" y="231.76" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">1</text>
+<rect x="496" y="210" width="32" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/><text x="512.0" y="231.76" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">6</text>
+<rect x="528" y="210" width="32" height="32" rx="0" fill="#F6E7D7" stroke="#B77A3E" stroke-width="1.5"/><text x="544.0" y="231.76" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">2</text>
+<rect x="560" y="210" width="32" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/><text x="576.0" y="231.76" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">7</text>
+<rect x="592" y="210" width="32" height="32" rx="0" fill="#F6E7D7" stroke="#B77A3E" stroke-width="1.5"/><text x="608.0" y="231.76" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">4</text>
+<rect x="624" y="210" width="32" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/><text x="640.0" y="231.76" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">9</text>
+<rect x="656" y="210" width="32" height="32" rx="0" fill="#F6E7D7" stroke="#B77A3E" stroke-width="1.5"/><text x="672.0" y="231.76" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">8</text>
+<text x="540" y="264" font-size="12" fill="#5B6B7F" text-anchor="middle">홀수 자리 그대로, 짝수 자리 2 1 8 4 → 1 2 4 8</text>
+<text x="58" y="334" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">간격 1</text><text x="58" y="352" font-size="11" fill="#5B6B7F" text-anchor="middle">전체 삽입 정렬</text>
+<rect x="120" y="320" width="32" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.5"/><text x="136.0" y="341.76" font-size="16" fill="#222" text-anchor="middle">3</text>
+<rect x="152" y="320" width="32" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.5"/><text x="168.0" y="341.76" font-size="16" fill="#222" text-anchor="middle">1</text>
+<rect x="184" y="320" width="32" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.5"/><text x="200.0" y="341.76" font-size="16" fill="#222" text-anchor="middle">6</text>
+<rect x="216" y="320" width="32" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.5"/><text x="232.0" y="341.76" font-size="16" fill="#222" text-anchor="middle">2</text>
+<rect x="248" y="320" width="32" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.5"/><text x="264.0" y="341.76" font-size="16" fill="#222" text-anchor="middle">7</text>
+<rect x="280" y="320" width="32" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.5"/><text x="296.0" y="341.76" font-size="16" fill="#222" text-anchor="middle">4</text>
+<rect x="312" y="320" width="32" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.5"/><text x="328.0" y="341.76" font-size="16" fill="#222" text-anchor="middle">9</text>
+<rect x="344" y="320" width="32" height="32" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.5"/><text x="360.0" y="341.76" font-size="16" fill="#222" text-anchor="middle">8</text>
+<path d="M136.0,318 V310 H360.0 V318" stroke="#5B6B7F" stroke-width="1.5" fill="none"/>
+<line x1="390" y1="336" x2="418" y2="336" stroke="#5B6B7F" stroke-width="1.5" marker-end="url(#ah)"/>
+<rect x="432" y="320" width="32" height="32" rx="0" fill="#FDECEC" stroke="#e03131" stroke-width="1.5"/><text x="448.0" y="341.76" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">1</text>
+<rect x="464" y="320" width="32" height="32" rx="0" fill="#FDECEC" stroke="#e03131" stroke-width="1.5"/><text x="480.0" y="341.76" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">2</text>
+<rect x="496" y="320" width="32" height="32" rx="0" fill="#FDECEC" stroke="#e03131" stroke-width="1.5"/><text x="512.0" y="341.76" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">3</text>
+<rect x="528" y="320" width="32" height="32" rx="0" fill="#FDECEC" stroke="#e03131" stroke-width="1.5"/><text x="544.0" y="341.76" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">4</text>
+<rect x="560" y="320" width="32" height="32" rx="0" fill="#FDECEC" stroke="#e03131" stroke-width="1.5"/><text x="576.0" y="341.76" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">6</text>
+<rect x="592" y="320" width="32" height="32" rx="0" fill="#FDECEC" stroke="#e03131" stroke-width="1.5"/><text x="608.0" y="341.76" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">7</text>
+<rect x="624" y="320" width="32" height="32" rx="0" fill="#FDECEC" stroke="#e03131" stroke-width="1.5"/><text x="640.0" y="341.76" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">8</text>
+<rect x="656" y="320" width="32" height="32" rx="0" fill="#FDECEC" stroke="#e03131" stroke-width="1.5"/><text x="672.0" y="341.76" font-size="16" fill="#222" text-anchor="middle" font-weight="bold">9</text>
+<text x="560" y="374" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">정렬 완료</text>
+<text x="560" y="54" font-size="12" fill="#5B6B7F" text-anchor="middle">정렬 후</text>
+</svg>

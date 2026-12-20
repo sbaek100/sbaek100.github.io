@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 270" width="660" height="270" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="330.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">재귀 fact(5): 내려가며 호출하고, 올라오며 곱한다</text>
+  <rect x="30" y="50" width="170" height="32" rx="4" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="115.0" y="70.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">fact(5) = 5 × fact(4)</text>
+  <line x1="60" y1="82" x2="102" y2="90" stroke="#5B6B7F" stroke-width="1.4" marker-end="url(#ad)"/>
+  <rect x="90" y="90" width="170" height="32" rx="4" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="175.0" y="110.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">fact(4) = 4 × fact(3)</text>
+  <line x1="120" y1="122" x2="162" y2="130" stroke="#5B6B7F" stroke-width="1.4" marker-end="url(#ad)"/>
+  <rect x="150" y="130" width="170" height="32" rx="4" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="235.0" y="150.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">fact(3) = 3 × fact(2)</text>
+  <line x1="180" y1="162" x2="222" y2="170" stroke="#5B6B7F" stroke-width="1.4" marker-end="url(#ad)"/>
+  <rect x="210" y="170" width="170" height="32" rx="4" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="295.0" y="190.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">fact(2) = 2 × fact(1)</text>
+  <line x1="240" y1="202" x2="282" y2="210" stroke="#5B6B7F" stroke-width="1.4" marker-end="url(#ad)"/>
+  <rect x="270" y="210" width="170" height="32" rx="4" fill="#FDE2E2" stroke="#e03131" stroke-width="1.5"/>
+  <text xml:space="preserve" x="355.0" y="230.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">fact(1) = 1 (멈춤)</text>
+  <text xml:space="preserve" x="210" y="71" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">→ 120</text>
+  <text xml:space="preserve" x="270" y="111" font-size="14" fill="#B77A3E" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">→ 24</text>
+  <text xml:space="preserve" x="330" y="151" font-size="14" fill="#B77A3E" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">→ 6</text>
+  <text xml:space="preserve" x="390" y="191" font-size="14" fill="#B77A3E" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">→ 2</text>
+  <text xml:space="preserve" x="450" y="231" font-size="14" fill="#B77A3E" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">→ 1</text>
+  <text xml:space="preserve" x="520" y="90" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">호출 ↓</text>
+  <text xml:space="preserve" x="520" y="110" font-size="12" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">5 → 4 → 3 → 2 → 1</text>
+  <text xml:space="preserve" x="520" y="160" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">반환 ↑</text>
+  <text xml:space="preserve" x="520" y="180" font-size="12" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">1 → 2 → 6 → 24 → 120</text>
+  <text xml:space="preserve" x="330" y="262" font-size="12" fill="#5B6B7F" text-anchor="middle">n &lt;= 1에서 멈추는 조건이 없으면 끝없이 호출된다</text>
+</svg>

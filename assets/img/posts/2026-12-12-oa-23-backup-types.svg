@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 300" width="700" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="350.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">전체·차등·증분 백업이 담는 범위</text>
+  <text xml:space="preserve" x="225" y="62" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">일</text>
+  <text xml:space="preserve" x="345" y="62" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">월</text>
+  <text xml:space="preserve" x="465" y="62" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">화</text>
+  <text xml:space="preserve" x="585" y="62" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">수</text>
+  <text xml:space="preserve" x="100" y="62" font-size="12" fill="#5B6B7F" text-anchor="end">변경분</text>
+  <rect x="170" y="70" width="110" height="24" rx="3" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="225" y="87" font-size="12" fill="#1F2D3D" text-anchor="middle">전체 데이터</text>
+  <rect x="290" y="70" width="110" height="24" rx="3" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="345" y="87" font-size="12" fill="#1F2D3D" text-anchor="middle">월 변경</text>
+  <rect x="410" y="70" width="110" height="24" rx="3" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="465" y="87" font-size="12" fill="#1F2D3D" text-anchor="middle">화 변경</text>
+  <rect x="530" y="70" width="110" height="24" rx="3" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="585" y="87" font-size="12" fill="#1F2D3D" text-anchor="middle">수 변경</text>
+  <text xml:space="preserve" x="150" y="142" font-size="13" fill="#244F83" text-anchor="end" font-weight="bold">전체</text>
+  <rect x="170" y="120" width="470" height="34" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/>
+  <text xml:space="preserve" x="405.0" y="142" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">매번 전부</text>
+  <text xml:space="preserve" x="150" y="194" font-size="13" fill="#B77A3E" text-anchor="end" font-weight="bold">차등 (수요일)</text>
+  <rect x="290" y="172" width="350" height="34" rx="6" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.8"/>
+  <text xml:space="preserve" x="465.0" y="194" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">전체 이후 누적</text>
+  <text xml:space="preserve" x="150" y="246" font-size="13" fill="#2F7D4F" text-anchor="end" font-weight="bold">증분 (수요일)</text>
+  <rect x="530" y="224" width="110" height="34" rx="6" fill="#E6F4EA" stroke="#2F7D4F" stroke-width="1.8"/>
+  <text xml:space="preserve" x="585.0" y="246" font-size="13" fill="#2F7D4F" text-anchor="middle" font-weight="bold">직전 백업 이후만</text>
+  <text xml:space="preserve" x="350" y="290" font-size="13" fill="#5B6B7F" text-anchor="middle">백업은 증분이 빠르고(양이 작음), 복구는 차등이 빠르다(필요한 백업 수가 적음)</text>
+</svg>

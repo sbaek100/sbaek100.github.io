@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" width="680" height="320" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">힙: 원하는 때 받고 돌려준다 — 누수와 단편화</text>
+  <text xml:space="preserve" x="20" y="62" font-size="13" fill="#1F2D3D" text-anchor="start" font-weight="bold">① 할당: 빈 자리에 원하는 크기만큼</text>
+  <rect x="20" y="70" width="140" height="40" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="90" y="95" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold">p = malloc(100)</text>
+  <rect x="160" y="70" width="80" height="40" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="200" y="95" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold">q</text>
+  <rect x="240" y="70" width="120" height="40" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="300" y="95" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold">r</text>
+  <rect x="360" y="70" width="300" height="40" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text xml:space="preserve" x="510" y="95" font-size="12" fill="#9BAABD" text-anchor="middle">빈 공간</text>
+  <text xml:space="preserve" x="20" y="142" font-size="13" fill="#1F2D3D" text-anchor="start" font-weight="bold">② 해제 순서는 자유, 반환 안 하고 주소를 잃으면 누수</text>
+  <rect x="20" y="150" width="140" height="40" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text xml:space="preserve" x="90" y="175" font-size="12" fill="#9BAABD" text-anchor="middle">free(p) → 빈 조각</text>
+  <rect x="160" y="150" width="80" height="40" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="200" y="175" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold">q</text>
+  <rect x="240" y="150" width="120" height="40" rx="0" fill="#FDECEC" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="300" y="175" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">r: 주소 잃음</text>
+  <rect x="360" y="150" width="300" height="40" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text xml:space="preserve" x="510" y="175" font-size="12" fill="#9BAABD" text-anchor="middle">빈 공간</text>
+  <text xml:space="preserve" x="20" y="222" font-size="13" fill="#1F2D3D" text-anchor="start" font-weight="bold">③ 단편화: 빈 조각이 흩어짐</text>
+  <rect x="20" y="230" width="60" height="40" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text xml:space="preserve" x="50" y="255" font-size="12" fill="#9BAABD" text-anchor="middle">빈</text>
+  <rect x="80" y="230" width="50" height="40" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="105" y="255" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold">사용</text>
+  <rect x="130" y="230" width="60" height="40" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text xml:space="preserve" x="160" y="255" font-size="12" fill="#9BAABD" text-anchor="middle">빈</text>
+  <rect x="190" y="230" width="50" height="40" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="215" y="255" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold">사용</text>
+  <rect x="240" y="230" width="60" height="40" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text xml:space="preserve" x="270" y="255" font-size="12" fill="#9BAABD" text-anchor="middle">빈</text>
+  <rect x="300" y="230" width="50" height="40" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="325" y="255" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold">사용</text>
+  <rect x="350" y="230" width="60" height="40" rx="0" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text xml:space="preserve" x="380" y="255" font-size="12" fill="#9BAABD" text-anchor="middle">빈</text>
+  <rect x="410" y="230" width="250" height="40" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="535" y="255" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold">사용 중</text>
+  <text xml:space="preserve" x="20" y="296" font-size="12.5" fill="#e03131" text-anchor="start" font-weight="bold">빈 칸을 합치면 충분해도, 이어진 큰 공간이 없으면 큰 요청을 받지 못함</text>
+</svg>

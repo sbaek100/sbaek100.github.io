@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 440" width="700" height="440" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+</defs>
+<text x="350.0" y="26" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">char *names[] = {"KIM", "LEE", "PARK"};</text>
+<text x="160" y="60" font-size="15" fill="#B77A3E" text-anchor="middle" font-weight="bold">포인터 배열 names</text>
+<text x="460" y="60" font-size="15" fill="#5B6B7F" text-anchor="middle" font-weight="bold">문자열 상수(글자마다 1바이트, 끝에 '<tspan font-family="Consolas,'D2Coding',monospace">\0</tspan>')</text>
+<text x="100" y="131" font-size="15" fill="#1f2d3d" text-anchor="end" font-weight="bold" font-family="Consolas,'D2Coding',monospace">names[0]</text>
+<rect x="110" y="104" width="110" height="44" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.4"/>
+<text x="165.0" y="131.76" font-size="16" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="Consolas,'D2Coding',monospace">0x300</text>
+<text x="357.0" y="96" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="Consolas,'D2Coding',monospace">0x300</text>
+<rect x="330" y="104" width="54" height="44" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+<text x="357.0" y="132.48" font-size="18" fill="#1f2d3d" text-anchor="middle" font-weight="bold" font-family="Consolas,'D2Coding',monospace">K</text>
+<text x="411.0" y="96" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="Consolas,'D2Coding',monospace">0x301</text>
+<rect x="384" y="104" width="54" height="44" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+<text x="411.0" y="132.48" font-size="18" fill="#1f2d3d" text-anchor="middle" font-weight="bold" font-family="Consolas,'D2Coding',monospace">I</text>
+<text x="465.0" y="96" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="Consolas,'D2Coding',monospace">0x302</text>
+<rect x="438" y="104" width="54" height="44" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+<text x="465.0" y="132.48" font-size="18" fill="#1f2d3d" text-anchor="middle" font-weight="bold" font-family="Consolas,'D2Coding',monospace">M</text>
+<text x="519.0" y="96" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="Consolas,'D2Coding',monospace">0x303</text>
+<rect x="492" y="104" width="54" height="44" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+<text x="519.0" y="132.48" font-size="18" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="Consolas,'D2Coding',monospace">\0</text>
+<path d="M222,126 C260,102 290,102 324,126" fill="none" stroke="#B77A3E" stroke-width="2.6" marker-end="url(#ao)"/>
+<text x="100" y="227" font-size="15" fill="#1f2d3d" text-anchor="end" font-weight="bold" font-family="Consolas,'D2Coding',monospace">names[1]</text>
+<rect x="110" y="200" width="110" height="44" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.4"/>
+<text x="165.0" y="227.76" font-size="16" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="Consolas,'D2Coding',monospace">0x304</text>
+<text x="357.0" y="192" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="Consolas,'D2Coding',monospace">0x304</text>
+<rect x="330" y="200" width="54" height="44" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+<text x="357.0" y="228.48" font-size="18" fill="#1f2d3d" text-anchor="middle" font-weight="bold" font-family="Consolas,'D2Coding',monospace">L</text>
+<text x="411.0" y="192" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="Consolas,'D2Coding',monospace">0x305</text>
+<rect x="384" y="200" width="54" height="44" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+<text x="411.0" y="228.48" font-size="18" fill="#1f2d3d" text-anchor="middle" font-weight="bold" font-family="Consolas,'D2Coding',monospace">E</text>
+<text x="465.0" y="192" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="Consolas,'D2Coding',monospace">0x306</text>
+<rect x="438" y="200" width="54" height="44" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+<text x="465.0" y="228.48" font-size="18" fill="#1f2d3d" text-anchor="middle" font-weight="bold" font-family="Consolas,'D2Coding',monospace">E</text>
+<text x="519.0" y="192" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="Consolas,'D2Coding',monospace">0x307</text>
+<rect x="492" y="200" width="54" height="44" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+<text x="519.0" y="228.48" font-size="18" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="Consolas,'D2Coding',monospace">\0</text>
+<path d="M222,222 C260,198 290,198 324,222" fill="none" stroke="#B77A3E" stroke-width="2.6" marker-end="url(#ao)"/>
+<text x="100" y="323" font-size="15" fill="#1f2d3d" text-anchor="end" font-weight="bold" font-family="Consolas,'D2Coding',monospace">names[2]</text>
+<rect x="110" y="296" width="110" height="44" fill="#FCE8D8" stroke="#5B6B7F" stroke-width="1.4"/>
+<text x="165.0" y="323.76" font-size="16" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="Consolas,'D2Coding',monospace">0x308</text>
+<text x="357.0" y="288" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="Consolas,'D2Coding',monospace">0x308</text>
+<rect x="330" y="296" width="54" height="44" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+<text x="357.0" y="324.48" font-size="18" fill="#1f2d3d" text-anchor="middle" font-weight="bold" font-family="Consolas,'D2Coding',monospace">P</text>
+<text x="411.0" y="288" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="Consolas,'D2Coding',monospace">0x309</text>
+<rect x="384" y="296" width="54" height="44" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+<text x="411.0" y="324.48" font-size="18" fill="#1f2d3d" text-anchor="middle" font-weight="bold" font-family="Consolas,'D2Coding',monospace">A</text>
+<text x="465.0" y="288" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="Consolas,'D2Coding',monospace">0x30A</text>
+<rect x="438" y="296" width="54" height="44" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+<text x="465.0" y="324.48" font-size="18" fill="#1f2d3d" text-anchor="middle" font-weight="bold" font-family="Consolas,'D2Coding',monospace">R</text>
+<text x="519.0" y="288" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="Consolas,'D2Coding',monospace">0x30B</text>
+<rect x="492" y="296" width="54" height="44" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+<text x="519.0" y="324.48" font-size="18" fill="#1f2d3d" text-anchor="middle" font-weight="bold" font-family="Consolas,'D2Coding',monospace">K</text>
+<text x="573.0" y="288" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="Consolas,'D2Coding',monospace">0x30C</text>
+<rect x="546" y="296" width="54" height="44" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+<text x="573.0" y="324.48" font-size="18" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="Consolas,'D2Coding',monospace">\0</text>
+<path d="M222,318 C260,294 290,294 324,318" fill="none" stroke="#B77A3E" stroke-width="2.6" marker-end="url(#ao)"/>
+<text x="244" y="104" font-size="14" fill="#B77A3E" font-weight="bold">가리킴</text>
+<rect x="435" y="101" width="60" height="50" fill="none" stroke="#e03131" stroke-width="2.6" rx="3"/>
+<text x="560" y="132" font-size="14" fill="#e03131" font-weight="bold" font-family="Consolas,'D2Coding',monospace">names[0][2] = 'M'</text>
+<rect x="327" y="197" width="60" height="50" fill="none" stroke="#e03131" stroke-width="2.6" rx="3"/>
+<text x="560" y="228" font-size="14" fill="#e03131" font-weight="bold" font-family="Consolas,'D2Coding',monospace">*names[1] = 'L'</text>
+<rect x="381" y="293" width="60" height="50" fill="none" stroke="#e03131" stroke-width="2.6" rx="3"/>
+<text x="411.0" y="364" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="Consolas,'D2Coding',monospace">*(names[2] + 1) = 'A'</text>
+<rect x="20" y="380" width="660" height="52" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1" rx="6"/>
+<text x="36" y="401" font-size="14" fill="#1f2d3d"><tspan font-family="Consolas,'D2Coding',monospace">%s</tspan>에 <tspan font-family="Consolas,'D2Coding',monospace">names[2]</tspan>(0x308) → PARK,   <tspan font-family="Consolas,'D2Coding',monospace">names[1] + 1</tspan>(0x305) → EE</text>
+<text x="36" y="423" font-size="14" fill="#5B6B7F">names에는 주소만 있고 글자는 문자열 상수에 있으므로 글자를 고칠 수 없다</text>
+</svg>

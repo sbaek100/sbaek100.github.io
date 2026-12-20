@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" width="680" height="330" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">y = (a + b) * (a + b) - c 를 3주소 코드로 쪼개기</text>
+  <line x1="220" y1="86" x2="140" y2="126" stroke="#5B6B7F" stroke-width="1.3"/>
+  <line x1="220" y1="86" x2="300" y2="126" stroke="#5B6B7F" stroke-width="1.3"/>
+  <line x1="140" y1="156" x2="80" y2="196" stroke="#5B6B7F" stroke-width="1.3"/>
+  <line x1="140" y1="156" x2="200" y2="196" stroke="#5B6B7F" stroke-width="1.3"/>
+  <line x1="80" y1="226" x2="50" y2="256" stroke="#5B6B7F" stroke-width="1.3"/>
+  <line x1="80" y1="226" x2="110" y2="256" stroke="#5B6B7F" stroke-width="1.3"/>
+  <line x1="200" y1="226" x2="170" y2="256" stroke="#5B6B7F" stroke-width="1.3"/>
+  <line x1="200" y1="226" x2="230" y2="256" stroke="#5B6B7F" stroke-width="1.3"/>
+  <circle cx="220" cy="70" r="16" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.6"/>
+  <text xml:space="preserve" x="220" y="75" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">-</text>
+  <text xml:space="preserve" x="196" y="75" font-size="13" fill="#e03131" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">t4</text>
+  <circle cx="140" cy="140" r="16" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.6"/>
+  <text xml:space="preserve" x="140" y="145" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">*</text>
+  <text xml:space="preserve" x="116" y="145" font-size="13" fill="#e03131" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">t3</text>
+  <rect x="285" y="126" width="30" height="28" rx="14" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="300" y="144.68" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">c</text>
+  <circle cx="80" cy="210" r="16" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.6"/>
+  <text xml:space="preserve" x="80" y="215" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">+</text>
+  <text xml:space="preserve" x="56" y="215" font-size="13" fill="#e03131" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">t1</text>
+  <circle cx="200" cy="210" r="16" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.6"/>
+  <text xml:space="preserve" x="200" y="215" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">+</text>
+  <text xml:space="preserve" x="176" y="215" font-size="13" fill="#e03131" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">t2</text>
+  <rect x="35" y="256" width="30" height="28" rx="14" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="50" y="274.68" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a</text>
+  <rect x="95" y="256" width="30" height="28" rx="14" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="110" y="274.68" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">b</text>
+  <rect x="155" y="256" width="30" height="28" rx="14" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="170" y="274.68" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a</text>
+  <rect x="215" y="256" width="30" height="28" rx="14" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="230" y="274.68" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">b</text>
+  <text xml:space="preserve" x="160" y="318" font-size="12" fill="#5B6B7F" text-anchor="middle">아래(괄호 안)부터 계산해 위로</text>
+  <rect x="380" y="60" width="280" height="210" rx="6" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="520" y="84" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">3주소 코드</text>
+  <circle cx="410" cy="107" r="10" fill="#B77A3E" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="410" y="110.96" font-size="11" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
+  <text xml:space="preserve" x="432" y="112" font-size="15" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">t1 = a + b</text>
+  <circle cx="410" cy="141" r="10" fill="#B77A3E" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="410" y="144.96" font-size="11" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+  <text xml:space="preserve" x="432" y="146" font-size="15" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">t2 = a + b</text>
+  <circle cx="410" cy="175" r="10" fill="#B77A3E" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="410" y="178.96" font-size="11" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <text xml:space="preserve" x="432" y="180" font-size="15" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">t3 = t1 * t2</text>
+  <circle cx="410" cy="209" r="10" fill="#B77A3E" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="410" y="212.96" font-size="11" fill="#FFFFFF" text-anchor="middle" font-weight="bold">4</text>
+  <text xml:space="preserve" x="432" y="214" font-size="15" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">t4 = t3 - c</text>
+  <circle cx="410" cy="243" r="10" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="410" y="246.96" font-size="11" fill="#FFFFFF" text-anchor="middle" font-weight="bold">5</text>
+  <text xml:space="preserve" x="432" y="248" font-size="15" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">y = t4</text>
+  <text xml:space="preserve" x="520" y="290" font-size="12" fill="#5B6B7F" text-anchor="middle">연산 하나에 임시 변수 하나</text>
+</svg>

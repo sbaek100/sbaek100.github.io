@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 340" width="660" height="340" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="330" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">switch 문: 값이 같은 case로 들어가 break에서 나온다</text>
+  <rect x="240" y="46" width="180" height="36" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="330" y="69.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">switch (식)</text>
+  <path d="M240,64 L140,64 L140,106" fill="none" stroke="#5B6B7F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahd)"/>
+  <path d="M140,108 L210,128 L140,148 L70,128 Z" fill="#FFF6EC" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="140" y="132.32" font-size="12" fill="#1F2D3D" text-anchor="middle">식 == 값1 ?</text>
+  <rect x="260" y="112" width="90" height="32" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="305" y="132.68" font-size="13" fill="#1F2D3D" text-anchor="middle">문장1</text>
+  <line x1="210" y1="128" x2="258" y2="128" stroke="#2B8A3E" stroke-width="1.6" marker-end="url(#ahn)"/>
+  <text xml:space="preserve" x="234" y="121" font-size="11" fill="#2B8A3E" text-anchor="middle">같으면</text>
+  <rect x="380" y="112" width="80" height="32" rx="4" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="420" y="132.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">break;</text>
+  <line x1="350" y1="128" x2="378" y2="128" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ahd)"/>
+  <path d="M460,128 L520,128 L520,312" fill="none" stroke="#B77A3E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+  <line x1="140" y1="148" x2="140" y2="176" stroke="#e03131" stroke-width="1.6" marker-end="url(#ahr)"/>
+  <text xml:space="preserve" x="146" y="166" font-size="11" fill="#e03131" text-anchor="start">아니면</text>
+  <path d="M305,144 L305,182" fill="none" stroke="#9BAABD" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3" marker-end="url(#ahg)"/>
+  <path d="M140,178 L210,198 L140,218 L70,198 Z" fill="#FFF6EC" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="140" y="202.32" font-size="12" fill="#1F2D3D" text-anchor="middle">식 == 값2 ?</text>
+  <rect x="260" y="182" width="90" height="32" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="305" y="202.68" font-size="13" fill="#1F2D3D" text-anchor="middle">문장2</text>
+  <line x1="210" y1="198" x2="258" y2="198" stroke="#2B8A3E" stroke-width="1.6" marker-end="url(#ahn)"/>
+  <text xml:space="preserve" x="234" y="191" font-size="11" fill="#2B8A3E" text-anchor="middle">같으면</text>
+  <rect x="380" y="182" width="80" height="32" rx="4" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="420" y="202.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">break;</text>
+  <line x1="350" y1="198" x2="378" y2="198" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ahd)"/>
+  <path d="M460,198 L520,198 L520,312" fill="none" stroke="#B77A3E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+  <line x1="140" y1="218" x2="140" y2="246" stroke="#e03131" stroke-width="1.6" marker-end="url(#ahr)"/>
+  <text xml:space="preserve" x="146" y="236" font-size="11" fill="#e03131" text-anchor="start">아니면</text>
+  <path d="M305,214 L305,252" fill="none" stroke="#9BAABD" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 3" marker-end="url(#ahg)"/>
+  <path d="M140,248 L210,268 L140,288 L70,268 Z" fill="#FFF6EC" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="140" y="272.32" font-size="12" fill="#1F2D3D" text-anchor="middle">그 밖의 값</text>
+  <rect x="260" y="252" width="90" height="32" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="305" y="272.68" font-size="13" fill="#1F2D3D" text-anchor="middle">문장3</text>
+  <line x1="210" y1="268" x2="258" y2="268" stroke="#2B8A3E" stroke-width="1.6" marker-end="url(#ahn)"/>
+  <text xml:space="preserve" x="234" y="261" font-size="11" fill="#2B8A3E" text-anchor="middle"></text>
+  <rect x="380" y="252" width="80" height="32" rx="4" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="420" y="272.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">break;</text>
+  <line x1="350" y1="268" x2="378" y2="268" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ahd)"/>
+  <path d="M460,268 L520,268 L520,312" fill="none" stroke="#B77A3E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+  <text xml:space="preserve" x="300" y="192" font-size="1" fill="#1F2D3D" text-anchor="middle"></text>
+  <text xml:space="preserve" x="588" y="182" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">switch</text>
+  <text xml:space="preserve" x="588" y="200" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">밖으로</text>
+  <rect x="460" y="304" width="120" height="28" rx="14.0" fill="#FFFFFF" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="520" y="322.68" font-size="13" fill="#1F2D3D" text-anchor="middle">다음 문장</text>
+  <text xml:space="preserve" x="140" y="318" font-size="12" fill="#5B6B7F" text-anchor="middle">점선 = break가 없을 때</text>
+  <text xml:space="preserve" x="140" y="334" font-size="12" fill="#5B6B7F" text-anchor="middle">아래 문장으로 이어짐(폴스루)</text>
+</svg>

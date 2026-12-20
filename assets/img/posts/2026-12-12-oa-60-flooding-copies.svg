@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 296" width="680" height="296" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">범람 경로 제어의 복사 수 = 링크 수 k − 1</text>
+<line x1="114" y1="144" x2="156" y2="144" stroke="#5B6B7F" stroke-width="2.4" marker-end="url(#m-gray)"/>
+<text x="102" y="132" font-size="12" fill="#5B6B7F" text-anchor="middle">들어옴</text>
+<line x1="180" y1="120" x2="180" y2="72" stroke="#e03131" stroke-width="2.2" marker-end="url(#m-red)"/>
+<circle cx="180" cy="60" r="9" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="180" y="63.96" font-size="11" fill="#e03131" text-anchor="middle" font-weight="bold">P</text>
+<line x1="204" y1="144" x2="252" y2="144" stroke="#e03131" stroke-width="2.2" marker-end="url(#m-red)"/>
+<circle cx="264" cy="144" r="9" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="264" y="147.96" font-size="11" fill="#e03131" text-anchor="middle" font-weight="bold">P</text>
+<line x1="180" y1="168" x2="180" y2="216" stroke="#e03131" stroke-width="2.2" marker-end="url(#m-red)"/>
+<circle cx="180" cy="228" r="9" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="180" y="231.96" font-size="11" fill="#e03131" text-anchor="middle" font-weight="bold">P</text>
+<g transform="translate(180,144) scale(0.9)"><circle cx="0" cy="0" r="22" fill="#244F83"/><line x1="-3" y1="-3" x2="-9.26" y2="-9.26" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M-13.5,-13.5 L-6.63,-11.89 L-11.89,-6.63 Z" fill="#ffffff"/><line x1="3" y1="3" x2="9.26" y2="9.26" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M13.5,13.5 L6.63,11.89 L11.89,6.63 Z" fill="#ffffff"/><line x1="-13.5" y1="13.5" x2="-7.74" y2="7.74" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M-3.5,3.5 L-5.11,10.37 L-10.37,5.11 Z" fill="#ffffff"/><line x1="13.5" y1="-13.5" x2="7.74" y2="-7.74" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M3.5,-3.5 L5.11,-10.37 L10.37,-5.11 Z" fill="#ffffff"/></g>
+<text x="180" y="252" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">노드 X: 링크 4개 → 복사본 4 − 1 = 3개</text>
+<line x1="434" y1="144" x2="476" y2="144" stroke="#5B6B7F" stroke-width="2.4" marker-end="url(#m-gray)"/>
+<text x="422" y="132" font-size="12" fill="#5B6B7F" text-anchor="middle">들어옴</text>
+<line x1="488" y1="123.22" x2="464" y2="81.65" stroke="#e03131" stroke-width="2.2" marker-end="url(#m-red)"/>
+<circle cx="458" cy="71.25" r="9" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="458" y="75.21" font-size="11" fill="#e03131" text-anchor="middle" font-weight="bold">P</text>
+<line x1="512" y1="123.22" x2="536" y2="81.65" stroke="#e03131" stroke-width="2.2" marker-end="url(#m-red)"/>
+<circle cx="542" cy="71.25" r="9" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="542" y="75.21" font-size="11" fill="#e03131" text-anchor="middle" font-weight="bold">P</text>
+<line x1="524" y1="144" x2="572" y2="144" stroke="#e03131" stroke-width="2.2" marker-end="url(#m-red)"/>
+<circle cx="584" cy="144" r="9" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="584" y="147.96" font-size="11" fill="#e03131" text-anchor="middle" font-weight="bold">P</text>
+<line x1="512" y1="164.78" x2="536" y2="206.35" stroke="#e03131" stroke-width="2.2" marker-end="url(#m-red)"/>
+<circle cx="542" cy="216.75" r="9" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="542" y="220.71" font-size="11" fill="#e03131" text-anchor="middle" font-weight="bold">P</text>
+<line x1="488" y1="164.78" x2="464" y2="206.35" stroke="#e03131" stroke-width="2.2" marker-end="url(#m-red)"/>
+<circle cx="458" cy="216.75" r="9" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="458" y="220.71" font-size="11" fill="#e03131" text-anchor="middle" font-weight="bold">P</text>
+<g transform="translate(500,144) scale(0.9)"><circle cx="0" cy="0" r="22" fill="#244F83"/><line x1="-3" y1="-3" x2="-9.26" y2="-9.26" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M-13.5,-13.5 L-6.63,-11.89 L-11.89,-6.63 Z" fill="#ffffff"/><line x1="3" y1="3" x2="9.26" y2="9.26" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M13.5,13.5 L6.63,11.89 L11.89,6.63 Z" fill="#ffffff"/><line x1="-13.5" y1="13.5" x2="-7.74" y2="7.74" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M-3.5,3.5 L-5.11,10.37 L-10.37,5.11 Z" fill="#ffffff"/><line x1="13.5" y1="-13.5" x2="7.74" y2="-7.74" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M3.5,-3.5 L5.11,-10.37 L10.37,-5.11 Z" fill="#ffffff"/></g>
+<text x="500" y="252" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">노드 Y: 링크 6개 → 복사본 6 − 1 = 5개</text>
+<text x="340" y="284" font-size="12" fill="#1f2933" text-anchor="middle">노드를 지날 때마다 복사본이 불어나므로 홉 수 제한을 두어 버린다</text>
+</svg>

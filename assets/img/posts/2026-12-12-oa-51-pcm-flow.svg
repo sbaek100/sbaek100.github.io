@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" width="680" height="330" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">PCM의 전 과정 — 송신(코더)과 수신(디코더)</text>
+<text x="16" y="56" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">송신 측 (코더)</text>
+<text x="146" y="200" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">수신 측 (디코더)</text>
+<rect x="14" y="62" width="112" height="84" rx="6" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.4"/>
+<text x="70" y="82" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">아날로그 신호</text>
+<path d="M24.0,108.8 L25.5,107.8 L27.1,106.8 L28.6,105.8 L30.1,105.0 L31.7,104.3 L33.2,103.7 L34.7,103.3 L36.3,102.9 L37.8,102.7 L39.3,102.6 L40.9,102.6 L42.4,102.7 L43.9,103.0 L45.5,103.4 L47.0,104.0 L48.5,104.6 L50.1,105.3 L51.6,106.2 L53.1,107.1 L54.7,108.2 L56.2,109.3 L57.7,110.5 L59.3,111.7 L60.8,113.0 L62.3,114.3 L63.9,115.7 L65.4,117.0 L66.9,118.4 L68.5,119.7 L70.0,121.1 L71.5,122.4 L73.1,123.6 L74.6,124.8 L76.1,125.9 L77.7,126.9 L79.2,127.9 L80.7,128.7 L82.3,129.5 L83.8,130.1 L85.3,130.6 L86.9,131.0 L88.4,131.3 L89.9,131.4 L91.5,131.4 L93.0,131.3 L94.5,131.1 L96.1,130.7 L97.6,130.2 L99.1,129.6 L100.7,128.9 L102.2,128.1 L103.7,127.2 L105.3,126.2 L106.8,125.1 L108.3,123.9 L109.9,122.7 L111.4,121.4 L112.9,120.1 L114.5,118.8 L116.0,117.4" fill="none" stroke="#244F83" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="146" y="62" width="112" height="84" rx="6" fill="#ffffff" stroke="#244F83" stroke-width="1.4"/>
+<text x="202" y="82" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">① 표본화</text>
+<path d="M156.0,108.8 L157.5,107.8 L159.1,106.8 L160.6,105.8 L162.1,105.0 L163.7,104.3 L165.2,103.7 L166.7,103.3 L168.3,102.9 L169.8,102.7 L171.3,102.6 L172.9,102.6 L174.4,102.7 L175.9,103.0 L177.5,103.4 L179.0,104.0 L180.5,104.6 L182.1,105.3 L183.6,106.2 L185.1,107.1 L186.7,108.2 L188.2,109.3 L189.7,110.5 L191.3,111.7 L192.8,113.0 L194.3,114.3 L195.9,115.7 L197.4,117.0 L198.9,118.4 L200.5,119.7 L202.0,121.1 L203.5,122.4 L205.1,123.6 L206.6,124.8 L208.1,125.9 L209.7,126.9 L211.2,127.9 L212.7,128.7 L214.3,129.5 L215.8,130.1 L217.3,130.6 L218.9,131.0 L220.4,131.3 L221.9,131.4 L223.5,131.4 L225.0,131.3 L226.5,131.1 L228.1,130.7 L229.6,130.2 L231.1,129.6 L232.7,128.9 L234.2,128.1 L235.7,127.2 L237.3,126.2 L238.8,125.1 L240.3,123.9 L241.9,122.7 L243.4,121.4 L244.9,120.1 L246.5,118.8 L248.0,117.4" fill="none" stroke="#9BAABD" stroke-width="1.2" stroke-linejoin="round"/>
+<line x1="162.57" y1="136" x2="162.57" y2="104.82" stroke="#e03131" stroke-width="2"/>
+<circle cx="162.57" cy="104.82" r="2.4" fill="#e03131" stroke="#e03131" stroke-width="0.5"/>
+<line x1="175.71" y1="136" x2="175.71" y2="102.98" stroke="#e03131" stroke-width="2"/>
+<circle cx="175.71" cy="102.98" r="2.4" fill="#e03131" stroke="#e03131" stroke-width="0.5"/>
+<line x1="188.86" y1="136" x2="188.86" y2="109.8" stroke="#e03131" stroke-width="2"/>
+<circle cx="188.86" cy="109.8" r="2.4" fill="#e03131" stroke="#e03131" stroke-width="0.5"/>
+<line x1="202" y1="136" x2="202" y2="121.07" stroke="#e03131" stroke-width="2"/>
+<circle cx="202" cy="121.07" r="2.4" fill="#e03131" stroke="#e03131" stroke-width="0.5"/>
+<line x1="215.14" y1="136" x2="215.14" y2="129.83" stroke="#e03131" stroke-width="2"/>
+<circle cx="215.14" cy="129.83" r="2.4" fill="#e03131" stroke="#e03131" stroke-width="0.5"/>
+<line x1="228.29" y1="136" x2="228.29" y2="130.66" stroke="#e03131" stroke-width="2"/>
+<circle cx="228.29" cy="130.66" r="2.4" fill="#e03131" stroke="#e03131" stroke-width="0.5"/>
+<line x1="241.43" y1="136" x2="241.43" y2="123.05" stroke="#e03131" stroke-width="2"/>
+<circle cx="241.43" cy="123.05" r="2.4" fill="#e03131" stroke="#e03131" stroke-width="0.5"/>
+<rect x="278" y="62" width="112" height="84" rx="6" fill="#ffffff" stroke="#244F83" stroke-width="1.4"/>
+<text x="334" y="82" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">② 양자화</text>
+<line x1="288" y1="136" x2="380" y2="136" stroke="#9BAABD" stroke-width="0.6" stroke-dasharray="2,2"/>
+<line x1="288" y1="130.57" x2="380" y2="130.57" stroke="#9BAABD" stroke-width="0.6" stroke-dasharray="2,2"/>
+<line x1="288" y1="125.14" x2="380" y2="125.14" stroke="#9BAABD" stroke-width="0.6" stroke-dasharray="2,2"/>
+<line x1="288" y1="119.71" x2="380" y2="119.71" stroke="#9BAABD" stroke-width="0.6" stroke-dasharray="2,2"/>
+<line x1="288" y1="114.29" x2="380" y2="114.29" stroke="#9BAABD" stroke-width="0.6" stroke-dasharray="2,2"/>
+<line x1="288" y1="108.86" x2="380" y2="108.86" stroke="#9BAABD" stroke-width="0.6" stroke-dasharray="2,2"/>
+<line x1="288" y1="103.43" x2="380" y2="103.43" stroke="#9BAABD" stroke-width="0.6" stroke-dasharray="2,2"/>
+<line x1="288" y1="98" x2="380" y2="98" stroke="#9BAABD" stroke-width="0.6" stroke-dasharray="2,2"/>
+<line x1="294.57" y1="136" x2="294.57" y2="103.43" stroke="#e03131" stroke-width="2"/>
+<circle cx="294.57" cy="103.43" r="2.4" fill="#e03131" stroke="#e03131" stroke-width="0.5"/>
+<line x1="307.71" y1="136" x2="307.71" y2="103.43" stroke="#e03131" stroke-width="2"/>
+<circle cx="307.71" cy="103.43" r="2.4" fill="#e03131" stroke="#e03131" stroke-width="0.5"/>
+<line x1="320.86" y1="136" x2="320.86" y2="108.86" stroke="#e03131" stroke-width="2"/>
+<circle cx="320.86" cy="108.86" r="2.4" fill="#e03131" stroke="#e03131" stroke-width="0.5"/>
+<line x1="334" y1="136" x2="334" y2="119.71" stroke="#e03131" stroke-width="2"/>
+<circle cx="334" cy="119.71" r="2.4" fill="#e03131" stroke="#e03131" stroke-width="0.5"/>
+<line x1="347.14" y1="136" x2="347.14" y2="130.57" stroke="#e03131" stroke-width="2"/>
+<circle cx="347.14" cy="130.57" r="2.4" fill="#e03131" stroke="#e03131" stroke-width="0.5"/>
+<line x1="360.29" y1="136" x2="360.29" y2="130.57" stroke="#e03131" stroke-width="2"/>
+<circle cx="360.29" cy="130.57" r="2.4" fill="#e03131" stroke="#e03131" stroke-width="0.5"/>
+<line x1="373.43" y1="136" x2="373.43" y2="125.14" stroke="#e03131" stroke-width="2"/>
+<circle cx="373.43" cy="125.14" r="2.4" fill="#e03131" stroke="#e03131" stroke-width="0.5"/>
+<rect x="410" y="62" width="112" height="84" rx="6" fill="#ffffff" stroke="#244F83" stroke-width="1.4"/>
+<text x="466" y="82" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">③ 부호화</text>
+<text x="466" y="121.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">010 110 …</text>
+<line x1="128" y1="104" x2="144" y2="104" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#m-gray)"/>
+<line x1="260" y1="104" x2="276" y2="104" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#m-gray)"/>
+<line x1="392" y1="104" x2="408" y2="104" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#m-gray)"/>
+<rect x="548" y="120" width="120" height="92" rx="6" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.4"/>
+<text x="608" y="142" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">디지털 회선</text>
+<text x="608" y="166" font-size="12" fill="#1f2933" text-anchor="middle">010110110011</text>
+<rect x="568" y="178" width="7" height="20" rx="0" fill="#B77A3E"/>
+<rect x="584" y="178" width="7" height="20" rx="0" fill="#B77A3E"/>
+<rect x="592" y="178" width="7" height="20" rx="0" fill="#B77A3E"/>
+<rect x="608" y="178" width="7" height="20" rx="0" fill="#B77A3E"/>
+<rect x="616" y="178" width="7" height="20" rx="0" fill="#B77A3E"/>
+<rect x="640" y="178" width="7" height="20" rx="0" fill="#B77A3E"/>
+<rect x="648" y="178" width="7" height="20" rx="0" fill="#B77A3E"/>
+<line x1="560" y1="198" x2="656" y2="198" stroke="#B77A3E" stroke-width="1"/>
+<path d="M524,104 L608,104 L608,118" fill="none" stroke="#5B6B7F" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#m-gray)"/>
+<path d="M608,214 L608,248 L524,248" fill="none" stroke="#5B6B7F" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#m-gray)"/>
+<rect x="410" y="206" width="112" height="84" rx="6" fill="#ffffff" stroke="#244F83" stroke-width="1.4"/>
+<text x="466" y="226" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">④ 복호화</text>
+<line x1="426.57" y1="280" x2="426.57" y2="248.82" stroke="#e03131" stroke-width="2"/>
+<circle cx="426.57" cy="248.82" r="2.4" fill="#e03131" stroke="#e03131" stroke-width="0.5"/>
+<line x1="439.71" y1="280" x2="439.71" y2="246.98" stroke="#e03131" stroke-width="2"/>
+<circle cx="439.71" cy="246.98" r="2.4" fill="#e03131" stroke="#e03131" stroke-width="0.5"/>
+<line x1="452.86" y1="280" x2="452.86" y2="253.8" stroke="#e03131" stroke-width="2"/>
+<circle cx="452.86" cy="253.8" r="2.4" fill="#e03131" stroke="#e03131" stroke-width="0.5"/>
+<line x1="466" y1="280" x2="466" y2="265.07" stroke="#e03131" stroke-width="2"/>
+<circle cx="466" cy="265.07" r="2.4" fill="#e03131" stroke="#e03131" stroke-width="0.5"/>
+<line x1="479.14" y1="280" x2="479.14" y2="273.83" stroke="#e03131" stroke-width="2"/>
+<circle cx="479.14" cy="273.83" r="2.4" fill="#e03131" stroke="#e03131" stroke-width="0.5"/>
+<line x1="492.29" y1="280" x2="492.29" y2="274.66" stroke="#e03131" stroke-width="2"/>
+<circle cx="492.29" cy="274.66" r="2.4" fill="#e03131" stroke="#e03131" stroke-width="0.5"/>
+<line x1="505.43" y1="280" x2="505.43" y2="267.05" stroke="#e03131" stroke-width="2"/>
+<circle cx="505.43" cy="267.05" r="2.4" fill="#e03131" stroke="#e03131" stroke-width="0.5"/>
+<rect x="278" y="206" width="112" height="84" rx="6" fill="#ffffff" stroke="#244F83" stroke-width="1.4"/>
+<text x="334" y="226" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">⑤ 여과</text>
+<circle cx="294.57" cy="248.82" r="2.4" fill="#e03131" stroke="#e03131" stroke-width="0.5"/>
+<circle cx="307.71" cy="246.98" r="2.4" fill="#e03131" stroke="#e03131" stroke-width="0.5"/>
+<circle cx="320.86" cy="253.8" r="2.4" fill="#e03131" stroke="#e03131" stroke-width="0.5"/>
+<circle cx="334" cy="265.07" r="2.4" fill="#e03131" stroke="#e03131" stroke-width="0.5"/>
+<circle cx="347.14" cy="273.83" r="2.4" fill="#e03131" stroke="#e03131" stroke-width="0.5"/>
+<circle cx="360.29" cy="274.66" r="2.4" fill="#e03131" stroke="#e03131" stroke-width="0.5"/>
+<circle cx="373.43" cy="267.05" r="2.4" fill="#e03131" stroke="#e03131" stroke-width="0.5"/>
+<path d="M288.0,252.8 L289.5,251.8 L291.1,250.8 L292.6,249.8 L294.1,249.0 L295.7,248.3 L297.2,247.7 L298.7,247.3 L300.3,246.9 L301.8,246.7 L303.3,246.6 L304.9,246.6 L306.4,246.7 L307.9,247.0 L309.5,247.4 L311.0,248.0 L312.5,248.6 L314.1,249.3 L315.6,250.2 L317.1,251.1 L318.7,252.2 L320.2,253.3 L321.7,254.5 L323.3,255.7 L324.8,257.0 L326.3,258.3 L327.9,259.7 L329.4,261.0 L330.9,262.4 L332.5,263.7 L334.0,265.1 L335.5,266.4 L337.1,267.6 L338.6,268.8 L340.1,269.9 L341.7,270.9 L343.2,271.9 L344.7,272.7 L346.3,273.5 L347.8,274.1 L349.3,274.6 L350.9,275.0 L352.4,275.3 L353.9,275.4 L355.5,275.4 L357.0,275.3 L358.5,275.1 L360.1,274.7 L361.6,274.2 L363.1,273.6 L364.7,272.9 L366.2,272.1 L367.7,271.2 L369.3,270.2 L370.8,269.1 L372.3,267.9 L373.9,266.7 L375.4,265.4 L376.9,264.1 L378.5,262.8 L380.0,261.4" fill="none" stroke="#244F83" stroke-width="1.8" stroke-linejoin="round"/>
+<rect x="146" y="206" width="112" height="84" rx="6" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.4"/>
+<text x="202" y="226" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">아날로그 복원</text>
+<path d="M156.0,252.8 L157.5,251.8 L159.1,250.8 L160.6,249.8 L162.1,249.0 L163.7,248.3 L165.2,247.7 L166.7,247.3 L168.3,246.9 L169.8,246.7 L171.3,246.6 L172.9,246.6 L174.4,246.7 L175.9,247.0 L177.5,247.4 L179.0,248.0 L180.5,248.6 L182.1,249.3 L183.6,250.2 L185.1,251.1 L186.7,252.2 L188.2,253.3 L189.7,254.5 L191.3,255.7 L192.8,257.0 L194.3,258.3 L195.9,259.7 L197.4,261.0 L198.9,262.4 L200.5,263.7 L202.0,265.1 L203.5,266.4 L205.1,267.6 L206.6,268.8 L208.1,269.9 L209.7,270.9 L211.2,271.9 L212.7,272.7 L214.3,273.5 L215.8,274.1 L217.3,274.6 L218.9,275.0 L220.4,275.3 L221.9,275.4 L223.5,275.4 L225.0,275.3 L226.5,275.1 L228.1,274.7 L229.6,274.2 L231.1,273.6 L232.7,272.9 L234.2,272.1 L235.7,271.2 L237.3,270.2 L238.8,269.1 L240.3,267.9 L241.9,266.7 L243.4,265.4 L244.9,264.1 L246.5,262.8 L248.0,261.4" fill="none" stroke="#244F83" stroke-width="1.8" stroke-linejoin="round"/>
+<line x1="408" y1="248" x2="392" y2="248" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#m-gray)"/>
+<line x1="276" y1="248" x2="260" y2="248" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#m-gray)"/>
+</svg>

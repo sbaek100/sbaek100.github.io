@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">strcpy(b, a)는 널 문자까지 복사, strncpy는 앞 n글자만 복사</text>
+  <text xml:space="preserve" x="80" y="84" font-size="15" fill="#244F83" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a</text>
+  <rect x="92" y="64" width="44" height="34" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="114" y="86.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">O</text>
+  <rect x="136" y="64" width="44" height="34" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="158" y="86.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">f</text>
+  <rect x="180" y="64" width="44" height="34" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="202" y="86.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">f</text>
+  <rect x="224" y="64" width="44" height="34" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="246" y="86.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">i</text>
+  <rect x="268" y="64" width="44" height="34" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="290" y="86.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">c</text>
+  <rect x="312" y="64" width="44" height="34" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="334" y="86.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">e</text>
+  <rect x="356" y="64" width="44" height="34" rx="0" fill="#FDECEC" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="378" y="86.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">\0</text>
+  <text xml:space="preserve" x="80" y="164" font-size="15" fill="#244F83" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">b</text>
+  <rect x="92" y="144" width="44" height="34" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="114" y="166.4" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">O</text>
+  <rect x="136" y="144" width="44" height="34" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="158" y="166.4" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">f</text>
+  <rect x="180" y="144" width="44" height="34" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="202" y="166.4" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">f</text>
+  <rect x="224" y="144" width="44" height="34" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="246" y="166.4" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">i</text>
+  <rect x="268" y="144" width="44" height="34" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="290" y="166.4" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">c</text>
+  <rect x="312" y="144" width="44" height="34" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="334" y="166.4" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">e</text>
+  <rect x="356" y="144" width="44" height="34" rx="0" fill="#FDECEC" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="378" y="166.4" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">\0</text>
+  <rect x="400" y="144" width="44" height="34" rx="0" fill="#FFFFFF" stroke="#5B6B7F" stroke-width="1.5"/>
+  <rect x="444" y="144" width="44" height="34" rx="0" fill="#FFFFFF" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="502" y="166" font-size="12" fill="#9BAABD" text-anchor="start">… (20칸)</text>
+  <line x1="114" y1="100" x2="114" y2="140" stroke="#B77A3E" stroke-width="1.4" marker-end="url(#ah)"/>
+  <line x1="158" y1="100" x2="158" y2="140" stroke="#B77A3E" stroke-width="1.4" marker-end="url(#ah)"/>
+  <line x1="202" y1="100" x2="202" y2="140" stroke="#B77A3E" stroke-width="1.4" marker-end="url(#ah)"/>
+  <line x1="246" y1="100" x2="246" y2="140" stroke="#B77A3E" stroke-width="1.4" marker-end="url(#ah)"/>
+  <line x1="290" y1="100" x2="290" y2="140" stroke="#B77A3E" stroke-width="1.4" marker-end="url(#ah)"/>
+  <line x1="334" y1="100" x2="334" y2="140" stroke="#B77A3E" stroke-width="1.4" marker-end="url(#ah)"/>
+  <line x1="378" y1="100" x2="378" y2="140" stroke="#B77A3E" stroke-width="1.4" marker-end="url(#ah)"/>
+  <text xml:space="preserve" x="560" y="92" font-size="14" fill="#B77A3E" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">strcpy(b, a)</text>
+  <text xml:space="preserve" x="560" y="112" font-size="12" fill="#B77A3E" text-anchor="start">받는 쪽이 먼저</text>
+  <text xml:space="preserve" x="560" y="150" font-size="13" fill="#244F83" text-anchor="start" font-family="'Consolas','D2Coding',monospace">strlen(b) = 6</text>
+  <text xml:space="preserve" x="560" y="170" font-size="13" fill="#e03131" text-anchor="start" font-family="'Consolas','D2Coding',monospace">sizeof(b) = 20</text>
+  <line x1="16" y1="196" x2="664" y2="196" stroke="#9BAABD" stroke-width="1" stroke-dasharray="4 4"/>
+  <text xml:space="preserve" x="80" y="246" font-size="15" fill="#244F83" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">c</text>
+  <rect x="92" y="226" width="44" height="34" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="114" y="248.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">C</text>
+  <rect x="136" y="226" width="44" height="34" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="158" y="248.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">o</text>
+  <rect x="180" y="226" width="44" height="34" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="202" y="248.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">m</text>
+  <rect x="224" y="226" width="44" height="34" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="246" y="248.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">p</text>
+  <rect x="268" y="226" width="44" height="34" rx="0" fill="#FDECEC" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="290" y="248.4" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">\0</text>
+  <text xml:space="preserve" x="180" y="220" font-size="13" fill="#B77A3E" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">strncpy(c, "Computer", 4)</text>
+  <text xml:space="preserve" x="290" y="278" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">c[4] = '\0'</text>
+  <text xml:space="preserve" x="340" y="246" font-size="12" fill="#5B6B7F" text-anchor="start">앞 4글자만 복사되고 널 문자는 안 붙으므로</text>
+  <text xml:space="preserve" x="340" y="264" font-size="12" fill="#5B6B7F" text-anchor="start">직접 넣는다 → 출력 Comp</text>
+</svg>

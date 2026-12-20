@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" width="680" height="320" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">절차적 언어는 데이터와 함수가 흩어지고, 객체지향은 묶는다</text>
+  <text xml:space="preserve" x="170" y="60" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">절차적 언어</text>
+  <rect x="110" y="150" width="120" height="40" rx="6" fill="#F4F6F8" stroke="#1F2D3D" stroke-width="1.4"/>
+  <text xml:space="preserve" x="170" y="175.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">공유 데이터</text>
+  <rect x="40" y="80" width="80" height="34" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="80" y="101.68" font-size="13" fill="#1F2D3D" text-anchor="middle">함수 1</text>
+  <line x1="80" y1="114" x2="150" y2="150" stroke="#e03131" stroke-width="1.4" marker-end="url(#ar)"/>
+  <rect x="220" y="80" width="80" height="34" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="260" y="101.68" font-size="13" fill="#1F2D3D" text-anchor="middle">함수 2</text>
+  <line x1="260" y1="114" x2="190" y2="150" stroke="#e03131" stroke-width="1.4" marker-end="url(#ar)"/>
+  <rect x="40" y="232" width="80" height="34" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="80" y="253.68" font-size="13" fill="#1F2D3D" text-anchor="middle">함수 3</text>
+  <line x1="80" y1="232" x2="150" y2="190" stroke="#e03131" stroke-width="1.4" marker-end="url(#ar)"/>
+  <rect x="220" y="232" width="80" height="34" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="260" y="253.68" font-size="13" fill="#1F2D3D" text-anchor="middle">함수 4</text>
+  <line x1="260" y1="232" x2="190" y2="190" stroke="#e03131" stroke-width="1.4" marker-end="url(#ar)"/>
+  <line x1="120" y1="97" x2="220" y2="249" stroke="#e03131" stroke-width="1" stroke-dasharray="3 3"/>
+  <line x1="260" y1="114" x2="80" y2="232" stroke="#e03131" stroke-width="1" stroke-dasharray="3 3"/>
+  <text xml:space="preserve" x="170" y="300" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">커지면 얽혀서 유지보수·재사용이 어려움</text>
+  <line x1="340" y1="50" x2="340" y2="306" stroke="#9BAABD" stroke-width="1" stroke-dasharray="4 4"/>
+  <text xml:space="preserve" x="510" y="60" font-size="15" fill="#B77A3E" text-anchor="middle" font-weight="bold">객체지향 언어</text>
+  <rect x="380" y="96" width="120" height="76" rx="10" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.6"/>
+  <text xml:space="preserve" x="440" y="116" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">객체 A</text>
+  <rect x="390" y="124" width="100" height="20" rx="3" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="440" y="138.32" font-size="12" fill="#1F2D3D" text-anchor="middle">데이터</text>
+  <rect x="390" y="146" width="100" height="20" rx="3" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="440" y="160.32" font-size="12" fill="#1F2D3D" text-anchor="middle">메소드</text>
+  <rect x="530" y="96" width="120" height="76" rx="10" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.6"/>
+  <text xml:space="preserve" x="590" y="116" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">객체 B</text>
+  <rect x="540" y="124" width="100" height="20" rx="3" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="590" y="138.32" font-size="12" fill="#1F2D3D" text-anchor="middle">데이터</text>
+  <rect x="540" y="146" width="100" height="20" rx="3" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="590" y="160.32" font-size="12" fill="#1F2D3D" text-anchor="middle">메소드</text>
+  <rect x="455" y="196" width="120" height="76" rx="10" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.6"/>
+  <text xml:space="preserve" x="515" y="216" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">객체 C</text>
+  <rect x="465" y="224" width="100" height="20" rx="3" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="515" y="238.32" font-size="12" fill="#1F2D3D" text-anchor="middle">데이터</text>
+  <rect x="465" y="246" width="100" height="20" rx="3" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="515" y="260.32" font-size="12" fill="#1F2D3D" text-anchor="middle">메소드</text>
+  <line x1="500" y1="134" x2="528" y2="134" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)" marker-start="url(#ad)"/>
+  <line x1="470" y1="172" x2="495" y2="194" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)" marker-start="url(#ad)"/>
+  <text xml:space="preserve" x="584" y="218" font-size="12" fill="#5B6B7F" text-anchor="start">메시지로만</text>
+  <text xml:space="preserve" x="584" y="234" font-size="12" fill="#5B6B7F" text-anchor="start">주고받음</text>
+  <text xml:space="preserve" x="510" y="300" font-size="13" fill="#2B8A3E" text-anchor="middle" font-weight="bold">데이터와 메소드를 객체 하나로 묶음</text>
+</svg>

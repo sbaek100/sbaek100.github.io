@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 462" width="680" height="462" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">예 2 (A+B)*C-D/E: 연산자마다 자기 괄호로 옮긴다</text>
+  <rect x="10" y="44" width="660" height="196" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="24" y="68" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">중위 → 전위: 연산자를 자기 괄호의 앞으로</text>
+  <text xml:space="preserve" x="24" y="100" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">① 괄호로 묶기</text>
+  <text xml:space="preserve" x="24" y="178" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">② 연산자 이동</text>
+  <text xml:space="preserve" x="24" y="220" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">③ 괄호 없애기</text>
+  <text xml:space="preserve" x="208" y="104" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">(</text>
+  <text xml:space="preserve" x="232" y="104" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">(</text>
+  <text xml:space="preserve" x="256" y="104" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">(</text>
+  <text xml:space="preserve" x="280" y="104" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">A</text>
+  <text xml:space="preserve" x="304" y="104" font-size="19" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">+</text>
+  <text xml:space="preserve" x="328" y="104" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">B</text>
+  <text xml:space="preserve" x="352" y="104" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">)</text>
+  <text xml:space="preserve" x="376" y="104" font-size="19" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">*</text>
+  <text xml:space="preserve" x="400" y="104" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">C</text>
+  <text xml:space="preserve" x="424" y="104" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">)</text>
+  <text xml:space="preserve" x="448" y="104" font-size="19" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">-</text>
+  <text xml:space="preserve" x="472" y="104" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">(</text>
+  <text xml:space="preserve" x="496" y="104" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">D</text>
+  <text xml:space="preserve" x="520" y="104" font-size="19" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">/</text>
+  <text xml:space="preserve" x="544" y="104" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">E</text>
+  <text xml:space="preserve" x="568" y="104" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">)</text>
+  <text xml:space="preserve" x="592" y="104" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">)</text>
+  <path d="M304,114 C304,136.4 256,136.4 256,120" fill="none" stroke="#e03131" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahr)"/>
+  <path d="M376,114 C376,149.2 232,149.2 232,120" fill="none" stroke="#e03131" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahr)"/>
+  <path d="M448,114 C448,162 208,162 208,120" fill="none" stroke="#e03131" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahr)"/>
+  <path d="M520,114 C520,136.4 472,136.4 472,120" fill="none" stroke="#e03131" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahr)"/>
+  <text xml:space="preserve" x="208" y="182" font-size="19" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">-</text>
+  <text xml:space="preserve" x="232" y="182" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">(</text>
+  <text xml:space="preserve" x="256" y="182" font-size="19" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">*</text>
+  <text xml:space="preserve" x="280" y="182" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">(</text>
+  <text xml:space="preserve" x="304" y="182" font-size="19" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">+</text>
+  <text xml:space="preserve" x="328" y="182" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">(</text>
+  <text xml:space="preserve" x="352" y="182" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">A</text>
+  <text xml:space="preserve" x="376" y="182" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">B</text>
+  <text xml:space="preserve" x="400" y="182" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">)</text>
+  <text xml:space="preserve" x="424" y="182" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">C</text>
+  <text xml:space="preserve" x="448" y="182" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">)</text>
+  <text xml:space="preserve" x="472" y="182" font-size="19" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">/</text>
+  <text xml:space="preserve" x="496" y="182" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">(</text>
+  <text xml:space="preserve" x="520" y="182" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">D</text>
+  <text xml:space="preserve" x="544" y="182" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">E</text>
+  <text xml:space="preserve" x="568" y="182" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">)</text>
+  <text xml:space="preserve" x="592" y="182" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">)</text>
+  <text xml:space="preserve" x="400" y="224" font-size="22" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">-*+ABC/DE</text>
+  <rect x="10" y="252" width="660" height="196" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="24" y="276" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">중위 → 후위: 연산자를 자기 괄호의 뒤로</text>
+  <text xml:space="preserve" x="24" y="308" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">① 괄호로 묶기</text>
+  <text xml:space="preserve" x="24" y="386" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">② 연산자 이동</text>
+  <text xml:space="preserve" x="24" y="428" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">③ 괄호 없애기</text>
+  <text xml:space="preserve" x="208" y="312" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">(</text>
+  <text xml:space="preserve" x="232" y="312" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">(</text>
+  <text xml:space="preserve" x="256" y="312" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">(</text>
+  <text xml:space="preserve" x="280" y="312" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">A</text>
+  <text xml:space="preserve" x="304" y="312" font-size="19" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">+</text>
+  <text xml:space="preserve" x="328" y="312" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">B</text>
+  <text xml:space="preserve" x="352" y="312" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">)</text>
+  <text xml:space="preserve" x="376" y="312" font-size="19" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">*</text>
+  <text xml:space="preserve" x="400" y="312" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">C</text>
+  <text xml:space="preserve" x="424" y="312" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">)</text>
+  <text xml:space="preserve" x="448" y="312" font-size="19" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">-</text>
+  <text xml:space="preserve" x="472" y="312" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">(</text>
+  <text xml:space="preserve" x="496" y="312" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">D</text>
+  <text xml:space="preserve" x="520" y="312" font-size="19" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">/</text>
+  <text xml:space="preserve" x="544" y="312" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">E</text>
+  <text xml:space="preserve" x="568" y="312" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">)</text>
+  <text xml:space="preserve" x="592" y="312" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">)</text>
+  <path d="M304,322 C304,344.4 352,344.4 352,328" fill="none" stroke="#e03131" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahr)"/>
+  <path d="M376,322 C376,344.4 424,344.4 424,328" fill="none" stroke="#e03131" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahr)"/>
+  <path d="M448,322 C448,357.2 592,357.2 592,328" fill="none" stroke="#e03131" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahr)"/>
+  <path d="M520,322 C520,344.4 568,344.4 568,328" fill="none" stroke="#e03131" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahr)"/>
+  <text xml:space="preserve" x="208" y="390" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">(</text>
+  <text xml:space="preserve" x="232" y="390" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">(</text>
+  <text xml:space="preserve" x="256" y="390" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">(</text>
+  <text xml:space="preserve" x="280" y="390" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">A</text>
+  <text xml:space="preserve" x="304" y="390" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">B</text>
+  <text xml:space="preserve" x="328" y="390" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">)</text>
+  <text xml:space="preserve" x="352" y="390" font-size="19" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">+</text>
+  <text xml:space="preserve" x="376" y="390" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">C</text>
+  <text xml:space="preserve" x="400" y="390" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">)</text>
+  <text xml:space="preserve" x="424" y="390" font-size="19" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">*</text>
+  <text xml:space="preserve" x="448" y="390" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">(</text>
+  <text xml:space="preserve" x="472" y="390" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">D</text>
+  <text xml:space="preserve" x="496" y="390" font-size="19" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">E</text>
+  <text xml:space="preserve" x="520" y="390" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">)</text>
+  <text xml:space="preserve" x="544" y="390" font-size="19" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">/</text>
+  <text xml:space="preserve" x="568" y="390" font-size="19" fill="#9BAABD" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">)</text>
+  <text xml:space="preserve" x="592" y="390" font-size="19" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">-</text>
+  <text xml:space="preserve" x="400" y="432" font-size="22" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">AB+C*DE/-</text>
+</svg>

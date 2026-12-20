@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 330" width="640" height="330" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="320" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">break가 없는 switch: k = 2이면 case 2부터 끝까지 이어서 실행</text>
+  <text xml:space="preserve" x="150" y="84" font-size="15" fill="#9BAABD" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">case 1:</text>
+  <rect x="166" y="64" width="200" height="32" rx="4" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.5"/>
+  <text xml:space="preserve" x="266" y="85.04" font-size="14" fill="#9BAABD" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">printf("one")</text>
+  <line x1="266" y1="96" x2="266" y2="121" stroke="#9BAABD" stroke-width="1.4" marker-end="url(#ahg)"/>
+  <text xml:space="preserve" x="276" y="113" font-size="12" fill="#5B6B7F" text-anchor="start"></text>
+  <text xml:space="preserve" x="150" y="142" font-size="15" fill="#e03131" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">case 2:</text>
+  <rect x="166" y="122" width="200" height="32" rx="4" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="266" y="143.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">printf("two")</text>
+  <text xml:space="preserve" x="392" y="143" font-size="15" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">two</text>
+  <line x1="266" y1="154" x2="266" y2="179" stroke="#e03131" stroke-width="2.2" marker-end="url(#ahr)"/>
+  <text xml:space="preserve" x="276" y="171" font-size="12" fill="#5B6B7F" text-anchor="start">break 없음</text>
+  <text xml:space="preserve" x="150" y="200" font-size="15" fill="#1F2D3D" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">case 3:</text>
+  <rect x="166" y="180" width="200" height="32" rx="4" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="266" y="201.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">printf("three")</text>
+  <text xml:space="preserve" x="392" y="201" font-size="15" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">three</text>
+  <line x1="266" y1="212" x2="266" y2="237" stroke="#e03131" stroke-width="2.2" marker-end="url(#ahr)"/>
+  <text xml:space="preserve" x="276" y="229" font-size="12" fill="#5B6B7F" text-anchor="start">break 없음</text>
+  <text xml:space="preserve" x="150" y="258" font-size="15" fill="#1F2D3D" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">default:</text>
+  <rect x="166" y="238" width="200" height="32" rx="4" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="266" y="259.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">printf("end")</text>
+  <text xml:space="preserve" x="392" y="259" font-size="15" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">end</text>
+  <path d="M60,98 L60,137 L86,137" fill="none" stroke="#e03131" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ahr)"/>
+  <text xml:space="preserve" x="60" y="90" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">k = 2</text>
+  <text xml:space="preserve" x="30" y="168" font-size="12" fill="#e03131" text-anchor="start" font-weight="bold">여기로</text>
+  <text xml:space="preserve" x="30" y="184" font-size="12" fill="#e03131" text-anchor="start" font-weight="bold">들어감</text>
+  <text xml:space="preserve" x="392" y="70" font-size="13" fill="#5B6B7F" text-anchor="start" font-weight="bold">출력</text>
+  <line x1="266" y1="270" x2="266" y2="294" stroke="#e03131" stroke-width="2.2" marker-end="url(#ahr)"/>
+  <text xml:space="preserve" x="266" y="312" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">switch 끝 → 출력 two, three, end</text>
+  <text xml:space="preserve" x="500" y="168" font-size="13" fill="#9BAABD" text-anchor="start">case 1은</text>
+  <text xml:space="preserve" x="500" y="186" font-size="13" fill="#9BAABD" text-anchor="start">건너뜀</text>
+</svg>

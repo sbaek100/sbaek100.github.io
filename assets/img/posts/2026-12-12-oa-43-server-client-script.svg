@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" width="640" height="270" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="o" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+  </defs>
+  <text x="320" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#244F83">스크립트 언어가 실행되는 곳: 브라우저와 웹 서버</text>
+
+  <!-- client -->
+  <rect x="20" y="50" width="220" height="170" rx="8" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/>
+  <text x="130" y="76" text-anchor="middle" font-size="15" font-weight="bold" fill="#244F83">클라이언트(웹 브라우저)</text>
+  <rect x="40" y="90" width="180" height="54" rx="5" fill="#ffffff" stroke="#244F83"/>
+  <text x="130" y="113" text-anchor="middle" font-size="14" font-weight="bold" fill="#1f2d3d">JavaScript</text>
+  <text x="130" y="133" text-anchor="middle" font-size="13" fill="#5B6B7F">VBScript</text>
+  <text x="130" y="170" text-anchor="middle" font-size="13" fill="#1f2d3d">브라우저가 직접 번역·실행</text>
+  <text x="130" y="190" text-anchor="middle" font-size="13" fill="#1f2d3d">버튼 클릭 처리, 화면 바꾸기</text>
+
+  <!-- server -->
+  <rect x="400" y="50" width="220" height="170" rx="8" fill="#FFF6EC" stroke="#B77A3E" stroke-width="1.8"/>
+  <text x="510" y="76" text-anchor="middle" font-size="15" font-weight="bold" fill="#B77A3E">웹 서버</text>
+  <g fill="#ffffff" stroke="#B77A3E">
+    <rect x="415" y="90" width="90" height="30" rx="4"/><rect x="515" y="90" width="90" height="30" rx="4"/>
+    <rect x="415" y="126" width="90" height="30" rx="4"/><rect x="515" y="126" width="90" height="30" rx="4"/>
+  </g>
+  <g font-size="13" font-weight="bold" text-anchor="middle" fill="#1f2d3d">
+    <text x="460" y="110">PHP</text><text x="560" y="110">ASP</text><text x="460" y="146">JSP</text><text x="560" y="146">Python</text>
+  </g>
+  <text x="510" y="180" text-anchor="middle" font-size="13" fill="#1f2d3d">요청마다 내용이 바뀌는</text>
+  <text x="510" y="200" text-anchor="middle" font-size="13" fill="#1f2d3d">동적인 웹 페이지 생성</text>
+
+  <g stroke-width="2" fill="none">
+    <line x1="244" y1="108" x2="394" y2="108" stroke="#244F83" marker-end="url(#b)"/>
+    <line x1="396" y1="162" x2="246" y2="162" stroke="#B77A3E" marker-end="url(#o)"/>
+  </g>
+  <text x="320" y="100" text-anchor="middle" font-size="13" fill="#244F83" font-weight="bold">① 요청</text>
+  <text x="320" y="184" text-anchor="middle" font-size="13" fill="#B77A3E" font-weight="bold">② 만든 HTML(+JS) 응답</text>
+
+  <text x="320" y="252" text-anchor="middle" font-size="13" fill="#5B6B7F">ASP는 Windows(IIS), JSP는 Java 기반, PHP는 HTML 안에 포함·DB 연동 쉬움</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 300" width="690" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="345" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">실행 쿼리 네 가지: 데이터를 실제로 바꾼다(되돌릴 수 없음)</text>
+  <rect x="20" y="48" width="154" height="30" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="97" y="67.68" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="bold">테이블 만들기 쿼리</text>
+  <text xml:space="preserve" x="97" y="98" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">SELECT … INTO</text>
+  <text xml:space="preserve" x="97" y="118" font-size="11" fill="#5B6B7F" text-anchor="middle">결과로 새 테이블 생성</text>
+  <rect x="186" y="48" width="154" height="30" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="263" y="67.68" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="bold">추가 쿼리</text>
+  <text xml:space="preserve" x="263" y="98" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">INSERT INTO</text>
+  <text xml:space="preserve" x="263" y="118" font-size="11" fill="#5B6B7F" text-anchor="middle">다른 테이블에 레코드 추가</text>
+  <rect x="352" y="48" width="154" height="30" rx="6" fill="#B77A3E" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="429" y="67.68" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="bold">업데이트 쿼리</text>
+  <text xml:space="preserve" x="429" y="98" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">UPDATE</text>
+  <text xml:space="preserve" x="429" y="118" font-size="11" fill="#5B6B7F" text-anchor="middle">조건에 맞는 값 수정</text>
+  <rect x="518" y="48" width="154" height="30" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="595" y="67.68" font-size="13" fill="#FFFFFF" text-anchor="middle" font-weight="bold">삭제 쿼리</text>
+  <text xml:space="preserve" x="595" y="98" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">DELETE</text>
+  <text xml:space="preserve" x="595" y="118" font-size="11" fill="#5B6B7F" text-anchor="middle">조건에 맞는 레코드 삭제</text>
+  <text xml:space="preserve" x="20" y="156" font-size="13" fill="#B77A3E" text-anchor="start" font-family="'Consolas','D2Coding',monospace">예: UPDATE Orders SET Price = Price * 1.1 WHERE Region = 'Seoul';</text>
+  <rect x="40" y="168" width="80" height="24" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="80" y="184.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold">OrderNo</text>
+  <rect x="120" y="168" width="90" height="24" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="165" y="184.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold">Region</text>
+  <rect x="210" y="168" width="150" height="24" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="285" y="184.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold">Price</text>
+  <rect x="40" y="192" width="80" height="24" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="80" y="208.32" font-size="12" fill="#1F2D3D" text-anchor="middle">1</text>
+  <rect x="120" y="192" width="90" height="24" fill="#FFE8CC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="165" y="208.32" font-size="12" fill="#B77A3E" text-anchor="middle" font-weight="bold">Seoul</text>
+  <rect x="210" y="192" width="150" height="24" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="285" y="208.32" font-size="12" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="40" y="216" width="80" height="24" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="80" y="232.32" font-size="12" fill="#1F2D3D" text-anchor="middle">2</text>
+  <rect x="120" y="216" width="90" height="24" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="165" y="232.32" font-size="12" fill="#1F2D3D" text-anchor="middle">Busan</text>
+  <rect x="210" y="216" width="150" height="24" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="285" y="232.32" font-size="12" fill="#1F2D3D" text-anchor="middle">1,500</text>
+  <rect x="40" y="240" width="80" height="24" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="80" y="256.32" font-size="12" fill="#1F2D3D" text-anchor="middle">3</text>
+  <rect x="120" y="240" width="90" height="24" fill="#FFE8CC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="165" y="256.32" font-size="12" fill="#B77A3E" text-anchor="middle" font-weight="bold">Seoul</text>
+  <rect x="210" y="240" width="150" height="24" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="285" y="256.32" font-size="12" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="40" y="264" width="80" height="24" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="80" y="280.32" font-size="12" fill="#1F2D3D" text-anchor="middle">4</text>
+  <rect x="120" y="264" width="90" height="24" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="165" y="280.32" font-size="12" fill="#1F2D3D" text-anchor="middle">Daegu</text>
+  <rect x="210" y="264" width="150" height="24" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="285" y="280.32" font-size="12" fill="#1F2D3D" text-anchor="middle">2,000</text>
+  <text xml:space="preserve" x="285" y="209" font-size="12" text-anchor="middle"><tspan fill="#5B6B7F">500</tspan><tspan fill="#1F2D3D"> → </tspan><tspan fill="#e03131" font-weight="bold">550</tspan></text>
+  <text xml:space="preserve" x="285" y="257" font-size="12" text-anchor="middle"><tspan fill="#5B6B7F">1,000</tspan><tspan fill="#1F2D3D"> → </tspan><tspan fill="#e03131" font-weight="bold">1,100</tspan></text>
+  <text xml:space="preserve" x="380" y="210" font-size="13" fill="#e03131" text-anchor="start" font-weight="bold">Seoul 행(1·3)만 × 1.1</text>
+  <text xml:space="preserve" x="380" y="234" font-size="13" fill="#5B6B7F" text-anchor="start">Busan·Daegu는 그대로</text>
+  <text xml:space="preserve" x="380" y="266" font-size="12" fill="#5B6B7F" text-anchor="start">실행 전에 선택 쿼리로 대상 확인</text>
+</svg>

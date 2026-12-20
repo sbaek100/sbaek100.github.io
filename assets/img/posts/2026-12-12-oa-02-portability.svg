@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 250" width="660" height="250" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="330" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">UNIX의 이식성: 대부분 C 언어(고급 언어)로 작성되어 다른 기종으로 옮기기 쉽다</text>
+  <rect x="20" y="90" width="170" height="70" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="105" y="111.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">UNIX 소스 코드</text>
+  <text xml:space="preserve" x="105" y="130.04" font-size="12" fill="#1F2D3D" text-anchor="middle">C 언어 약 90% 이상</text>
+  <text xml:space="preserve" x="105" y="149.04" font-size="11" fill="#5B6B7F" text-anchor="middle">어셈블리어 일부</text>
+  <line x1="192" y1="125" x2="300" y2="72" stroke="#B77A3E" stroke-width="1.6" marker-end="url(#ao)"/>
+  <rect x="304" y="50" width="120" height="44" rx="6" fill="#FFE8CC" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="364" y="67.96" font-size="11" fill="#1F2D3D" text-anchor="middle">해당 기종의</text>
+  <text xml:space="preserve" x="364" y="83.96" font-size="11" fill="#1F2D3D" text-anchor="middle">C 컴파일러로 번역</text>
+  <line x1="426" y1="72" x2="466" y2="72" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <rect x="470" y="50" width="170" height="44" rx="6" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="555" y="76.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold">UNIX 실행 (기종 A)</text>
+  <line x1="192" y1="125" x2="300" y2="134" stroke="#B77A3E" stroke-width="1.6" marker-end="url(#ao)"/>
+  <rect x="304" y="112" width="120" height="44" rx="6" fill="#FFE8CC" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="364" y="129.96" font-size="11" fill="#1F2D3D" text-anchor="middle">해당 기종의</text>
+  <text xml:space="preserve" x="364" y="145.96" font-size="11" fill="#1F2D3D" text-anchor="middle">C 컴파일러로 번역</text>
+  <line x1="426" y1="134" x2="466" y2="134" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <rect x="470" y="112" width="170" height="44" rx="6" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="555" y="138.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold">UNIX 실행 (기종 B)</text>
+  <line x1="192" y1="125" x2="300" y2="196" stroke="#B77A3E" stroke-width="1.6" marker-end="url(#ao)"/>
+  <rect x="304" y="174" width="120" height="44" rx="6" fill="#FFE8CC" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="364" y="191.96" font-size="11" fill="#1F2D3D" text-anchor="middle">해당 기종의</text>
+  <text xml:space="preserve" x="364" y="207.96" font-size="11" fill="#1F2D3D" text-anchor="middle">C 컴파일러로 번역</text>
+  <line x1="426" y1="196" x2="466" y2="196" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <rect x="470" y="174" width="170" height="44" rx="6" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="555" y="200.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold">UNIX 실행 (기종 C)</text>
+  <text xml:space="preserve" x="330" y="236" font-size="12" fill="#5B6B7F" text-anchor="middle">기계어(어셈블리어)로만 썼다면 기종마다 거의 다시 써야 한다</text>
+</svg>

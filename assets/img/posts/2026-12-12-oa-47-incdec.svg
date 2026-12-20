@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 210" width="640" height="210" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="320.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">x++는 쓰고 나서 증가, ++x는 증가하고 나서 사용</text>
+  <text xml:space="preserve" x="20" y="80" font-size="15" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">let y = x++;</text>
+  <circle cx="202" cy="74" r="10" fill="#244F83" stroke="none" stroke-width="1.5"/>
+  <text xml:space="preserve" x="202" y="79" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+  <rect x="218" y="58" width="110" height="32" rx="4" fill="#ffffff" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="273.0" y="78.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">y ← 5</text>
+  <circle cx="362" cy="74" r="10" fill="#244F83" stroke="none" stroke-width="1.5"/>
+  <text xml:space="preserve" x="362" y="79" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">2</text>
+  <rect x="378" y="58" width="110" height="32" rx="4" fill="#ffffff" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="433.0" y="78.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">x: 5 → 6</text>
+  <text xml:space="preserve" x="510" y="80" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">→ x = 6, y = 5</text>
+  <text xml:space="preserve" x="20" y="154" font-size="15" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">let z = ++x;</text>
+  <circle cx="202" cy="148" r="10" fill="#244F83" stroke="none" stroke-width="1.5"/>
+  <text xml:space="preserve" x="202" y="153" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">1</text>
+  <rect x="218" y="132" width="110" height="32" rx="4" fill="#ffffff" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="273.0" y="152.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">x: 6 → 7</text>
+  <circle cx="362" cy="148" r="10" fill="#244F83" stroke="none" stroke-width="1.5"/>
+  <text xml:space="preserve" x="362" y="153" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">2</text>
+  <rect x="378" y="132" width="110" height="32" rx="4" fill="#ffffff" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="433.0" y="152.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">z ← 7</text>
+  <text xml:space="preserve" x="510" y="154" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">→ x = 7, z = 7</text>
+  <text xml:space="preserve" x="320" y="200" font-size="13" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">출력: 6 5 / 7 7</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 425" width="700" height="425" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<g id="base">
+<rect x="0" y="0" width="340" height="185" rx="6" fill="#ffffff" stroke="#9BAABD"/>
+<rect x="20" y="45" width="80" height="36" rx="4" fill="#244F83"/><text x="60" y="69" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">CPU</text>
+<rect x="230" y="45" width="90" height="36" rx="4" fill="#EAF1FB" stroke="#244F83"/><text x="275" y="69" font-size="14" fill="#244F83" text-anchor="middle">주기억장치</text>
+<rect x="20" y="125" width="80" height="36" rx="4" fill="#F4F6F8" stroke="#5B6B7F"/><text x="60" y="148" font-size="14" fill="#222" text-anchor="middle">입출력장치</text>
+</g>
+</defs>
+<!-- panel 1 -->
+<g transform="translate(5,5)">
+<use href="#base"/>
+<rect x="0" y="0" width="340" height="28" rx="6" fill="#244F83"/><text x="10" y="19" font-size="14" font-weight="bold" fill="#ffffff">① 프로그램 제어 방식</text><text x="330" y="19" font-size="13" fill="#ffffff" text-anchor="end">CPU 개입 가장 많음</text>
+<path d="M60,123 V85" stroke="#244F83" stroke-width="4" marker-end="url(#b)"/>
+<path d="M102,63 H226" stroke="#244F83" stroke-width="4" marker-end="url(#b)"/>
+<text x="164" y="55" font-size="13" fill="#244F83" text-anchor="middle">데이터</text>
+<path d="M88,121 V85" stroke="#e03131" stroke-width="2" stroke-dasharray="4 3" marker-start="url(#r)" marker-end="url(#r)"/>
+<text x="96" y="108" font-size="13" fill="#e03131">상태 계속 검사</text>
+<text x="275" y="140" font-size="13" fill="#5B6B7F" text-anchor="middle">기다리는 동안</text><text x="275" y="157" font-size="13" fill="#5B6B7F" text-anchor="middle">다른 일을 못 함</text>
+</g>
+<!-- panel 2 -->
+<g transform="translate(355,5)">
+<use href="#base"/>
+<rect x="0" y="0" width="340" height="28" rx="6" fill="#244F83"/><text x="10" y="19" font-size="14" font-weight="bold" fill="#ffffff">② 인터럽트 방식</text><text x="330" y="19" font-size="13" fill="#ffffff" text-anchor="end">CPU 개입 많음</text>
+<path d="M60,123 V85" stroke="#244F83" stroke-width="4" marker-end="url(#b)"/>
+<path d="M102,63 H226" stroke="#244F83" stroke-width="4" marker-end="url(#b)"/>
+<text x="164" y="55" font-size="13" fill="#244F83" text-anchor="middle">데이터</text>
+<path d="M88,123 V86" stroke="#e03131" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#r)"/>
+<text x="96" y="108" font-size="13" fill="#e03131">끝나면 인터럽트</text>
+<text x="275" y="140" font-size="13" fill="#5B6B7F" text-anchor="middle">기다리는 동안</text><text x="275" y="157" font-size="13" fill="#5B6B7F" text-anchor="middle">CPU는 다른 일</text>
+</g>
+<!-- panel 3 -->
+<g transform="translate(5,200)">
+<use href="#base"/>
+<rect x="0" y="0" width="340" height="28" rx="6" fill="#244F83"/><text x="10" y="19" font-size="14" font-weight="bold" fill="#ffffff">③ DMA 방식</text><text x="330" y="19" font-size="13" fill="#ffffff" text-anchor="end">CPU 개입 적음</text>
+<rect x="125" y="125" width="90" height="36" rx="4" fill="#F6E7D7" stroke="#B77A3E"/><text x="170" y="148" font-size="14" fill="#222" text-anchor="middle">DMA 제어기</text>
+<path d="M102,143 H121" stroke="#244F83" stroke-width="4" marker-end="url(#b)"/>
+<path d="M217,143 H275 V85" stroke="#244F83" stroke-width="4" fill="none" marker-end="url(#b)"/>
+<path d="M82,84 L146,121" stroke="#5B6B7F" stroke-width="2" stroke-dasharray="5 3" marker-start="url(#g)" marker-end="url(#g)"/>
+<text x="128" y="101" font-size="13" fill="#5B6B7F">지시 / 완료 인터럽트</text>
+<text x="165" y="55" font-size="13" fill="#244F83" text-anchor="middle">데이터가 CPU를</text><text x="165" y="72" font-size="13" fill="#244F83" text-anchor="middle">거치지 않음</text>
+</g>
+<!-- panel 4 -->
+<g transform="translate(355,200)">
+<use href="#base"/>
+<rect x="0" y="0" width="340" height="28" rx="6" fill="#244F83"/><text x="10" y="19" font-size="14" font-weight="bold" fill="#ffffff">④ 채널 방식</text><text x="330" y="19" font-size="13" fill="#ffffff" text-anchor="end">CPU 개입 가장 적음</text>
+<rect x="125" y="125" width="90" height="36" rx="4" fill="#F6E7D7" stroke="#B77A3E"/><text x="170" y="148" font-size="14" fill="#222" text-anchor="middle">채널</text>
+<rect x="25" y="130" width="80" height="36" rx="4" fill="#F4F6F8" stroke="#5B6B7F"/>
+<rect x="20" y="125" width="80" height="36" rx="4" fill="#F4F6F8" stroke="#5B6B7F"/><text x="60" y="148" font-size="14" fill="#222" text-anchor="middle">입출력장치</text>
+<path d="M107,143 H121" stroke="#244F83" stroke-width="4" marker-end="url(#b)"/>
+<path d="M217,143 H275 V85" stroke="#244F83" stroke-width="4" fill="none" marker-end="url(#b)"/>
+<path d="M82,84 L146,121" stroke="#5B6B7F" stroke-width="2" stroke-dasharray="5 3" marker-start="url(#g)" marker-end="url(#g)"/>
+<text x="128" y="101" font-size="13" fill="#5B6B7F">지시 / 완료 인터럽트</text>
+<text x="165" y="55" font-size="13" fill="#244F83" text-anchor="middle">채널이 CCW를</text><text x="165" y="72" font-size="13" fill="#244F83" text-anchor="middle">스스로 실행</text>
+</g>
+<g font-size="13" fill="#222">
+<path d="M20,408 H50" stroke="#244F83" stroke-width="4"/><text x="58" y="413">데이터 이동</text>
+<path d="M160,408 H190" stroke="#e03131" stroke-width="2" stroke-dasharray="4 3"/><text x="198" y="413">장치 → CPU 알림·검사</text>
+<path d="M370,408 H400" stroke="#5B6B7F" stroke-width="2" stroke-dasharray="5 3"/><text x="408" y="413">CPU의 지시와 완료 알림</text>
+</g>
+</svg>

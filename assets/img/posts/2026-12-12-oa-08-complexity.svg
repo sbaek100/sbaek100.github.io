@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 300" width="690" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="345" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">정렬 알고리즘의 시간 복잡도 묶음</text>
+  <rect x="20" y="56" width="400" height="44" rx="6" fill="#FDECEC" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="34" y="75" font-size="12" fill="#e03131" text-anchor="start" font-weight="bold">O(n²) 삼총사</text>
+  <text xml:space="preserve" x="34" y="93" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold">삽입 · 선택 · 버블</text>
+  <text xml:space="preserve" x="408" y="84" font-size="11" fill="#5B6B7F" text-anchor="end">느림</text>
+  <rect x="20" y="108" width="400" height="44" rx="6" fill="#E6F4EA" stroke="#2B8A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="34" y="127" font-size="12" fill="#2B8A3E" text-anchor="start" font-weight="bold">최악에도 O(n log₂n)</text>
+  <text xml:space="preserve" x="34" y="145" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold">힙 · 합병</text>
+  <text xml:space="preserve" x="408" y="136" font-size="11" fill="#5B6B7F" text-anchor="end">항상 빠름</text>
+  <rect x="20" y="160" width="400" height="44" rx="6" fill="#FFE8CC" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="34" y="179" font-size="12" fill="#B77A3E" text-anchor="start" font-weight="bold">평균 O(n log₂n), 최악 O(n²)</text>
+  <text xml:space="preserve" x="34" y="197" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold">퀵</text>
+  <text xml:space="preserve" x="408" y="188" font-size="11" fill="#5B6B7F" text-anchor="end">피벗이 나쁘면 느림</text>
+  <rect x="20" y="212" width="400" height="44" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="34" y="231" font-size="12" fill="#244F83" text-anchor="start" font-weight="bold">자릿수 d에 비례 O(d·n)</text>
+  <text xml:space="preserve" x="34" y="249" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold">기수</text>
+  <text xml:space="preserve" x="408" y="240" font-size="11" fill="#5B6B7F" text-anchor="end">버킷 분배</text>
+  <text xml:space="preserve" x="220" y="280" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold">최상 O(n)인 기본 정렬 = 삽입 정렬(거의 정렬된 데이터)</text>
+  <text xml:space="preserve" x="560" y="60" font-size="12" fill="#1F2D3D" text-anchor="middle" font-weight="bold">n = 1,024일 때 비교 횟수</text>
+  <rect x="470" y="70" width="60" height="180" rx="0" fill="#e03131" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="500" y="62" font-size="1" fill="#1F2D3D" text-anchor="middle"></text>
+  <text xml:space="preserve" x="500" y="240" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold">약 100만</text>
+  <text xml:space="preserve" x="500" y="268" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">n²</text>
+  <rect x="590" y="247" width="60" height="3" rx="0" fill="#2B8A3E" stroke="#2B8A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="620" y="237" font-size="11" fill="#2B8A3E" text-anchor="middle" font-weight="bold">약 1만</text>
+  <text xml:space="preserve" x="620" y="268" font-size="13" fill="#2B8A3E" text-anchor="middle" font-weight="bold">n log₂n</text>
+  <line x1="460" y1="250" x2="670" y2="250" stroke="#5B6B7F" stroke-width="1.2"/>
+</svg>

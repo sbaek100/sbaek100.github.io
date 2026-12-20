@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 300" width="700" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="350.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">AND는 교집합, OR는 합집합</text>
+  <text xml:space="preserve" x="175" y="56" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">AND — 모두 만족</text>
+  <text xml:space="preserve" x="175" y="76" font-size="12" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">year &gt;= 2 AND city = 'Incheon'</text>
+  <ellipse cx="125" cy="170" rx="86" ry="66" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.6"/>
+  <ellipse cx="225" cy="170" rx="86" ry="66" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.6"/>
+  <clipPath id="c175"><ellipse cx="125" cy="170" rx="86" ry="66"/></clipPath>
+  <ellipse cx="225" cy="170" rx="86" ry="66" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6" clip-path="url(#c175)"/>
+  <text xml:space="preserve" x="95" y="104" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">year &gt;= 2</text>
+  <text xml:space="preserve" x="255" y="104" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">Incheon</text>
+  <text xml:space="preserve" x="87" y="166" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">105 Jung</text>
+  <text xml:space="preserve" x="87" y="186" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">106 Han</text>
+  <text xml:space="preserve" x="175" y="166" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">103 Park</text>
+  <text xml:space="preserve" x="175" y="186" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">104 Choi</text>
+  <text xml:space="preserve" x="263" y="166" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">102 Lee</text>
+  <text xml:space="preserve" x="525" y="56" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">OR — 하나라도 만족</text>
+  <text xml:space="preserve" x="525" y="76" font-size="12" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">dept = 'EE' OR year = 3</text>
+  <ellipse cx="475" cy="170" rx="86" ry="66" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6" fill-opacity="0.85"/>
+  <ellipse cx="575" cy="170" rx="86" ry="66" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6" fill-opacity="0.85"/>
+  <text xml:space="preserve" x="445" y="104" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">dept = 'EE'</text>
+  <text xml:space="preserve" x="605" y="104" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">year = 3</text>
+  <text xml:space="preserve" x="437" y="166" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">102 Lee</text>
+  <text xml:space="preserve" x="525" y="166" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">106 Han</text>
+  <text xml:space="preserve" x="613" y="166" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">105 Jung</text>
+  <text xml:space="preserve" x="175" y="270" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">결과: 103 Park, 104 Choi</text>
+  <text xml:space="preserve" x="525" y="270" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">결과: 102 Lee, 105 Jung, 106 Han</text>
+  <text xml:space="preserve" x="350" y="292" font-size="12" fill="#5B6B7F" text-anchor="middle">(색칠된 영역이 결과)</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" width="700" height="330" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker><marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker><marker id="o" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker></defs>
+<text x="175" y="28" font-size="14" font-weight="bold" fill="#244F83" text-anchor="middle">일</text>
+<path d="M120,36 V250" stroke="#E3E7EC"/>
+<text x="285" y="28" font-size="14" font-weight="bold" fill="#244F83" text-anchor="middle">월</text>
+<path d="M230,36 V250" stroke="#E3E7EC"/>
+<text x="395" y="28" font-size="14" font-weight="bold" fill="#244F83" text-anchor="middle">화</text>
+<path d="M340,36 V250" stroke="#E3E7EC"/>
+<text x="505" y="28" font-size="14" font-weight="bold" fill="#244F83" text-anchor="middle">수</text>
+<path d="M450,36 V250" stroke="#E3E7EC"/>
+<text x="615" y="28" font-size="14" font-weight="bold" fill="#244F83" text-anchor="middle">목</text>
+<path d="M560,36 V250" stroke="#E3E7EC"/>
+<path d="M670,36 V250" stroke="#E3E7EC"/>
+<text x="20" y="100" font-size="14" font-weight="bold" fill="#244F83">차등 백업</text>
+<rect x="128" y="85" width="94" height="30" rx="3" fill="#244F83" stroke="#244F83" stroke-width="1.5"/><text x="175" y="105" font-size="12" fill="#ffffff" text-anchor="middle">전체 100GB</text>
+<rect x="236" y="85" width="36" height="30" rx="3" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.5"/><text x="254" y="105" font-size="12" fill="#222" text-anchor="middle">10GB</text>
+<rect x="346" y="85" width="66" height="30" rx="3" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.5"/><text x="379" y="105" font-size="12" fill="#222" text-anchor="middle">20GB</text>
+<rect x="456" y="85" width="96" height="30" rx="3" fill="#F6E7D7" stroke="#B77A3E" stroke-width="1.5"/><text x="504" y="105" font-size="12" fill="#222" text-anchor="middle">30GB</text>
+<text x="20" y="200" font-size="14" font-weight="bold" fill="#244F83">증분 백업</text>
+<rect x="128" y="185" width="94" height="30" rx="3" fill="#244F83" stroke="#244F83" stroke-width="1.5"/><text x="175" y="205" font-size="12" fill="#ffffff" text-anchor="middle">전체 100GB</text>
+<rect x="236" y="185" width="36" height="30" rx="3" fill="#F6E7D7" stroke="#B77A3E" stroke-width="1.5"/><text x="254" y="205" font-size="12" fill="#222" text-anchor="middle">10GB</text>
+<rect x="346" y="185" width="36" height="30" rx="3" fill="#F6E7D7" stroke="#B77A3E" stroke-width="1.5"/><text x="364" y="205" font-size="12" fill="#222" text-anchor="middle">10GB</text>
+<rect x="456" y="185" width="36" height="30" rx="3" fill="#F6E7D7" stroke="#B77A3E" stroke-width="1.5"/><text x="474" y="205" font-size="12" fill="#222" text-anchor="middle">10GB</text>
+<path d="M615,40 V250" stroke="#e03131" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="641" y="60" font-size="13" font-weight="bold" fill="#e03131" text-anchor="middle">장애</text>
+<text x="623" y="106" font-size="13" fill="#e03131" text-anchor="start">복구에 2개</text>
+<text x="623" y="206" font-size="13" fill="#e03131" text-anchor="start">복구에 4개</text>
+<rect x="124" y="83" width="102" height="34" fill="none" stroke="#e03131" stroke-width="2"/>
+<rect x="453" y="83" width="102" height="34" fill="none" stroke="#e03131" stroke-width="2"/>
+<rect x="124" y="183" width="372" height="34" fill="none" stroke="#e03131" stroke-width="2"/>
+<text x="20" y="282" font-size="13" fill="#B77A3E"><tspan font-weight="bold">차등</tspan>: 전체 백업 이후 바뀐 것을 누적 → 날마다 커지지만 복구는 전체 + 마지막 차등</text>
+<text x="20" y="306" font-size="13" fill="#B77A3E"><tspan font-weight="bold">증분</tspan>: 직전 백업 이후 바뀐 것만 → 작지만 복구는 전체 + 증분 전부(순서대로)</text>
+</svg>

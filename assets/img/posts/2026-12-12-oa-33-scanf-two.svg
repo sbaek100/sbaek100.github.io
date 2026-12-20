@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 270" width="660" height="270" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="330" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">scanf("%d %d", &amp;a, &amp;b)에 7 2를 입력하면</text>
+  <text xml:space="preserve" x="60" y="82" font-size="14" fill="#5B6B7F" text-anchor="start" font-weight="bold">입력</text>
+  <rect x="110" y="60" width="130" height="34" rx="4" fill="#FFFFFF" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="150" y="83" font-size="18" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">7</text>
+  <text xml:space="preserve" x="175" y="83" font-size="16" fill="#9BAABD" text-anchor="middle">␣</text>
+  <text xml:space="preserve" x="200" y="83" font-size="18" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">2</text>
+  <text xml:space="preserve" x="175" y="52" font-size="12" fill="#5B6B7F" text-anchor="middle">공백으로 구분</text>
+  <rect x="330" y="54" width="64" height="40" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="362" y="80.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">7</text>
+  <text xml:space="preserve" x="402" y="79" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int a</text>
+  <rect x="330" y="120" width="64" height="40" rx="0" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="362" y="146.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">2</text>
+  <text xml:space="preserve" x="402" y="145" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">int b</text>
+  <path d="M150,96 C150,120 260,74 326,74" fill="none" stroke="#B77A3E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+  <path d="M200,96 C210,140 260,140 326,140" fill="none" stroke="#B77A3E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#ah)"/>
+  <text xml:space="preserve" x="130" y="186" font-size="14" fill="#244F83" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a + b</text>
+  <text xml:space="preserve" x="150" y="186" font-size="13" fill="#5B6B7F" text-anchor="start">7 + 2</text>
+  <text xml:space="preserve" x="340" y="186" font-size="15" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">9</text>
+  <text xml:space="preserve" x="130" y="212" font-size="14" fill="#244F83" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a / b</text>
+  <text xml:space="preserve" x="150" y="212" font-size="13" fill="#5B6B7F" text-anchor="start">7 ÷ 2 = 3.5 → 몫만</text>
+  <text xml:space="preserve" x="340" y="212" font-size="15" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">3</text>
+  <text xml:space="preserve" x="130" y="238" font-size="14" fill="#244F83" text-anchor="end" font-weight="bold" font-family="'Consolas','D2Coding',monospace">a % b</text>
+  <text xml:space="preserve" x="150" y="238" font-size="13" fill="#5B6B7F" text-anchor="start">7 = 2 × 3 + 1</text>
+  <text xml:space="preserve" x="340" y="238" font-size="15" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">1</text>
+  <text xml:space="preserve" x="420" y="212" font-size="13" fill="#5B6B7F" text-anchor="start" font-weight="bold">출력</text>
+  <text xml:space="preserve" x="420" y="236" font-size="15" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">sum=9 quot=3 rem=1</text>
+</svg>

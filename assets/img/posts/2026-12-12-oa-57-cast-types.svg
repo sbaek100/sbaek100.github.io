@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 256" width="680" height="256" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">통신 방식: IPv6는 유니캐스트·애니캐스트·멀티캐스트 (브로드캐스트 없음)</text>
+<rect x="10" y="44" width="160" height="202" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="90" y="66" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">유니캐스트</text>
+<text x="90" y="84" font-size="12" fill="#5B6B7F" text-anchor="middle">1 : 1</text>
+<line x1="55.77" y1="151.86" x2="117.95" y2="115.12" stroke="#244F83" stroke-width="1.6" marker-end="url(#m-blue)"/>
+<g transform="translate(130,108) scale(0.42)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<g transform="translate(142,150) scale(0.42)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<g transform="translate(122,192) scale(0.42)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<g transform="translate(146,226) scale(0.42)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<g transform="translate(42,160) scale(0.6)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#f8efe5"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<rect x="176" y="44" width="160" height="202" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="256" y="66" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">애니캐스트</text>
+<text x="256" y="84" font-size="12" fill="#5B6B7F" text-anchor="middle">1 : 가장 가까운 1</text>
+<path d="M248,98 L332,98 L332,240 L248,240 Z" fill="none" stroke="#B77A3E" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="4,3"/>
+<line x1="221.72" y1="151.77" x2="256" y2="131.2" stroke="#B77A3E" stroke-width="1.6" marker-end="url(#m-org)"/>
+<g transform="translate(268,124) scale(0.42)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<g transform="translate(312,108) scale(0.42)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<g transform="translate(312,176) scale(0.42)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<g transform="translate(304,222) scale(0.42)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<g transform="translate(208,160) scale(0.6)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#f8efe5"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="268" y="150" font-size="11" fill="#B77A3E" text-anchor="middle">가장</text>
+<text x="268" y="163" font-size="11" fill="#B77A3E" text-anchor="middle">가까움</text>
+<rect x="342" y="44" width="160" height="202" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="422" y="66" font-size="14" fill="#2f7d4f" text-anchor="middle" font-weight="bold">멀티캐스트</text>
+<text x="422" y="84" font-size="12" fill="#5B6B7F" text-anchor="middle">1 : 그룹(N)</text>
+<path d="M448,92 L498,92 L498,242 L448,242 Z" fill="none" stroke="#2f7d4f" stroke-width="1.2" stroke-linejoin="round" stroke-dasharray="4,3"/>
+<line x1="387.93" y1="152.13" x2="453.81" y2="114.89" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#m-gray)"/>
+<g transform="translate(466,108) scale(0.42)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<line x1="389.93" y1="158.47" x2="464.06" y2="151.34" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#m-gray)"/>
+<g transform="translate(478,150) scale(0.42)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<g transform="translate(426,204) scale(0.42)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<line x1="387.74" y1="168.19" x2="465.97" y2="214.83" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#m-gray)"/>
+<g transform="translate(478,222) scale(0.42)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<g transform="translate(374,160) scale(0.6)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#f8efe5"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="426" y="232" font-size="11" fill="#5B6B7F" text-anchor="middle">비회원</text>
+<rect x="508" y="44" width="160" height="202" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="588" y="66" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">브로드캐스트</text>
+<text x="588" y="84" font-size="12" fill="#5B6B7F" text-anchor="middle">1 : 전체</text>
+<line x1="553.77" y1="151.86" x2="615.95" y2="115.12" stroke="#e03131" stroke-width="1.6" marker-end="url(#m-red)"/>
+<g transform="translate(628,108) scale(0.42)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<line x1="555.92" y1="158.41" x2="626.07" y2="151.39" stroke="#e03131" stroke-width="1.6" marker-end="url(#m-red)"/>
+<g transform="translate(640,150) scale(0.42)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<line x1="554.86" y1="165.94" x2="607" y2="186.8" stroke="#e03131" stroke-width="1.6" marker-end="url(#m-red)"/>
+<g transform="translate(620,192) scale(0.42)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<line x1="553.51" y1="168.57" x2="632.18" y2="218.5" stroke="#e03131" stroke-width="1.6" marker-end="url(#m-red)"/>
+<g transform="translate(644,226) scale(0.42)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<g transform="translate(540,160) scale(0.6)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#f8efe5"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<g opacity="0.92">
+<line x1="522" y1="100" x2="654" y2="236" stroke="#e03131" stroke-width="4"/>
+<line x1="654" y1="100" x2="522" y2="236" stroke="#e03131" stroke-width="4"/>
+</g>
+<rect x="530" y="150" width="116" height="24" rx="4" fill="#ffffff" stroke="#e03131" stroke-width="1.2"/>
+<text x="588" y="166.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">IPv6에는 없음</text>
+</svg>

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 310" width="680" height="310" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">구문 분석과 의미 분석이 걸러 내는 오류</text>
+  <rect x="250" y="50" width="140" height="34" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="320" y="72.04" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">구문 분석</text>
+  <rect x="450" y="50" width="140" height="34" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="520" y="72.04" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">의미 분석</text>
+  <rect x="20" y="112" width="190" height="32" rx="3" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="115" y="133.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">int x = 10;</text>
+  <line x1="212" y1="128" x2="300" y2="128" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <circle cx="320" cy="128" r="12" fill="#E6F4EA" stroke="#2B8A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="320" y="133" font-size="12" fill="#2B8A3E" text-anchor="middle" font-weight="bold">○</text>
+  <line x1="334" y1="128" x2="500" y2="128" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <circle cx="520" cy="128" r="12" fill="#E6F4EA" stroke="#2B8A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="520" y="133" font-size="12" fill="#2B8A3E" text-anchor="middle" font-weight="bold">○</text>
+  <text xml:space="preserve" x="545" y="133" font-size="13" fill="#2B8A3E" text-anchor="start" font-weight="bold">중간 코드로</text>
+  <rect x="20" y="156" width="190" height="32" rx="3" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="115" y="177.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">y = 5;</text>
+  <line x1="212" y1="172" x2="300" y2="172" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <circle cx="320" cy="172" r="12" fill="#E6F4EA" stroke="#2B8A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="320" y="177" font-size="12" fill="#2B8A3E" text-anchor="middle" font-weight="bold">○</text>
+  <line x1="334" y1="172" x2="500" y2="172" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <circle cx="520" cy="172" r="12" fill="#FDECEC" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="520" y="177" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">✕</text>
+  <text xml:space="preserve" x="545" y="177" font-size="12" fill="#e03131" text-anchor="start" font-weight="bold">선언되지 않은 변수</text>
+  <rect x="20" y="200" width="190" height="32" rx="3" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="115" y="221.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">int n = "abc";</text>
+  <line x1="212" y1="216" x2="300" y2="216" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <circle cx="320" cy="216" r="12" fill="#E6F4EA" stroke="#2B8A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="320" y="221" font-size="12" fill="#2B8A3E" text-anchor="middle" font-weight="bold">○</text>
+  <line x1="334" y1="216" x2="500" y2="216" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <circle cx="520" cy="216" r="12" fill="#FDECEC" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="520" y="221" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">✕</text>
+  <text xml:space="preserve" x="545" y="221" font-size="12" fill="#e03131" text-anchor="start" font-weight="bold">형 불일치</text>
+  <rect x="20" y="244" width="190" height="32" rx="3" fill="#FFFFFF" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="115" y="265.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">x = = 3;</text>
+  <line x1="212" y1="260" x2="300" y2="260" stroke="#5B6B7F" stroke-width="1.6"/>
+  <circle cx="320" cy="260" r="12" fill="#FDECEC" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="320" y="265" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">✕</text>
+  <text xml:space="preserve" x="345" y="265" font-size="12" fill="#e03131" text-anchor="start" font-weight="bold">문법에 맞지 않음 (여기서 멈춤)</text>
+  <text xml:space="preserve" x="340" y="302" font-size="13" fill="#5B6B7F" text-anchor="middle">모양(문법)은 구문 분석이, 뜻(선언·형)은 기호표를 쓰는 의미 분석이 검사</text>
+</svg>

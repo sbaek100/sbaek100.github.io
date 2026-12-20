@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" width="680" height="320" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">통합 테스트의 임시 모듈: 스텁과 드라이버</text>
+  <text xml:space="preserve" x="170" y="60" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">하향식(Top-Down)</text>
+  <rect x="110" y="80" width="120" height="40" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="170" y="105.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">상위 모듈</text>
+  <line x1="170" y1="120" x2="105" y2="170" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <line x1="170" y1="120" x2="235" y2="170" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <rect x="45" y="172" width="120" height="40" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="105" y="197.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">하위 모듈 A</text>
+  <rect x="175" y="172" width="120" height="40" rx="6" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.8" stroke-dasharray="6 4"/>
+  <text xml:space="preserve" x="235" y="197.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">스텁(Stub)</text>
+  <text xml:space="preserve" x="235" y="232" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">아직 없는 하위 모듈 대신</text>
+  <line x1="20" y1="84" x2="20" y2="210" stroke="#244F83" stroke-width="2.5" marker-end="url(#ab)"/>
+  <text xml:space="preserve" x="30" y="260" font-size="13" fill="#244F83" text-anchor="start">위에서 아래로 결합</text>
+  <line x1="340" y1="56" x2="340" y2="300" stroke="#9BAABD" stroke-width="1" stroke-dasharray="4 4"/>
+  <text xml:space="preserve" x="510" y="60" font-size="15" fill="#B77A3E" text-anchor="middle" font-weight="bold">상향식(Bottom-Up)</text>
+  <rect x="450" y="80" width="120" height="40" rx="6" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.8" stroke-dasharray="6 4"/>
+  <text xml:space="preserve" x="510" y="104.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">드라이버(Driver)</text>
+  <text xml:space="preserve" x="510" y="232" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">아직 없는 상위 모듈 대신</text>
+  <line x1="510" y1="120" x2="445" y2="170" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <line x1="510" y1="120" x2="575" y2="170" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <rect x="385" y="172" width="120" height="40" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="445" y="197.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">하위 모듈 B</text>
+  <rect x="515" y="172" width="120" height="40" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="575" y="197.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">하위 모듈 C</text>
+  <line x1="660" y1="210" x2="660" y2="84" stroke="#B77A3E" stroke-width="2.5" marker-end="url(#ao)"/>
+  <text xml:space="preserve" x="650" y="260" font-size="13" fill="#B77A3E" text-anchor="end">아래에서 위로 결합</text>
+  <text xml:space="preserve" x="340" y="304" font-size="13" fill="#5B6B7F" text-anchor="middle">점선 상자 = 테스트를 위해 임시로 만든 모듈</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 310" width="690" height="310" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="345" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">폼 유형: 단일 폼 · 연속 폼 · 분할 폼</text>
+  <rect x="20" y="46" width="200" height="28" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="120" y="65.04" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">단일 폼</text>
+  <rect x="20" y="82" width="200" height="150" rx="4" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="36" y="110" font-size="13" fill="#1F2D3D" text-anchor="start">OrderNo: 1</text>
+  <text xml:space="preserve" x="36" y="136" font-size="13" fill="#1F2D3D" text-anchor="start">Item: Pen</text>
+  <text xml:space="preserve" x="36" y="162" font-size="13" fill="#1F2D3D" text-anchor="start">Qty: 120</text>
+  <text xml:space="preserve" x="36" y="196" font-size="12" fill="#5B6B7F" text-anchor="start">◀ 레코드 1/4 ▶</text>
+  <text xml:space="preserve" x="120" y="256" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">레코드 하나씩</text>
+  <text xml:space="preserve" x="120" y="278" font-size="12" fill="#5B6B7F" text-anchor="middle">입력·수정에 알맞음</text>
+  <rect x="245" y="46" width="200" height="28" rx="6" fill="#e03131" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="345" y="65.04" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">연속 폼</text>
+  <rect x="245" y="82" width="200" height="150" rx="4" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+  <rect x="253" y="88" width="184" height="44" rx="2" fill="#ffffff" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="261" y="104" font-size="11" fill="#1F2D3D" text-anchor="start">Item: Pen</text>
+  <text xml:space="preserve" x="261" y="122" font-size="11" fill="#1F2D3D" text-anchor="start">Qty: 120</text>
+  <rect x="253" y="138" width="184" height="44" rx="2" fill="#ffffff" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="261" y="154" font-size="11" fill="#1F2D3D" text-anchor="start">Item: Note</text>
+  <text xml:space="preserve" x="261" y="172" font-size="11" fill="#1F2D3D" text-anchor="start">Qty: 80</text>
+  <rect x="253" y="188" width="184" height="44" rx="2" fill="#ffffff" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="261" y="204" font-size="11" fill="#1F2D3D" text-anchor="start">Item: File</text>
+  <text xml:space="preserve" x="261" y="222" font-size="11" fill="#1F2D3D" text-anchor="start">Qty: 150</text>
+  <text xml:space="preserve" x="345" y="256" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">여러 레코드를 목록으로</text>
+  <text xml:space="preserve" x="345" y="278" font-size="12" fill="#5B6B7F" text-anchor="middle">검색·간단한 비교</text>
+  <rect x="470" y="46" width="200" height="28" rx="6" fill="#B77A3E" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="570" y="65.04" font-size="14" fill="#FFFFFF" text-anchor="middle" font-weight="bold">분할 폼</text>
+  <rect x="470" y="82" width="200" height="150" rx="4" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+  <text xml:space="preserve" x="480" y="102" font-size="12" fill="#1F2D3D" text-anchor="start">Item: Pen   Qty: 120</text>
+  <line x1="470" y1="114" x2="670" y2="114" stroke="#5B6B7F" stroke-width="1.2"/>
+  <rect x="476" y="118" width="188" height="20" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="484" y="133" font-size="11" fill="#1F2D3D" text-anchor="start">Pen</text>
+  <text xml:space="preserve" x="640" y="133" font-size="11" fill="#1F2D3D" text-anchor="end">120</text>
+  <rect x="476" y="140" width="188" height="20" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="484" y="155" font-size="11" fill="#1F2D3D" text-anchor="start">Note</text>
+  <text xml:space="preserve" x="640" y="155" font-size="11" fill="#1F2D3D" text-anchor="end">80</text>
+  <rect x="476" y="162" width="188" height="20" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="484" y="177" font-size="11" fill="#1F2D3D" text-anchor="start">File</text>
+  <text xml:space="preserve" x="640" y="177" font-size="11" fill="#1F2D3D" text-anchor="end">150</text>
+  <rect x="476" y="184" width="188" height="20" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="484" y="199" font-size="11" fill="#1F2D3D" text-anchor="start">Scissors</text>
+  <text xml:space="preserve" x="640" y="199" font-size="11" fill="#1F2D3D" text-anchor="end">100</text>
+  <text xml:space="preserve" x="570" y="256" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">위 폼 + 아래 데이터시트</text>
+  <text xml:space="preserve" x="570" y="278" font-size="12" fill="#5B6B7F" text-anchor="middle">목록에서 고르고 위에서 자세히</text>
+  <text xml:space="preserve" x="345" y="302" font-size="11" fill="#5B6B7F" text-anchor="middle">Orders 테이블 레코드로 그린 예시</text>
+</svg>

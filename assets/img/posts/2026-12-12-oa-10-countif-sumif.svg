@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 345" width="690" height="345" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="345" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">조건 함수: 조건 범위에서 맞는 행을 찾고, 그 행의 값을 세거나 더한다</text>
+  <rect x="20" y="46" width="34" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="54" y="46" width="70" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="89" y="64.04" font-size="13" fill="#5B6B7F" text-anchor="middle">A</text>
+  <rect x="124" y="46" width="70" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="159" y="64.04" font-size="13" fill="#5B6B7F" text-anchor="middle">B</text>
+  <rect x="194" y="46" width="70" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="229" y="64.04" font-size="13" fill="#5B6B7F" text-anchor="middle">C</text>
+  <rect x="20" y="72" width="34" height="34" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="37" y="94.04" font-size="13" fill="#5B6B7F" text-anchor="middle">1</text>
+  <rect x="54" y="72" width="70" height="34" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="89" y="94.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">이름</text>
+  <rect x="124" y="72" width="70" height="34" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="159" y="94.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">부서</text>
+  <rect x="194" y="72" width="70" height="34" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="229" y="94.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">점수</text>
+  <rect x="20" y="106" width="34" height="34" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="37" y="128.04" font-size="13" fill="#5B6B7F" text-anchor="middle">2</text>
+  <rect x="54" y="106" width="70" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="89" y="128.04" font-size="14" fill="#1F2D3D" text-anchor="middle">Kim</text>
+  <rect x="124" y="106" width="70" height="34" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="159" y="128.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">영업</text>
+  <rect x="194" y="106" width="70" height="34" fill="#FFE8CC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="229" y="128.04" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">80</text>
+  <rect x="20" y="140" width="34" height="34" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="37" y="162.04" font-size="13" fill="#5B6B7F" text-anchor="middle">3</text>
+  <rect x="54" y="140" width="70" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="89" y="162.04" font-size="14" fill="#1F2D3D" text-anchor="middle">Lee</text>
+  <rect x="124" y="140" width="70" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="159" y="162.04" font-size="14" fill="#1F2D3D" text-anchor="middle">인사</text>
+  <rect x="194" y="140" width="70" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="229" y="162.04" font-size="14" fill="#1F2D3D" text-anchor="middle">95</text>
+  <rect x="20" y="174" width="34" height="34" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="37" y="196.04" font-size="13" fill="#5B6B7F" text-anchor="middle">4</text>
+  <rect x="54" y="174" width="70" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="89" y="196.04" font-size="14" fill="#1F2D3D" text-anchor="middle">Park</text>
+  <rect x="124" y="174" width="70" height="34" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="159" y="196.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">영업</text>
+  <rect x="194" y="174" width="70" height="34" fill="#FFE8CC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="229" y="196.04" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">70</text>
+  <rect x="20" y="208" width="34" height="34" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="37" y="230.04" font-size="13" fill="#5B6B7F" text-anchor="middle">5</text>
+  <rect x="54" y="208" width="70" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="89" y="230.04" font-size="14" fill="#1F2D3D" text-anchor="middle">Choi</text>
+  <rect x="124" y="208" width="70" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="159" y="230.04" font-size="14" fill="#1F2D3D" text-anchor="middle">전산</text>
+  <rect x="194" y="208" width="70" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="229" y="230.04" font-size="14" fill="#1F2D3D" text-anchor="middle">85</text>
+  <rect x="20" y="242" width="34" height="34" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="37" y="264.04" font-size="13" fill="#5B6B7F" text-anchor="middle">6</text>
+  <rect x="54" y="242" width="70" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="89" y="264.04" font-size="14" fill="#1F2D3D" text-anchor="middle">Jung</text>
+  <rect x="124" y="242" width="70" height="34" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="159" y="264.04" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">영업</text>
+  <rect x="194" y="242" width="70" height="34" fill="#FFE8CC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="229" y="264.04" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">60</text>
+  <rect x="20" y="276" width="34" height="34" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="37" y="298.04" font-size="13" fill="#5B6B7F" text-anchor="middle">7</text>
+  <rect x="54" y="276" width="70" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="89" y="298.04" font-size="14" fill="#1F2D3D" text-anchor="middle">Han</text>
+  <rect x="124" y="276" width="70" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="159" y="298.04" font-size="14" fill="#1F2D3D" text-anchor="middle">인사</text>
+  <rect x="194" y="276" width="70" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="229" y="298.04" font-size="14" fill="#1F2D3D" text-anchor="middle"></text>
+  <text xml:space="preserve" x="140" y="332" font-size="12" fill="#5B6B7F" text-anchor="middle">B2:B7 = 조건 범위   C2:C7 = 합계 범위</text>
+  <text xml:space="preserve" x="290" y="84" font-size="14" text-anchor="start" font-family="'Consolas','D2Coding',monospace"><tspan fill="#1F2D3D">=COUNTIF(</tspan><tspan fill="#244F83" font-weight="bold">B2:B7</tspan><tspan fill="#1F2D3D">,"영업")</tspan></text>
+  <text xml:space="preserve" x="290" y="106" font-size="13" fill="#244F83" text-anchor="start">→ 영업인 행 3개(2·4·6행) → 3</text>
+  <text xml:space="preserve" x="290" y="150" font-size="14" text-anchor="start" font-family="'Consolas','D2Coding',monospace"><tspan fill="#1F2D3D">=SUMIF(</tspan><tspan fill="#244F83" font-weight="bold">B2:B7</tspan><tspan fill="#1F2D3D">,"영업",</tspan><tspan fill="#B77A3E" font-weight="bold">C2:C7</tspan><tspan fill="#1F2D3D">)</tspan></text>
+  <text xml:space="preserve" x="290" y="172" font-size="13" fill="#B77A3E" text-anchor="start">→ 그 행의 점수 80 + 70 + 60 = 210</text>
+  <text xml:space="preserve" x="290" y="216" font-size="14" text-anchor="start" font-family="'Consolas','D2Coding',monospace"><tspan fill="#1F2D3D">=AVERAGEIF(</tspan><tspan fill="#244F83" font-weight="bold">B2:B7</tspan><tspan fill="#1F2D3D">,"영업",</tspan><tspan fill="#B77A3E" font-weight="bold">C2:C7</tspan><tspan fill="#1F2D3D">)</tspan></text>
+  <text xml:space="preserve" x="290" y="238" font-size="13" fill="#B77A3E" text-anchor="start">→ 210 ÷ 3 = 70</text>
+  <rect x="284" y="260" width="395" height="56" rx="6" fill="#FDECEC" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="294" y="282" font-size="12" fill="#e03131" text-anchor="start">SUMIF(조건 범위, 조건, 합계 범위)  ← 합계 범위가 마지막</text>
+  <text xml:space="preserve" x="294" y="304" font-size="12" fill="#e03131" text-anchor="start">SUMIFS(합계 범위, 조건 범위1, 조건1, …)  ← 합계 범위가 처음</text>
+</svg>

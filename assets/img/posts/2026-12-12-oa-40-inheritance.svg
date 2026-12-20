@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 352" width="680" height="352" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">상속: 하위 클래스는 물려받고, 새것을 추가한다</text>
+  <rect x="20" y="52" width="150" height="86" rx="4" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.5"/>
+  <rect x="20" y="52" width="150" height="28" rx="4" fill="#244F83" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="95.0" y="71" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold">동물</text>
+  <line x1="20" y1="109" x2="170" y2="109" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="30" y="99.75" font-size="14" fill="#1F2D3D" text-anchor="start">이름</text>
+  <text xml:space="preserve" x="30" y="128.75" font-size="14" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">먹다()</text>
+  <rect x="20" y="188" width="150" height="107" rx="4" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.5"/>
+  <rect x="20" y="188" width="150" height="28" rx="4" fill="#244F83" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="95.0" y="207" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold">개</text>
+  <line x1="20" y1="245" x2="170" y2="245" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="30" y="235.75" font-size="14" fill="#9BAABD" text-anchor="start">이름</text>
+  <text xml:space="preserve" x="30" y="264.75" font-size="14" fill="#9BAABD" text-anchor="start" font-family="'Consolas','D2Coding',monospace">먹다()</text>
+  <text xml:space="preserve" x="30" y="285.75" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">짖다()</text>
+  <line x1="95" y1="188" x2="95" y2="140" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#tri)"/>
+  <rect x="196" y="52" width="150" height="86" rx="4" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.5"/>
+  <rect x="196" y="52" width="150" height="28" rx="4" fill="#244F83" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="271.0" y="71" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold">도형</text>
+  <line x1="196" y1="109" x2="346" y2="109" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="206" y="99.75" font-size="14" fill="#1F2D3D" text-anchor="start">색</text>
+  <text xml:space="preserve" x="206" y="128.75" font-size="14" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">그리다()</text>
+  <rect x="196" y="188" width="150" height="128" rx="4" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.5"/>
+  <rect x="196" y="188" width="150" height="28" rx="4" fill="#244F83" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="271.0" y="207" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold">원</text>
+  <line x1="196" y1="266" x2="346" y2="266" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="206" y="235.75" font-size="14" fill="#9BAABD" text-anchor="start">색</text>
+  <text xml:space="preserve" x="206" y="256.75" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold">반지름</text>
+  <text xml:space="preserve" x="206" y="285.75" font-size="14" fill="#9BAABD" text-anchor="start" font-family="'Consolas','D2Coding',monospace">그리다()</text>
+  <text xml:space="preserve" x="206" y="306.75" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">넓이()</text>
+  <line x1="271" y1="188" x2="271" y2="140" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#tri)"/>
+  <text xml:space="preserve" x="183" y="172" font-size="12" fill="#5B6B7F" text-anchor="middle">상속</text>
+  <text xml:space="preserve" x="160" y="72" font-size="1" fill="#1F2D3D" text-anchor="middle"></text>
+  <rect x="372" y="48" width="300" height="248" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="450" y="74" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">단일 상속</text>
+  <text xml:space="preserve" x="450" y="92" font-size="12" fill="#5B6B7F" text-anchor="middle">(Java 클래스)</text>
+  <rect x="420" y="108" width="60" height="30" rx="6" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="450.0" y="128.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">A</text>
+  <rect x="420" y="190" width="60" height="30" rx="6" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="450.0" y="210.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">B</text>
+  <line x1="450" y1="190" x2="450" y2="140" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#tri)"/>
+  <text xml:space="preserve" x="450" y="246" font-size="13" fill="#1F2D3D" text-anchor="middle">부모는 하나</text>
+  <text xml:space="preserve" x="596" y="74" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">다중 상속</text>
+  <text xml:space="preserve" x="596" y="92" font-size="12" fill="#e03131" text-anchor="middle">(C++ 가능, Java 클래스 불가)</text>
+  <rect x="534" y="108" width="52" height="30" rx="6" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="560.0" y="128.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">A</text>
+  <rect x="606" y="108" width="52" height="30" rx="6" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="632.0" y="128.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">B</text>
+  <rect x="570" y="190" width="52" height="30" rx="6" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="596.0" y="210.04" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">C</text>
+  <line x1="584" y1="190" x2="562" y2="140" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#tri)"/>
+  <line x1="608" y1="190" x2="630" y2="140" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#tri)"/>
+  <text xml:space="preserve" x="596" y="246" font-size="13" fill="#1F2D3D" text-anchor="middle">부모가 여럿</text>
+  <text xml:space="preserve" x="596" y="268" font-size="12" fill="#5B6B7F" text-anchor="middle">(Java는 인터페이스로 흉내)</text>
+  <text xml:space="preserve" x="20" y="342" font-size="13" fill="#9BAABD" text-anchor="start" font-weight="bold">회색</text>
+  <text xml:space="preserve" x="47.3" y="342" font-size="13" fill="#5B6B7F" text-anchor="start"> = 물려받은 것   </text>
+  <text xml:space="preserve" x="142.98000000000002" y="342" font-size="13" fill="#e03131" text-anchor="start" font-weight="bold">붉은색</text>
+  <text xml:space="preserve" x="183.93" y="342" font-size="13" fill="#5B6B7F" text-anchor="start"> = 하위 클래스가 추가한 것</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">코드 생성: 레지스터 R1 하나로 계산하는 순서</text>
+  <circle cx="30" cy="75" r="11" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="30" y="79.32" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1</text>
+  <text xml:space="preserve" x="50" y="80" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">LOAD  R1, rate</text>
+  <rect x="240" y="62" width="64" height="30" rx="3" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="272" y="81.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">R1</text>
+  <rect x="304" y="62" width="180" height="30" rx="0" fill="#FFFFFF" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="394" y="81.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">rate</text>
+  <text xml:space="preserve" x="494" y="82" font-size="12" fill="#5B6B7F" text-anchor="start">메모리의 rate를 R1로</text>
+  <circle cx="30" cy="127" r="11" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="30" y="131.32" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2</text>
+  <text xml:space="preserve" x="50" y="132" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">MUL   R1, 60</text>
+  <rect x="240" y="114" width="64" height="30" rx="3" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="272" y="133.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">R1</text>
+  <rect x="304" y="114" width="180" height="30" rx="0" fill="#FFFFFF" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="394" y="133.68" font-size="13" fill="#e03131" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">rate * 60</text>
+  <text xml:space="preserve" x="494" y="134" font-size="12" fill="#5B6B7F" text-anchor="start">= t1</text>
+  <circle cx="30" cy="179" r="11" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="30" y="183.32" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3</text>
+  <text xml:space="preserve" x="50" y="184" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">ADD   R1, price</text>
+  <rect x="240" y="166" width="64" height="30" rx="3" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="272" y="185.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">R1</text>
+  <rect x="304" y="166" width="180" height="30" rx="0" fill="#FFFFFF" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="394" y="185.68" font-size="13" fill="#e03131" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">price + rate * 60</text>
+  <text xml:space="preserve" x="494" y="186" font-size="12" fill="#5B6B7F" text-anchor="start">더하기</text>
+  <circle cx="30" cy="231" r="11" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="30" y="235.32" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">4</text>
+  <text xml:space="preserve" x="50" y="236" font-size="14" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">STORE R1, total</text>
+  <rect x="240" y="218" width="64" height="30" rx="3" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="272" y="237.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">R1</text>
+  <rect x="304" y="218" width="180" height="30" rx="0" fill="#FFFFFF" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="394" y="237.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">price + rate * 60</text>
+  <text xml:space="preserve" x="494" y="238" font-size="12" fill="#5B6B7F" text-anchor="start">R1 값을 total에 저장</text>
+  <rect x="240" y="264" width="244" height="28" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="250" y="282" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">total</text>
+  <text xml:space="preserve" x="470" y="282" font-size="12" fill="#244F83" text-anchor="end" font-family="'Consolas','D2Coding',monospace">price + rate * 60</text>
+  <line x1="400" y1="254" x2="400" y2="262" stroke="#244F83" stroke-width="1.6" marker-end="url(#ab)"/>
+  <text xml:space="preserve" x="40" y="282" font-size="12" fill="#5B6B7F" text-anchor="start">메모리</text>
+</svg>

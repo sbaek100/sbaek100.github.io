@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 316" width="690" height="316" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="345" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">INDEX + MATCH와 HLOOKUP: 위치를 찾고 그 위치의 값을 꺼낸다</text>
+  <rect x="20" y="50" width="26" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="46" y="50" width="64" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="78" y="67.68" font-size="12" fill="#5B6B7F" text-anchor="middle">A</text>
+  <rect x="110" y="50" width="64" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="142" y="67.68" font-size="12" fill="#5B6B7F" text-anchor="middle">B</text>
+  <rect x="174" y="50" width="70" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="209" y="67.68" font-size="12" fill="#5B6B7F" text-anchor="middle">C</text>
+  <rect x="20" y="76" width="26" height="30" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="33" y="95.68" font-size="12" fill="#5B6B7F" text-anchor="middle">1</text>
+  <rect x="46" y="76" width="64" height="30" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="78" y="95.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">코드</text>
+  <rect x="110" y="76" width="64" height="30" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="142" y="95.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">품명</text>
+  <rect x="174" y="76" width="70" height="30" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="209" y="95.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">단가</text>
+  <rect x="20" y="106" width="26" height="30" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="33" y="125.68" font-size="12" fill="#5B6B7F" text-anchor="middle">2</text>
+  <rect x="46" y="106" width="64" height="30" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="78" y="125.68" font-size="13" fill="#1F2D3D" text-anchor="middle">P01</text>
+  <rect x="110" y="106" width="64" height="30" fill="#FFE8CC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="142" y="125.68" font-size="13" fill="#1F2D3D" text-anchor="middle">Pen</text>
+  <rect x="174" y="106" width="70" height="30" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="209" y="125.68" font-size="13" fill="#1F2D3D" text-anchor="middle">1500</text>
+  <rect x="20" y="136" width="26" height="30" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="33" y="155.68" font-size="12" fill="#5B6B7F" text-anchor="middle">3</text>
+  <rect x="46" y="136" width="64" height="30" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="78" y="155.68" font-size="13" fill="#1F2D3D" text-anchor="middle">P02</text>
+  <rect x="110" y="136" width="64" height="30" fill="#FFE8CC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="142" y="155.68" font-size="13" fill="#1F2D3D" text-anchor="middle">Note</text>
+  <rect x="174" y="136" width="70" height="30" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="209" y="155.68" font-size="13" fill="#1F2D3D" text-anchor="middle">3000</text>
+  <rect x="20" y="166" width="26" height="30" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="33" y="185.68" font-size="12" fill="#5B6B7F" text-anchor="middle">4</text>
+  <rect x="46" y="166" width="64" height="30" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="78" y="185.68" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">P03</text>
+  <rect x="110" y="166" width="64" height="30" fill="#FFE8CC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="142" y="185.68" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">Bag</text>
+  <rect x="174" y="166" width="70" height="30" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="209" y="185.68" font-size="13" fill="#1F2D3D" text-anchor="middle">25000</text>
+  <rect x="20" y="196" width="26" height="30" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="33" y="215.68" font-size="12" fill="#5B6B7F" text-anchor="middle">5</text>
+  <rect x="46" y="196" width="64" height="30" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="78" y="215.68" font-size="13" fill="#1F2D3D" text-anchor="middle">P04</text>
+  <rect x="110" y="196" width="64" height="30" fill="#FFE8CC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="142" y="215.68" font-size="13" fill="#1F2D3D" text-anchor="middle">Cup</text>
+  <rect x="174" y="196" width="70" height="30" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="209" y="215.68" font-size="13" fill="#1F2D3D" text-anchor="middle">8000</text>
+  <rect x="46" y="166" width="64" height="30" fill="none" stroke="#244F83" stroke-width="2.4"/>
+  <rect x="110" y="166" width="64" height="30" fill="none" stroke="#e03131" stroke-width="2.4"/>
+  <text xml:space="preserve" x="20" y="252" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">① MATCH("P03",A2:A5,0) = 3</text>
+  <text xml:space="preserve" x="20" y="274" font-size="13" fill="#e03131" text-anchor="start" font-weight="bold">② INDEX(B2:B5, 3) = Bag</text>
+  <text xml:space="preserve" x="20" y="300" font-size="12" fill="#5B6B7F" text-anchor="start">A2:A5에서 3번째 → B2:B5의 3번째</text>
+  <rect x="380" y="50" width="26" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <rect x="406" y="50" width="64" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="438" y="67.68" font-size="12" fill="#5B6B7F" text-anchor="middle">A</text>
+  <rect x="470" y="50" width="64" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="502" y="67.68" font-size="12" fill="#5B6B7F" text-anchor="middle">B</text>
+  <rect x="534" y="50" width="70" height="26" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="569" y="67.68" font-size="12" fill="#5B6B7F" text-anchor="middle">C</text>
+  <rect x="380" y="76" width="26" height="30" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="393" y="95.68" font-size="12" fill="#5B6B7F" text-anchor="middle">1</text>
+  <rect x="406" y="76" width="64" height="30" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="438" y="95.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">코드</text>
+  <rect x="470" y="76" width="64" height="30" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="502" y="95.68" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">품명</text>
+  <rect x="534" y="76" width="70" height="30" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="569" y="95.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">단가</text>
+  <rect x="380" y="106" width="26" height="30" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="393" y="125.68" font-size="12" fill="#5B6B7F" text-anchor="middle">2</text>
+  <rect x="406" y="106" width="64" height="30" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="438" y="125.68" font-size="13" fill="#1F2D3D" text-anchor="middle">P01</text>
+  <rect x="470" y="106" width="64" height="30" fill="#FFE8CC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="502" y="125.68" font-size="13" fill="#1F2D3D" text-anchor="middle">Pen</text>
+  <rect x="534" y="106" width="70" height="30" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="569" y="125.68" font-size="13" fill="#1F2D3D" text-anchor="middle">1500</text>
+  <rect x="380" y="136" width="26" height="30" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="393" y="155.68" font-size="12" fill="#5B6B7F" text-anchor="middle">3</text>
+  <rect x="406" y="136" width="64" height="30" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="438" y="155.68" font-size="13" fill="#1F2D3D" text-anchor="middle">P02</text>
+  <rect x="470" y="136" width="64" height="30" fill="#FFE8CC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="502" y="155.68" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">Note</text>
+  <rect x="534" y="136" width="70" height="30" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="569" y="155.68" font-size="13" fill="#1F2D3D" text-anchor="middle">3000</text>
+  <rect x="380" y="166" width="26" height="30" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="393" y="185.68" font-size="12" fill="#5B6B7F" text-anchor="middle">4</text>
+  <rect x="406" y="166" width="64" height="30" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="438" y="185.68" font-size="13" fill="#1F2D3D" text-anchor="middle">P03</text>
+  <rect x="470" y="166" width="64" height="30" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="502" y="185.68" font-size="13" fill="#1F2D3D" text-anchor="middle">Bag</text>
+  <rect x="534" y="166" width="70" height="30" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="569" y="185.68" font-size="13" fill="#1F2D3D" text-anchor="middle">25000</text>
+  <rect x="380" y="196" width="26" height="30" fill="#E3E7EC" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="393" y="215.68" font-size="12" fill="#5B6B7F" text-anchor="middle">5</text>
+  <rect x="406" y="196" width="64" height="30" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="438" y="215.68" font-size="13" fill="#1F2D3D" text-anchor="middle">P04</text>
+  <rect x="470" y="196" width="64" height="30" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="502" y="215.68" font-size="13" fill="#1F2D3D" text-anchor="middle">Cup</text>
+  <rect x="534" y="196" width="70" height="30" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="569" y="215.68" font-size="13" fill="#1F2D3D" text-anchor="middle">8000</text>
+  <rect x="470" y="76" width="64" height="30" fill="none" stroke="#244F83" stroke-width="2.4"/>
+  <rect x="470" y="136" width="64" height="30" fill="none" stroke="#e03131" stroke-width="2.4"/>
+  <line x1="540" y1="82" x2="540" y2="160" stroke="#B77A3E" stroke-width="2" marker-end="url(#ao)"/>
+  <text xml:space="preserve" x="622" y="96" font-size="11" fill="#B77A3E" text-anchor="start">1행째</text>
+  <text xml:space="preserve" x="622" y="126" font-size="11" fill="#B77A3E" text-anchor="start">2행째</text>
+  <text xml:space="preserve" x="622" y="156" font-size="11" fill="#B77A3E" text-anchor="start">3행째</text>
+  <text xml:space="preserve" x="380" y="252" font-size="13" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">=HLOOKUP("품명",A1:C5,3,FALSE)</text>
+  <text xml:space="preserve" x="380" y="274" font-size="12" fill="#e03131" text-anchor="start" font-weight="bold">첫 행에서 품명 찾기 → 범위의 3번째 행 → Note</text>
+  <text xml:space="preserve" x="380" y="300" font-size="12" fill="#5B6B7F" text-anchor="start">VLOOKUP은 첫 열·세로, HLOOKUP은 첫 행·가로</text>
+</svg>

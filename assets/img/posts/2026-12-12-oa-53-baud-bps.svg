@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 270" width="680" height="270" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">baud와 bps 바꾸기 — 단위 신호당 비트 수로 곱하고 나눈다</text>
+<rect x="40" y="56" width="170" height="60" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="125" y="81.4" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold">변조 속도</text>
+<text x="125" y="101.4" font-size="15" fill="#1f2933" text-anchor="middle">(baud)</text>
+<rect x="470" y="56" width="170" height="60" rx="6" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="555" y="81.4" font-size="15" fill="#1f2933" text-anchor="middle" font-weight="bold">신호 속도</text>
+<text x="555" y="101.4" font-size="15" fill="#1f2933" text-anchor="middle">(bps)</text>
+<path d="M214,72 Q340,40 466,72" fill="none" stroke="#244F83" stroke-width="2" stroke-linejoin="round" marker-end="url(#m-blue)"/>
+<text x="340" y="50" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">× 단위 신호당 비트 수</text>
+<path d="M466,104 Q340,136 214,104" fill="none" stroke="#B77A3E" stroke-width="2" stroke-linejoin="round" marker-end="url(#m-org)"/>
+<text x="340" y="140" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold">÷ 단위 신호당 비트 수</text>
+<rect x="60" y="168" width="560" height="26" rx="4" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="76" y="186" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">예 1 디비트</text>
+<text x="600" y="186" font-size="14" fill="#1f2933" text-anchor="end">1,200 baud × 2 = 2,400 bps</text>
+<rect x="60" y="200" width="560" height="26" rx="4" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="76" y="218" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">예 2 쿼드비트</text>
+<text x="600" y="218" font-size="14" fill="#1f2933" text-anchor="end">2,400 baud × 4 = 9,600 bps</text>
+<rect x="60" y="232" width="560" height="26" rx="4" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="76" y="250" font-size="13" fill="#B77A3E" text-anchor="start" font-weight="bold">예 3 8위상(트리비트)</text>
+<text x="600" y="250" font-size="14" fill="#1f2933" text-anchor="end">9,600 bps ÷ 3 = 3,200 baud</text>
+</svg>

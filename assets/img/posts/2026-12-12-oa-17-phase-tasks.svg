@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" width="700" height="330" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="350.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">설계 단계별로 하는 일 — 키워드로 단계 구별하기</text>
+  <rect x="14" y="46" width="204" height="36" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="116.0" y="69.4" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold">개념적 설계</text>
+  <text xml:space="preserve" x="116" y="102" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">DBMS에 독립적</text>
+  <rect x="14" y="112" width="204" height="170" rx="8" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="116" y="140" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">개념 스키마 모델링</text>
+  <text xml:space="preserve" x="116" y="164" font-size="12" fill="#5B6B7F" text-anchor="middle">(E-R 다이어그램)</text>
+  <text xml:space="preserve" x="116" y="216" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">트랜잭션 모델링</text>
+  <text xml:space="preserve" x="116" y="240" font-size="12" fill="#5B6B7F" text-anchor="middle">(스키마 모델링과 병행)</text>
+  <line x1="220" y1="64" x2="246" y2="64" stroke="#5B6B7F" stroke-width="2" marker-end="url(#ad)"/>
+  <rect x="248" y="46" width="204" height="36" rx="6" fill="#B77A3E" stroke="#B77A3E" stroke-width="1.5"/>
+  <text xml:space="preserve" x="350.0" y="69.4" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold">논리적 설계</text>
+  <text xml:space="preserve" x="350" y="102" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">목표 DBMS에 종속</text>
+  <rect x="248" y="112" width="204" height="170" rx="8" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="350" y="140" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">논리적 데이터 모델로</text>
+  <text xml:space="preserve" x="350" y="178" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">변환(매핑)</text>
+  <text xml:space="preserve" x="350" y="216" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">트랜잭션 인터페이스 설계</text>
+  <text xml:space="preserve" x="350" y="254" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">스키마 평가·정제(정규화)</text>
+  <line x1="454" y1="64" x2="480" y2="64" stroke="#5B6B7F" stroke-width="2" marker-end="url(#ad)"/>
+  <rect x="482" y="46" width="204" height="36" rx="6" fill="#e03131" stroke="#e03131" stroke-width="1.5"/>
+  <text xml:space="preserve" x="584.0" y="69.4" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold">물리적 설계</text>
+  <text xml:space="preserve" x="584" y="102" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">목표 DBMS에 종속</text>
+  <rect x="482" y="112" width="204" height="170" rx="8" fill="#FDECEC" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="584" y="140" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">저장 레코드 양식 설계</text>
+  <text xml:space="preserve" x="584" y="178" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">레코드 집중(클러스터링)</text>
+  <text xml:space="preserve" x="584" y="216" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">접근 경로(인덱스·해싱)</text>
+  <text xml:space="preserve" x="584" y="254" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">트랜잭션 세부 설계</text>
+  <text xml:space="preserve" x="350" y="312" font-size="13" fill="#5B6B7F" text-anchor="middle">E-R·독립적 → 개념   매핑·인터페이스·정제 → 논리   레코드·저장·인덱스·클러스터링 → 물리</text>
+</svg>

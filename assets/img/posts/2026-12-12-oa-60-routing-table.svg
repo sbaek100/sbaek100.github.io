@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">라우터는 라우팅 테이블을 보고 다음 경로를 고른다</text>
+<rect x="10" y="92" width="156" height="34" rx="4" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.2"/>
+<rect x="10" y="92" width="104" height="34" rx="4" fill="#fdecec" stroke="#e03131" stroke-width="1.2"/>
+<text x="62" y="113.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">목적지 10.2.0.5</text>
+<text x="140" y="113.32" font-size="12" fill="#1f2933" text-anchor="middle">데이터</text>
+<text x="89" y="82" font-size="12" fill="#5B6B7F" text-anchor="middle">도착한 패킷</text>
+<line x1="166" y1="109" x2="214" y2="109" stroke="#5B6B7F" stroke-width="2" marker-end="url(#m-gray)"/>
+<g transform="translate(240,109) scale(1)"><circle cx="0" cy="0" r="22" fill="#244F83"/><line x1="-3" y1="-3" x2="-9.26" y2="-9.26" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M-13.5,-13.5 L-6.63,-11.89 L-11.89,-6.63 Z" fill="#ffffff"/><line x1="3" y1="3" x2="9.26" y2="9.26" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M13.5,13.5 L6.63,11.89 L11.89,6.63 Z" fill="#ffffff"/><line x1="-13.5" y1="13.5" x2="-7.74" y2="7.74" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M-3.5,3.5 L-5.11,10.37 L-10.37,5.11 Z" fill="#ffffff"/><line x1="13.5" y1="-13.5" x2="7.74" y2="-7.74" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M3.5,-3.5 L5.11,-10.37 L10.37,-5.11 Z" fill="#ffffff"/></g><text x="240" y="147" font-size="13" fill="#1f2933" text-anchor="middle">라우터 R1</text>
+<line x1="262" y1="109" x2="430" y2="60" stroke="#9BAABD" stroke-width="1.6"/>
+<g transform="translate(452,60) scale(0.7)"><circle cx="0" cy="0" r="22" fill="#244F83"/><line x1="-3" y1="-3" x2="-9.26" y2="-9.26" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M-13.5,-13.5 L-6.63,-11.89 L-11.89,-6.63 Z" fill="#ffffff"/><line x1="3" y1="3" x2="9.26" y2="9.26" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M13.5,13.5 L6.63,11.89 L11.89,6.63 Z" fill="#ffffff"/><line x1="-13.5" y1="13.5" x2="-7.74" y2="7.74" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M-3.5,3.5 L-5.11,10.37 L-10.37,5.11 Z" fill="#ffffff"/><line x1="13.5" y1="-13.5" x2="7.74" y2="-7.74" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M3.5,-3.5 L5.11,-10.37 L10.37,-5.11 Z" fill="#ffffff"/></g>
+<text x="472" y="65" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold">R2</text>
+<line x1="262" y1="109" x2="430" y2="120" stroke="#e03131" stroke-width="3"/>
+<g transform="translate(452,120) scale(0.7)"><circle cx="0" cy="0" r="22" fill="#244F83"/><line x1="-3" y1="-3" x2="-9.26" y2="-9.26" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M-13.5,-13.5 L-6.63,-11.89 L-11.89,-6.63 Z" fill="#ffffff"/><line x1="3" y1="3" x2="9.26" y2="9.26" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M13.5,13.5 L6.63,11.89 L11.89,6.63 Z" fill="#ffffff"/><line x1="-13.5" y1="13.5" x2="-7.74" y2="7.74" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M-3.5,3.5 L-5.11,10.37 L-10.37,5.11 Z" fill="#ffffff"/><line x1="13.5" y1="-13.5" x2="7.74" y2="-7.74" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M3.5,-3.5 L5.11,-10.37 L10.37,-5.11 Z" fill="#ffffff"/></g>
+<text x="472" y="125" font-size="13" fill="#e03131" text-anchor="start" font-weight="bold">R3</text>
+<line x1="262" y1="109" x2="430" y2="180" stroke="#9BAABD" stroke-width="1.6"/>
+<g transform="translate(452,180) scale(0.7)"><circle cx="0" cy="0" r="22" fill="#244F83"/><line x1="-3" y1="-3" x2="-9.26" y2="-9.26" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M-13.5,-13.5 L-6.63,-11.89 L-11.89,-6.63 Z" fill="#ffffff"/><line x1="3" y1="3" x2="9.26" y2="9.26" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M13.5,13.5 L6.63,11.89 L11.89,6.63 Z" fill="#ffffff"/><line x1="-13.5" y1="13.5" x2="-7.74" y2="7.74" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M-3.5,3.5 L-5.11,10.37 L-10.37,5.11 Z" fill="#ffffff"/><line x1="13.5" y1="-13.5" x2="7.74" y2="-7.74" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M3.5,-3.5 L5.11,-10.37 L10.37,-5.11 Z" fill="#ffffff"/></g>
+<text x="472" y="185" font-size="13" fill="#1f2933" text-anchor="start" font-weight="bold">R4</text>
+<text x="352" y="104" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">선택된 경로</text>
+<text x="350" y="186" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">라우팅 테이블 (예시)</text>
+<rect x="120" y="196" width="170" height="24" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1.2"/>
+<text x="205" y="212.32" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">목적지 네트워크</text>
+<rect x="290" y="196" width="110" height="24" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1.2"/>
+<text x="345" y="212.32" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">다음 홉</text>
+<rect x="400" y="196" width="120" height="24" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1.2"/>
+<text x="460" y="212.32" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">비용(홉 수)</text>
+<rect x="120" y="220" width="170" height="24" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+<text x="205" y="236.32" font-size="12" fill="#1f2933" text-anchor="middle">10.1.0.0/16</text>
+<rect x="290" y="220" width="110" height="24" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+<text x="345" y="236.32" font-size="12" fill="#1f2933" text-anchor="middle">R2</text>
+<rect x="400" y="220" width="120" height="24" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+<text x="460" y="236.32" font-size="12" fill="#1f2933" text-anchor="middle">2</text>
+<rect x="120" y="244" width="170" height="24" rx="0" fill="#fdecec" stroke="#9BAABD" stroke-width="1"/>
+<text x="205" y="260.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">10.2.0.0/16</text>
+<rect x="290" y="244" width="110" height="24" rx="0" fill="#fdecec" stroke="#9BAABD" stroke-width="1"/>
+<text x="345" y="260.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">R3</text>
+<rect x="400" y="244" width="120" height="24" rx="0" fill="#fdecec" stroke="#9BAABD" stroke-width="1"/>
+<text x="460" y="260.32" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">1</text>
+<rect x="120" y="268" width="170" height="24" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+<text x="205" y="284.32" font-size="12" fill="#1f2933" text-anchor="middle">그 밖의 주소(기본)</text>
+<rect x="290" y="268" width="110" height="24" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+<text x="345" y="284.32" font-size="12" fill="#1f2933" text-anchor="middle">R4</text>
+<rect x="400" y="268" width="120" height="24" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+<text x="460" y="284.32" font-size="12" fill="#1f2933" text-anchor="middle">3</text>
+<text x="530" y="256" font-size="12" fill="#e03131" text-anchor="start">← 10.2.0.5가</text>
+<text x="530" y="272" font-size="12" fill="#e03131" text-anchor="start">   여기에 해당</text>
+</svg>

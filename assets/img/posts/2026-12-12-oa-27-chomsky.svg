@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 366" width="680" height="366" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">촘스키 문법 계층: Type 3 ⊂ Type 2 ⊂ Type 1 ⊂ Type 0</text>
+  <rect x="20" y="46" width="640" height="290" rx="14" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="36" y="70" font-size="15" fill="#1F2D3D" text-anchor="start" font-weight="bold">Type 0  무제한 문법</text>
+  <text xml:space="preserve" x="644" y="70" font-size="13" fill="#5B6B7F" text-anchor="end">인식기: 튜링 기계</text>
+  <rect x="60" y="104" width="560" height="218" rx="14" fill="#F1F3F5" stroke="#5B6B7F" stroke-width="1.2"/>
+  <text xml:space="preserve" x="76" y="128" font-size="15" fill="#1F2D3D" text-anchor="start" font-weight="bold">Type 1  문맥 의존 문법</text>
+  <text xml:space="preserve" x="604" y="128" font-size="13" fill="#5B6B7F" text-anchor="end">인식기: 선형 한계 오토마타</text>
+  <rect x="100" y="162" width="480" height="146" rx="14" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/>
+  <text xml:space="preserve" x="116" y="186" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold">Type 2  문맥 자유 문법</text>
+  <text xml:space="preserve" x="564" y="186" font-size="13" fill="#244F83" text-anchor="end" font-weight="bold">인식기: 푸시다운 오토마타</text>
+  <text xml:space="preserve" x="116" y="208" font-size="13" fill="#e03131" text-anchor="start" font-weight="bold">프로그래밍 언어의 구문 구조(구문 분석, 파스 트리)</text>
+  <rect x="140" y="220" width="400" height="74" rx="14" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.8"/>
+  <text xml:space="preserve" x="156" y="244" font-size="15" fill="#B77A3E" text-anchor="start" font-weight="bold">Type 3  정규 문법</text>
+  <text xml:space="preserve" x="524" y="244" font-size="13" fill="#B77A3E" text-anchor="end" font-weight="bold">인식기: 유한 오토마타</text>
+  <text xml:space="preserve" x="156" y="266" font-size="13" fill="#e03131" text-anchor="start" font-weight="bold">어휘 구조(어휘 분석, 토큰)</text>
+  <text xml:space="preserve" x="660" y="356" font-size="12" fill="#5B6B7F" text-anchor="end">번호가 클수록 제한이 많고 단순(안쪽)</text>
+</svg>

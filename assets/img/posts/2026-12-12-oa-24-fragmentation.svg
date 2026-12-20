@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 320" width="700" height="320" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="350.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">분할 투명성 — CUSTOMER를 행 또는 열로 나누기 (값은 예시)</text>
+  <text xml:space="preserve" x="350" y="62" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">수평 분할 — 행 단위 (city 기준)</text>
+  <text xml:space="preserve" x="30" y="78" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">서울 서버</text>
+  <rect x="30" y="86" width="44" height="26" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="52.0" y="103.32" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">cid</text>
+  <rect x="74" y="86" width="60" height="26" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="104.0" y="103.32" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">name</text>
+  <rect x="134" y="86" width="66" height="26" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="167.0" y="103.32" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">city</text>
+  <rect x="200" y="86" width="76" height="26" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="238.0" y="103.32" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">balance</text>
+  <rect x="30" y="112" width="44" height="26" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="52.0" y="129.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">1</text>
+  <rect x="74" y="112" width="60" height="26" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="104.0" y="129.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">Kim</text>
+  <rect x="134" y="112" width="66" height="26" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="167.0" y="129.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">Seoul</text>
+  <rect x="200" y="112" width="76" height="26" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="238.0" y="129.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">500</text>
+  <rect x="30" y="138" width="44" height="26" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="52.0" y="155.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">3</text>
+  <rect x="74" y="138" width="60" height="26" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="104.0" y="155.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">Park</text>
+  <rect x="134" y="138" width="66" height="26" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="167.0" y="155.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">Seoul</text>
+  <rect x="200" y="138" width="76" height="26" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="238.0" y="155.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">700</text>
+  <text xml:space="preserve" x="390" y="78" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">부산 서버</text>
+  <rect x="390" y="86" width="44" height="26" rx="0" fill="#B77A3E" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="412.0" y="103.32" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">cid</text>
+  <rect x="434" y="86" width="60" height="26" rx="0" fill="#B77A3E" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="464.0" y="103.32" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">name</text>
+  <rect x="494" y="86" width="66" height="26" rx="0" fill="#B77A3E" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="527.0" y="103.32" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">city</text>
+  <rect x="560" y="86" width="76" height="26" rx="0" fill="#B77A3E" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="598.0" y="103.32" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">balance</text>
+  <rect x="390" y="112" width="44" height="26" rx="0" fill="#FCE8D8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="412.0" y="129.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">2</text>
+  <rect x="434" y="112" width="60" height="26" rx="0" fill="#FCE8D8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="464.0" y="129.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">Lee</text>
+  <rect x="494" y="112" width="66" height="26" rx="0" fill="#FCE8D8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="527.0" y="129.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">Busan</text>
+  <rect x="560" y="112" width="76" height="26" rx="0" fill="#FCE8D8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="598.0" y="129.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">300</text>
+  <line x1="20" y1="184" x2="680" y2="184" stroke="#9BAABD" stroke-width="1" stroke-dasharray="4 3"/>
+  <text xml:space="preserve" x="350" y="206" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">수직 분할 — 열 단위 (cid는 양쪽에)</text>
+  <text xml:space="preserve" x="30" y="224" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">지점 서버</text>
+  <rect x="30" y="232" width="44" height="20" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="52.0" y="245.96" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">cid</text>
+  <rect x="74" y="232" width="60" height="20" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="104.0" y="245.96" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">name</text>
+  <rect x="134" y="232" width="66" height="20" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="167.0" y="245.96" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">city</text>
+  <rect x="30" y="252" width="44" height="20" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="52.0" y="265.96" font-size="11" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">1</text>
+  <rect x="74" y="252" width="60" height="20" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="104.0" y="265.96" font-size="11" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">Kim</text>
+  <rect x="134" y="252" width="66" height="20" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="167.0" y="265.96" font-size="11" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">Seoul</text>
+  <rect x="30" y="272" width="44" height="20" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="52.0" y="285.96" font-size="11" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">2</text>
+  <rect x="74" y="272" width="60" height="20" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="104.0" y="285.96" font-size="11" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">Lee</text>
+  <rect x="134" y="272" width="66" height="20" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="167.0" y="285.96" font-size="11" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">Busan</text>
+  <rect x="30" y="292" width="44" height="20" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="52.0" y="305.96" font-size="11" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">3</text>
+  <rect x="74" y="292" width="60" height="20" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="104.0" y="305.96" font-size="11" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">Park</text>
+  <rect x="134" y="292" width="66" height="20" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="167.0" y="305.96" font-size="11" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">Seoul</text>
+  <text xml:space="preserve" x="390" y="224" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">본점 서버</text>
+  <rect x="390" y="232" width="44" height="20" rx="0" fill="#B77A3E" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="412.0" y="245.96" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">cid</text>
+  <rect x="434" y="232" width="76" height="20" rx="0" fill="#B77A3E" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="472.0" y="245.96" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">balance</text>
+  <rect x="390" y="252" width="44" height="20" rx="0" fill="#FCE8D8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="412.0" y="265.96" font-size="11" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">1</text>
+  <rect x="434" y="252" width="76" height="20" rx="0" fill="#FCE8D8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="472.0" y="265.96" font-size="11" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">500</text>
+  <rect x="390" y="272" width="44" height="20" rx="0" fill="#FCE8D8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="412.0" y="285.96" font-size="11" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">2</text>
+  <rect x="434" y="272" width="76" height="20" rx="0" fill="#FCE8D8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="472.0" y="285.96" font-size="11" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">300</text>
+  <rect x="390" y="292" width="44" height="20" rx="0" fill="#FCE8D8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="412.0" y="305.96" font-size="11" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">3</text>
+  <rect x="434" y="292" width="76" height="20" rx="0" fill="#FCE8D8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="472.0" y="305.96" font-size="11" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">700</text>
+  <text xml:space="preserve" x="600" y="250" font-size="12" fill="#5B6B7F" text-anchor="middle">사용자는</text>
+  <text xml:space="preserve" x="600" y="268" font-size="12" fill="#5B6B7F" text-anchor="middle">하나의 CUSTOMER로</text>
+  <text xml:space="preserve" x="600" y="286" font-size="12" fill="#5B6B7F" text-anchor="middle">사용</text>
+</svg>

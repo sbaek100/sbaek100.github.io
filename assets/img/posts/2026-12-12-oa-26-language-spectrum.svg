@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" width="680" height="380" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">사람에 가까울수록 쓰기 쉽고, 기계에 가까울수록 빠르다</text>
+  <text xml:space="preserve" x="340" y="58" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">사람 중심</text>
+  <rect x="160" y="70" width="360" height="62" rx="8" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+  <text xml:space="preserve" x="180" y="96" font-size="16" fill="#244F83" text-anchor="start" font-weight="bold">고급 언어</text>
+  <text xml:space="preserve" x="510" y="96" font-size="13" fill="#1F2D3D" text-anchor="end" font-family="'Consolas','D2Coding',monospace">c = a + b;</text>
+  <text xml:space="preserve" x="180" y="120" font-size="13" fill="#5B6B7F" text-anchor="start">C, Java, Python, FORTRAN, COBOL ...</text>
+  <rect x="160" y="170" width="360" height="62" rx="8" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.6"/>
+  <text xml:space="preserve" x="180" y="196" font-size="16" fill="#B77A3E" text-anchor="start" font-weight="bold">어셈블리어</text>
+  <text xml:space="preserve" x="510" y="196" font-size="13" fill="#1F2D3D" text-anchor="end" font-family="'Consolas','D2Coding',monospace">LOAD A  ADD B  STORE C</text>
+  <text xml:space="preserve" x="180" y="220" font-size="13" fill="#5B6B7F" text-anchor="start">니모닉 기호, 기계어와 1:1</text>
+  <rect x="160" y="270" width="360" height="62" rx="8" fill="#F4F6F8" stroke="#1F2D3D" stroke-width="1.6"/>
+  <text xml:space="preserve" x="180" y="296" font-size="16" fill="#1F2D3D" text-anchor="start" font-weight="bold">기계어</text>
+  <text xml:space="preserve" x="510" y="296" font-size="13" fill="#1F2D3D" text-anchor="end" font-family="'Consolas','D2Coding',monospace">0001 1000  0010 1001 ...</text>
+  <text xml:space="preserve" x="180" y="320" font-size="13" fill="#5B6B7F" text-anchor="start">0과 1, 컴퓨터가 직접 이해</text>
+  <text xml:space="preserve" x="340" y="156" font-size="13" fill="#5B6B7F" text-anchor="middle">↓ 번역(컴파일러·인터프리터)</text>
+  <text xml:space="preserve" x="340" y="256" font-size="13" fill="#5B6B7F" text-anchor="middle">↓ 번역(어셈블러)</text>
+  <text xml:space="preserve" x="340" y="360" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">기계 중심</text>
+  <path d="M150,170 H142 V332 H150" fill="none" stroke="#e03131" stroke-width="1.6"/>
+  <text xml:space="preserve" x="136" y="256" font-size="14" fill="#e03131" text-anchor="end" font-weight="bold">저급 언어</text>
+  <line x1="26" y1="340" x2="26" y2="72" stroke="#244F83" stroke-width="3" marker-end="url(#ab)"/>
+  <text xml:space="preserve" x="36" y="110" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">용이성</text>
+  <text xml:space="preserve" x="36" y="128" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">호환성</text>
+  <line x1="655" y1="72" x2="655" y2="340" stroke="#1F2D3D" stroke-width="3" marker-end="url(#ak)"/>
+  <text xml:space="preserve" x="644" y="300" font-size="13" fill="#1F2D3D" text-anchor="end" font-weight="bold">실행</text>
+  <text xml:space="preserve" x="644" y="318" font-size="13" fill="#1F2D3D" text-anchor="end" font-weight="bold">속도</text>
+</svg>

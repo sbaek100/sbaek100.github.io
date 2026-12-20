@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" width="680" height="320" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">정지-대기 — 프레임 하나 보내고 ACK가 올 때까지 기다린다</text>
+<text x="170" y="60" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">송신 측</text>
+<text x="470" y="60" font-size="14" fill="#1f2933" text-anchor="middle" font-weight="bold">수신 측</text>
+<line x1="170" y1="70" x2="170" y2="306" stroke="#5B6B7F" stroke-width="1.6"/>
+<line x1="470" y1="70" x2="470" y2="306" stroke="#5B6B7F" stroke-width="1.6"/>
+<rect x="162" y="80" width="8" height="12" rx="0" fill="#244F83"/>
+<line x1="170" y1="86" x2="470" y2="120" stroke="#244F83" stroke-width="2" marker-end="url(#m-blue)"/>
+<text x="300" y="96" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">프레임 0</text>
+<line x1="470" y1="128" x2="170" y2="162" stroke="#B77A3E" stroke-width="2" marker-end="url(#m-org)"/>
+<text x="340" y="160" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">ACK</text>
+<rect x="148" y="94" width="14" height="68" rx="0" fill="#fdecec" stroke="#e03131" stroke-width="1"/>
+<text x="142" y="132" font-size="12" fill="#e03131" text-anchor="end" font-weight="bold">대기</text>
+<rect x="162" y="190" width="8" height="12" rx="0" fill="#244F83"/>
+<line x1="170" y1="196" x2="470" y2="230" stroke="#244F83" stroke-width="2" marker-end="url(#m-blue)"/>
+<text x="300" y="206" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">프레임 1</text>
+<line x1="470" y1="238" x2="170" y2="272" stroke="#B77A3E" stroke-width="2" marker-end="url(#m-org)"/>
+<text x="340" y="270" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">ACK</text>
+<rect x="148" y="204" width="14" height="68" rx="0" fill="#fdecec" stroke="#e03131" stroke-width="1"/>
+<text x="142" y="242" font-size="12" fill="#e03131" text-anchor="end" font-weight="bold">대기</text>
+<text x="142" y="290" font-size="12" fill="#5B6B7F" text-anchor="end">시간 ↓</text>
+<rect x="500" y="120" width="168" height="92" rx="6" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="584" y="150.68" font-size="13" fill="#1f2933" text-anchor="middle">응답을 기다리는 동안</text>
+<text x="584" y="170.68" font-size="13" fill="#1f2933" text-anchor="middle">회선이 놀아</text>
+<text x="584" y="190.68" font-size="13" fill="#1f2933" text-anchor="middle">전송 효율이 낮다</text>
+<text x="584" y="236" font-size="12" fill="#5B6B7F" text-anchor="middle">거리가 멀수록</text>
+<text x="584" y="252" font-size="12" fill="#5B6B7F" text-anchor="middle">대기가 길어짐</text>
+</svg>

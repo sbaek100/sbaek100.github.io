@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" width="640" height="320" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="320" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">부호 없는 정수를 인식하는 유한 오토마타(digit digit*)</text>
+  <g transform="translate(0,20)">
+  <line x1="30" y1="110" x2="76" y2="110" stroke="#1F2D3D" stroke-width="1.6" marker-end="url(#ak)"/>
+  <text xml:space="preserve" x="40" y="100" font-size="12" fill="#5B6B7F" text-anchor="start">시작</text>
+  <circle cx="110" cy="110" r="30" fill="#EAF1FB" stroke="#244F83" stroke-width="2"/>
+  <text xml:space="preserve" x="110" y="116" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">S0</text>
+  <circle cx="330" cy="110" r="30" fill="#FCE8D8" stroke="#B77A3E" stroke-width="2"/>
+  <circle cx="330" cy="110" r="24" fill="none" stroke="#B77A3E" stroke-width="1.6"/>
+  <text xml:space="preserve" x="330" y="116" font-size="15" fill="#B77A3E" text-anchor="middle" font-weight="bold">S1</text>
+  <text xml:space="preserve" x="330" y="160" font-size="12" fill="#B77A3E" text-anchor="middle" font-weight="bold">종료 상태</text>
+  <circle cx="540" cy="110" r="30" fill="#FDECEC" stroke="#e03131" stroke-width="2"/>
+  <text xml:space="preserve" x="540" y="116" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">오류</text>
+  <line x1="140" y1="110" x2="298" y2="110" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#ad)"/>
+  <text xml:space="preserve" x="220" y="100" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">숫자</text>
+  <path d="M316,84 C300,40 360,40 344,84" fill="none" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#ad)"/>
+  <text xml:space="preserve" x="330" y="40" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">숫자</text>
+  <line x1="360" y1="110" x2="508" y2="110" stroke="#e03131" stroke-width="1.8" marker-end="url(#ar)"/>
+  <text xml:space="preserve" x="434" y="100" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">그 밖의 문자</text>
+  <path d="M120,140 C170,210 470,210 526,138" fill="none" stroke="#e03131" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#ar)"/>
+  <text xml:space="preserve" x="330" y="212" font-size="12" fill="#e03131" text-anchor="middle">그 밖의 문자</text>
+  <text xml:space="preserve" x="40" y="238" font-size="15" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">2026</text>
+  <text xml:space="preserve" x="100" y="238" font-size="13" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">S0 → S1 → S1 → S1 → S1</text>
+  <text xml:space="preserve" x="620" y="238" font-size="13" fill="#2B8A3E" text-anchor="end" font-weight="bold">S1에서 끝남 → 정수로 인정</text>
+  <text xml:space="preserve" x="40" y="268" font-size="15" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">20a6</text>
+  <text xml:space="preserve" x="100" y="268" font-size="13" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">S0 → S1 → S1 → 오류 → 오류</text>
+  <text xml:space="preserve" x="620" y="268" font-size="13" fill="#e03131" text-anchor="end" font-weight="bold">오류에서 끝남 → 거부</text>
+  </g>
+</svg>

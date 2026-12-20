@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 250" width="700" height="250" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker></defs>
+<text x="100" y="30" font-size="14" font-weight="bold" fill="#244F83" text-anchor="middle">원본 데이터</text>
+<rect x="20" y="40" width="55" height="28" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="47" y="59" font-size="14" font-weight="bold" fill="#222" text-anchor="middle">지역</text>
+<rect x="75" y="40" width="50" height="28" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="100" y="59" font-size="14" font-weight="bold" fill="#222" text-anchor="middle">제품</text>
+<rect x="125" y="40" width="55" height="28" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="152" y="59" font-size="14" font-weight="bold" fill="#222" text-anchor="middle">매출</text>
+<rect x="20" y="68" width="55" height="28" fill="#F6E7D7" stroke="#9BAABD" stroke-width="1"/><text x="47" y="87" font-size="14" font-weight="bold" fill="#B77A3E" text-anchor="middle">서울</text>
+<rect x="75" y="68" width="50" height="28" fill="#F6E7D7" stroke="#9BAABD" stroke-width="1"/><text x="100" y="87" font-size="14" font-weight="bold" fill="#B77A3E" text-anchor="middle">TV</text>
+<rect x="125" y="68" width="55" height="28" fill="#F6E7D7" stroke="#9BAABD" stroke-width="1"/><text x="152" y="87" font-size="14" font-weight="bold" fill="#B77A3E" text-anchor="middle">100</text>
+<rect x="20" y="96" width="55" height="28" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/><text x="47" y="115" font-size="14"  fill="#222" text-anchor="middle">부산</text>
+<rect x="75" y="96" width="50" height="28" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/><text x="100" y="115" font-size="14"  fill="#222" text-anchor="middle">TV</text>
+<rect x="125" y="96" width="55" height="28" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/><text x="152" y="115" font-size="14"  fill="#222" text-anchor="middle">80</text>
+<rect x="20" y="124" width="55" height="28" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/><text x="47" y="143" font-size="14"  fill="#222" text-anchor="middle">서울</text>
+<rect x="75" y="124" width="50" height="28" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/><text x="100" y="143" font-size="14"  fill="#222" text-anchor="middle">PC</text>
+<rect x="125" y="124" width="55" height="28" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/><text x="152" y="143" font-size="14"  fill="#222" text-anchor="middle">150</text>
+<rect x="20" y="152" width="55" height="28" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/><text x="47" y="171" font-size="14"  fill="#222" text-anchor="middle">부산</text>
+<rect x="75" y="152" width="50" height="28" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/><text x="100" y="171" font-size="14"  fill="#222" text-anchor="middle">PC</text>
+<rect x="125" y="152" width="55" height="28" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/><text x="152" y="171" font-size="14"  fill="#222" text-anchor="middle">120</text>
+<rect x="20" y="180" width="55" height="28" fill="#F6E7D7" stroke="#9BAABD" stroke-width="1"/><text x="47" y="199" font-size="14" font-weight="bold" fill="#B77A3E" text-anchor="middle">서울</text>
+<rect x="75" y="180" width="50" height="28" fill="#F6E7D7" stroke="#9BAABD" stroke-width="1"/><text x="100" y="199" font-size="14" font-weight="bold" fill="#B77A3E" text-anchor="middle">TV</text>
+<rect x="125" y="180" width="55" height="28" fill="#F6E7D7" stroke="#9BAABD" stroke-width="1"/><text x="152" y="199" font-size="14" font-weight="bold" fill="#B77A3E" text-anchor="middle">50</text>
+<rect x="205" y="60" width="120" height="30" rx="15" fill="#EAF1FB" stroke="#244F83"/><text x="265" y="80" font-size="14" fill="#244F83" text-anchor="middle"><tspan font-weight="bold">행</tspan> ← 지역</text>
+<rect x="205" y="100" width="120" height="30" rx="15" fill="#EAF1FB" stroke="#244F83"/><text x="265" y="120" font-size="14" fill="#244F83" text-anchor="middle"><tspan font-weight="bold">열</tspan> ← 제품</text>
+<rect x="205" y="140" width="120" height="30" rx="15" fill="#EAF1FB" stroke="#244F83"/><text x="265" y="160" font-size="14" fill="#244F83" text-anchor="middle"><tspan font-weight="bold">값</tspan> ← 매출의 합계</text>
+<path d="M195,205 H335" stroke="#244F83" stroke-width="2.5" marker-end="url(#b)"/>
+<text x="265" y="198" font-size="13" fill="#244F83" text-anchor="middle">필드 배치</text>
+<text x="510" y="30" font-size="14" font-weight="bold" fill="#244F83" text-anchor="middle">피벗 테이블</text>
+<rect x="350" y="40" width="105" height="34" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="402" y="62" font-size="14" font-weight="bold" fill="#222" text-anchor="middle">합계 : 매출</text>
+<rect x="455" y="40" width="70" height="34" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="490" y="62" font-size="14" font-weight="bold" fill="#222" text-anchor="middle">PC</text>
+<rect x="525" y="40" width="70" height="34" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="560" y="62" font-size="14" font-weight="bold" fill="#222" text-anchor="middle">TV</text>
+<rect x="595" y="40" width="80" height="34" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="635" y="62" font-size="14" font-weight="bold" fill="#222" text-anchor="middle">총합계</text>
+<rect x="350" y="74" width="105" height="34" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="402" y="96" font-size="14" font-weight="bold" fill="#222" text-anchor="middle">부산</text>
+<rect x="455" y="74" width="70" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/><text x="490" y="96" font-size="14"  fill="#222" text-anchor="middle">120</text>
+<rect x="525" y="74" width="70" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/><text x="560" y="96" font-size="14"  fill="#222" text-anchor="middle">80</text>
+<rect x="595" y="74" width="80" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/><text x="635" y="96" font-size="14" font-weight="bold" fill="#222" text-anchor="middle">200</text>
+<rect x="350" y="108" width="105" height="34" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="402" y="130" font-size="14" font-weight="bold" fill="#222" text-anchor="middle">서울</text>
+<rect x="455" y="108" width="70" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/><text x="490" y="130" font-size="14"  fill="#222" text-anchor="middle">150</text>
+<rect x="525" y="108" width="70" height="34" fill="#F6E7D7" stroke="#9BAABD" stroke-width="1"/><text x="560" y="130" font-size="14" font-weight="bold" fill="#B77A3E" text-anchor="middle">150</text>
+<rect x="595" y="108" width="80" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/><text x="635" y="130" font-size="14" font-weight="bold" fill="#222" text-anchor="middle">300</text>
+<rect x="350" y="142" width="105" height="34" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1"/><text x="402" y="164" font-size="14" font-weight="bold" fill="#222" text-anchor="middle">총합계</text>
+<rect x="455" y="142" width="70" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/><text x="490" y="164" font-size="14" font-weight="bold" fill="#222" text-anchor="middle">270</text>
+<rect x="525" y="142" width="70" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/><text x="560" y="164" font-size="14" font-weight="bold" fill="#222" text-anchor="middle">230</text>
+<rect x="595" y="142" width="80" height="34" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/><text x="635" y="164" font-size="14" font-weight="bold" fill="#222" text-anchor="middle">500</text>
+<text x="510" y="200" font-size="14" fill="#B77A3E" text-anchor="middle">서울 TV 두 행 100 + 50 → <tspan font-weight="bold">150</tspan>으로 묶여 합산</text>
+</svg>

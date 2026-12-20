@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">같은 26을 세 진법으로, 그리고 'A'와 "A"의 차이</text>
+  <rect x="10" y="44" width="300" height="240" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="160" y="68" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">정수 상수 세 가지 표기</text>
+  <rect x="24" y="88" width="80" height="40" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="64" y="114.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">26</text>
+  <text xml:space="preserve" x="116" y="105" font-size="13" fill="#1F2D3D" text-anchor="start" font-weight="bold">10진수</text>
+  <text xml:space="preserve" x="116" y="123" font-size="13" fill="#5B6B7F" text-anchor="start" font-family="'Consolas','D2Coding',monospace">2×10 + 6 = 26</text>
+  <rect x="24" y="146" width="80" height="40" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="64" y="172.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">032</text>
+  <text xml:space="preserve" x="116" y="163" font-size="13" fill="#1F2D3D" text-anchor="start" font-weight="bold">8진수(0으로 시작)</text>
+  <text xml:space="preserve" x="116" y="181" font-size="13" fill="#5B6B7F" text-anchor="start" font-family="'Consolas','D2Coding',monospace">3×8 + 2 = 26</text>
+  <rect x="24" y="204" width="80" height="40" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text xml:space="preserve" x="64" y="230.12" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0x1A</text>
+  <text xml:space="preserve" x="116" y="221" font-size="13" fill="#1F2D3D" text-anchor="start" font-weight="bold">16진수(0x로 시작)</text>
+  <text xml:space="preserve" x="116" y="239" font-size="13" fill="#5B6B7F" text-anchor="start" font-family="'Consolas','D2Coding',monospace">1×16 + 10 = 26</text>
+  <rect x="322" y="44" width="348" height="240" rx="8" fill="#FFFFFF" stroke="#D5DCE5" stroke-width="1"/>
+  <text xml:space="preserve" x="496" y="68" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">문자 상수와 문자열 상수</text>
+  <text xml:space="preserve" x="340" y="112" font-size="17" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">'A'</text>
+  <rect x="420" y="90" width="64" height="38" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="452" y="114.76" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">65</text>
+  <text xml:space="preserve" x="452" y="146" font-size="13" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">'A'</text>
+  <text xml:space="preserve" x="500" y="114" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold">1Byte</text>
+  <text xml:space="preserve" x="340" y="208" font-size="17" fill="#1F2D3D" text-anchor="start" font-weight="bold" font-family="'Consolas','D2Coding',monospace">"A"</text>
+  <rect x="420" y="186" width="64" height="38" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="452" y="210.76" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">65</text>
+  <rect x="484" y="186" width="64" height="38" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="516" y="210.76" font-size="16" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0</text>
+  <text xml:space="preserve" x="452" y="242" font-size="13" fill="#5B6B7F" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">'A'</text>
+  <text xml:space="preserve" x="516" y="242" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">'\0'</text>
+  <text xml:space="preserve" x="562" y="210" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold">2Byte</text>
+  <text xml:space="preserve" x="496" y="272" font-size="13" fill="#5B6B7F" text-anchor="middle">문자열 끝에는 널 문자가 자동으로 붙는다</text>
+</svg>

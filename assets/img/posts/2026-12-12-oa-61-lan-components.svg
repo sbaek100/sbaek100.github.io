@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 262" width="640" height="262" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="320" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">LAN의 구성요소</text>
+<g transform="translate(110,120) scale(1)"><rect x="-16" y="-24" width="32" height="48" rx="3" fill="#244F83"/><rect x="-11" y="-17" width="22" height="6" rx="1" fill="#ffffff" opacity="0.9"/><circle cx="7" cy="-14" r="1.6" fill="#B77A3E"/><rect x="-11" y="-7" width="22" height="6" rx="1" fill="#ffffff" opacity="0.9"/><circle cx="7" cy="-4" r="1.6" fill="#B77A3E"/><rect x="-11" y="3" width="22" height="6" rx="1" fill="#ffffff" opacity="0.9"/><circle cx="7" cy="6" r="1.6" fill="#B77A3E"/><circle cx="0" cy="16" r="2.4" fill="#EAF1FB"/></g>
+<text x="110" y="162" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">서버</text>
+<text x="110" y="178" font-size="13" fill="#5B6B7F" text-anchor="middle">자원 제공</text>
+<line x1="126" y1="120" x2="290" y2="150" stroke="#5B6B7F" stroke-width="2"/>
+<text x="200" y="116" font-size="13" fill="#5B6B7F" text-anchor="middle">접속 케이블</text>
+<line x1="350" y1="150" x2="430" y2="90" stroke="#5B6B7F" stroke-width="2"/>
+<line x1="350" y1="150" x2="520" y2="90" stroke="#5B6B7F" stroke-width="2"/>
+<line x1="350" y1="150" x2="430" y2="196" stroke="#5B6B7F" stroke-width="2"/>
+<line x1="350" y1="150" x2="520" y2="196" stroke="#5B6B7F" stroke-width="2"/>
+<g transform="translate(320,150) scale(1)"><rect x="-28" y="-17" width="56" height="34" rx="5" fill="#244F83"/><line x1="-23" y1="-6" x2="-10" y2="-6" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/><path d="M-5,-6 L-10,-2.9 L-10,-9.1 Z" fill="#ffffff"/><line x1="-5" y1="6" x2="-18" y2="6" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/><path d="M-23,6 L-18,2.9 L-18,9.1 Z" fill="#ffffff"/><line x1="5" y1="-6" x2="18" y2="-6" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/><path d="M23,-6 L18,-2.9 L18,-9.1 Z" fill="#ffffff"/><line x1="23" y1="6" x2="10" y2="6" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/><path d="M5,6 L10,2.9 L10,9.1 Z" fill="#ffffff"/></g>
+<text x="320" y="186" font-size="13" fill="#5B6B7F" text-anchor="middle">스위치(연결 장비)</text>
+<g transform="translate(430,90) scale(0.78)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<g transform="translate(520,90) scale(0.78)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<g transform="translate(430,196) scale(0.78)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<g transform="translate(520,196) scale(0.78)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="475" y="238" font-size="13" fill="#1f2933" text-anchor="middle" font-weight="bold">클라이언트(워크스테이션)</text>
+<rect x="546" y="120" width="70" height="40" rx="5" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.2"/>
+<text x="581" y="137.68" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">NIC</text>
+<text x="581" y="153.32" font-size="12" fill="#B77A3E" text-anchor="middle">(랜카드)</text>
+<line x1="546" y1="132" x2="532" y2="104" stroke="#B77A3E" stroke-width="1.3"/>
+<rect x="70" y="196" width="140" height="44" rx="5" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="140" y="214.32" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">네트워크 소프트웨어</text>
+<text x="140" y="231.32" font-size="12" fill="#244F83" text-anchor="middle">NOS·통신 프로그램</text>
+</svg>

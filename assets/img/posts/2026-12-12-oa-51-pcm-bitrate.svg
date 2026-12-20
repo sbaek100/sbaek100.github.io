@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 270" width="680" height="270" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">PCM 전송 속도 = 표본화 횟수 × 표본당 비트 수</text>
+<rect x="30" y="72" width="620" height="34" rx="0" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.2"/>
+<line x1="42.92" y1="72" x2="42.92" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="55.83" y1="72" x2="55.83" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="68.75" y1="72" x2="68.75" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="81.67" y1="72" x2="81.67" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="94.58" y1="72" x2="94.58" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="107.5" y1="72" x2="107.5" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="120.42" y1="72" x2="120.42" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="133.33" y1="72" x2="133.33" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="146.25" y1="72" x2="146.25" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="159.17" y1="72" x2="159.17" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="172.08" y1="72" x2="172.08" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="185" y1="72" x2="185" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="197.92" y1="72" x2="197.92" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="210.83" y1="72" x2="210.83" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="223.75" y1="72" x2="223.75" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="236.67" y1="72" x2="236.67" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="249.58" y1="72" x2="249.58" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="262.5" y1="72" x2="262.5" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="275.42" y1="72" x2="275.42" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="288.33" y1="72" x2="288.33" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="301.25" y1="72" x2="301.25" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="314.17" y1="72" x2="314.17" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="327.08" y1="72" x2="327.08" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="340" y1="72" x2="340" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="352.92" y1="72" x2="352.92" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="365.83" y1="72" x2="365.83" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="378.75" y1="72" x2="378.75" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="391.67" y1="72" x2="391.67" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="404.58" y1="72" x2="404.58" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="417.5" y1="72" x2="417.5" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="430.42" y1="72" x2="430.42" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="443.33" y1="72" x2="443.33" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="456.25" y1="72" x2="456.25" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="469.17" y1="72" x2="469.17" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="482.08" y1="72" x2="482.08" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="495" y1="72" x2="495" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="507.92" y1="72" x2="507.92" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="520.83" y1="72" x2="520.83" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="533.75" y1="72" x2="533.75" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="546.67" y1="72" x2="546.67" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="559.58" y1="72" x2="559.58" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="572.5" y1="72" x2="572.5" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="585.42" y1="72" x2="585.42" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="598.33" y1="72" x2="598.33" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="611.25" y1="72" x2="611.25" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="624.17" y1="72" x2="624.17" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<line x1="637.08" y1="72" x2="637.08" y2="106" stroke="#9BAABD" stroke-width="0.8"/>
+<path d="M30,72 L30,66 L650,66 L650,72" fill="none" stroke="#244F83" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="340" y="59" font-size="13" fill="#244F83" text-anchor="middle">1초 동안 표본 8,000개 (4kHz × 2)</text>
+<rect x="30" y="72" width="38.75" height="34" rx="0" fill="#f8efe5" stroke="#B77A3E" stroke-width="1.6"/>
+<path d="M30,106 L40,122" fill="none" stroke="#B77A3E" stroke-width="1" stroke-linejoin="round" stroke-dasharray="3,2"/>
+<path d="M68.75,106 L640,122" fill="none" stroke="#B77A3E" stroke-width="1" stroke-linejoin="round" stroke-dasharray="3,2"/>
+<text x="140" y="138" font-size="12" fill="#B77A3E" text-anchor="middle">표본 1</text>
+<rect x="40" y="146" width="25" height="30" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="52.5" y="165.68" font-size="13" fill="#1f2933" text-anchor="middle">0</text>
+<rect x="65" y="146" width="25" height="30" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="77.5" y="165.68" font-size="13" fill="#1f2933" text-anchor="middle">1</text>
+<rect x="90" y="146" width="25" height="30" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="102.5" y="165.68" font-size="13" fill="#1f2933" text-anchor="middle">1</text>
+<rect x="115" y="146" width="25" height="30" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="127.5" y="165.68" font-size="13" fill="#1f2933" text-anchor="middle">0</text>
+<rect x="140" y="146" width="25" height="30" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="152.5" y="165.68" font-size="13" fill="#1f2933" text-anchor="middle">1</text>
+<rect x="165" y="146" width="25" height="30" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="177.5" y="165.68" font-size="13" fill="#1f2933" text-anchor="middle">0</text>
+<rect x="190" y="146" width="25" height="30" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="202.5" y="165.68" font-size="13" fill="#1f2933" text-anchor="middle">0</text>
+<rect x="215" y="146" width="25" height="30" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="227.5" y="165.68" font-size="13" fill="#1f2933" text-anchor="middle">1</text>
+<text x="345" y="138" font-size="12" fill="#B77A3E" text-anchor="middle">표본 2</text>
+<rect x="245" y="146" width="25" height="30" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="257.5" y="165.68" font-size="13" fill="#1f2933" text-anchor="middle">1</text>
+<rect x="270" y="146" width="25" height="30" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="282.5" y="165.68" font-size="13" fill="#1f2933" text-anchor="middle">0</text>
+<rect x="295" y="146" width="25" height="30" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="307.5" y="165.68" font-size="13" fill="#1f2933" text-anchor="middle">0</text>
+<rect x="320" y="146" width="25" height="30" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="332.5" y="165.68" font-size="13" fill="#1f2933" text-anchor="middle">1</text>
+<rect x="345" y="146" width="25" height="30" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="357.5" y="165.68" font-size="13" fill="#1f2933" text-anchor="middle">0</text>
+<rect x="370" y="146" width="25" height="30" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="382.5" y="165.68" font-size="13" fill="#1f2933" text-anchor="middle">1</text>
+<rect x="395" y="146" width="25" height="30" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="407.5" y="165.68" font-size="13" fill="#1f2933" text-anchor="middle">1</text>
+<rect x="420" y="146" width="25" height="30" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="432.5" y="165.68" font-size="13" fill="#1f2933" text-anchor="middle">0</text>
+<text x="550" y="138" font-size="12" fill="#B77A3E" text-anchor="middle">표본 3</text>
+<rect x="450" y="146" width="25" height="30" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="462.5" y="165.68" font-size="13" fill="#1f2933" text-anchor="middle">1</text>
+<rect x="475" y="146" width="25" height="30" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="487.5" y="165.68" font-size="13" fill="#1f2933" text-anchor="middle">1</text>
+<rect x="500" y="146" width="25" height="30" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="512.5" y="165.68" font-size="13" fill="#1f2933" text-anchor="middle">0</text>
+<rect x="525" y="146" width="25" height="30" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="537.5" y="165.68" font-size="13" fill="#1f2933" text-anchor="middle">0</text>
+<rect x="550" y="146" width="25" height="30" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="562.5" y="165.68" font-size="13" fill="#1f2933" text-anchor="middle">0</text>
+<rect x="575" y="146" width="25" height="30" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="587.5" y="165.68" font-size="13" fill="#1f2933" text-anchor="middle">1</text>
+<rect x="600" y="146" width="25" height="30" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="612.5" y="165.68" font-size="13" fill="#1f2933" text-anchor="middle">0</text>
+<rect x="625" y="146" width="25" height="30" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="637.5" y="165.68" font-size="13" fill="#1f2933" text-anchor="middle">1</text>
+<path d="M40,178 L40,184 L240,184 L240,178" fill="none" stroke="#244F83" stroke-width="1.3" stroke-linejoin="round"/>
+<text x="140" y="201" font-size="13" fill="#244F83" text-anchor="middle">8비트</text>
+<rect x="120" y="224" width="440" height="36" rx="6" fill="#244F83"/>
+<text x="340" y="247.4" font-size="15" fill="#ffffff" text-anchor="middle">8,000회/초 × 8비트 = 64,000bps (64kbps)</text>
+</svg>

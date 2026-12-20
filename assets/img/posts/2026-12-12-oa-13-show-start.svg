@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 300" width="690" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="345" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">F5는 첫 슬라이드부터, Shift+F5는 지금 보고 있는 슬라이드부터</text>
+  <rect x="40" y="60" width="86" height="54" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+  <text xml:space="preserve" x="83" y="92" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">1</text>
+  <rect x="144" y="60" width="86" height="54" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+  <text xml:space="preserve" x="187" y="92" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">2</text>
+  <rect x="248" y="60" width="86" height="54" rx="3" fill="#FDECEC" stroke="#e03131" stroke-width="2"/>
+  <text xml:space="preserve" x="291" y="92" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold">3</text>
+  <rect x="352" y="60" width="86" height="54" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+  <text xml:space="preserve" x="395" y="92" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">4</text>
+  <rect x="456" y="60" width="86" height="54" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+  <text xml:space="preserve" x="499" y="92" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">5</text>
+  <rect x="560" y="60" width="86" height="54" rx="3" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+  <text xml:space="preserve" x="603" y="92" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">6</text>
+  <text xml:space="preserve" x="291" y="132" font-size="11" fill="#e03131" text-anchor="middle">현재 편집 중</text>
+  <text xml:space="preserve" x="83" y="52" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">▼ F5</text>
+  <text xml:space="preserve" x="291" y="52" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">▼ Shift + F5</text>
+  <rect x="20" y="152" width="650" height="136" rx="6" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.4"/>
+  <text xml:space="preserve" x="345" y="174" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">쇼 진행 중 키</text>
+  <text xml:space="preserve" x="40" y="200" font-size="12" fill="#1F2D3D" text-anchor="start" font-weight="bold">다음</text>
+  <text xml:space="preserve" x="120" y="200" font-size="12" fill="#1F2D3D" text-anchor="start">Enter · Space · N · → · ↓ · 클릭</text>
+  <text xml:space="preserve" x="360" y="200" font-size="12" fill="#1F2D3D" text-anchor="start" font-weight="bold">이전</text>
+  <text xml:space="preserve" x="440" y="200" font-size="12" fill="#1F2D3D" text-anchor="start">Backspace · P · ← · ↑</text>
+  <text xml:space="preserve" x="40" y="230" font-size="12" fill="#1F2D3D" text-anchor="start" font-weight="bold">이동</text>
+  <text xml:space="preserve" x="120" y="230" font-size="12" fill="#1F2D3D" text-anchor="start">번호 + Enter (5 Enter → 5번)</text>
+  <text xml:space="preserve" x="360" y="230" font-size="12" fill="#1F2D3D" text-anchor="start" font-weight="bold">처음/끝</text>
+  <text xml:space="preserve" x="440" y="230" font-size="12" fill="#1F2D3D" text-anchor="start">Home / End</text>
+  <text xml:space="preserve" x="40" y="260" font-size="12" fill="#1F2D3D" text-anchor="start" font-weight="bold">검게 / 희게</text>
+  <text xml:space="preserve" x="120" y="260" font-size="12" fill="#1F2D3D" text-anchor="start">B 또는 . / W 또는 ,</text>
+  <text xml:space="preserve" x="360" y="260" font-size="12" fill="#e03131" text-anchor="start" font-weight="bold">끝내기</text>
+  <text xml:space="preserve" x="440" y="260" font-size="12" fill="#1F2D3D" text-anchor="start">Esc</text>
+</svg>

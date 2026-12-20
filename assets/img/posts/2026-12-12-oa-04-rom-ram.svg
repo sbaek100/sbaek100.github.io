@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 300" width="690" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="345" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">주기억장치의 분류: ROM(비휘발성)과 RAM(휘발성)</text>
+  <rect x="285" y="50" width="120" height="40" rx="6" fill="#244F83" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="345" y="75.04" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="bold">주기억장치</text>
+  <rect x="110" y="120" width="140" height="50" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="180" y="140.04" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">ROM</text>
+  <text xml:space="preserve" x="180" y="160.04" font-size="11" fill="#5B6B7F" text-anchor="middle">읽기 위주·비휘발성</text>
+  <rect x="440" y="120" width="140" height="50" rx="6" fill="#FFF4E6" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="510" y="140.04" font-size="15" fill="#B77A3E" text-anchor="middle" font-weight="bold">RAM</text>
+  <text xml:space="preserve" x="510" y="160.04" font-size="11" fill="#5B6B7F" text-anchor="middle">읽기·쓰기·휘발성</text>
+  <line x1="320" y1="92" x2="180" y2="118" stroke="#9BAABD" stroke-width="1.4"/>
+  <line x1="370" y1="92" x2="510" y2="118" stroke="#9BAABD" stroke-width="1.4"/>
+  <rect x="6" y="196" width="82" height="64" rx="4" fill="#ffffff" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="47" y="216.04" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">Mask ROM</text>
+  <text xml:space="preserve" x="47" y="233.04" font-size="10" fill="#1F2D3D" text-anchor="middle">제조 때 기록</text>
+  <text xml:space="preserve" x="47" y="250.04" font-size="10" fill="#1F2D3D" text-anchor="middle">수정 불가</text>
+  <line x1="180" y1="172" x2="47" y2="194" stroke="#9BAABD" stroke-width="1.2"/>
+  <rect x="92" y="196" width="82" height="64" rx="4" fill="#ffffff" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="133" y="216.04" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">PROM</text>
+  <text xml:space="preserve" x="133" y="233.04" font-size="10" fill="#1F2D3D" text-anchor="middle">한 번만</text>
+  <text xml:space="preserve" x="133" y="250.04" font-size="10" fill="#1F2D3D" text-anchor="middle">기록 가능</text>
+  <line x1="180" y1="172" x2="133" y2="194" stroke="#9BAABD" stroke-width="1.2"/>
+  <rect x="178" y="196" width="82" height="64" rx="4" fill="#ffffff" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="219" y="216.04" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">EPROM</text>
+  <text xml:space="preserve" x="219" y="233.04" font-size="10" fill="#1F2D3D" text-anchor="middle">자외선으로</text>
+  <text xml:space="preserve" x="219" y="250.04" font-size="10" fill="#1F2D3D" text-anchor="middle">지움</text>
+  <line x1="180" y1="172" x2="219" y2="194" stroke="#9BAABD" stroke-width="1.2"/>
+  <rect x="264" y="196" width="82" height="64" rx="4" fill="#ffffff" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="305" y="216.04" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">EEPROM</text>
+  <text xml:space="preserve" x="305" y="233.04" font-size="10" fill="#1F2D3D" text-anchor="middle">전기로 지움</text>
+  <text xml:space="preserve" x="305" y="250.04" font-size="10" fill="#1F2D3D" text-anchor="middle">→ 플래시</text>
+  <line x1="180" y1="172" x2="305" y2="194" stroke="#9BAABD" stroke-width="1.2"/>
+  <rect x="366" y="196" width="154" height="64" rx="4" fill="#ffffff" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="443" y="217.04" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">SRAM</text>
+  <text xml:space="preserve" x="443" y="233.04" font-size="10" fill="#1F2D3D" text-anchor="middle">재충전 불필요·빠름</text>
+  <text xml:space="preserve" x="443" y="249.04" font-size="10" fill="#e03131" text-anchor="middle" font-weight="bold">캐시 메모리</text>
+  <line x1="510" y1="172" x2="443" y2="194" stroke="#9BAABD" stroke-width="1.2"/>
+  <rect x="528" y="196" width="154" height="64" rx="4" fill="#ffffff" stroke="#B77A3E" stroke-width="1.4"/>
+  <text xml:space="preserve" x="605" y="217.04" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">DRAM</text>
+  <text xml:space="preserve" x="605" y="233.04" font-size="10" fill="#1F2D3D" text-anchor="middle">재충전 필요·싸고 집적도 높음</text>
+  <text xml:space="preserve" x="605" y="249.04" font-size="10" fill="#e03131" text-anchor="middle" font-weight="bold">일반 주기억장치</text>
+  <line x1="510" y1="172" x2="605" y2="194" stroke="#9BAABD" stroke-width="1.2"/>
+  <text xml:space="preserve" x="175" y="284" font-size="11" fill="#5B6B7F" text-anchor="middle">BIOS·부팅 프로그램·펌웨어 저장</text>
+  <text xml:space="preserve" x="520" y="284" font-size="11" fill="#5B6B7F" text-anchor="middle">실행 중인 프로그램과 데이터 저장</text>
+</svg>

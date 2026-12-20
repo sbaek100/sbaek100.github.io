@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 236" width="660" height="236" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="330.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">return a + b, a - b는 튜플 하나를 돌려준다</text>
+  <rect x="20" y="60" width="150" height="36" rx="6" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="95.0" y="83.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">calc(7, 3)</text>
+  <line x1="172" y1="78" x2="214" y2="78" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <text xml:space="preserve" x="220" y="70" font-size="13" fill="#5B6B7F" text-anchor="start" font-family="'Consolas','D2Coding',monospace">return 7 + 3, 7 - 3</text>
+  <rect x="220" y="80" width="110" height="34" rx="8" fill="#FFF3D6" stroke="#C9A227" stroke-width="1.5"/>
+  <text xml:space="preserve" x="275" y="103" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">(10, 4)</text>
+  <path d="M330,97 C380,97 380,70 420,70" fill="none" stroke="#B77A3E" stroke-width="1.8" stroke-linecap="round" marker-end="url(#ao)"/>
+  <text xml:space="preserve" x="430" y="75" font-size="13" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">r = calc(7, 3) → r = (10, 4)</text>
+  <text xml:space="preserve" x="430" y="93" font-size="12" fill="#5B6B7F" text-anchor="start">tuple 하나로 받음</text>
+  <path d="M330,105 C380,105 380,130 420,130" fill="none" stroke="#B77A3E" stroke-width="1.8" stroke-linecap="round" marker-end="url(#ao)"/>
+  <text xml:space="preserve" x="430" y="135" font-size="13" fill="#1F2D3D" text-anchor="start" font-family="'Consolas','D2Coding',monospace">p, m = calc(7, 3) → 10, 4</text>
+  <text xml:space="preserve" x="430" y="153" font-size="12" fill="#5B6B7F" text-anchor="start">언패킹으로 나눠 받음</text>
+  <line x1="20" y1="176" x2="640" y2="176" stroke="#9BAABD" stroke-width="1" stroke-dasharray="4 3"/>
+  <rect x="20" y="190" width="150" height="34" rx="6" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text xml:space="preserve" x="95.0" y="212.4" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">noret()</text>
+  <line x1="172" y1="207" x2="214" y2="207" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ad)"/>
+  <text xml:space="preserve" x="222" y="212" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold">return이 없음 → None</text>
+</svg>

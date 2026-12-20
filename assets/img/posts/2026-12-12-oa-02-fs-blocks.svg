@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 140" width="640" height="140" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker></defs>
+<text x="320.0" y="24" font-size="16" fill="#244F83" text-anchor="middle" font-weight="bold">디스크 위 UNIX 파일 시스템의 블록 구성</text>
+<rect x="30" y="42" width="130" height="56" fill="#E3E7EC" stroke="#244F83" stroke-width="1.2"/>
+<text x="95.0" y="66.25" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">부트 블록</text>
+<text x="95.0" y="83.55" font-size="13" fill="#5B6B7F" text-anchor="middle">Boot Block</text>
+<rect x="160" y="42" width="130" height="56" fill="#D6E4F5" stroke="#244F83" stroke-width="1.2"/>
+<text x="225.0" y="66.25" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">슈퍼 블록</text>
+<text x="225.0" y="83.55" font-size="13" fill="#5B6B7F" text-anchor="middle">Super Block</text>
+<rect x="290" y="42" width="160" height="56" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text x="370.0" y="66.25" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">i-node 블록</text>
+<text x="370.0" y="83.55" font-size="13" fill="#5B6B7F" text-anchor="middle">i-node Blocks</text>
+<rect x="450" y="42" width="160" height="56" fill="#F4F6F8" stroke="#244F83" stroke-width="1.2"/>
+<text x="530.0" y="66.25" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">데이터 블록</text>
+<text x="530.0" y="83.55" font-size="13" fill="#5B6B7F" text-anchor="middle">Data Blocks</text>
+<line x1="40" y1="118" x2="600" y2="118" stroke="#5B6B7F" stroke-width="1.5" marker-end="url(#ah)"/>
+<text x="320" y="134" font-size="13" fill="#5B6B7F" text-anchor="middle">디스크 앞쪽부터 차례로</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+  </defs>
+  <text x="320" y="26" text-anchor="middle" font-size="17" font-weight="bold" fill="#244F83">기억 장소 할당 세 가지가 놓이는 곳</text>
+
+  <!-- stack -->
+  <rect x="40" y="50" width="200" height="96" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text x="140" y="70" text-anchor="middle" font-size="14" font-weight="bold" fill="#244F83">스택</text>
+  <rect x="58" y="80" width="164" height="26" fill="#ffffff" stroke="#9BAABD"/>
+  <rect x="58" y="110" width="164" height="26" fill="#ffffff" stroke="#9BAABD"/>
+  <g font-family="Consolas,'Courier New',monospace" font-size="13" text-anchor="middle" fill="#1f2d3d">
+    <text x="140" y="98">main()</text>
+    <text x="140" y="128">count(): a</text>
+  </g>
+  <!-- free -->
+  <rect x="40" y="146" width="200" height="60" fill="#ffffff" stroke="#9BAABD" stroke-dasharray="4 3"/>
+  <line x1="90" y1="150" x2="90" y2="172" stroke="#5B6B7F" stroke-width="1.5" marker-end="url(#a)"/>
+  <line x1="190" y1="202" x2="190" y2="180" stroke="#5B6B7F" stroke-width="1.5" marker-end="url(#a)"/>
+  <text x="140" y="196" text-anchor="middle" font-size="13" fill="#9BAABD">빈 공간</text>
+  <!-- heap -->
+  <rect x="40" y="206" width="200" height="66" fill="#FFF6EC" stroke="#B77A3E" stroke-width="1.5"/>
+  <text x="140" y="226" text-anchor="middle" font-size="14" font-weight="bold" fill="#B77A3E">힙</text>
+  <rect x="58" y="236" width="164" height="26" fill="#ffffff" stroke="#B77A3E"/>
+  <text x="140" y="254" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#1f2d3d">malloc(100)</text>
+  <!-- static -->
+  <rect x="40" y="272" width="200" height="66" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text x="140" y="292" text-anchor="middle" font-size="14" font-weight="bold" fill="#5B6B7F">정적 영역</text>
+  <rect x="58" y="302" width="164" height="26" fill="#ffffff" stroke="#9BAABD"/>
+  <text x="140" y="320" text-anchor="middle" font-family="Consolas,'Courier New',monospace" font-size="13" fill="#1f2d3d">전역 변수, static s</text>
+
+  <g font-size="13">
+    <text x="265" y="80" font-weight="bold" fill="#244F83">스택 기반 할당</text>
+    <text x="265" y="100" fill="#1f2d3d">함수에 들어갈 때 생기고 나올 때 자동 해제</text>
+    <text x="265" y="120" fill="#1f2d3d">지역 변수·매개변수, 후입선출 → 재귀 가능</text>
+
+    <text x="265" y="228" font-weight="bold" fill="#B77A3E">힙 기반 할당</text>
+    <text x="265" y="248" fill="#1f2d3d">프로그래머가 요청할 때 원하는 크기만큼</text>
+    <text x="265" y="268" fill="#1f2d3d">free·delete 또는 쓰레기 수집으로 반환</text>
+
+    <text x="265" y="294" font-weight="bold" fill="#5B6B7F">정적 할당</text>
+    <text x="265" y="314" fill="#1f2d3d">실행 전에 한 번 잡고 프로그램이 끝날 때 해제</text>
+    <text x="265" y="334" fill="#1f2d3d">주소 고정, 재귀 호출 지원 못 함</text>
+  </g>
+</svg>

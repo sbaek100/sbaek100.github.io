@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 270" width="680" height="270" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ad" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="agr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2F7D4F"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="dia" viewBox="0 0 16 10" refX="15" refY="5" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="13" orient="auto"><path d="M1,5 L8,1 L15,5 L8,9 z" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.3"/></marker>
+    <marker id="vee" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M1,1 L9,5 L1,9" fill="none" stroke="#5B6B7F" stroke-width="1.5"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340.0" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">INSERT ... SELECT — 검색 결과를 한꺼번에 삽입</text>
+  <text xml:space="preserve" x="340" y="52" font-size="11" fill="#244F83" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">INSERT INTO CS_BACKUP (sno, name) SELECT sno, name FROM STUDENT WHERE dept = 'CS';</text>
+  <text xml:space="preserve" x="20" y="76" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">STUDENT</text>
+  <rect x="20" y="84" width="56" height="28" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="48.0" y="102.32" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">sno</text>
+  <rect x="76" y="84" width="60" height="28" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="106.0" y="102.32" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">name</text>
+  <rect x="136" y="84" width="50" height="28" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="161.0" y="102.32" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">year</text>
+  <rect x="186" y="84" width="56" height="28" rx="0" fill="#244F83" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="214.0" y="102.32" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">dept</text>
+  <rect x="20" y="112" width="56" height="28" rx="0" fill="#FCE8D8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="48.0" y="130.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">101</text>
+  <rect x="76" y="112" width="60" height="28" rx="0" fill="#FCE8D8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="106.0" y="130.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">Kim</text>
+  <rect x="136" y="112" width="50" height="28" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="161.0" y="130.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">1</text>
+  <rect x="186" y="112" width="56" height="28" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="214.0" y="130.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">CS</text>
+  <rect x="20" y="140" width="56" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="48.0" y="158.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">102</text>
+  <rect x="76" y="140" width="60" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="106.0" y="158.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">Lee</text>
+  <rect x="136" y="140" width="50" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="161.0" y="158.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">2</text>
+  <rect x="186" y="140" width="56" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="214.0" y="158.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">EE</text>
+  <rect x="20" y="168" width="56" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="48.0" y="186.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">103</text>
+  <rect x="76" y="168" width="60" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="106.0" y="186.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">Park</text>
+  <rect x="136" y="168" width="50" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="161.0" y="186.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">3</text>
+  <rect x="186" y="168" width="56" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="214.0" y="186.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">ME</text>
+  <rect x="20" y="196" width="56" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="48.0" y="214.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">104</text>
+  <rect x="76" y="196" width="60" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="106.0" y="214.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">Choi</text>
+  <rect x="136" y="196" width="50" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="161.0" y="214.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">1</text>
+  <rect x="186" y="196" width="56" height="28" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="214.0" y="214.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">NULL</text>
+  <rect x="20" y="224" width="56" height="28" rx="0" fill="#FCE8D8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="48.0" y="242.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">105</text>
+  <rect x="76" y="224" width="60" height="28" rx="0" fill="#FCE8D8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="106.0" y="242.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">Jung</text>
+  <rect x="136" y="224" width="50" height="28" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="161.0" y="242.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">2</text>
+  <rect x="186" y="224" width="56" height="28" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="214.0" y="242.32" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">CS</text>
+  <line x1="250" y1="126" x2="420" y2="124" stroke="#B77A3E" stroke-width="1.8" marker-end="url(#ao)"/>
+  <line x1="250" y1="238" x2="420" y2="152" stroke="#B77A3E" stroke-width="1.8" marker-end="url(#ao)"/>
+  <text xml:space="preserve" x="330" y="150" font-size="12" fill="#B77A3E" text-anchor="middle">CS 행의</text>
+  <text xml:space="preserve" x="330" y="166" font-size="12" fill="#B77A3E" text-anchor="middle">sno, name만</text>
+  <text xml:space="preserve" x="430" y="76" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">CS_BACKUP</text>
+  <rect x="430" y="84" width="70" height="28" rx="0" fill="#B77A3E" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="465.0" y="102.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">sno</text>
+  <rect x="500" y="84" width="80" height="28" rx="0" fill="#B77A3E" stroke="#ffffff" stroke-width="1"/>
+  <text xml:space="preserve" x="540.0" y="102.68" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">name</text>
+  <rect x="430" y="112" width="70" height="28" rx="0" fill="#FCE8D8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="465.0" y="130.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">101</text>
+  <rect x="500" y="112" width="80" height="28" rx="0" fill="#FCE8D8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="540.0" y="130.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">Kim</text>
+  <rect x="430" y="140" width="70" height="28" rx="0" fill="#FCE8D8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="465.0" y="158.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">105</text>
+  <rect x="500" y="140" width="80" height="28" rx="0" fill="#FCE8D8" stroke="#9BAABD" stroke-width="1"/>
+  <text xml:space="preserve" x="540.0" y="158.68" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">Jung</text>
+  <text xml:space="preserve" x="505" y="194" font-size="13" fill="#2F7D4F" text-anchor="middle" font-weight="bold">여러 행을 한 번에 삽입</text>
+</svg>

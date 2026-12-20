@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 150" width="700" height="150" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker></defs>
+<rect x="20" y="30" width="140" height="56" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2" rx="4"/>
+<text x="90.0" y="54.25" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">마스터 색인</text>
+<text x="90.0" y="71.2" font-size="12" fill="#5B6B7F" text-anchor="middle">Master index</text>
+<text x="90" y="112" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">어느 실린더 그룹?</text>
+<line x1="160" y1="58" x2="190" y2="58" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="192" y="30" width="140" height="56" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2" rx="4"/>
+<text x="262.0" y="54.25" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">실린더 색인</text>
+<text x="262.0" y="71.2" font-size="12" fill="#5B6B7F" text-anchor="middle">Cylinder index</text>
+<text x="262" y="112" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">어느 실린더?</text>
+<line x1="332" y1="58" x2="362" y2="58" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="364" y="30" width="140" height="56" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2" rx="4"/>
+<text x="434.0" y="54.25" font-size="15" fill="#222" text-anchor="middle" font-weight="bold">트랙 색인</text>
+<text x="434.0" y="71.2" font-size="12" fill="#5B6B7F" text-anchor="middle">Track index</text>
+<text x="434" y="112" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">어느 트랙?</text>
+<line x1="504" y1="58" x2="534" y2="58" stroke="#5B6B7F" stroke-width="1.8" marker-end="url(#ah)"/>
+<rect x="536" y="30" width="140" height="56" fill="#244F83" stroke="#244F83" stroke-width="1.2" rx="4"/>
+<text x="606.0" y="54.25" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">기본 영역</text>
+<text x="606.0" y="71.2" font-size="12" fill="#fff" text-anchor="middle">Prime area</text>
+<text x="606" y="112" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">레코드</text>
+<text x="350" y="140" font-size="13" fill="#5B6B7F" text-anchor="middle">큰 단위에서 작은 단위로 내려가며 찾음</text>
+</svg>

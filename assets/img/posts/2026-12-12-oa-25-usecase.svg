@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 310" width="680" height="310" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">유스케이스 다이어그램: 주문 관리 시스템</text>
+  <rect x="200" y="52" width="280" height="220" rx="0" fill="#FFFFFF" stroke="#1F2D3D" stroke-width="1.8"/>
+  <text xml:space="preserve" x="340" y="76" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">주문 관리 시스템</text>
+  <ellipse cx="340" cy="122" rx="80" ry="22" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+  <text xml:space="preserve" x="340" y="127" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">메뉴 제공</text>
+  <ellipse cx="340" cy="182" rx="80" ry="22" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+  <text xml:space="preserve" x="340" y="187" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">주문</text>
+  <ellipse cx="340" cy="242" rx="80" ry="22" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+  <text xml:space="preserve" x="340" y="247" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">음식 계산</text>
+  <circle cx="80" cy="149" r="9" fill="#FFFFFF" stroke="#1F2D3D" stroke-width="1.8"/>
+  <path d="M80,158 V180 M64,166 H96 M80,180 L67,198 M80,180 L93,198" fill="none" stroke="#1F2D3D" stroke-width="1.8"/>
+  <circle cx="600" cy="149" r="9" fill="#FFFFFF" stroke="#1F2D3D" stroke-width="1.8"/>
+  <path d="M600,158 V180 M584,166 H616 M600,180 L587,198 M600,180 L613,198" fill="none" stroke="#1F2D3D" stroke-width="1.8"/>
+  <text xml:space="preserve" x="80" y="222" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">고객</text>
+  <text xml:space="preserve" x="80" y="240" font-size="13" fill="#5B6B7F" text-anchor="middle">(주 액터)</text>
+  <text xml:space="preserve" x="600" y="222" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">점원</text>
+  <text xml:space="preserve" x="600" y="240" font-size="13" fill="#5B6B7F" text-anchor="middle">(보조 액터)</text>
+  <line x1="98" y1="176" x2="260" y2="182" stroke="#1F2D3D" stroke-width="1.4"/>
+  <line x1="420" y1="182" x2="582" y2="176" stroke="#1F2D3D" stroke-width="1.4"/>
+  <text xml:space="preserve" x="340" y="292" font-size="13" fill="#5B6B7F" text-anchor="middle">사각형 = 시스템 경계, 타원 = 유스케이스(기능), 사람 = 액터, 실선 = 관계</text>
+</svg>

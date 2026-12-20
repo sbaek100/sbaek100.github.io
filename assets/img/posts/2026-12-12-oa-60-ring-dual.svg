@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 268" width="680" height="268" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">링형: 단일 링은 한 구간 고장에 약하고, 이중 링은 우회한다</text>
+<rect x="10" y="44" width="320" height="214" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="170" y="66" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">단일 링</text>
+<line x1="170" y1="86" x2="230.87" y2="130.22" stroke="#244F83" stroke-width="2.6"/>
+<line x1="230.87" y1="130.22" x2="207.62" y2="201.78" stroke="#244F83" stroke-width="2.6" stroke-dasharray="4,3"/>
+<line x1="207.62" y1="201.78" x2="132.38" y2="201.78" stroke="#244F83" stroke-width="2.6"/>
+<line x1="132.38" y1="201.78" x2="109.13" y2="130.22" stroke="#244F83" stroke-width="2.6"/>
+<line x1="109.13" y1="130.22" x2="170" y2="86" stroke="#244F83" stroke-width="2.6"/>
+<line x1="210.24" y1="157" x2="228.24" y2="175" stroke="#e03131" stroke-width="3"/>
+<line x1="210.24" y1="175" x2="228.24" y2="157" stroke="#e03131" stroke-width="3"/>
+<g transform="translate(170,86) scale(0.5)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<g transform="translate(230.87,130.22) scale(0.5)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<g transform="translate(207.62,201.78) scale(0.5)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<g transform="translate(132.38,201.78) scale(0.5)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<g transform="translate(109.13,130.22) scale(0.5)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="170" y="240" font-size="12" fill="#e03131" text-anchor="middle">한 구간이 끊기면 전체 네트워크 손상</text>
+<rect x="340" y="44" width="330" height="214" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="505" y="66" font-size="14" fill="#2f7d4f" text-anchor="middle" font-weight="bold">이중 링 (FDDI)</text>
+<line x1="505" y1="70" x2="573.48" y2="119.75" stroke="#244F83" stroke-width="2.4"/>
+<line x1="505" y1="100" x2="544.94" y2="129.02" stroke="#B77A3E" stroke-width="2.4"/>
+<line x1="573.48" y1="119.75" x2="547.32" y2="200.25" stroke="#244F83" stroke-width="2.4" stroke-dasharray="4,3"/>
+<line x1="544.94" y1="129.02" x2="529.69" y2="175.98" stroke="#B77A3E" stroke-width="2.4" stroke-dasharray="4,3"/>
+<line x1="547.32" y1="200.25" x2="462.68" y2="200.25" stroke="#244F83" stroke-width="2.4"/>
+<line x1="529.69" y1="175.98" x2="480.31" y2="175.98" stroke="#B77A3E" stroke-width="2.4"/>
+<line x1="462.68" y1="200.25" x2="436.52" y2="119.75" stroke="#244F83" stroke-width="2.4"/>
+<line x1="480.31" y1="175.98" x2="465.06" y2="129.02" stroke="#B77A3E" stroke-width="2.4"/>
+<line x1="436.52" y1="119.75" x2="505" y2="70" stroke="#244F83" stroke-width="2.4"/>
+<line x1="465.06" y1="129.02" x2="505" y2="100" stroke="#B77A3E" stroke-width="2.4"/>
+<line x1="539.86" y1="147.25" x2="557.86" y2="165.25" stroke="#e03131" stroke-width="3"/>
+<line x1="539.86" y1="165.25" x2="557.86" y2="147.25" stroke="#e03131" stroke-width="3"/>
+<g transform="translate(505,85) scale(0.42)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<g transform="translate(559.21,124.39) scale(0.42)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<g transform="translate(538.5,188.11) scale(0.42)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<g transform="translate(471.5,188.11) scale(0.42)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<g transform="translate(450.79,124.39) scale(0.42)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<line x1="573.48" y1="119.75" x2="544.94" y2="129.02" stroke="#ffffff" stroke-width="7"/>
+<line x1="573.48" y1="119.75" x2="544.94" y2="129.02" stroke="#2f7d4f" stroke-width="4"/>
+<line x1="547.32" y1="200.25" x2="529.69" y2="175.98" stroke="#ffffff" stroke-width="7"/>
+<line x1="547.32" y1="200.25" x2="529.69" y2="175.98" stroke="#2f7d4f" stroke-width="4"/>
+<text x="352" y="92" font-size="11" fill="#244F83" text-anchor="start">— 바깥 링</text>
+<text x="352" y="108" font-size="11" fill="#B77A3E" text-anchor="start">— 안쪽 링</text>
+<text x="505" y="232" font-size="12" fill="#2f7d4f" text-anchor="middle">끊긴 양쪽 노드에서 두 링을 이어(초록) </text>
+<text x="505" y="250" font-size="12" fill="#2f7d4f" text-anchor="middle" font-weight="bold">반대 방향 우회로로 통신 계속</text>
+</svg>

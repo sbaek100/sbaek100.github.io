@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 512" width="700" height="512" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker><marker id="ahr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker></defs>
+<text x="20" y="26" font-size="17" fill="#244F83" text-anchor="start" font-weight="bold">VSAM 파일 구조</text>
+<rect x="270" y="14" width="160" height="48" fill="#244F83" stroke="#244F83" stroke-width="1.2" rx="4"/>
+<text x="350" y="34" font-size="14" fill="#fff" text-anchor="middle" font-weight="bold">인덱스 세트</text>
+<text x="350" y="53" font-size="13" fill="#fff" text-anchor="middle">90 | 170</text>
+<line x1="300" y1="62" x2="200" y2="94" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ah)"/>
+<line x1="400" y1="62" x2="500" y2="94" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="95" y="96" width="170" height="44" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4" rx="4"/>
+<text x="180" y="114" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">순차 세트</text>
+<text x="180" y="132" font-size="13" fill="#222" text-anchor="middle">30 | 50 | 90</text>
+<line x1="180" y1="140" x2="180" y2="166" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="15" y="168" width="330" height="162" fill="#FAFBFC" stroke="#244F83" stroke-width="1.4" rx="6"/>
+<text x="180" y="188" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">제어 영역(Control Area) 1</text>
+<rect x="27" y="198" width="72" height="122" fill="#fff" stroke="#9BAABD" stroke-width="1.1" rx="3"/>
+<text x="63" y="214" font-size="12" fill="#5B6B7F" text-anchor="middle" font-weight="bold">CI 1</text>
+<rect x="33" y="220" width="60" height="22" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1" rx="0"/>
+<text x="63" y="236" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">10</text>
+<rect x="33" y="244" width="60" height="22" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1" rx="0"/>
+<text x="63" y="260" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">20</text>
+<rect x="33" y="268" width="60" height="22" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1" rx="0"/>
+<text x="63" y="284" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">30</text>
+<rect x="33" y="292" width="60" height="22" fill="#fff" stroke="#9BAABD" stroke-width="1" rx="0" stroke-dasharray="3 2"/>
+<text x="63" y="308" font-size="11" fill="#7A8594" text-anchor="middle">빈 공간</text>
+<rect x="105" y="198" width="72" height="122" fill="#fff" stroke="#9BAABD" stroke-width="1.1" rx="3"/>
+<text x="141" y="214" font-size="12" fill="#5B6B7F" text-anchor="middle" font-weight="bold">CI 2</text>
+<rect x="111" y="220" width="60" height="22" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1" rx="0"/>
+<text x="141" y="236" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">40</text>
+<rect x="111" y="244" width="60" height="22" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1" rx="0"/>
+<text x="141" y="260" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">50</text>
+<rect x="111" y="268" width="60" height="22" fill="#fff" stroke="#9BAABD" stroke-width="1" rx="0" stroke-dasharray="3 2"/>
+<text x="141" y="284" font-size="11" fill="#7A8594" text-anchor="middle">빈 공간</text>
+<rect x="111" y="292" width="60" height="22" fill="#fff" stroke="#9BAABD" stroke-width="1" rx="0" stroke-dasharray="3 2"/>
+<text x="141" y="308" font-size="11" fill="#7A8594" text-anchor="middle">빈 공간</text>
+<rect x="183" y="198" width="72" height="122" fill="#fff" stroke="#e03131" stroke-width="2" rx="3"/>
+<text x="219" y="214" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">CI 3</text>
+<rect x="189" y="220" width="60" height="22" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1" rx="0"/>
+<text x="219" y="236" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">60</text>
+<rect x="189" y="244" width="60" height="22" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1" rx="0"/>
+<text x="219" y="260" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">70</text>
+<rect x="189" y="268" width="60" height="22" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1" rx="0"/>
+<text x="219" y="284" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">80</text>
+<rect x="189" y="292" width="60" height="22" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1" rx="0"/>
+<text x="219" y="308" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">90</text>
+<rect x="261" y="198" width="72" height="122" fill="#fff" stroke="#9BAABD" stroke-width="1.1" rx="3"/>
+<text x="297" y="214" font-size="12" fill="#5B6B7F" text-anchor="middle" font-weight="bold">CI 4</text>
+<rect x="267" y="220" width="60" height="22" fill="#fff" stroke="#9BAABD" stroke-width="1" rx="0" stroke-dasharray="3 2"/>
+<text x="297" y="236" font-size="11" fill="#7A8594" text-anchor="middle">빈 공간</text>
+<rect x="267" y="244" width="60" height="22" fill="#fff" stroke="#9BAABD" stroke-width="1" rx="0" stroke-dasharray="3 2"/>
+<text x="297" y="260" font-size="11" fill="#7A8594" text-anchor="middle">빈 공간</text>
+<rect x="267" y="268" width="60" height="22" fill="#fff" stroke="#9BAABD" stroke-width="1" rx="0" stroke-dasharray="3 2"/>
+<text x="297" y="284" font-size="11" fill="#7A8594" text-anchor="middle">빈 공간</text>
+<rect x="267" y="292" width="60" height="22" fill="#fff" stroke="#9BAABD" stroke-width="1" rx="0" stroke-dasharray="3 2"/>
+<text x="297" y="308" font-size="11" fill="#7A8594" text-anchor="middle">빈 공간</text>
+<rect x="435" y="96" width="170" height="44" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4" rx="4"/>
+<text x="520" y="114" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">순차 세트</text>
+<text x="520" y="132" font-size="13" fill="#222" text-anchor="middle">120 | 150 | 170</text>
+<line x1="520" y1="140" x2="520" y2="166" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="355" y="168" width="330" height="162" fill="#FAFBFC" stroke="#244F83" stroke-width="1.4" rx="6"/>
+<text x="520" y="188" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">제어 영역(Control Area) 2</text>
+<rect x="367" y="198" width="72" height="122" fill="#fff" stroke="#9BAABD" stroke-width="1.1" rx="3"/>
+<text x="403" y="214" font-size="12" fill="#5B6B7F" text-anchor="middle" font-weight="bold">CI 5</text>
+<rect x="373" y="220" width="60" height="22" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1" rx="0"/>
+<text x="403" y="236" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">110</text>
+<rect x="373" y="244" width="60" height="22" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1" rx="0"/>
+<text x="403" y="260" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">120</text>
+<rect x="373" y="268" width="60" height="22" fill="#fff" stroke="#9BAABD" stroke-width="1" rx="0" stroke-dasharray="3 2"/>
+<text x="403" y="284" font-size="11" fill="#7A8594" text-anchor="middle">빈 공간</text>
+<rect x="373" y="292" width="60" height="22" fill="#fff" stroke="#9BAABD" stroke-width="1" rx="0" stroke-dasharray="3 2"/>
+<text x="403" y="308" font-size="11" fill="#7A8594" text-anchor="middle">빈 공간</text>
+<rect x="445" y="198" width="72" height="122" fill="#fff" stroke="#9BAABD" stroke-width="1.1" rx="3"/>
+<text x="481" y="214" font-size="12" fill="#5B6B7F" text-anchor="middle" font-weight="bold">CI 6</text>
+<rect x="451" y="220" width="60" height="22" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1" rx="0"/>
+<text x="481" y="236" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">130</text>
+<rect x="451" y="244" width="60" height="22" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1" rx="0"/>
+<text x="481" y="260" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">140</text>
+<rect x="451" y="268" width="60" height="22" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1" rx="0"/>
+<text x="481" y="284" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">150</text>
+<rect x="451" y="292" width="60" height="22" fill="#fff" stroke="#9BAABD" stroke-width="1" rx="0" stroke-dasharray="3 2"/>
+<text x="481" y="308" font-size="11" fill="#7A8594" text-anchor="middle">빈 공간</text>
+<rect x="523" y="198" width="72" height="122" fill="#fff" stroke="#9BAABD" stroke-width="1.1" rx="3"/>
+<text x="559" y="214" font-size="12" fill="#5B6B7F" text-anchor="middle" font-weight="bold">CI 7</text>
+<rect x="529" y="220" width="60" height="22" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1" rx="0"/>
+<text x="559" y="236" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">160</text>
+<rect x="529" y="244" width="60" height="22" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1" rx="0"/>
+<text x="559" y="260" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">170</text>
+<rect x="529" y="268" width="60" height="22" fill="#fff" stroke="#9BAABD" stroke-width="1" rx="0" stroke-dasharray="3 2"/>
+<text x="559" y="284" font-size="11" fill="#7A8594" text-anchor="middle">빈 공간</text>
+<rect x="529" y="292" width="60" height="22" fill="#fff" stroke="#9BAABD" stroke-width="1" rx="0" stroke-dasharray="3 2"/>
+<text x="559" y="308" font-size="11" fill="#7A8594" text-anchor="middle">빈 공간</text>
+<rect x="601" y="198" width="72" height="122" fill="#fff" stroke="#9BAABD" stroke-width="1.1" rx="3"/>
+<text x="637" y="214" font-size="12" fill="#5B6B7F" text-anchor="middle" font-weight="bold">CI 8</text>
+<rect x="607" y="220" width="60" height="22" fill="#fff" stroke="#9BAABD" stroke-width="1" rx="0" stroke-dasharray="3 2"/>
+<text x="637" y="236" font-size="11" fill="#7A8594" text-anchor="middle">빈 공간</text>
+<rect x="607" y="244" width="60" height="22" fill="#fff" stroke="#9BAABD" stroke-width="1" rx="0" stroke-dasharray="3 2"/>
+<text x="637" y="260" font-size="11" fill="#7A8594" text-anchor="middle">빈 공간</text>
+<rect x="607" y="268" width="60" height="22" fill="#fff" stroke="#9BAABD" stroke-width="1" rx="0" stroke-dasharray="3 2"/>
+<text x="637" y="284" font-size="11" fill="#7A8594" text-anchor="middle">빈 공간</text>
+<rect x="607" y="292" width="60" height="22" fill="#fff" stroke="#9BAABD" stroke-width="1" rx="0" stroke-dasharray="3 2"/>
+<text x="637" y="308" font-size="11" fill="#7A8594" text-anchor="middle">빈 공간</text>
+<text x="350" y="352" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">작은 상자 하나 = 제어 구간(Control Interval, CI): 레코드 저장 단위, 빈 공간을 미리 둔다</text>
+<rect x="15" y="366" width="670" height="132" fill="#FFF8F0" stroke="#B77A3E" stroke-width="1.4" rx="6"/>
+<text x="30" y="388" font-size="14" fill="#B77A3E" text-anchor="start" font-weight="bold">CI 분열 — CI 3에 75 삽입</text>
+<text x="106" y="412" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">CI 3 (꽉 참)</text>
+<rect x="30" y="420" width="38" height="28" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1" rx="0"/>
+<text x="49" y="439" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">60</text>
+<rect x="68" y="420" width="38" height="28" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1" rx="0"/>
+<text x="87" y="439" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">70</text>
+<rect x="106" y="420" width="38" height="28" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1" rx="0"/>
+<text x="125" y="439" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">80</text>
+<rect x="144" y="420" width="38" height="28" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1" rx="0"/>
+<text x="163" y="439" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">90</text>
+<rect x="30" y="420" width="152" height="28" fill="none" stroke="#e03131" stroke-width="2" rx="0"/>
+<text x="216" y="418" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">+ 75</text>
+<line x1="194" y1="434" x2="248" y2="434" stroke="#B77A3E" stroke-width="2" marker-end="url(#aho)"/>
+<text x="338" y="412" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">CI 3</text>
+<rect x="262" y="420" width="38" height="28" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1" rx="0"/>
+<text x="281" y="439" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">60</text>
+<rect x="300" y="420" width="38" height="28" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1" rx="0"/>
+<text x="319" y="439" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">70</text>
+<rect x="338" y="420" width="38" height="28" fill="#FDECEC" stroke="#e03131" stroke-width="1.6" rx="0"/>
+<text x="357" y="439" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">75</text>
+<rect x="376" y="420" width="38" height="28" fill="#fff" stroke="#9BAABD" stroke-width="1" rx="0" stroke-dasharray="3 2"/>
+<text x="395" y="439" font-size="12" fill="#7A8594" text-anchor="middle">빈</text>
+<rect x="262" y="420" width="152" height="28" fill="none" stroke="#244F83" stroke-width="2" rx="0"/>
+<text x="508" y="412" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">CI 4 (빈 CI를 사용)</text>
+<rect x="432" y="420" width="38" height="28" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1" rx="0"/>
+<text x="451" y="439" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">80</text>
+<rect x="470" y="420" width="38" height="28" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1" rx="0"/>
+<text x="489" y="439" font-size="13" fill="#222" text-anchor="middle" font-weight="bold">90</text>
+<rect x="508" y="420" width="38" height="28" fill="#fff" stroke="#9BAABD" stroke-width="1" rx="0" stroke-dasharray="3 2"/>
+<text x="527" y="439" font-size="12" fill="#7A8594" text-anchor="middle">빈</text>
+<rect x="546" y="420" width="38" height="28" fill="#fff" stroke="#9BAABD" stroke-width="1" rx="0" stroke-dasharray="3 2"/>
+<text x="565" y="439" font-size="12" fill="#7A8594" text-anchor="middle">빈</text>
+<rect x="432" y="420" width="152" height="28" fill="none" stroke="#244F83" stroke-width="2" rx="0"/>
+<text x="30" y="476" font-size="13" fill="#222" text-anchor="start">꽉 찬 CI의 레코드 절반을 같은 제어 영역의 빈 CI로 옮기고 순차 세트를 고친다 → 별도 오버플로 영역 없음</text>
+</svg>

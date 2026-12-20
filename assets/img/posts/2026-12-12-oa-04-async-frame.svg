@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 690 250" width="690" height="250" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="345" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">비동기식 전송: 문자마다 스타트 비트 1 + 데이터 8비트 + 스톱 비트 1 = 10비트</text>
+  <rect x="60" y="70" width="44" height="40" rx="0" fill="#FDECEC" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="82" y="93.96" font-size="11" fill="#e03131" text-anchor="middle" font-weight="bold">start</text>
+  <rect x="104" y="70" width="44" height="40" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="126" y="94.32" font-size="12" fill="#244F83" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">d0</text>
+  <rect x="148" y="70" width="44" height="40" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="170" y="94.32" font-size="12" fill="#244F83" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">d1</text>
+  <rect x="192" y="70" width="44" height="40" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="214" y="94.32" font-size="12" fill="#244F83" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">d2</text>
+  <rect x="236" y="70" width="44" height="40" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="258" y="94.32" font-size="12" fill="#244F83" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">d3</text>
+  <rect x="280" y="70" width="44" height="40" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="302" y="94.32" font-size="12" fill="#244F83" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">d4</text>
+  <rect x="324" y="70" width="44" height="40" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="346" y="94.32" font-size="12" fill="#244F83" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">d5</text>
+  <rect x="368" y="70" width="44" height="40" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="390" y="94.32" font-size="12" fill="#244F83" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">d6</text>
+  <rect x="412" y="70" width="44" height="40" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="434" y="94.32" font-size="12" fill="#244F83" text-anchor="middle" font-family="'Consolas','D2Coding',monospace">d7</text>
+  <rect x="456" y="70" width="44" height="40" rx="0" fill="#FDECEC" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="478" y="93.96" font-size="11" fill="#e03131" text-anchor="middle" font-weight="bold">stop</text>
+  <text xml:space="preserve" x="82" y="132" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">1</text>
+  <text xml:space="preserve" x="280" y="132" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">데이터 8비트</text>
+  <text xml:space="preserve" x="478" y="132" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">1</text>
+  <rect x="506" y="70" width="90" height="40" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text xml:space="preserve" x="551" y="95" font-size="11" fill="#5B6B7F" text-anchor="middle">다음 문자</text>
+  <text xml:space="preserve" x="345" y="172" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">예 1: 1,200문자 × 10비트 = 12,000비트 ÷ 9,600bps = 1.25초</text>
+  <text xml:space="preserve" x="345" y="198" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">예 2: 4,800문자 × 10비트 = 48,000비트 ÷ 19,200bps = 2.5초</text>
+  <text xml:space="preserve" x="345" y="230" font-size="12" fill="#5B6B7F" text-anchor="middle">동기식 전송은 블록 단위로 묶어 별도 클럭으로 맞춤 → 고속·효율 높음</text>
+</svg>

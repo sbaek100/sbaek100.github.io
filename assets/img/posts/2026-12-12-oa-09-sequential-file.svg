@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 250" width="660" height="250" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ad" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2D3D"/></marker>
+    <marker id="aG" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="330" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">순차 파일: 중간에 삽입하려면 파일 전체를 새로 써야 한다 (예시)</text>
+  <text xml:space="preserve" x="30" y="74" font-size="12" fill="#5B6B7F" text-anchor="start">원래 파일</text>
+  <rect x="110" y="56" width="64" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="142" y="76.68" font-size="13" fill="#1F2D3D" text-anchor="middle">101</text>
+  <rect x="180" y="56" width="64" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="212" y="76.68" font-size="13" fill="#1F2D3D" text-anchor="middle">105</text>
+  <rect x="250" y="56" width="64" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="282" y="76.68" font-size="13" fill="#1F2D3D" text-anchor="middle">112</text>
+  <rect x="320" y="56" width="64" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="352" y="76.68" font-size="13" fill="#1F2D3D" text-anchor="middle">120</text>
+  <rect x="390" y="56" width="64" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="422" y="76.68" font-size="13" fill="#1F2D3D" text-anchor="middle">131</text>
+  <text xml:space="preserve" x="30" y="154" font-size="12" fill="#5B6B7F" text-anchor="start">새 파일</text>
+  <rect x="110" y="136" width="64" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="142" y="156.68" font-size="13" fill="#1F2D3D" text-anchor="middle">101</text>
+  <rect x="180" y="136" width="64" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="212" y="156.68" font-size="13" fill="#1F2D3D" text-anchor="middle">105</text>
+  <rect x="250" y="136" width="64" height="32" rx="0" fill="#FDECEC" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="282" y="156.68" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">110</text>
+  <rect x="320" y="136" width="64" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="352" y="156.68" font-size="13" fill="#1F2D3D" text-anchor="middle">112</text>
+  <rect x="390" y="136" width="64" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="422" y="156.68" font-size="13" fill="#1F2D3D" text-anchor="middle">120</text>
+  <rect x="460" y="136" width="64" height="32" rx="0" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="492" y="156.68" font-size="13" fill="#1F2D3D" text-anchor="middle">131</text>
+  <line x1="142" y1="90" x2="142" y2="134" stroke="#9BAABD" stroke-width="1.2" marker-end="url(#ag)"/>
+  <line x1="212" y1="90" x2="212" y2="134" stroke="#9BAABD" stroke-width="1.2" marker-end="url(#ag)"/>
+  <line x1="282" y1="90" x2="352" y2="134" stroke="#9BAABD" stroke-width="1.2" marker-end="url(#ag)"/>
+  <line x1="352" y1="90" x2="422" y2="134" stroke="#9BAABD" stroke-width="1.2" marker-end="url(#ag)"/>
+  <line x1="422" y1="90" x2="492" y2="134" stroke="#9BAABD" stroke-width="1.2" marker-end="url(#ag)"/>
+  <text xml:space="preserve" x="560" y="104" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">110 삽입</text>
+  <text xml:space="preserve" x="330" y="202" font-size="12" fill="#1F2D3D" text-anchor="middle">빈 공간 없이 연속 저장 → 기억 공간 효율 좋음 · 차례로 읽기 빠름</text>
+  <text xml:space="preserve" x="330" y="226" font-size="12" fill="#5B6B7F" text-anchor="middle">원하는 레코드를 찾으려면 처음부터 읽어야 함 → 일괄 처리에 적합</text>
+</svg>

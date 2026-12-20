@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 312" width="700" height="312" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker></defs>
+<text x="20" y="22" font-size="15" font-weight="bold" fill="#244F83">원본: 지역·월별 매출</text>
+<rect x="20" y="32" width="50" height="26" fill="#F4F6F8" stroke="#9BAABD"/><text x="45" y="50" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">지역</text>
+<rect x="70" y="32" width="46" height="26" fill="#F4F6F8" stroke="#9BAABD"/><text x="93" y="50" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">1월</text>
+<rect x="116" y="32" width="46" height="26" fill="#F4F6F8" stroke="#9BAABD"/><text x="139" y="50" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">2월</text>
+<rect x="162" y="32" width="46" height="26" fill="#F4F6F8" stroke="#9BAABD"/><text x="185" y="50" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">3월</text>
+<rect x="20" y="58" width="50" height="26" fill="#F4F6F8" stroke="#9BAABD"/><text x="45" y="76" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">서울</text>
+<rect x="70" y="58" width="46" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="93" y="76" font-size="13"  fill="#222" text-anchor="middle">10</text>
+<rect x="116" y="58" width="46" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="139" y="76" font-size="13"  fill="#222" text-anchor="middle">20</text>
+<rect x="162" y="58" width="46" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="185" y="76" font-size="13"  fill="#222" text-anchor="middle">30</text>
+<rect x="20" y="84" width="50" height="26" fill="#F4F6F8" stroke="#9BAABD"/><text x="45" y="102" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">부산</text>
+<rect x="70" y="84" width="46" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="93" y="102" font-size="13"  fill="#222" text-anchor="middle">5</text>
+<rect x="116" y="84" width="46" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="139" y="102" font-size="13"  fill="#222" text-anchor="middle">15</text>
+<rect x="162" y="84" width="46" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="185" y="102" font-size="13"  fill="#222" text-anchor="middle">10</text>
+<text x="260" y="22" font-size="15" font-weight="bold" fill="#244F83">Roll-Up (월 → 분기)</text>
+<rect x="260" y="32" width="50" height="26" fill="#F4F6F8" stroke="#9BAABD"/><text x="285" y="50" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">지역</text>
+<rect x="310" y="32" width="46" height="26" fill="#F4F6F8" stroke="#9BAABD"/><text x="333" y="50" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">1분기</text>
+<rect x="260" y="58" width="50" height="26" fill="#F4F6F8" stroke="#9BAABD"/><text x="285" y="76" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">서울</text>
+<rect x="310" y="58" width="46" height="26" fill="#F6E7D7" stroke="#9BAABD"/><text x="333" y="76" font-size="13" font-weight="bold" fill="#B77A3E" text-anchor="middle">60</text>
+<rect x="260" y="84" width="50" height="26" fill="#F4F6F8" stroke="#9BAABD"/><text x="285" y="102" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">부산</text>
+<rect x="310" y="84" width="46" height="26" fill="#F6E7D7" stroke="#9BAABD"/><text x="333" y="102" font-size="13" font-weight="bold" fill="#B77A3E" text-anchor="middle">30</text>
+<text x="260" y="128" font-size="12" fill="#5B6B7F">10+20+30, 5+15+10</text>
+<text x="480" y="22" font-size="15" font-weight="bold" fill="#244F83">Slicing (지역 = 부산)</text>
+<rect x="480" y="32" width="50" height="26" fill="#F4F6F8" stroke="#9BAABD"/><text x="505" y="50" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">지역</text>
+<rect x="530" y="32" width="46" height="26" fill="#F4F6F8" stroke="#9BAABD"/><text x="553" y="50" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">1월</text>
+<rect x="576" y="32" width="46" height="26" fill="#F4F6F8" stroke="#9BAABD"/><text x="599" y="50" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">2월</text>
+<rect x="622" y="32" width="46" height="26" fill="#F4F6F8" stroke="#9BAABD"/><text x="645" y="50" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">3월</text>
+<rect x="480" y="58" width="50" height="26" fill="#F4F6F8" stroke="#9BAABD"/><text x="505" y="76" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">부산</text>
+<rect x="530" y="58" width="46" height="26" fill="#F6E7D7" stroke="#9BAABD"/><text x="553" y="76" font-size="13" font-weight="bold" fill="#B77A3E" text-anchor="middle">5</text>
+<rect x="576" y="58" width="46" height="26" fill="#F6E7D7" stroke="#9BAABD"/><text x="599" y="76" font-size="13" font-weight="bold" fill="#B77A3E" text-anchor="middle">15</text>
+<rect x="622" y="58" width="46" height="26" fill="#F6E7D7" stroke="#9BAABD"/><text x="645" y="76" font-size="13" font-weight="bold" fill="#B77A3E" text-anchor="middle">10</text>
+<text x="480" y="102" font-size="12" fill="#5B6B7F">한 차원을 하나로 고정</text>
+<text x="20" y="160" font-size="15" font-weight="bold" fill="#244F83">Dicing (서울·부산, 2~3월)</text>
+<rect x="20" y="170" width="50" height="26" fill="#F4F6F8" stroke="#9BAABD"/><text x="45" y="188" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">지역</text>
+<rect x="70" y="170" width="46" height="26" fill="#F4F6F8" stroke="#9BAABD"/><text x="93" y="188" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">2월</text>
+<rect x="116" y="170" width="46" height="26" fill="#F4F6F8" stroke="#9BAABD"/><text x="139" y="188" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">3월</text>
+<rect x="20" y="196" width="50" height="26" fill="#F4F6F8" stroke="#9BAABD"/><text x="45" y="214" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">서울</text>
+<rect x="70" y="196" width="46" height="26" fill="#F6E7D7" stroke="#9BAABD"/><text x="93" y="214" font-size="13" font-weight="bold" fill="#B77A3E" text-anchor="middle">20</text>
+<rect x="116" y="196" width="46" height="26" fill="#F6E7D7" stroke="#9BAABD"/><text x="139" y="214" font-size="13" font-weight="bold" fill="#B77A3E" text-anchor="middle">30</text>
+<rect x="20" y="222" width="50" height="26" fill="#F4F6F8" stroke="#9BAABD"/><text x="45" y="240" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">부산</text>
+<rect x="70" y="222" width="46" height="26" fill="#F6E7D7" stroke="#9BAABD"/><text x="93" y="240" font-size="13" font-weight="bold" fill="#B77A3E" text-anchor="middle">15</text>
+<rect x="116" y="222" width="46" height="26" fill="#F6E7D7" stroke="#9BAABD"/><text x="139" y="240" font-size="13" font-weight="bold" fill="#B77A3E" text-anchor="middle">10</text>
+<text x="20" y="266" font-size="12" fill="#5B6B7F">여러 차원의 범위를 지정</text>
+<text x="480" y="160" font-size="15" font-weight="bold" fill="#244F83">Pivot (행 ↔ 열)</text>
+<rect x="480" y="170" width="50" height="26" fill="#F4F6F8" stroke="#9BAABD"/><text x="505" y="188" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">월</text>
+<rect x="530" y="170" width="46" height="26" fill="#F4F6F8" stroke="#9BAABD"/><text x="553" y="188" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">서울</text>
+<rect x="576" y="170" width="46" height="26" fill="#F4F6F8" stroke="#9BAABD"/><text x="599" y="188" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">부산</text>
+<rect x="480" y="196" width="50" height="26" fill="#F4F6F8" stroke="#9BAABD"/><text x="505" y="214" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">1월</text>
+<rect x="530" y="196" width="46" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="553" y="214" font-size="13"  fill="#222" text-anchor="middle">10</text>
+<rect x="576" y="196" width="46" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="599" y="214" font-size="13"  fill="#222" text-anchor="middle">5</text>
+<rect x="480" y="222" width="50" height="26" fill="#F4F6F8" stroke="#9BAABD"/><text x="505" y="240" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">2월</text>
+<rect x="530" y="222" width="46" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="553" y="240" font-size="13"  fill="#222" text-anchor="middle">20</text>
+<rect x="576" y="222" width="46" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="599" y="240" font-size="13"  fill="#222" text-anchor="middle">15</text>
+<rect x="480" y="248" width="50" height="26" fill="#F4F6F8" stroke="#9BAABD"/><text x="505" y="266" font-size="13" font-weight="bold" fill="#222" text-anchor="middle">3월</text>
+<rect x="530" y="248" width="46" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="553" y="266" font-size="13"  fill="#222" text-anchor="middle">30</text>
+<rect x="576" y="248" width="46" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="599" y="266" font-size="13"  fill="#222" text-anchor="middle">10</text>
+<text x="480" y="292" font-size="12" fill="#5B6B7F">행을 월, 열을 지역으로</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 250" width="680" height="250" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahg" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#9BAABD"/></marker>
+    <marker id="ahd" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahn" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8A3E"/></marker>
+  </defs>
+  <text xml:space="preserve" x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">while (i++ &lt; 5): 비교에는 증가 전 값, 비교가 끝나면 i가 1 증가</text>
+  <rect x="40" y="56" width="90" height="108" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="85" y="80" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">0 &lt; 5</text>
+  <text xml:space="preserve" x="85" y="102" font-size="13" fill="#2B8A3E" text-anchor="middle" font-weight="bold">참</text>
+  <text xml:space="preserve" x="85" y="126" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">i → 1</text>
+  <text xml:space="preserve" x="85" y="150" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">cnt = 1</text>
+  <rect x="140" y="56" width="90" height="108" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="185" y="80" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">1 &lt; 5</text>
+  <text xml:space="preserve" x="185" y="102" font-size="13" fill="#2B8A3E" text-anchor="middle" font-weight="bold">참</text>
+  <text xml:space="preserve" x="185" y="126" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">i → 2</text>
+  <text xml:space="preserve" x="185" y="150" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">cnt = 2</text>
+  <rect x="240" y="56" width="90" height="108" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="285" y="80" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">2 &lt; 5</text>
+  <text xml:space="preserve" x="285" y="102" font-size="13" fill="#2B8A3E" text-anchor="middle" font-weight="bold">참</text>
+  <text xml:space="preserve" x="285" y="126" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">i → 3</text>
+  <text xml:space="preserve" x="285" y="150" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">cnt = 3</text>
+  <rect x="340" y="56" width="90" height="108" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="385" y="80" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">3 &lt; 5</text>
+  <text xml:space="preserve" x="385" y="102" font-size="13" fill="#2B8A3E" text-anchor="middle" font-weight="bold">참</text>
+  <text xml:space="preserve" x="385" y="126" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">i → 4</text>
+  <text xml:space="preserve" x="385" y="150" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">cnt = 4</text>
+  <rect x="440" y="56" width="90" height="108" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+  <text xml:space="preserve" x="485" y="80" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">4 &lt; 5</text>
+  <text xml:space="preserve" x="485" y="102" font-size="13" fill="#2B8A3E" text-anchor="middle" font-weight="bold">참</text>
+  <text xml:space="preserve" x="485" y="126" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">i → 5</text>
+  <text xml:space="preserve" x="485" y="150" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">cnt = 5</text>
+  <rect x="540" y="56" width="90" height="108" rx="6" fill="#FDECEC" stroke="#e03131" stroke-width="1.4"/>
+  <text xml:space="preserve" x="585" y="80" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">5 &lt; 5</text>
+  <text xml:space="preserve" x="585" y="102" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">거짓</text>
+  <text xml:space="preserve" x="585" y="126" font-size="14" fill="#B77A3E" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">i → 6</text>
+  <text xml:space="preserve" x="585" y="150" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">반복 끝</text>
+  <text xml:space="preserve" x="340" y="196" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">거짓으로 끝나는 마지막 비교에서도 i는 증가한다</text>
+  <text xml:space="preserve" x="340" y="222" font-size="15" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="'Consolas','D2Coding',monospace">출력 cnt=5 i=6</text>
+</svg>

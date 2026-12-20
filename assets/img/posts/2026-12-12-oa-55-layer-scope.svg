@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 280" width="680" height="280" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="m-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="m-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="m-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="m-org" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">계층마다 책임지는 구간</text>
+<text x="340" y="70" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">4계층 전송: 종단 간(End-to-End), 호스트 A ↔ 호스트 B</text>
+<line x1="72" y1="82" x2="608" y2="82" stroke="#e03131" stroke-width="2.5" marker-end="url(#m-red)" marker-start="url(#m-red)"/>
+<text x="340" y="116" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">3계층 네트워크: 여러 노드를 거쳐 경로 설정(라우팅)</text>
+<line x1="72" y1="128" x2="608" y2="128" stroke="#244F83" stroke-width="2.5" marker-end="url(#m-blue)"/>
+<circle cx="250" cy="128" r="5" fill="#244F83" stroke="#244F83" stroke-width="1.2"/>
+<circle cx="430" cy="128" r="5" fill="#244F83" stroke="#244F83" stroke-width="1.2"/>
+<text x="340" y="160" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">2계층 데이터 링크: 바로 옆(인접) 노드까지</text>
+<line x1="76" y1="172" x2="244" y2="172" stroke="#B77A3E" stroke-width="2.5" marker-end="url(#m-org)" marker-start="url(#m-org)"/>
+<line x1="256" y1="172" x2="424" y2="172" stroke="#B77A3E" stroke-width="2.5" marker-end="url(#m-org)" marker-start="url(#m-org)"/>
+<line x1="436" y1="172" x2="604" y2="172" stroke="#B77A3E" stroke-width="2.5" marker-end="url(#m-org)" marker-start="url(#m-org)"/>
+<line x1="70" y1="214" x2="250" y2="214" stroke="#5B6B7F" stroke-width="2"/>
+<line x1="250" y1="214" x2="430" y2="214" stroke="#5B6B7F" stroke-width="2"/>
+<line x1="430" y1="214" x2="610" y2="214" stroke="#5B6B7F" stroke-width="2"/>
+<g transform="translate(70,214) scale(0.9)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="70" y="258" font-size="14" fill="#1f2933" text-anchor="middle">호스트 A</text>
+<g transform="translate(250,214) scale(0.85)"><circle cx="0" cy="0" r="22" fill="#244F83"/><line x1="-3" y1="-3" x2="-9.26" y2="-9.26" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M-13.5,-13.5 L-6.63,-11.89 L-11.89,-6.63 Z" fill="#ffffff"/><line x1="3" y1="3" x2="9.26" y2="9.26" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M13.5,13.5 L6.63,11.89 L11.89,6.63 Z" fill="#ffffff"/><line x1="-13.5" y1="13.5" x2="-7.74" y2="7.74" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M-3.5,3.5 L-5.11,10.37 L-10.37,5.11 Z" fill="#ffffff"/><line x1="13.5" y1="-13.5" x2="7.74" y2="-7.74" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M3.5,-3.5 L5.11,-10.37 L10.37,-5.11 Z" fill="#ffffff"/></g>
+<text x="250" y="258" font-size="14" fill="#1f2933" text-anchor="middle">라우터 1</text>
+<g transform="translate(430,214) scale(0.85)"><circle cx="0" cy="0" r="22" fill="#244F83"/><line x1="-3" y1="-3" x2="-9.26" y2="-9.26" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M-13.5,-13.5 L-6.63,-11.89 L-11.89,-6.63 Z" fill="#ffffff"/><line x1="3" y1="3" x2="9.26" y2="9.26" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M13.5,13.5 L6.63,11.89 L11.89,6.63 Z" fill="#ffffff"/><line x1="-13.5" y1="13.5" x2="-7.74" y2="7.74" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M-3.5,3.5 L-5.11,10.37 L-10.37,5.11 Z" fill="#ffffff"/><line x1="13.5" y1="-13.5" x2="7.74" y2="-7.74" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/><path d="M3.5,-3.5 L5.11,-10.37 L10.37,-5.11 Z" fill="#ffffff"/></g>
+<text x="430" y="258" font-size="14" fill="#1f2933" text-anchor="middle">라우터 2</text>
+<g transform="translate(610,214) scale(0.9)"><rect x="-24" y="-21" width="48" height="32" rx="3" fill="#244F83"/><rect x="-20" y="-17" width="40" height="23" rx="1.5" fill="#EAF1FB"/><rect x="-4" y="11" width="8" height="5" fill="#5B6B7F"/><rect x="-15" y="16" width="30" height="5" rx="2" fill="#5B6B7F"/></g>
+<text x="610" y="258" font-size="14" fill="#1f2933" text-anchor="middle">호스트 B</text>
+</svg>

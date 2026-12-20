@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 300" width="700" height="300" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker><marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker><marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker></defs>
+<rect x="20" y="10" width="135" height="30" rx="6" fill="#244F83"/><text x="87" y="30" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">① FROM</text>
+<path d="M158,25 H192" stroke="#5B6B7F" stroke-width="2" marker-end="url(#g)"/>
+<rect x="195" y="10" width="135" height="30" rx="6" fill="#244F83"/><text x="262" y="30" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">② WHERE</text>
+<path d="M333,25 H367" stroke="#5B6B7F" stroke-width="2" marker-end="url(#g)"/>
+<rect x="370" y="10" width="135" height="30" rx="6" fill="#244F83"/><text x="437" y="30" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">③ GROUP BY</text>
+<path d="M508,25 H542" stroke="#5B6B7F" stroke-width="2" marker-end="url(#g)"/>
+<rect x="545" y="10" width="135" height="30" rx="6" fill="#244F83"/><text x="612" y="30" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">④ HAVING ⑤ SELECT</text>
+<rect x="20" y="56" width="30" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="35" y="73" font-size="12" fill="#222" text-anchor="middle">101</text>
+<rect x="50" y="56" width="70" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="85" y="73" font-size="12" fill="#222" text-anchor="middle">Database</text>
+<rect x="120" y="56" width="35" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="137" y="73" font-size="12" fill="#222" text-anchor="middle">92</text>
+<rect x="20" y="82" width="30" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="35" y="99" font-size="12" fill="#222" text-anchor="middle">102</text>
+<rect x="50" y="82" width="70" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="85" y="99" font-size="12" fill="#222" text-anchor="middle">Network</text>
+<rect x="120" y="82" width="35" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="137" y="99" font-size="12" fill="#222" text-anchor="middle">98</text>
+<rect x="20" y="108" width="30" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="35" y="125" font-size="12" fill="#222" text-anchor="middle">103</text>
+<rect x="50" y="108" width="70" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="85" y="125" font-size="12" fill="#222" text-anchor="middle">Database</text>
+<rect x="120" y="108" width="35" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="137" y="125" font-size="12" fill="#222" text-anchor="middle">88</text>
+<rect x="20" y="134" width="30" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="35" y="151" font-size="12" fill="#222" text-anchor="middle">103</text>
+<rect x="50" y="134" width="70" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="85" y="151" font-size="12" fill="#222" text-anchor="middle">Network</text>
+<rect x="120" y="134" width="35" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="137" y="151" font-size="12" fill="#222" text-anchor="middle">84</text>
+<rect x="20" y="160" width="30" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="35" y="177" font-size="12" fill="#222" text-anchor="middle">104</text>
+<rect x="50" y="160" width="70" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="85" y="177" font-size="12" fill="#222" text-anchor="middle">Network</text>
+<rect x="120" y="160" width="35" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="137" y="177" font-size="12" fill="#222" text-anchor="middle">94</text>
+<rect x="20" y="186" width="30" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="35" y="203" font-size="12" fill="#222" text-anchor="middle">104</text>
+<rect x="50" y="186" width="70" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="85" y="203" font-size="12" fill="#222" text-anchor="middle">OS</text>
+<rect x="120" y="186" width="35" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="137" y="203" font-size="12" fill="#222" text-anchor="middle">87</text>
+<rect x="20" y="212" width="30" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="35" y="229" font-size="12" fill="#222" text-anchor="middle">105</text>
+<rect x="50" y="212" width="70" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="85" y="229" font-size="12" fill="#222" text-anchor="middle">OS</text>
+<rect x="120" y="212" width="35" height="24" fill="#ffffff" stroke="#9BAABD"/><text x="137" y="229" font-size="12" fill="#222" text-anchor="middle">81</text>
+<text x="87" y="256" font-size="13" fill="#5B6B7F" text-anchor="middle">ENROLL 7행</text>
+<rect x="195" y="56" width="30" height="24" fill="#EAF1FB" stroke="#9BAABD"/><text x="210" y="73" font-size="12" fill="#222" text-anchor="middle">101</text>
+<rect x="225" y="56" width="70" height="24" fill="#EAF1FB" stroke="#9BAABD"/><text x="260" y="73" font-size="12" fill="#222" text-anchor="middle">Database</text>
+<rect x="295" y="56" width="35" height="24" fill="#EAF1FB" stroke="#9BAABD"/><text x="312" y="73" font-size="12" fill="#222" text-anchor="middle">92</text>
+<rect x="195" y="82" width="30" height="24" fill="#EAF1FB" stroke="#9BAABD"/><text x="210" y="99" font-size="12" fill="#222" text-anchor="middle">102</text>
+<rect x="225" y="82" width="70" height="24" fill="#EAF1FB" stroke="#9BAABD"/><text x="260" y="99" font-size="12" fill="#222" text-anchor="middle">Network</text>
+<rect x="295" y="82" width="35" height="24" fill="#EAF1FB" stroke="#9BAABD"/><text x="312" y="99" font-size="12" fill="#222" text-anchor="middle">98</text>
+<rect x="195" y="108" width="30" height="24" fill="#F4F6F8" stroke="#9BAABD"/><text x="210" y="125" font-size="12" fill="#C3CBD6" text-anchor="middle">103</text>
+<rect x="225" y="108" width="70" height="24" fill="#F4F6F8" stroke="#9BAABD"/><text x="260" y="125" font-size="12" fill="#C3CBD6" text-anchor="middle">Database</text>
+<rect x="295" y="108" width="35" height="24" fill="#F4F6F8" stroke="#9BAABD"/><text x="312" y="125" font-size="12" fill="#C3CBD6" text-anchor="middle">88</text>
+<path d="M198,120 H327" stroke="#e03131" stroke-width="1.2"/>
+<rect x="195" y="134" width="30" height="24" fill="#F4F6F8" stroke="#9BAABD"/><text x="210" y="151" font-size="12" fill="#C3CBD6" text-anchor="middle">103</text>
+<rect x="225" y="134" width="70" height="24" fill="#F4F6F8" stroke="#9BAABD"/><text x="260" y="151" font-size="12" fill="#C3CBD6" text-anchor="middle">Network</text>
+<rect x="295" y="134" width="35" height="24" fill="#F4F6F8" stroke="#9BAABD"/><text x="312" y="151" font-size="12" fill="#C3CBD6" text-anchor="middle">84</text>
+<path d="M198,146 H327" stroke="#e03131" stroke-width="1.2"/>
+<rect x="195" y="160" width="30" height="24" fill="#EAF1FB" stroke="#9BAABD"/><text x="210" y="177" font-size="12" fill="#222" text-anchor="middle">104</text>
+<rect x="225" y="160" width="70" height="24" fill="#EAF1FB" stroke="#9BAABD"/><text x="260" y="177" font-size="12" fill="#222" text-anchor="middle">Network</text>
+<rect x="295" y="160" width="35" height="24" fill="#EAF1FB" stroke="#9BAABD"/><text x="312" y="177" font-size="12" fill="#222" text-anchor="middle">94</text>
+<rect x="195" y="186" width="30" height="24" fill="#F4F6F8" stroke="#9BAABD"/><text x="210" y="203" font-size="12" fill="#C3CBD6" text-anchor="middle">104</text>
+<rect x="225" y="186" width="70" height="24" fill="#F4F6F8" stroke="#9BAABD"/><text x="260" y="203" font-size="12" fill="#C3CBD6" text-anchor="middle">OS</text>
+<rect x="295" y="186" width="35" height="24" fill="#F4F6F8" stroke="#9BAABD"/><text x="312" y="203" font-size="12" fill="#C3CBD6" text-anchor="middle">87</text>
+<path d="M198,198 H327" stroke="#e03131" stroke-width="1.2"/>
+<rect x="195" y="212" width="30" height="24" fill="#F4F6F8" stroke="#9BAABD"/><text x="210" y="229" font-size="12" fill="#C3CBD6" text-anchor="middle">105</text>
+<rect x="225" y="212" width="70" height="24" fill="#F4F6F8" stroke="#9BAABD"/><text x="260" y="229" font-size="12" fill="#C3CBD6" text-anchor="middle">OS</text>
+<rect x="295" y="212" width="35" height="24" fill="#F4F6F8" stroke="#9BAABD"/><text x="312" y="229" font-size="12" fill="#C3CBD6" text-anchor="middle">81</text>
+<path d="M198,224 H327" stroke="#e03131" stroke-width="1.2"/>
+<text x="262" y="256" font-size="13" fill="#5B6B7F" text-anchor="middle">score &gt;= 90만 → 3행</text>
+<text x="370" y="70" font-size="13" font-weight="bold" fill="#244F83">Database 그룹</text>
+<rect x="370" y="78" width="30" height="24" fill="#EAF1FB" stroke="#9BAABD"/><text x="385" y="95" font-size="12" fill="#222" text-anchor="middle">101</text>
+<rect x="400" y="78" width="70" height="24" fill="#EAF1FB" stroke="#9BAABD"/><text x="435" y="95" font-size="12" fill="#222" text-anchor="middle">Database</text>
+<rect x="470" y="78" width="35" height="24" fill="#EAF1FB" stroke="#9BAABD"/><text x="487" y="95" font-size="12" fill="#222" text-anchor="middle">92</text>
+<text x="370" y="132" font-size="13" font-weight="bold" fill="#244F83">Network 그룹</text>
+<rect x="370" y="140" width="30" height="24" fill="#EAF1FB" stroke="#9BAABD"/><text x="385" y="157" font-size="12" fill="#222" text-anchor="middle">102</text>
+<rect x="400" y="140" width="70" height="24" fill="#EAF1FB" stroke="#9BAABD"/><text x="435" y="157" font-size="12" fill="#222" text-anchor="middle">Network</text>
+<rect x="470" y="140" width="35" height="24" fill="#EAF1FB" stroke="#9BAABD"/><text x="487" y="157" font-size="12" fill="#222" text-anchor="middle">98</text>
+<rect x="370" y="166" width="30" height="24" fill="#EAF1FB" stroke="#9BAABD"/><text x="385" y="183" font-size="12" fill="#222" text-anchor="middle">104</text>
+<rect x="400" y="166" width="70" height="24" fill="#EAF1FB" stroke="#9BAABD"/><text x="435" y="183" font-size="12" fill="#222" text-anchor="middle">Network</text>
+<rect x="470" y="166" width="35" height="24" fill="#EAF1FB" stroke="#9BAABD"/><text x="487" y="183" font-size="12" fill="#222" text-anchor="middle">94</text>
+<text x="370" y="216" font-size="12" fill="#B8C2CE">OS: 남은 행 없음 → 그룹 없음</text>
+<text x="437" y="256" font-size="13" fill="#5B6B7F" text-anchor="middle">cname별로 묶음</text>
+<text x="545" y="70" font-size="12" fill="#5B6B7F">COUNT(*) &gt;= 1</text>
+<rect x="545" y="80" width="75" height="26" fill="#244F83" stroke="#9BAABD"/><text x="582" y="98" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">cname</text>
+<rect x="620" y="80" width="60" height="26" fill="#244F83" stroke="#9BAABD"/><text x="650" y="98" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="bold">students</text>
+<rect x="545" y="106" width="75" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="582" y="124" font-size="12" fill="#222" text-anchor="middle" >Database</text>
+<rect x="620" y="106" width="60" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="650" y="124" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">1</text>
+<rect x="545" y="132" width="75" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="582" y="150" font-size="12" fill="#222" text-anchor="middle" >Network</text>
+<rect x="620" y="132" width="60" height="26" fill="#ffffff" stroke="#9BAABD"/><text x="650" y="150" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">2</text>
+<text x="612" y="256" font-size="13" fill="#5B6B7F" text-anchor="middle">출력</text>
+<text x="20" y="288" font-size="13" fill="#244F83"><tspan font-weight="bold">WHERE</tspan>는 행을, <tspan font-weight="bold">HAVING</tspan>은 그룹을 거른다 (sno, cname, score 열만 표시)</text>
+</svg>
