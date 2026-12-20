@@ -718,6 +718,168 @@ _그림 12-11. 하이브리드 키 설정의 보급 연표_
 
 ---
 
+# 연습 문제
+
+이 절의 각 예제는 풀이 전체를 먼저 보여 주며, 뒤따르는 연습은 그 예제와 같은 방법으로 풀도록 구성한다. 기본 연습은 예제 12.1과 같은 크기 계산과 판단을, 실습 연습은 예제 12.2와 같은 실습망에서의 확인을 다루고, 응용 연습은 하이브리드 전환의 실무 판단을 다룬다.
+
+## 예제
+
+> **예제 12.1** RFC 10024의 `SecP256r1MLKEM768` 그룹으로 협상된다고 하자. 표 12-2의 구성 요소 크기만으로 (1) 클라이언트와 서버가 보내는 key_share 값의 크기, (2) ClientHello 안에서 이 key_share 항목이 차지하는 크기, (3) 양방향 key_share 값의 합계와 그것이 P-256 ECDHE 단독보다 얼마나 큰지, (4) 결합기에 들어가는 공유 비밀의 길이를 구하라.
+{: .prompt-info }
+
+**풀이.**
+
+1. 클라이언트의 key_share 값은 ECDH 공개키와 ML-KEM-768 캡슐화 키를 이어 붙인 것이다(2.1절). P-256 공개키는 압축하지 않은 점 형식이므로 $1 + 2 \times 32 = 65$바이트이고, ML-KEM-768 캡슐화 키는 1,184바이트이므로 클라이언트 값은 $65 + 1{,}184 = 1{,}249$바이트이다. 서버의 값은 ECDH 공개키와 ML-KEM-768 암호문(1,088바이트)이므로 $65 + 1{,}088 = 1{,}153$바이트이다.
+2. key_share 확장의 항목 하나는 그룹 번호 2바이트, 값의 길이 2바이트, 값으로 이루어진다(3.2절, 5.1절). 따라서 ClientHello 안의 항목은 $2 + 2 + 1{,}249 = 1{,}253$바이트이다.
+3. 양방향 합계는 $1{,}249 + 1{,}153 = 2{,}402$바이트이다. P-256 ECDHE 단독은 양쪽이 공개키 65바이트씩을 보내므로 $65 + 65 = 130$바이트이다. 차이는 $2{,}402 - 130 = 2{,}272$바이트이며, 이는 ML-KEM-768의 캡슐화 키와 암호문의 합 $1{,}184 + 1{,}088 = 2{,}272$와 정확히 같다. 즉 하이브리드가 더하는 크기는 고전 부분이 아니라 ML-KEM 부분이 전부 결정한다.
+4. P-256 ECDH의 공유 비밀은 좌표 하나의 길이인 32바이트이고 ML-KEM-768의 공유 비밀은 32바이트이므로, 연결 결합기(정의 12.4)에는 $32 + 32 = 64$바이트가 들어간다(표 12-2).
+
+> **예제 12.2** 3.1절의 서버(`ssl_ecdh_curve X25519MLKEM768:X25519`)에 Kali가 `SecP256r1MLKEM768` 하나만 제안하여 접속하면 어떻게 되는지 예측하고, 5.1절의 `capture.sh`를 고쳐 패킷으로 확인하라.
+{: .prompt-info }
+
+**풀이.** 먼저 결과를 예측한다. 클라이언트의 supported_groups에는 `SecP256r1MLKEM768` 하나뿐이고 서버의 목록에는 이 그룹이 없으므로 공통 그룹이 없다. 따라서 4.2절에서 하이브리드만 제안했을 때처럼 서버는 handshake_failure 경보를 보내고 연결을 끊는다. 그래도 ClientHello는 이미 전송되었으므로 패킷에서 그 key_share를 볼 수 있으며, 그룹 번호는 `0x11EB` = 4587, 값의 길이는 예제 12.1에서 구한 1,249바이트여야 한다.
+
+`capture.sh`에서 접속 두 줄을 하나로 줄이고, 그룹 이름과 캡처 파일 이름을 바꾼 스크립트는 다음과 같다.
+
+```bash
+# === Kali ===
+# capture_p256.sh : capture a ClientHello that offers only SecP256r1MLKEM768
+S=192.168.0.31
+cd ~/pqc/12
+sudo -v
+sudo tcpdump -i eth0 -Z $USER -U -w p256.pcap "host $S and tcp port 443" 2>/dev/null &
+sleep 2
+echo | openssl s_client -connect $S:443 -groups SecP256r1MLKEM768 2>/dev/null \
+  | grep -E "Negotiated TLS1.3 group|handshake has read"
+sleep 2; sudo pkill tcpdump; sleep 1
+tshark -r p256.pcap -Y "tls.handshake.type==1 || tls.handshake.type==2" -T fields \
+  -e tcp.stream -e tls.handshake.type -e tls.handshake.length \
+  -e tls.handshake.extensions_key_share_group -e tls.handshake.extensions_key_share_key_exchange_length
+```
+
+```bash
+# === Kali ===
+cd ~/pqc/12
+nano capture_p256.sh     # paste the script above
+bash capture_p256.sh
+```
+
+결과는 다음 세 가지로 읽는다.
+
+1. `openssl s_client`는 4.2절의 실패한 접속과 같은 형태로 `Negotiated TLS1.3 group: <NULL>`과 `SSL handshake has read 7 bytes ...`를 출력한다. 받은 7바이트는 레코드 머리부 5바이트와 경보 2바이트이다.
+2. `tshark`의 출력은 유형 1(ClientHello)인 줄 하나뿐이고, 그 줄의 마지막 두 열은 `4587`과 `1249`이다. 메시지 길이 열은 클라이언트의 다른 확장에 따라 달라지므로 여기서는 해석하지 않는다.
+3. 유형 2(ServerHello)인 줄은 없다. 서버가 그룹을 고르지 못해 ServerHello를 보내지 않았기 때문이다.
+
+이 예제가 보여 주는 것은, RFC 10024에 있고 클라이언트가 지원하는 그룹이라도 **서버의 목록에 들어 있지 않으면 쓰이지 않는다**는 점이다. 실제로 쓰이는 그룹은 양쪽 설정의 교집합 안에서 정해지며, 이를 확인하는 것이 4.1절의 '사용' 층위 검증이다.
+
+## 기본 연습
+
+> **연습 12.1** 예제 12.1과 같은 방법으로 `SecP384r1MLKEM1024` 그룹을 P-384 ECDHE 단독과 비교하라. 방향마다 key_share 값이 몇 바이트 늘어나는지, 양방향 합계는 몇 배가 되는지 구하고, 이 그룹에서 클라이언트와 서버의 key_share 크기가 같은 이유를 설명하라.
+{: .prompt-tip }
+
+**풀이:** P-384 공개키는 $1 + 2 \times 48 = 97$바이트이므로 P-384 ECDHE 단독은 클라이언트와 서버가 97바이트씩, 합계 194바이트를 보낸다. `SecP384r1MLKEM1024`의 클라이언트 값은 ECDH 공개키와 ML-KEM-1024 캡슐화 키를 합한 $97 + 1{,}568 = 1{,}665$바이트, 서버 값은 ECDH 공개키와 ML-KEM-1024 암호문을 합한 $97 + 1{,}568 = 1{,}665$바이트이다(표 12-2). 따라서 방향마다 1,568바이트씩 늘고, 양방향 합계는 $1{,}665 \times 2 = 3{,}330$바이트로 P-384 단독의 $3{,}330 / 194 \approx 17.2$배이다. 두 방향의 크기가 같은 것은 ML-KEM-1024의 캡슐화 키와 암호문이 모두 1,568바이트이기 때문이다. 06편의 크기 공식으로 확인하면 $k = 4$, $d_u = 11$, $d_v = 5$일 때 캡슐화 키는 $384k + 32 = 1{,}568$, 암호문은 $32(d_u k + d_v) = 32 \times 49 = 1{,}568$바이트이다. ML-KEM-768은 두 값이 1,184바이트와 1,088바이트로 다르므로, `SecP256r1MLKEM768`의 두 값(1,249바이트와 1,153바이트)도 다르다.
+
+> **연습 12.2** 클라이언트가 supported_groups에는 `X25519MLKEM768`과 `X25519`를 넣었지만 key_share는 `X25519`만 보냈고, 서버는 `X25519MLKEM768`만 받아들이도록 설정되어 있다(확인 문제 7의 상황). 연결이 성립할 때까지 클라이언트가 보내는 key_share 항목(그룹 번호 2 + 길이 2 + 값)의 합계를 구하라. 이를 OpenSSL 3.5 이후의 기본 설정, 즉 두 그룹의 key_share를 처음부터 함께 보내는 경우와 바이트 수와 왕복 수로 비교하라.
+{: .prompt-tip }
+
+**풀이:**
+
+1. 첫 ClientHello의 key_share 항목은 X25519 하나이므로 $2 + 2 + 32 = 36$바이트이다.
+2. 서버가 고를 수 있는 그룹은 `X25519MLKEM768`뿐인데 그 key_share가 없으므로, 서버는 HelloRetryRequest를 보내 이 그룹의 key_share를 요구한다(2.2절).
+3. 클라이언트는 두 번째 ClientHello에서 key_share를 요구받은 그룹의 항목 하나로 바꾸어 보낸다. 그 크기는 $2 + 2 + 1{,}216 = 1{,}220$바이트이다.
+4. 합계는 $36 + 1{,}220 = 1{,}256$바이트이다.
+
+기본 설정은 첫 ClientHello에 두 항목을 함께 넣으므로 key_share 항목의 합계도 $1{,}220 + 36 = 1{,}256$바이트로 같다. 그러나 HelloRetryRequest를 거치면 ClientHello의 나머지 부분(암호 스위트 목록과 다른 확장)을 한 번 더 보내야 하고, 무엇보다 왕복이 1번 늘어 연결이 늦어진다. 기본 설정이 두 key_share를 미리 보내는 것은 이 왕복을 아끼기 위한 선택이며, 그 대가는 하이브리드를 모르는 서버와 접속할 때 쓰이지 않는 1,220바이트이다.
+
+> **연습 12.3** 4.2절의 잘못된 설정(`X25519:prime256v1`)에서 기본 설정의 Kali 클라이언트는 1,738바이트를 보내고 X25519로 연결되었다. 보낸 양 가운데 쓰이지 않은 하이브리드 key_share 항목의 크기와 그 비율을 구하라. 또 이 경우에 HelloRetryRequest가 일어나지 않는 이유와, 클라이언트가 이 상황을 오류로 알아차리지 못하는 이유를 설명하라.
+{: .prompt-tip }
+
+**풀이:** 하이브리드 key_share 항목은 $2 + 2 + 1{,}216 = 1{,}220$바이트이고(5.1절), 이는 보낸 양의 $1{,}220 / 1{,}738 \approx 0.70$, 즉 약 70%이다. 서버가 고른 `X25519`의 key_share를 클라이언트가 이미 함께 보냈으므로 서버는 그 값으로 곧바로 ServerHello를 만들 수 있고, HelloRetryRequest는 필요 없다. 받은 양(751바이트)이 X25519만 제안한 접속(752바이트)과 거의 같은 것도 이 때문이다. 클라이언트가 알아차리지 못하는 것은, 서버가 클라이언트의 제안 목록 안에서 정상적으로 그룹을 골랐기 때문이다. 공격자가 끼어든 다운그레이드가 아니므로 전사본 서명의 검증(정리 12.2)도 성공하며, 이것이 정의 12.7의 조용한 누락이다. 바이트로 보면 하이브리드의 비용은 치렀지만 양자내성 보호는 얻지 못한 셈이다.
+
+## 실습 연습
+
+> **연습 12.4** 예제 12.2와 같은 방법으로 Kali가 `SecP384r1MLKEM1024` 하나만 제안하는 접속을 캡처하라. 이어서 서버의 `ssl_ecdh_curve`를 `X25519MLKEM768:SecP384r1MLKEM1024:X25519`로 바꾸고 같은 접속을 다시 캡처한 뒤, 두 결과를 비교하라. 확인이 끝나면 서버 설정을 되돌린다.
+{: .prompt-tip }
+
+**풀이:** 먼저 예제 12.2의 스크립트에서 그룹 이름과 파일 이름만 바꾸어 새 스크립트를 만들고 실행한다.
+
+```bash
+# === Kali ===
+cd ~/pqc/12
+sed -e 's/SecP256r1MLKEM768/SecP384r1MLKEM1024/' -e 's/p256.pcap/p384.pcap/g' capture_p256.sh > capture_p384.sh
+bash capture_p384.sh
+```
+
+첫 실행의 결과는 예제 12.2와 같은 형태이다. `Negotiated TLS1.3 group: <NULL>`과 `read 7 bytes`가 출력되고, `tshark`에는 ClientHello 한 줄만 보이며 그 key_share 열은 `4589`(`0x11ED`)와 `1665`이다(표 12-2). 서버의 목록에 이 그룹이 없기 때문이다.
+
+이제 서버의 목록에 그룹을 추가한다. 4.2절에서 만든 백업 `pqc.conf.bak`이 남아 있으므로, 끝난 뒤에는 그것으로 되돌린다.
+
+```bash
+# === Ubuntu 26.04 ===
+cd ~/pqc/12
+sudo sed -i 's/ssl_ecdh_curve .*/ssl_ecdh_curve      X25519MLKEM768:SecP384r1MLKEM1024:X25519;/' /etc/nginx/sites-available/pqc
+grep ssl_ecdh_curve /etc/nginx/sites-available/pqc
+sudo nginx -t && sudo systemctl reload nginx
+```
+
+Kali에서 `bash capture_p384.sh`를 다시 실행하면 이번에는 `Negotiated TLS1.3 group: SecP384r1MLKEM1024`가 출력되고, `tshark`에는 두 줄이 보인다. ClientHello 줄의 key_share는 `4589`와 `1665`, ServerHello 줄의 key_share도 `4589`와 `1665`이다. ServerHello의 메시지 길이는 다음과 같이 예측할 수 있다. 5.1절의 고전 ServerHello는 118바이트였고 그 key_share 값은 32바이트였으므로, 값만 1,665바이트로 바꾸면 $118 - 32 + 1{,}665 = 1{,}751$바이트이다. 같은 계산을 5.1절의 하이브리드 ServerHello에 적용하면 $118 - 32 + 1{,}120 = 1{,}206$바이트로 실측과 일치한다. TLS 1.3의 ServerHello에서 그룹에 따라 달라지는 부분은 key_share의 값뿐이기 때문이다.
+
+확인이 끝나면 원래 설정으로 되돌린다.
+
+```bash
+# === Ubuntu 26.04 ===
+cd ~/pqc/12
+sudo cp pqc.conf.bak /etc/nginx/sites-available/pqc
+grep ssl_ecdh_curve /etc/nginx/sites-available/pqc
+sudo nginx -t && sudo systemctl reload nginx
+```
+
+`grep`의 출력이 `ssl_ecdh_curve      X25519MLKEM768:X25519;`이면 되돌린 것이다. 이 연습은 서버 목록에 그룹을 더하는 것(설정 층위)만으로 새 그룹이 쓰이기 시작하며, 그 사실은 패킷의 ServerHello(사용 층위)로 확인된다는 것을 보여 준다.
+
+> **연습 12.5** 6.2절의 `ssh_kex.sh`를 고쳐, Kali 클라이언트가 키 설정 방식으로 `sntrup761x25519-sha512`(`@openssh.com`이 붙지 않은 새 이름) 하나만 제안하게 하라. 두 서버에서 각각 어떤 결과가 나올지 표 12-3과 6.2절·6.3절의 결과로 예측한 뒤 실행하여 확인하라.
+{: .prompt-tip }
+
+**풀이:** `-o KexAlgorithms=` 옵션으로 클라이언트의 제안 목록을 정하고, 협상에 실패했을 때의 메시지도 보이도록 `grep`의 조건에 `Unable to negotiate`를 더한다.
+
+```bash
+# === Kali ===
+# ssh_kex_name.sh : offer only the new name of the sntrup761 hybrid and see which server accepts it
+for h in 192.168.0.31 192.168.0.30; do
+  echo "== $h"
+  ssh -v -o BatchMode=yes -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null \
+      -o KexAlgorithms=sntrup761x25519-sha512 test@$h true 2>&1 \
+      | grep -E "kex: algorithm:|^\*\*|Unable to negotiate"
+done
+```
+
+```bash
+# === Kali ===
+cd ~/pqc/12
+nano ssh_kex_name.sh     # paste the script above
+bash ssh_kex_name.sh
+```
+
+예측과 결과는 다음과 같다.
+
+- **192.168.0.31(OpenSSH 10.2)**: 6.2절의 `sshd -T` 목록에 `sntrup761x25519-sha512`가 들어 있으므로 `debug1: kex: algorithm: sntrup761x25519-sha512`로 협상된다. 양자내성 하이브리드이므로 6.3절의 경고(`**`로 시작하는 줄)는 나오지 않는다.
+- **192.168.0.30(OpenSSH 9.6)**: 6.2절과 6.3절에서 이 서버는 같은 방식을 예전 이름 `sntrup761x25519-sha512@openssh.com`으로만 협상하였다. SSH는 방식을 이름으로 비교하므로, 수학적으로 같은 방식이라도 이름이 다르면 공통 방식이 없는 것으로 본다. 따라서 `Unable to negotiate with 192.168.0.30 port 22: no matching key exchange method found.`로 시작하는 줄이 출력되고 접속이 끝난다. 그 줄의 `Their offer:` 뒤에는 서버가 제안한 목록이 나오며, 그 안에서 sntrup761은 `@openssh.com`이 붙은 예전 이름으로만 들어 있다.
+
+이 연습은 인벤토리와 설정 점검에서 알고리즘의 **이름**도 확인 대상이라는 것을 보여 준다. 클라이언트 설정을 새 이름으로만 정리하면 구형 서버와의 접속이 끊기고, 반대로 예전 이름만 남기면 표준 이름을 쓰는 새 장비와 맞지 않을 수 있다.
+
+## 응용 연습
+
+> **연습 12.6** 어느 기관에 nginx 웹 서버 30대가 있고, 모두 몇 해 전에 만든 공통 설정 파일에서 `ssl_ecdh_curve X25519:prime256v1;`을 물려받았다. 서버는 모두 OpenSSL 3.5 이상으로 올렸지만, 업무용 단말 일부는 아직 OpenSSL 3.0 기반이다. 이 기관의 하이브리드 전환 담당자로서 (1) 설정을 어떻게 바꿀지, (2) 무엇을 근거로 전환 완료를 판정할지, (3) 조용한 누락이 다시 생기지 않게 하려면 무엇을 상시 점검할지를 표 12-4의 세 층위에 맞추어 계획하라.
+{: .prompt-tip }
+
+**풀이 방향:**
+
+- **(1) 설정.** 공통 설정 파일을 `ssl_ecdh_curve X25519MLKEM768:X25519;`로 바꾸거나 지시어를 지워 OpenSSL 기본값을 따르게 한다(4.3절). 첫 그룹을 하이브리드로 두어 최신 클라이언트가 하이브리드로 연결되게 하고, `X25519`를 남겨 OpenSSL 3.0 단말의 접속을 유지한다(3.3절). 고전 그룹을 지금 빼면 구형 단말이 접속하지 못하고, 남겨 두면 그 단말의 연결은 HNDL에 노출되므로, 이 결정은 구형 단말의 교체 일정과 함께 내려야 한다.
+- **(2) 완료 판정.** `nginx -t`는 문법만 검사하므로 근거가 될 수 없다(4.2절). 서버마다 지원(`openssl list -tls-groups`), 설정(`sudo nginx -T`에서 `ssl_ecdh_curve` 확인), 사용(최신 클라이언트로 접속했을 때 `Negotiated TLS1.3 group: X25519MLKEM768`, 필요하면 패킷의 key_share 1,216바이트와 1,120바이트)을 확인하고, 30대 모두의 '사용' 층위 결과를 기록했을 때 완료로 판정한다.
+- **(3) 상시 점검.** 조용한 누락은 경고가 없으므로(정의 12.7), '사용' 층위를 주기적으로 재는 장치가 필요하다. 예를 들어 정해진 클라이언트로 모든 서버에 접속하여 협상된 그룹을 기록하는 점검(3.2절 `kali_tls.sh`의 방식)을 정기적으로 실행하고, 하이브리드가 아닌 결과가 나오면 알린다. 또 서버의 접속 기록에 협상된 그룹을 남기면 고전 그룹으로 연결되는 클라이언트의 비율을 추적하여 남은 구형 단말을 찾을 수 있다. 설정 변경 절차에 '사용 층위 검증'을 필수 단계로 넣는 것도 방법이다.
+- **평가 기준.** 세 층위를 구분하였는가, `nginx -t`나 설정 파일만으로 완료를 판정하지 않았는가, 하위 호환과 HNDL 노출 사이의 균형을 설명하였는가.
+
+---
+
 # 심화 문제
 
 > **문제 1.** `SecP384r1MLKEM1024` 그룹으로 협상할 때 클라이언트와 서버가 주고받는 key_share의 합계는 `X25519` 단독의 몇 배인가? 또한 이 그룹의 공유 비밀이 80바이트인 이유를 설명하라.

@@ -247,7 +247,7 @@ hr-app              2 2 2 1 0 1 1 3 1     13  3 planned    stepwise
 web-pqc             2 2 3 2 1 0 0 1 0     11  3 planned    stepwise
 ssh-legacy          2 1 1 2 0 0 0 3 0      9  3 planned    mid/long-term
 
-id  system       algorithm               | KR 2026    KR 2031      KR 2036      | US 2031    US 2036
+id  system       algorithm               | KR 2026-30 KR 2031      KR 2036      | US 2031    US 2036
 U1  portal       X25519                  | allowed    temp-allowed banned       | deprecated disallowed  # not in KR tables: general rule (112+ bits)
 U2  portal       X25519                  | allowed    temp-allowed banned       | deprecated disallowed  # not in KR tables: general rule (112+ bits)
 U3  portal       RSA-2048                | allowed    temp-allowed banned       | deprecated disallowed
@@ -755,7 +755,7 @@ student-records (protection 10y): 7 quantum-vulnerable dependencies
 
 CycloneDX 1.6 schema: valid
 CBOM: 41 components, 13 algorithms; NIST PQ category >= 1: AES-128-CBC, AES-256-GCM, ML-DSA-65, X25519MLKEM768, mlkem768x25519-sha256
-id  system       algorithm               | KR 2026    KR 2031      KR 2036      | US 2031    US 2036
+id  system       algorithm               | KR 2026-30 KR 2031      KR 2036      | US 2031    US 2036
 U1  portal       X25519MLKEM768          | allowed+   allowed+     temp-allowed | acceptable acceptable  # 128 bits + C3 is unequal: TLS 1.3 exception (our reading)
 U2  portal       X25519                  | allowed    temp-allowed banned       | deprecated disallowed  # not in KR tables: general rule (112+ bits)
 U3  portal       ML-DSA-65               | no-policy  allowed      allowed      | acceptable acceptable
@@ -980,6 +980,174 @@ sudo cp /etc/hosts.bak /etc/hosts
 {: .prompt-tip }
 
 **정답:** **②** 새 클라이언트가 쓰는 외부 경로의 노출은 사라졌고, 원래부터 있거나 전환으로 생긴 나머지 사용 지점이 별도의 행으로 기록되었다(8절).
+
+---
+
+# 연습 문제
+
+각 예제는 풀이 전체를 먼저 보여 주고, 뒤따르는 연습은 그 예제와 같은 방법으로 푼다. 기본 연습은 정의 17.1과 성질 17.1·17.2를 이용한 판정을, 실습 연습은 종합 과제의 단계를 대상·클라이언트·종료 조건만 바꾸어 다시 수행하는 것을, 응용 연습은 남은 작업의 순서 설계를 다룬다.
+
+## 예제
+
+> **예제 17.1** 성적 조회 시스템 `grades.lab`의 사용 지점이 다음과 같다. (a) 외부 구간의 X25519MLKEM768(새 클라이언트), (b) 외부 구간의 X25519 폴백(구형 클라이언트가 실제로 쓴다), (c) 서버의 ML-DSA-65 인증서, (d) 서버의 ECDSA P-256 인증서(이중 인증서), (e) 사용자 단말의 신뢰 저장소에 있는 ECDSA 루트와 ML-DSA 루트. 이 시스템은 성적(보호 필요기간 10년)과 공지(1년)를 다룬다. CRQC 등장 시점이 $Q$ = 2036년 1월이라는 시나리오에서 다음에 답하라.  
+> (1) 정의 17.1에 따른 시스템의 전환 상태는?  
+> (2) 폴백 (b)를 양자내성으로 바꾸어야 하는 기한은?  
+> (3) (d)와 (e)에 대해 해야 할 일과 그 기한은?  
+> (4) 서버에서 (d)를 내리면 서명의 전환이 끝나는가?
+{: .prompt-info }
+
+**풀이.**
+
+1. **상태.** 양자내성 사용 지점은 (a)와 (c)이고, 양자 취약 사용 지점은 (b), (d), (e)이다. 두 종류가 함께 있으므로 **부분 전환**이다. 폴백은 거의 쓰이지 않더라도 구형 클라이언트가 실제로 쓰는 사용 지점이므로 빼고 셀 수 없다(1.2절).
+2. **키 설정 기한.** 성질 17.1 (가)에 의해 보호 필요기간이 다른 데이터를 함께 다루면 기한은 $Q - \max X$이다. $\max X = 10$년이므로 기한은 2036년 1월 − 10년 = **2026년 1월**이며, 2026년 말 현재 이미 지났다. 이 시나리오에서는 2026년 1월 이후 폴백으로 오간 성적이 보호 필요기간 안에 해독될 수 있고, 이미 기록된 통신은 되돌릴 수 없다. 따라서 7.3절과 같은 계산으로 폴백 비율을 측정하고 측정 가능한 종료 조건을 정하여 가능한 한 빨리 닫는다. 공지만 다루는 시스템이었다면 기한은 2035년 1월이다.
+3. **서명.** (d)와 (e)는 실시간 인증(TLS 서명)에 쓰이므로 성질 17.1 (나)에 의해 검증자, 즉 사용자 단말이 $Q$ 전에 고전 서명의 **수락**을 멈추면 된다. 이 기한(2036년 1월)은 데이터의 보호 필요기간과 무관하다. 해야 할 일은 ML-DSA 루트를 모든 단말에 배포하고, ML-DSA를 지원하지 않는 단말을 교체한 뒤, 단말에서 ECDSA 루트를 제거하는 것이다. 준비 기간이 길기 때문에 시작은 키 설정과 함께 해야 한다(5.2절).
+4. **아니다.** 성질 17.2 (가)에 의해 단말이 ECDSA 루트를 신뢰하고 경로 검증에서 ECDSA 서명을 수락하는 한, CRQC를 가진 공격자는 서버가 무엇을 갖고 있든 위조 경로를 만들 수 있다. 7.2절의 클라이언트 A가 그 실측이다. 서명의 전환은 (e)에서 ECDSA 루트를 제거하여 조건 (i)을 만족하거나(이때 ML-DSA 루트 아래에 고전 키를 쓰는 CA가 없어야 한다), 경로 검증에서 고전 서명을 거부하여 조건 (ii)를 만족할 때 끝난다.
+
+> **예제 17.2** 실습 기관이 두 번째 시스템으로 학습관리시스템 `lms`를 종합 과제의 3단계에서 평가하려 한다. 9개 기준 점수는 ①2(과제·학습 기록), ②2(3~10년 보관), ③3(인터넷), ④2, ⑤0, ⑥2(외부 서비스에 완전 의존), ⑦0, ⑧3(3년 이내 교체), ⑨1이고, 민간 매트릭스로는 위험도 보통(M)·여건 가능(Y)이다. 점검 결과 사용 지점은 외부 구간의 X25519MLKEM768과 X25519 폴백, RSA-2048 인증서, 로그인 토큰의 RS256 서명의 네 개였다. 4절의 스크립트로 우선순위와 정책 판정을 구하고, 정의 17.1에 따른 상태를 판정하라.
+{: .prompt-info }
+
+**풀이.** 4절의 `prio17.sh`와 같은 방법으로, `~/pqc/17`의 `lab.csv`에 `lms` 행을 더하고 사용 지점 네 행을 별도의 CSV로 만든다. `grep -q`로 먼저 확인하므로 다시 실행해도 행이 두 번 들어가지 않는다. 출력은 `grep`으로 필요한 줄만 고른다.
+
+```bash
+# === Kali ===
+# prio_lms.sh : a second system (the learning management system, lms) scored and judged like portal
+cd ~/pqc/17
+grep -q '^lms,' lab.csv || echo "lms,2,2,3,2,0,2,0,3,1,M,Y" >> lab.csv
+python3 priority.py lab.csv | grep -E '^system|^portal|^lms'
+cat > lms.csv <<'CSV'
+id,system,point,protocol,algorithm,purpose,source
+L1,lms,transport,TLS 1.3,X25519MLKEM768,key-establishment,scan
+L2,lms,transport,TLS 1.3,X25519,key-establishment,scan
+L3,lms,pki,X.509,RSA-2048,signature,scan
+L4,lms,application,JWT,RS256,signature,survey
+CSV
+python3 policy.py lms.csv | grep -E '^L|of 4|today'
+```
+
+```text
+system              c1 ... c9          total  public rank  private matrix
+portal              3 3 3 2 1 0 0 2 1     15  2 priority   transition first   * c1=c2=3 (HNDL): review
+lms                 2 2 3 2 0 2 0 3 1     15  2 priority   stepwise
+L1  lms          X25519MLKEM768          | allowed+   allowed+     temp-allowed | acceptable acceptable  # 128 bits + C3 is unequal: TLS 1.3 exception (our reading)
+L2  lms          X25519                  | allowed    temp-allowed banned       | deprecated disallowed  # not in KR tables: general rule (112+ bits)
+L3  lms          RSA-2048                | allowed    temp-allowed banned       | deprecated disallowed
+L4  lms          RS256                   | allowed    temp-allowed banned       | deprecated disallowed  # JWT RS256 = RSA-2048 signature
+review by 2031 (KR not plainly allowed): 3 of 4 -> L2 L3 L4
+must be gone by 2036 (KR banned/below-min): 3 of 4 -> L2 L3 L4
+not acceptable even today: none
+```
+
+결과는 다음 순서로 읽는다.
+
+1. **우선순위.** `lms`는 $2+2+3+2+0+2+0+3+1 = 15$점으로 `portal`과 같은 2순위이다. `priority.py`는 총점으로만 정렬하므로, 총점이 같으면 CSV에 먼저 적힌 `portal`이 앞에 나온다. 이 순서에는 의미가 없으므로 다른 근거로 순서를 정해야 한다. 민간 매트릭스는 `portal`을 '우선 전환', `lms`를 '단계적'으로 판정하고, `portal`에만 별도 검토 표시가 붙는다. 따라서 `portal`을 먼저 전환한다는 결정은 그대로 유지된다. `lms`는 교체가 3년 안에 예정되어 있으므로(⑧3), 교체 사업의 요구사항에 양자내성 지원을 넣는 것이 가장 비용이 적은 방법이다(15편 5절).
+2. **정책 판정.** `L1`은 2035년까지 허용◈이고, `L2`~`L4`는 2031년 1월에 한시적 허용, 2036년 1월에 금지이다. 지금 기준을 어긴 행은 없다.
+3. **상태.** 양자내성 사용 지점(`L1`)과 양자 취약 사용 지점(`L2`~`L4`)이 함께 있으므로 **부분 전환**이다. 외부 서비스가 이미 하이브리드 키 설정을 제공한다는 점은 출발점이 `portal`(미전환)보다 앞선다는 뜻이다. 남은 작업은 폴백 `L2`의 종료 조건, 인증서 `L3`의 교체, 토큰 서명 `L4`의 ML-DSA-65 전환(16편 4.4절)이며, 외부 서비스에 완전히 의존하므로(⑥2) 공급업체 질의서로 일정을 확인하는 것이 첫 조치이다.
+
+## 기본 연습
+
+> **연습 17.1** 정의 17.1에 따라 다음 세 시스템의 전환 상태를 판정하고, (c)를 전환 완료로 만들려면 무엇이 더 필요한지 쓰라.  
+> (a) `notice.lab`: TLS 1.3의 X25519 키 설정, RSA-2048 인증서, 단말은 RSA 루트만 신뢰한다.  
+> (b) 14편의 `ssh-pqc`: 키 설정은 mlkem768x25519-sha256, 호스트 키는 Ed25519이다.  
+> (c) `vault.lab`: 외부 구간은 X25519MLKEM768만 받고(폴백 없음), 인증서는 ML-DSA-65 한 장이며, 모든 단말은 ML-DSA 루트만 신뢰하고 그 아래에 고전 키를 쓰는 CA는 없다. 그러나 프런트와 원래 서버 사이의 내부 구간은 X25519와 RSA-2048 인증서이다.
+{: .prompt-tip }
+
+**풀이:** (a) 사용 지점은 X25519 키 설정, RSA-2048 서명, 단말의 RSA 루트이며 모두 양자 취약하다. 양자내성 사용 지점이 하나도 없으므로 **미전환**이다. 2절에서 점검한 `portal.lab`의 출발점과 같다. (b) 키 설정은 표준 하이브리드-AND이므로 양자내성이지만, 호스트 인증에 쓰는 Ed25519 서명은 양자 취약하다. 두 종류가 함께 있으므로 **부분 전환**이다. 16편 4.3절에서 `S2`가 2036년에 금지로 판정된 것과 같은 이유이다. (c) 외부 구간의 키 설정과 서명, 단말의 신뢰 앵커는 모두 양자내성이다. 그러나 정의 17.1은 데이터가 거치는 모든 구간을 사용 지점으로 세므로, 내부 구간의 X25519 키 설정과 프런트가 원래 서버를 인증할 때 쓰는 RSA-2048 서명도 사용 지점이다. 따라서 **부분 전환**이다. 전환 완료로 만들려면 원래 서버를 양자내성 방식을 지원하는 서버로 교체하거나 원래 서버와 같은 호스트에 양자내성 프록시를 두어, 내부 구간도 하이브리드 키 설정을 쓰고 프런트가 원래 서버를 양자내성 서명으로 인증하게 해야 한다. 내부 구간을 격리하는 것만으로는 성질 15.2의 보호 범위는 넓어지지만, 사용 지점 자체는 양자 취약하므로 판정은 바뀌지 않는다(심화 문제 2).
+
+> **연습 17.2** CRQC 등장 시점이 $Q$ = 2033년 7월이라는 시나리오를 생각하자. 어떤 기관의 시스템이 출결 기록(보호 필요기간 2년)과 상담 기록(7년)을 다루고, 같은 기관의 장비는 2040년까지 쓰이며 부팅할 때마다 펌웨어 서명을 검증한다. (1) 이 시스템의 키 설정 전환 기한은? (2) 출결 기록만 다룬다면 기한은? (3) 이 시스템의 TLS 서버 인증에 대한 기한은? (4) 펌웨어에 대해 해야 할 일은? 장비의 검증 키가 롬에 새겨져 있다면 어떻게 되는가?
+{: .prompt-tip }
+
+**풀이:** (1) 성질 17.1 (가)에 의해 기한은 $Q - \max X$ = 2033년 7월 − 7년 = **2026년 7월**이며 이미 지났다. 이 시나리오에서는 2026년 7월 이후 양자 취약한 키 설정으로 오간 상담 기록이 보호 필요기간 안에 해독될 수 있으므로 즉시 전환해야 한다. (2) $Q - X$ = 2033년 7월 − 2년 = **2031년 7월**이다. 같은 시스템이라도 다루는 데이터의 보호 필요기간 가운데 가장 긴 것이 기한을 정한다. (3) 실시간 인증이므로 성질 17.1 (나)에 의해 검증자가 **2033년 7월** 전에 고전 서명의 수락을 멈추면 된다. 이 기한은 (1)과 달리 보호 필요기간과 무관하다. (4) 펌웨어는 $Q$ 이후에도(2040년까지) 검증되는 서명 객체이므로 성질 17.1 (다)가 적용된다. ① 정당한 펌웨어에 양자내성 서명을 붙이고 ② 장비가 2033년 7월 전에 고전 서명의 수락을 멈추어야 한다. 서명자가 펌웨어의 진위를 고전 서명으로만 확인할 수 있다면 ①도 $Q$ 전에 끝내야 한다. 검증 키가 롬에 새겨져 있으면 장비가 고전 서명의 수락을 멈출 수 없으므로(②가 불가능) 장비 자체를 $Q$ 전에 교체해야 한다(성질 17.1 아래의 셋째 단순화). 2040년까지 쓸 계획인 장비라면 교체 시점이 7년 가까이 앞당겨지는 셈이며, 지금 구매하는 장비부터 양자내성 서명 검증을 조달 요구사항에 넣어야 한다(15편 5절).
+
+> **연습 17.3** CRQC가 등장하여 모든 고전 서명 알고리즘을 위조할 수 있게 되었다고 하자($\mathcal{F}$ = 고전 서명 알고리즘 전체). 다음 네 클라이언트 가운데 위조 인증서 경로를 받아들일 수 있는 것과 보호되는 것을 성질 17.2로 판정하라.  
+> C1: ECDSA 루트와 ML-DSA 루트를 신뢰하고, 경로 검증에서 모든 서명 알고리즘을 수락한다.  
+> C2: ML-DSA 루트만 신뢰하지만, 그 루트 아래에 구형 호환을 위해 ECDSA 키를 쓰는 발급 CA가 정당하게 발급되어 있고, 경로 검증에서 ECDSA 서명도 수락한다.  
+> C3: 두 루트를 신뢰하지만, 경로 검증에서 고전 서명을 실제로 거부하도록 설정되어 있다.  
+> C4: 두 루트를 신뢰하고, 서버에 알리는 서명 알고리즘 목록만 ML-DSA로 줄였다.
+{: .prompt-tip }
+
+**풀이:** C1은 ECDSA 루트의 알고리즘이 $\mathcal{S}^{\mathrm{cert}}_{C} \cap \mathcal{F}$에 속하므로 성질 17.2 (가)에 의해 **위조 경로를 받아들인다**(7.2절의 클라이언트 A). C2는 신뢰 앵커가 ML-DSA뿐이지만 그 아래에서 정당하게 발급된 CA가 ECDSA 키를 쓰므로 조건 (i)이 성립하지 않고, ECDSA 서명을 수락하므로 조건 (ii)도 성립하지 않는다. 공격자는 그 발급 CA의 ECDSA 서명을 위조하여 서버 인증서를 만들 수 있고, 경로는 정당한 발급 CA 인증서를 거쳐 ML-DSA 루트까지 이어지므로 **위조 경로를 받아들인다**. 7.2절의 실험이 앵커 대신 발급 CA의 서명을 위조한 경우였다는 점과 같은 논증이다. C3는 $\mathcal{S}^{\mathrm{cert}}_{C} \cap \mathcal{F} = \emptyset$이므로 조건 (ii)에 의해 **보호된다**. 다만 이 클라이언트는 정당한 ECDSA 체인도 거부하므로 ECDSA 루트를 신뢰 저장소에 둘 이유가 없다. C4는 서버의 인증서 선택에 대한 요청만 바꾸었을 뿐 경로 검증은 그대로이므로 **위조 경로를 받아들인다**(7.2절의 클라이언트 D). 정리하면, 보호 여부는 클라이언트가 신뢰하는 앵커와 그 아래 CA의 알고리즘, 그리고 경로 검증에서 실제로 수락하는 서명이 정하며, 서버가 가진 인증서나 클라이언트가 알리는 목록은 결과를 바꾸지 못한다.
+
+## 실습 연습
+
+> **연습 17.4** 7.2절의 공격 실험에 클라이언트 두 개를 더한다. E는 ECDSA 루트만 신뢰하고 가짜 서버 2(9444번 포트, ML-DSA-65 서버 키)에 접속한다. F는 ML-DSA 루트만 신뢰하고 ECDSA 서명만 알리며 **정당한 프런트**(443번 포트)에 접속한다. 결과를 먼저 예측한 뒤 실행하여 확인하고, 각 결과가 전환 계획에 주는 의미를 쓰라. 이 연습은 8절의 실습 환경 정리를 실행하기 전에 한다.
+{: .prompt-tip }
+
+**풀이:** 가짜 서버는 7.2절에서 지웠으므로 Ubuntu 26.04에서 `rogue17.sh`를 다시 실행한다. 그다음 Kali에서 `attack17.sh`의 `probe` 함수를 그대로 다시 정의하고 두 클라이언트를 시험한 뒤, 끝나면 26.04에서 `cleanup17.sh`로 가짜 서버를 지운다.
+
+```bash
+# === Ubuntu 26.04 ===
+cd ~/pqc/17 && bash rogue17.sh
+```
+
+```bash
+# === Kali ===
+# attack17b.sh : two more clients - E (ECDSA root only, rogue ML-DSA leaf) and F (ML-DSA root only, real front)
+cd ~/pqc/17
+probe() {   # $1 client, $2 trusted roots, $3 port, rest: extra s_client options
+  local name=$1 ca=$2 port=$3; shift 3
+  r=$(echo | openssl s_client -connect 192.168.0.31:$port -servername portal.lab -CAfile $ca \
+        -verify_hostname portal.lab -verify_return_error "$@" 2>&1 |
+      grep -oE 'Verification: OK|verify error:num=[0-9]+:[a-z ]+' | head -1)
+  printf "%-2s roots=%-17s port=%s -> %s\n" "$name" "$ca" "$port" "${r:-handshake failed}"
+}
+probe E ecdsa-root.crt    9444
+probe F mldsa65-root.crt  443 -sigalgs ecdsa_secp256r1_sha256
+```
+
+```bash
+# === Ubuntu 26.04 ===
+cd ~/pqc/17 && bash cleanup17.sh
+```
+
+예측은 7.1절과 7.2절의 실측에서 바로 나온다. E가 받는 경로는 7.2절의 클라이언트 D가 받은 것과 같은 경로(ML-DSA-65 서버 인증서 ← 탈취한 ECDSA 발급 CA ← ECDSA 루트)이다. D에게 `Verification: OK`가 나왔고, 이 경로의 검증에는 ML-DSA 루트가 전혀 쓰이지 않으므로 E에게도 `Verification: OK`가 나와야 한다. 즉 서버 키가 ML-DSA-65라는 사실은 위조를 막지 못한다(성질 17.2 (가)). F는 ECDSA 서명만 알렸으므로 7.1절의 두 번째 클라이언트처럼 프런트가 ECDSA 인증서를 고른다. F는 ECDSA 루트를 신뢰하지 않으므로 7.2절의 클라이언트 C와 같이 `verify error:num=20:unable to get local issuer certificate`로 접속에 실패해야 한다. 실행 결과가 이 예측과 다르면 신뢰 앵커 파일이나 포트를 잘못 지정한 것이 아닌지 먼저 확인한다. 두 결과의 의미는 서로 반대 방향이다. E는 고전 루트를 남겨 둔 단말이 위험하다는 것을, F는 ECDSA 루트를 지운 단말이 ML-DSA를 쓰지 못하면 정당한 서버에도 접속할 수 없다는 것을 보여 준다. 그래서 8절은 단말의 ECDSA 루트 제거(`U9`)를 ML-DSA를 지원하지 않는 단말의 비율로 정한 종료 조건과 묶고, 구형 클라이언트용 폴백(`U2`)의 종료와 함께 움직이도록 하였다.
+
+> **연습 17.5** 8절은 폴백 `U2`의 종료 조건을 'X25519 비율이 1% 미만'으로 정하였다. 7.3절의 모의 트래픽을 새 클라이언트 99개, 구형 클라이언트 1개로 바꾸어 보내고, `monitor17.sh`의 집계에 종료 조건을 판정하는 줄을 더하여 조건이 충족되는지 확인하라. 이 연습은 8절의 선택 정리(`/etc/hosts` 복원과 프런트 제거)를 하기 전에 수행한다.
+{: .prompt-tip }
+
+**풀이:** Kali에서 `traffic17.sh`의 반복 횟수만 바꾸어 보낸다.
+
+```bash
+# === Kali ===
+# traffic17b.sh : 99 new clients and 1 old client (X25519 only)
+cd ~/pqc/17
+for i in $(seq 99); do curl -s --cacert both-roots.crt -o /dev/null https://portal.lab/; done
+curl -s --cacert both-roots.crt --curves X25519 -o /dev/null https://portal.lab/
+echo "100 requests sent"
+```
+
+```text
+100 requests sent
+```
+
+26.04에서는 `monitor17.sh`의 두 명령에서 `tail -n 10`을 `tail -n 100`으로 바꾸고, X25519 비율을 소수점 둘째 자리까지 구하여 종료 조건과 비교하는 줄을 더한다.
+
+```bash
+# === Ubuntu 26.04 ===
+# exit17.sh : the last 100 connections - hybrid share and the exit condition for the X25519 fallback (U2)
+LOG=/var/log/nginx/portal-proxy.log
+sudo tail -n 100 $LOG | awk '{print $(NF-1), $NF}' | sort | uniq -c
+sudo tail -n 100 $LOG | awk '{n++; if ($NF ~ /MLKEM/) h++} END {printf "hybrid share: %d of %d (%.0f%%)\n", h, n, 100*h/n}'
+sudo tail -n 100 $LOG | awk '{n++; if ($NF == "X25519") c++}
+  END {printf "classic share: %d of %d (%.2f%%) -> exit condition (< 1%%): %s\n", c, n, 100*c/n, (100*c/n < 1 ? "met" : "not met")}'
+```
+
+이 시간에 다른 접속이 없었다면 마지막 100건은 방금 보낸 요청이므로 출력은 다음과 같다.
+
+```text
+      1 TLSv1.3 X25519
+     99 TLSv1.3 X25519MLKEM768
+hybrid share: 99 of 100 (99%)
+classic share: 1 of 100 (1.00%) -> exit condition (< 1%): not met
+```
+
+하이브리드 비율은 99%이지만 X25519 비율은 정확히 1.00%이므로 '1% 미만'이라는 조건은 충족되지 않는다. 종료 조건을 측정 가능한 형태로 쓴다는 것은 이처럼 경계값에서의 판정까지 정해 둔다는 뜻이다. 또 이 판정은 100건이라는 측정 창에 대한 것이다. 8절의 조건은 '한 달 동안 유지'이므로, 운영에서는 한 달치 실제 접속 로그 전체에 같은 계산을 하고, 매주 계산한 값이 모두 1% 미만인지를 확인해야 한다. 모의 트래픽의 결과는 스크립트가 맞게 동작하는지 확인하는 데에만 쓰고 성과로 보고하지 않는다(7.3절).
+
+## 응용 연습
+
+> **연습 17.6** 8절의 남은 작업은 직접 경로 차단(`U7`·`U8`), 롤백 전제인 레거시 인증서 재발급, ML-DSA 루트의 단말 배포, 폴백 종료(`U2`), ECDSA 인증서와 단말의 ECDSA 루트 제거(`U4`·`U9`), 레거시 서버 교체(`U5`·`U6`)이다. 이 작업들의 실행 순서를 정하라. 각 단계마다 종료 조건(측정 방법 포함), 그 단계 이후에도 롤백이 가능한지, 그리고 성질 17.1·17.2에 비추어 그 순서가 필요한 이유를 쓰라. 롤백 경로가 `U9` 제거 전까지만 유효하다는 7.4절의 발견을 반영해야 한다.
+{: .prompt-tip }
+
+**풀이 방향:** 한 가지 모범 순서는 다음과 같다. ① **직접 경로 차단**(`U7`·`U8`): 레거시 서버의 443번 포트를 프런트 주소에서만 허용한다. 종료 조건은 레거시 서버 접속 로그에서 프런트 외 주소의 접속이 0건인 것이다. 누구나 고를 수 있는 양자 취약 경로이므로 가장 먼저 닫는다(8절). 롤백 절차에는 '방화벽 규칙을 다시 연다'는 단계를 추가한다. ② **레거시 인증서 재발급**: 기관의 ECDSA 발급 CA로 레거시 서버의 인증서를 다시 발급하고, 프런트가 내부 구간에서 신뢰하는 앵커를 ECDSA 루트로 바꾼다. 종료 조건은 7.4절의 롤백 리허설을 다시 실행하여 기관 루트로 검증하는 단말이 HTTP 200을 받는 것이다. 이 단계가 끝나야 이후의 단계에서 롤백이 서비스를 지킬 수 있다. ③ **ML-DSA 루트 배포**: 관리 도구로 모든 단말에 배포하고 지문을 대조한다. 종료 조건은 단말 조사에서 ML-DSA 루트를 가진 단말의 비율이 정한 기준 이상인 것이다. ④ **폴백 종료**(`U2`): 연습 17.5의 계산으로 X25519 비율이 한 달 동안 1% 미만이면 끈다. 이 실습 구성에서 프런트의 그룹 설정은 기본 서버 `pqc.lab`을 따르므로(6.2절), 먼저 프런트를 전용 주소나 포트로 분리해야 한다(15편 4.4절의 (1), 15편 심화 문제 2). 키 설정은 성질 17.1 (가)의 기한($Q - \max X$)이 서명보다 이르므로 서명 관련 작업보다 앞에 둔다. ⑤ **레거시 서버 교체**(`U5`·`U6`): ML-DSA 인증서와 하이브리드 키 설정을 쓸 수 있는 서버로 교체하면 내부 구간이 해소되고, 롤백 대상도 ML-DSA 인증서를 가진 새 서버가 된다. 이 단계를 ⑥보다 앞에 두어야 ⑥ 이후에도 롤백이 가능하다. ⑥ **ECDSA 제거**(`U4`·`U9`): ML-DSA를 지원하지 않는 단말의 비율이 기준 미만이 되면 서버에서 ECDSA 인증서를 내리고 단말에서 ECDSA 루트를 지운다. 성질 17.2에 따라 서명의 전환은 `U9`를 지울 때 끝나며, 성질 17.1 (나)에 따라 늦어도 $Q$ 전에, 정책상으로는 2035년 12월 전에 끝내야 한다. 모든 단계가 끝나면 양자 취약 사용 지점이 남지 않으므로 정의 17.1의 **전환 완료**가 된다. 순서를 바꾸면 생기는 문제도 함께 적는다. 예를 들어 ⑤ 전에 ⑥을 하면 롤백 경로를 잃고, ③ 전에 ⑥을 하면 연습 17.4의 F처럼 정당한 서버에 접속하지 못하는 단말이 생긴다.
 
 ---
 

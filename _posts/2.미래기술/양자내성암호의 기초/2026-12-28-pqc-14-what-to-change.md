@@ -979,6 +979,244 @@ _그림 14-15. 암호 민첩성_
 
 ---
 
+# 연습 문제
+
+이 절의 각 예제는 풀이 전체를 먼저 보여 주며, 뒤따르는 연습은 그 예제와 같은 방법으로 풀도록 구성한다. 기본 연습은 예제 14.1과 같은 인벤토리 항목의 판정을, 실습 연습은 예제 14.2와 같은 인벤토리 수정과 재분석을 다루고, 응용 연습은 키 사슬과 의존 그래프를 이용한 전환 계획을 다룬다.
+
+## 예제
+
+> **예제 14.1** 담당자 설문으로 다음 다섯 행을 더 얻었다. 각 행이 양자 취약한지, 양자 취약하다면 위협이 HNDL인지 위조인지 1.2절의 기준으로 판정하라. 이어서 4.1절의 `classify.py`가 각 행을 어떻게 판정할지 코드의 검사 순서를 따라 예측하고, 사람의 판정과 다른 행이 있으면 그 이유를 설명하라. JWT의 `ES256`은 'P-256 곡선의 ECDSA와 SHA-256'을 뜻하는 이름이다.
+{: .prompt-info }
+
+```text
+V1,vpn,transport,IKEv2,ECDH P-384,key-establishment,survey
+M1,mail,pki,S/MIME,RSA-3072,signature,survey
+D1,db,data,TDE,AES-256-XTS,encryption,survey
+J1,api,application,JWT,ES256,signature,survey
+K1,kms,data,KMIP,ML-KEM-768,key-wrap,survey
+```
+
+**풀이.** 먼저 사람이 1.2절의 기준으로 판정한다.
+
+1. `V1` ECDH P-384: 타원곡선 이산로그에 기대므로 양자 취약하다. 용도가 키 설정이므로 위협은 HNDL이며 오늘부터 진행 중이다.
+2. `M1` RSA-3072: 인수분해에 기대므로 양자 취약하다. 키 길이를 3072비트로 늘린 것은 쇼어 알고리즘 앞에서 해결책이 되지 못한다. 용도가 서명이므로 위협은 CRQC 이후의 위조이다.
+3. `D1` AES-256-XTS: 대칭키 암호이므로 교체 대상이 아니다. 키 길이가 256비트이므로 길이 정책의 검토에서도 문제가 없다.
+4. `J1` ES256: ECDSA P-256이므로 양자 취약하고, 서명이므로 위협은 위조이다.
+5. `K1` ML-KEM-768 키 래핑: 표준 양자내성 방식이므로 전환 대상이 아니다.
+
+다음으로 `classify.py`의 `verdict` 함수를 따라간다. 이 함수는 이름을 소문자로 바꾼 뒤 부분 문자열을 ① `mlkem`·`ml-kem`·`ml-dsa`·`slh-dsa`, ② `sntrup`, ③ 공개키 키워드(`rsa`, `ecdsa`, `ecdh`, `x25519`, `p-384` 등), ④ `aes`·`chacha`·`sha`의 순서로 검사하고, 어디에도 걸리지 않으면 `unknown`을 돌려준다.
+
+- `ecdh p-384`: ③에서 `ecdh`(그리고 `p-384`)에 걸려 `quantum-vulnerable`이고, 용도가 `signature`가 아니므로 `HNDL (from today)`이다.
+- `rsa-3072`: ③에서 `rsa`에 걸려 `quantum-vulnerable`, `forgery after CRQC`이다.
+- `aes-256-xts`: ③의 어느 키워드도 들어 있지 않고(`dh`, `dsa` 같은 짧은 키워드도 없다) ④에서 `aes`에 걸려 `symmetric/hash: keep`이다.
+- `es256`: ③의 목록에는 `rs256`은 있지만 `es256`은 없고, `ecdsa`라는 글자도 들어 있지 않다. ④에도 걸리지 않으므로 `unknown`이다.
+- `ml-kem-768`: ①에서 `ml-kem`에 걸리고, 하이브리드를 가리키는 `x25519`·`p256`·`p384`가 없으므로 `pq (standard)`이다.
+
+예측은 `verdict` 함수를 직접 불러 확인할 수 있다.
+
+```bash
+# === Kali ===
+cd ~/pqc/14
+python3 -c 'from classify import verdict
+for a in ["ECDH P-384", "RSA-3072", "AES-256-XTS", "ES256", "ML-KEM-768"]: print(f"{a:12} {verdict(a)}")'
+```
+
+```text
+ECDH P-384   quantum-vulnerable
+RSA-3072     quantum-vulnerable
+AES-256-XTS  symmetric/hash: keep
+ES256        unknown
+ML-KEM-768   pq (standard)
+```
+
+사람의 판정과 다른 행은 `J1`이다. 사람은 양자 취약(위조)으로 판정하지만 코드는 `unknown`을 낸다. 4.1절 끝에서 말한 대로 판정 규칙은 알고리즘 이름의 문자열에 기대므로, 규칙을 만들 때 예상하지 못한 이름은 판정하지 못한다. 따라서 `unknown`은 '안전함'이 아니라 '사람이 확인할 항목'으로 다루어야 하며, 규칙을 고친다면 `es256`, `es384` 같은 JWT 이름을 공개키 키워드에 추가한다.
+
+> **예제 14.2** `web-legacy`의 TLS 1.3 키 설정을 하이브리드(`X25519MLKEM768`)로 바꾸고 TLS 1.2를 끈 상황을 인벤토리에서 모의하라. 즉 `T4`의 알고리즘을 `X25519MLKEM768`으로 바꾸고 `T5` 행을 지운 뒤, `classify.py`와 `depgraph.py`를 다시 실행하여 양자 취약 항목의 수와 `customer-records`의 노출 경로가 어떻게 바뀌는지 확인하라.
+{: .prompt-info }
+
+**풀이.** 실행하기 전에 예측한다.
+
+1. `T4`의 새 이름 `X25519MLKEM768`은 `mlkem`과 `x25519`를 모두 포함하므로 `pq-hybrid (standard)`로 판정된다. `T5`는 지워진다. 원래 양자 취약 9행 가운데 `T4`와 `T5`가 빠지므로 13행 가운데 7행이 양자 취약이다.
+2. 의존 그래프에서는 꼭짓점 `T5:ECDHE P-256` 하나와 변 `web-legacy → T5` 하나가 빠지므로 꼭짓점 24개, 변 20개가 된다. `T4`는 이름만 바뀌므로 개수에 영향이 없다.
+3. `customer-records`의 HNDL 경로 셋 가운데 `web-legacy`를 지나는 둘이 사라지고 `backup → B1:RSA-1024` 하나만 남는다. 위조 경로 `T6:RSA-2048`은 인증서가 그대로이므로 남는다.
+
+5.3절 끝의 연습으로 행을 추가했을 수 있으므로, 4.1절의 `inventory.sh`를 다시 실행하여 인벤토리를 원래 상태로 되돌린 뒤 시작한다.
+
+```bash
+# === Kali ===
+cd ~/pqc/14 && . venv/bin/activate
+bash inventory.sh > /dev/null
+sed -i 's/^T4,web-legacy,transport,TLS 1.3,X25519,/T4,web-legacy,transport,TLS 1.3,X25519MLKEM768,/' inventory.csv
+sed -i '/^T5,/d' inventory.csv
+grep '^T' inventory.csv
+python3 classify.py | tail -1
+python3 depgraph.py
+```
+
+```text
+T1,web-pqc,transport,TLS 1.3,X25519MLKEM768,key-establishment,scan
+T2,web-pqc,pki,X.509,ECDSA P-256,signature,scan
+T3,web-pqc,transport,TLS 1.3,AES-256-GCM,encryption,scan
+T4,web-legacy,transport,TLS 1.3,X25519MLKEM768,key-establishment,scan
+T6,web-legacy,pki,X.509,RSA-2048,signature,scan
+quantum-vulnerable: 7 of 13 rows
+graph: 24 nodes, 20 edges
+
+device-firmware (protection 15y): 1 quantum-vulnerable dependencies
+  forgery device-firmware -> firmware -> F1:RSA-2048
+
+customer-records (protection 10y): 2 quantum-vulnerable dependencies
+  HNDL    customer-records -> backup -> B1:RSA-1024
+  forgery customer-records -> web-legacy -> T6:RSA-2048
+
+member-login (protection 3y): 2 quantum-vulnerable dependencies
+  forgery member-login -> hr-app -> A1:RS256
+  forgery member-login -> web-pqc -> T2:ECDSA P-256
+
+admin-access (protection 1y): 2 quantum-vulnerable dependencies
+  forgery admin-access -> ssh-pqc -> S2:Ed25519
+  forgery admin-access -> ssh-legacy -> S4:Ed25519
+```
+
+결과는 예측과 같다. 이 모의가 보여 주는 핵심은 두 가지이다. 첫째, 웹 서버의 키 설정을 바꾸어도 `customer-records`에는 백업의 RSA-1024 래핑이라는 HNDL 경로가 남는다. 정리 14.1에 따라 데이터의 보호 수준은 가장 약한 고리로 정해지므로, 이 데이터에 대해서는 전송 구간만 바꾼 전환은 끝난 것이 아니다. 둘째, 인벤토리를 고치는 것은 실제 전환의 **결과**를 기록하는 일이어야 한다. 실제 기관에서는 서버를 바꾼 뒤 3.3절의 `scan_tls.sh`로 `KEMs offered`와 TLS 1.2의 `not offered`를 확인하고 나서 이 행을 고친다. 확인이 끝나면 `bash inventory.sh > /dev/null`로 인벤토리를 되돌린다.
+
+## 기본 연습
+
+> **연습 14.1** 다음 알고리즘 이름을 `classify.py`가 어떻게 판정할지 예측하고, 1.2절과 12편의 내용에 비추어 그 판정이 옳은지 평가하라. `X25519Kyber768Draft00`(키 설정), `Kyber768`(키 설정), `SecP384r1MLKEM1024`(키 설정), `Ed448`(서명).
+{: .prompt-tip }
+
+**풀이:**
+
+- `x25519kyber768draft00`: ①의 `mlkem`·`ml-kem`이 없고 ②의 `sntrup`도 없으며, ③에서 `x25519`에 걸려 `quantum-vulnerable`, `HNDL (from today)`로 판정된다. 그러나 이것은 12편 2.1절에서 본 표준 확정 전의 하이브리드 그룹(Kyber 초안과 X25519의 결합, 번호 `0x6399`)이므로 X25519 단독과 같은 '오늘부터 진행 중인 HNDL'로 분류하는 것은 옳지 않다. 바른 판정은 '비표준 양자내성 하이브리드'이다. 다만 표준이 아니고 지금은 폐기된 그룹이므로 `X25519MLKEM768`로의 전환 대상인 것은 맞다.
+- `kyber768`: 어느 키워드에도 걸리지 않아 `unknown`으로 판정된다. Kyber는 ML-KEM의 표준 확정 전 형태이며 표준 ML-KEM과 호환되지 않으므로(04편), 사람이 '비표준 양자내성'으로 판정해야 한다.
+- `secp384r1mlkem1024`: ①의 `mlkem`에 걸리고, 이름 안에 `p384`가 부분 문자열로 들어 있으므로 `pq-hybrid (standard)`로 판정된다. RFC 10024의 그룹이므로 옳다(표 12-2).
+- `ed448`: ③의 `ed448`에 걸려 `quantum-vulnerable`이고, 서명이므로 `forgery after CRQC`이다. 옳다.
+
+고치는 방법은 ② 단계의 조건을 `"sntrup" in a or "kyber" in a`처럼 넓혀, 공개키 검사보다 먼저 비표준 양자내성으로 판정하게 하는 것이다. 이때 검사 순서가 중요하다. `kyber` 검사를 공개키 검사 뒤에 두면 `X25519Kyber768Draft00`은 여전히 `x25519`에 먼저 걸린다. 이는 4.1절에서 공개키 검사를 대칭키·해시 검사보다 먼저 하는 이유와 같은 문제이다.
+
+> **연습 14.2** `make_cbom.py`의 `ALG` 사전에 다음 알고리즘을 추가하려 한다. 각각의 `primitive`와 `nistQuantumSecurityLevel`을 정하라. `ML-KEM-1024`(키 래핑), `ML-DSA-44`(서명), `ECDH P-384`(키 설정), `AES-192-GCM`(암호화).
+{: .prompt-tip }
+
+**풀이:** 04편 정의 04.3의 보안 범주와 4.2절의 표기 규칙을 따른다.
+
+- `ML-KEM-1024`: 키 캡슐화이므로 `kem`이고, 보안 범주 5이므로(06편) 5이다.
+- `ML-DSA-44`: `signature`이고, 범주 2이므로(08편) 2이다. 범주 2는 AES-128이 아니라 SHA-256의 충돌 탐색을 기준으로 하므로, AES-128급이라는 이유로 1을 적으면 틀린다.
+- `ECDH P-384`: 키 합의이므로 `key-agree`이고, 쇼어 알고리즘으로 깨지므로 어느 범주도 만족하지 못해 0이다. P-256보다 고전 컴퓨터에 대한 안전성이 높더라도 양자 범주는 0이라는 점이 핵심이다.
+- `AES-192-GCM`: 인증 암호이므로 실습의 `AES-256-GCM`과 같이 `ae`이고, 범주 3의 기준이 바로 AES-192의 키 탐색이므로 3이다.
+
+추가할 줄은 예를 들어 `"ML-DSA-44": ("signature", 2, ["sign", "verify"]),`와 같은 형태이다. 이 값들이 정확해야 4.3절처럼 CBOM에서 `nistQuantumSecurityLevel`이 0인 항목만 골라 전환 대상을 기계적으로 뽑을 수 있다.
+
+> **연습 14.3** 원래의 14행 인벤토리에 예제 14.1의 다섯 행을 더하면 `classify.py`의 마지막 줄은 무엇이 되는가? 사람의 판정으로 센 양자 취약 행의 수, HNDL 위협과 위조 위협 행의 수와 비교하고, 그 차이가 인벤토리 보고서에 주는 영향을 설명하라.
+{: .prompt-tip }
+
+**풀이:** 원래 14행 가운데 양자 취약은 9행이다(4.1절). 더하는 다섯 행 가운데 코드가 양자 취약으로 판정하는 것은 `V1`과 `M1`의 두 행이므로 마지막 줄은 `quantum-vulnerable: 11 of 19 rows`이다. 사람의 판정으로는 `J1`(ES256)도 양자 취약이므로 12행이다. 위협별로 보면 HNDL은 원래 3행(`T4`, `T5`, `B1`)에 `V1`이 더해져 4행이며, 이는 코드와 사람이 같다. 차이는 위조 쪽에서 생긴다. 원래 6행에 `M1`이 더해져 코드는 7행, `J1`까지 더한 사람의 판정은 8행이다. 자동 집계만 보고서에 옮기면 양자 취약 항목이 실제보다 적게 보이므로, `unknown`으로 판정된 행의 수를 따로 보고하고 그 행들은 모두 사람이 확인하도록 해야 한다.
+
+## 실습 연습
+
+> **연습 14.4** 예제 14.2와 같은 방법으로 백업 시스템의 전환을 모의하라. `B1`의 알고리즘을 `ML-KEM-768`로, `B2`를 `AES-256-CBC`로 바꾼 뒤 `classify.py`, `depgraph.py`, `make_cbom.py`를 차례로 실행하라. `make_cbom.py`가 실패하면 그 원인을 찾아 고치고, CBOM의 결과를 4.3절과 비교하라.
+{: .prompt-tip }
+
+**풀이:** 인벤토리를 되돌린 뒤 두 행을 고치고 세 스크립트를 실행한다.
+
+```bash
+# === Kali ===
+cd ~/pqc/14 && . venv/bin/activate
+bash inventory.sh > /dev/null
+sed -i -e 's/^B1,backup,data,archive,RSA-1024,/B1,backup,data,archive,ML-KEM-768,/' \
+       -e 's/^B2,backup,data,archive,AES-128-CBC,/B2,backup,data,archive,AES-256-CBC,/' inventory.csv
+grep '^B' inventory.csv
+python3 classify.py | grep -E '^B|quantum-vulnerable:'
+python3 depgraph.py | grep -A 4 '^customer-records'
+python3 make_cbom.py 2>&1 | tail -1
+```
+
+```text
+B1,backup,data,archive,ML-KEM-768,key-wrap,survey
+B2,backup,data,archive,AES-256-CBC,encryption,survey
+B1  backup      ML-KEM-768               pq (standard)             -
+B2  backup      AES-256-CBC              symmetric/hash: keep      -
+quantum-vulnerable: 8 of 14 rows
+customer-records (protection 10y): 3 quantum-vulnerable dependencies
+  HNDL    customer-records -> web-legacy -> T4:X25519
+  HNDL    customer-records -> web-legacy -> T5:ECDHE P-256
+  forgery customer-records -> web-legacy -> T6:RSA-2048
+
+KeyError: 'AES-256-CBC'
+```
+
+`classify.py`와 `depgraph.py`는 이름의 문자열로 판정하므로 새 이름도 처리하지만, `make_cbom.py`는 알고리즘마다 `primitive`와 범주를 `ALG` 사전에서 찾으므로 사전에 없는 이름에서 `KeyError`로 멈춘다. 알고리즘 이름을 정렬한 순서로 처리하므로 먼저 걸린 것이 `AES-256-CBC`이고, `ML-KEM-768`도 사전에 없다. 연습 14.2의 방법으로 두 항목을 정하여(`ML-KEM-768`은 `kem`과 범주 3, `AES-256-CBC`는 `block-cipher`와 범주 5) `ALG = {` 바로 아래에 추가하고 다시 실행한다.
+
+```bash
+# === Kali ===
+cd ~/pqc/14 && . venv/bin/activate
+sed -i 's/^ALG = {$/ALG = {\n    "ML-KEM-768":             ("kem", 3, ["keygen", "encapsulate", "decapsulate"]),\n    "AES-256-CBC":            ("block-cipher", 5, ["encrypt", "decrypt"]),/' make_cbom.py
+grep -A 2 '^ALG = {' make_cbom.py
+python3 make_cbom.py
+python3 check_cbom.py
+```
+
+```text
+ALG = {
+    "ML-KEM-768":             ("kem", 3, ["keygen", "encapsulate", "decapsulate"]),
+    "AES-256-CBC":            ("block-cipher", 5, ["encrypt", "decrypt"]),
+cbom.json: 26 components {'algorithm': 12, 'protocol': 5, 'certificate': 2, 'application': 7}
+level 0 (no NIST PQ category): ECDHE P-256, ECDSA P-256, Ed25519, RS256, RSA-2048, X25519
+```
+
+구성 요소의 수는 4.3절과 같은 26개이지만(알고리즘 2개가 빠지고 2개가 들어왔다), 범주 0의 목록에서 `RSA-1024`가 사라져 6개가 되었다. 마지막 `check_cbom.py`는 구성 요소의 구조가 4.3절과 같으므로 `CycloneDX 1.6 schema: valid`를 출력해야 한다. `B2`를 AES-256으로 바꾼 것은 판정(유지)을 바꾸지 않지만 CBOM의 범주를 1에서 5로 올린다.
+
+해석에서 주의할 점이 있다. 이 모의는 **새로 만드는 백업**의 상태를 적은 것이다. 정리 14.1에 따르면 RSA-1024로 래핑된 기존 백업은 여전히 노출되어 있으므로, 기존 백업을 새 DEK로 다시 암호화하고 옛 래핑 사본을 폐기할 때까지(5.3절) 인벤토리에는 기존 백업을 나타내는 행(예: `B0,backup-old,data,archive,RSA-1024,key-wrap,survey`)을 남겨 두어야 한다. 확인이 끝나면 `bash inventory.sh > /dev/null`로 인벤토리를 되돌린다. 고친 `make_cbom.py`는 그대로 두어도 원래 인벤토리의 결과에 영향을 주지 않는다.
+
+> **연습 14.5** 4.1절의 인벤토리에는 `hr-app`의 전송 구간이 빠져 있었다(5.3절). 담당자에게 물어 `hr-app`이 TLS 1.2와 ECDHE P-256으로 접속을 받는다는 답을 얻었다고 하자. 이 행을 `A2`로 추가하고 `classify.py`, `depgraph.py`, `make_cbom.py`를 다시 실행하여 무엇이 달라지는지 확인하라.
+{: .prompt-tip }
+
+**풀이:** 인벤토리를 되돌린 뒤 한 행을 덧붙이고 세 스크립트를 실행한다.
+
+```bash
+# === Kali ===
+cd ~/pqc/14 && . venv/bin/activate
+bash inventory.sh > /dev/null
+echo "A2,hr-app,transport,TLS 1.2,ECDHE P-256,key-establishment,survey" >> inventory.csv
+python3 classify.py | tail -2
+python3 depgraph.py | head -1
+python3 depgraph.py | grep -A 3 '^member-login'
+python3 make_cbom.py
+```
+
+```text
+A2  hr-app      ECDHE P-256              quantum-vulnerable        HNDL (from today)
+quantum-vulnerable: 10 of 15 rows
+graph: 26 nodes, 22 edges
+member-login (protection 3y): 3 quantum-vulnerable dependencies
+  forgery member-login -> hr-app -> A1:RS256
+  HNDL    member-login -> hr-app -> A2:ECDHE P-256
+  forgery member-login -> web-pqc -> T2:ECDSA P-256
+cbom.json: 27 components {'algorithm': 12, 'protocol': 6, 'certificate': 2, 'application': 7}
+level 0 (no NIST PQ category): ECDHE P-256, ECDSA P-256, Ed25519, RS256, RSA-1024, RSA-2048, X25519
+```
+
+달라진 점은 세 가지이다.
+
+1. 양자 취약 행이 9개에서 10개로, HNDL 위협 행이 3개에서 4개로 늘었다.
+2. 의존 그래프에 꼭짓점 `A2:ECDHE P-256` 하나와 변 `hr-app → A2` 하나가 더해졌고(25개와 21개에서 26개와 22개로), `member-login`에 처음으로 HNDL 경로가 나타났다. 4.1절의 인벤토리로는 이 경로를 찾을 수 없었는데, 이는 탐색의 잘못이 아니라 그래프에 행이 없었기 때문이다. 정리 14.2 뒤의 설명대로 의존 분석의 완전성은 인벤토리의 완전성에 달려 있다.
+3. CBOM에는 `TLS 1.2 on hr-app` 프로토콜이 더해져 프로토콜이 6개, 구성 요소가 27개가 되었다. 알고리즘은 이미 있던 `ECDHE P-256`을 가리키므로 12개 그대로이고, 범주 0의 목록도 변하지 않는다. 같은 알고리즘이 여러 시스템에서 쓰여도 CBOM에서는 알고리즘 하나를 여러 프로토콜이 가리키는 구조이기 때문이다.
+
+`member-login`의 보호 필요 기간은 3년으로 짧지만, 이 경로는 오늘 기록된 로그인 정보가 나중에 해독될 수 있다는 뜻이므로 15편에서 우선순위를 정할 때 함께 고려해야 한다. 확인이 끝나면 `bash inventory.sh > /dev/null`로 인벤토리를 되돌린다.
+
+## 응용 연습
+
+> **연습 14.6** 추가 설문으로, 이 기관의 백업 시스템이 DEK를 두 번 래핑해 보관한다는 사실이 밝혀졌다. 하나는 `B1`의 RSA-1024 래핑이고, 다른 하나는 재해 복구를 위해 별도의 금고에 보관하는 에스크로 키(RSA-2048)로의 래핑이다. (1) 이 구조를 정의 14.6의 키 사슬로 나타내고, (2) 인벤토리에 어떻게 반영해야 `depgraph.py`가 두 노출 경로를 모두 찾는지 설명하며, (3) 연습 14.4처럼 `B1`만 ML-KEM으로 바꾸는 전환 계획의 문제점과 올바른 전환 순서를 제시하라.
+{: .prompt-tip }
+
+**풀이 방향:**
+
+- **(1) 키 사슬.** 같은 DEK $K_0$를 보호하는 사슬이 두 개이다. 사슬 A는 $M_1$ = RSA-1024 래핑, $K_1$ = 백업 시스템의 RSA 개인키이고, 사슬 B는 $M_1^{\prime}$ = RSA-2048 래핑, $K_1^{\prime}$ = 에스크로 개인키이다. 두 사슬 모두 양자 취약한 고리를 가지므로 정리 14.1에 따라 각 사슬이 **단독으로** 데이터 $D$를 노출시킨다. 이는 정리 14.1 뒤에서 '정리의 역이 성립하지 않는' 예로 든 에스크로 상황이다.
+- **(2) 인벤토리 반영.** 예를 들어 `B3,backup,data,archive,RSA-2048,key-wrap,survey` 행을 추가한다. 용도가 `key-wrap`이므로 `classify.py`가 HNDL 위협으로 판정하고, 그래프에 `backup → B3:RSA-2048` 변이 생겨 `customer-records`의 HNDL 경로로 나타난다. 에스크로 금고를 별도 시스템(예: `escrow`)으로 두고 `data.csv`의 `systems`에 추가하는 방법도 있으며, 이렇게 하면 담당자와 위치가 다른 자산을 따로 관리할 수 있다. 어느 쪽이든 그래프에 없는 경로는 찾을 수 없다(정리 14.2).
+- **(3) 전환 계획.** `B1`만 바꾸면 사슬 B가 남아 데이터는 여전히 노출된다. 하나의 데이터에 걸린 사슬이 여럿이면, 가장 약한 사슬이 전체의 보호 수준을 정한다. 올바른 순서는 (가) 인벤토리와 설문으로 DEK의 모든 래핑 경로를 찾고, (나) 새 에스크로 키를 포함한 모든 래핑을 ML-KEM 기반으로 바꾸며, (다) 장기 보관 백업은 새 DEK로 다시 암호화하고 옛 RSA 래핑 사본(에스크로 금고의 사본 포함)을 폐기하고(5.3절), (라) 변경 내용을 인벤토리와 CBOM에 반영하는 것이다(6절의 원칙 3). 이미 외부로 나간 사본은 어떤 조치로도 안전해지지 않는다는 점(심화 문제 1)도 함께 지적한다.
+- **평가 기준.** 두 사슬을 각각 독립된 노출 경로로 보았는가, 그래프에 반영하는 방법이 구체적인가, 재암호화와 옛 사본 폐기를 전환 절차에 넣었는가.
+
+---
+
 # 심화 문제
 
 > **문제 1.** 어떤 기관의 문서 보관 시스템은 문서를 AES-256-GCM으로 암호화하고, 문서 키를 부서 키(AES-256 키 래핑)로 감싸며, 부서 키는 다시 RSA-3072로 래핑된 채 키 관리 서버에 보관된다. 이 구조를 정의 14.6의 키 사슬로 나타내고, 정리 14.1을 적용하여 어느 고리를 바꾸어야 하는지 답하라. 또 그 고리를 ML-KEM으로 바꾼 뒤에도 이미 보관된 데이터에 대해 해야 할 일은 무엇인지 설명하라.
