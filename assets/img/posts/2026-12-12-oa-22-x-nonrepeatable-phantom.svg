@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 360" width="700" height="360" font-family="Malgun Gothic, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="350.0" y="26.0" font-size="16" fill="#244F83" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">같은 트랜잭션 안에서 다시 읽었더니 달라졌다 — 두 가지 경우</text>
+<rect x="14.0" y="44.0" width="330.0" height="262.0" rx="6" fill="#ffffff" stroke="#244F83" stroke-width="1.4"/>
+<text x="179.0" y="68.0" font-size="15" fill="#e03131" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">반복 불가능 읽기</text>
+<text x="179.0" y="88.0" font-size="12" fill="#5B6B7F" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">Non-Repeatable Read</text>
+<rect x="24.0" y="100.0" width="40.0" height="26.0" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="44.0" y="118.0" font-size="12" fill="#244F83" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">시간</text>
+<rect x="64.0" y="100.0" width="145.0" height="26.0" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="136.5" y="118.0" font-size="12" fill="#244F83" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">T1 (조회)</text>
+<rect x="209.0" y="100.0" width="125.0" height="26.0" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="271.5" y="118.0" font-size="12" fill="#244F83" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">T2 (변경)</text>
+<rect x="24.0" y="126.0" width="40.0" height="46.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="44.0" y="154.0" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">t1</text>
+<rect x="64.0" y="126.0" width="145.0" height="46.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="70.0" y="146.0" font-size="12" fill="#1F2D3D" text-anchor="start" font-family="Malgun Gothic, sans-serif" xml:space="preserve">7번 행 잔액 읽음</text>
+<text x="70.0" y="163.0" font-size="12" fill="#1F2D3D" text-anchor="start" font-family="Malgun Gothic, sans-serif" xml:space="preserve">→ 500</text>
+<rect x="209.0" y="126.0" width="125.0" height="46.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<rect x="24.0" y="172.0" width="40.0" height="46.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="44.0" y="200.0" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">t2</text>
+<rect x="64.0" y="172.0" width="145.0" height="46.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<rect x="209.0" y="172.0" width="125.0" height="46.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="215.0" y="192.0" font-size="12" fill="#1F2D3D" text-anchor="start" font-family="Malgun Gothic, sans-serif" xml:space="preserve">7번 행 잔액 = 800</text>
+<text x="215.0" y="209.0" font-size="12" fill="#1F2D3D" text-anchor="start" font-family="Malgun Gothic, sans-serif" xml:space="preserve">UPDATE 후 COMMIT</text>
+<rect x="24.0" y="218.0" width="40.0" height="46.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="44.0" y="246.0" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">t3</text>
+<rect x="64.0" y="218.0" width="145.0" height="46.0" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="70.0" y="238.0" font-size="12" fill="#e03131" text-anchor="start" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">같은 7번 행 다시 읽음</text>
+<text x="70.0" y="255.0" font-size="12" fill="#e03131" text-anchor="start" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">→ 800 (값이 바뀜)</text>
+<rect x="209.0" y="218.0" width="125.0" height="46.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="179.0" y="286.0" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">같은 행의 값이 달라짐 (UPDATE·DELETE)</text>
+<rect x="356.0" y="44.0" width="330.0" height="262.0" rx="6" fill="#ffffff" stroke="#244F83" stroke-width="1.4"/>
+<text x="521.0" y="68.0" font-size="15" fill="#e03131" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">팬텀 리드</text>
+<text x="521.0" y="88.0" font-size="12" fill="#5B6B7F" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">Phantom Read</text>
+<rect x="366.0" y="100.0" width="40.0" height="26.0" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="386.0" y="118.0" font-size="12" fill="#244F83" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">시간</text>
+<rect x="406.0" y="100.0" width="145.0" height="26.0" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="478.5" y="118.0" font-size="12" fill="#244F83" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">T1 (조회)</text>
+<rect x="551.0" y="100.0" width="125.0" height="26.0" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="613.5" y="118.0" font-size="12" fill="#244F83" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">T2 (변경)</text>
+<rect x="366.0" y="126.0" width="40.0" height="46.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="386.0" y="154.0" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">t1</text>
+<rect x="406.0" y="126.0" width="145.0" height="46.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="412.0" y="146.0" font-size="12" fill="#1F2D3D" text-anchor="start" font-family="Malgun Gothic, sans-serif" xml:space="preserve">2학년 학생 수 조회</text>
+<text x="412.0" y="163.0" font-size="12" fill="#1F2D3D" text-anchor="start" font-family="Malgun Gothic, sans-serif" xml:space="preserve">→ 3명</text>
+<rect x="551.0" y="126.0" width="125.0" height="46.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<rect x="366.0" y="172.0" width="40.0" height="46.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="386.0" y="200.0" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">t2</text>
+<rect x="406.0" y="172.0" width="145.0" height="46.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<rect x="551.0" y="172.0" width="125.0" height="46.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="557.0" y="192.0" font-size="12" fill="#1F2D3D" text-anchor="start" font-family="Malgun Gothic, sans-serif" xml:space="preserve">2학년 학생 1명</text>
+<text x="557.0" y="209.0" font-size="12" fill="#1F2D3D" text-anchor="start" font-family="Malgun Gothic, sans-serif" xml:space="preserve">INSERT 후 COMMIT</text>
+<rect x="366.0" y="218.0" width="40.0" height="46.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="386.0" y="246.0" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">t3</text>
+<rect x="406.0" y="218.0" width="145.0" height="46.0" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="412.0" y="238.0" font-size="12" fill="#e03131" text-anchor="start" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">같은 조건 다시 조회</text>
+<text x="412.0" y="255.0" font-size="12" fill="#e03131" text-anchor="start" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">→ 4명 (유령 행 등장)</text>
+<rect x="551.0" y="218.0" width="125.0" height="46.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="521.0" y="286.0" font-size="12" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">같은 조건의 행 집합이 달라짐 (INSERT)</text>
+<text x="350.0" y="330.0" font-size="12" fill="#5B6B7F" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">더티 리드는 아직 COMMIT하지 않은 값을 읽는 것 — 위 두 경우는 COMMIT된 변경 때문에 생긴다</text>
+</svg>

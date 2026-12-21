@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="Malgun Gothic, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+  </defs>
+  <text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">printf("%c", (*p)++) : 증가 전 값을 문자로 출력</text>
+  <!-- left: before / during -->
+  <rect x="15" y="48" width="320" height="236" rx="8" fill="#F4F6F8" stroke="#9BAABD"/>
+  <text x="175" y="72" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">① 식의 값 = 증가 전 값</text>
+  <rect x="40" y="105" width="80" height="44" fill="#FCE8D8" stroke="#5B6B7F"/>
+  <text x="80" y="133" font-size="15" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">0x100</text>
+  <text x="80" y="168" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">p</text>
+  <rect x="210" y="105" width="80" height="44" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text x="250" y="133" font-size="17" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">72</text>
+  <text x="250" y="98" font-size="12" fill="#5B6B7F" text-anchor="middle" font-family="Consolas, monospace">0x100</text>
+  <text x="250" y="168" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">a</text>
+  <line x1="120" y1="127" x2="207" y2="127" stroke="#B77A3E" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="175" y="205" font-size="13" fill="#1F2D3D" text-anchor="middle">(*p)++ 의 값 → 72</text>
+  <text x="175" y="228" font-size="13" fill="#1F2D3D" text-anchor="middle">%c 는 72를 ASCII 문자로 출력</text>
+  <rect x="105" y="240" width="140" height="34" rx="6" fill="#ffffff" stroke="#e03131" stroke-width="1.5"/>
+  <text x="175" y="263" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold">출력: H</text>
+  <!-- right: after -->
+  <rect x="345" y="48" width="320" height="236" rx="8" fill="#F4F6F8" stroke="#9BAABD"/>
+  <text x="505" y="72" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">② 출력 뒤 a가 1 증가</text>
+  <rect x="370" y="105" width="80" height="44" fill="#FCE8D8" stroke="#5B6B7F"/>
+  <text x="410" y="133" font-size="15" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">0x100</text>
+  <text x="410" y="168" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">p</text>
+  <rect x="540" y="105" width="80" height="44" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text x="580" y="133" font-size="17" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">73</text>
+  <text x="580" y="98" font-size="12" fill="#5B6B7F" text-anchor="middle" font-family="Consolas, monospace">0x100</text>
+  <text x="580" y="168" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">a</text>
+  <line x1="450" y1="127" x2="537" y2="127" stroke="#B77A3E" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="505" y="205" font-size="13" fill="#1F2D3D" text-anchor="middle">p는 그대로, 가리키는 값만 73</text>
+  <text x="505" y="228" font-size="13" fill="#5B6B7F" text-anchor="middle">다음 printf("%c", a)는 I 출력</text>
+  <text x="505" y="263" font-size="13" fill="#5B6B7F" text-anchor="middle">A=65, B=66 … H=72, I=73</text>
+</svg>

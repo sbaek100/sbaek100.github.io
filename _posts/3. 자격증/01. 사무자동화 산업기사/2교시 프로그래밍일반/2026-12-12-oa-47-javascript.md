@@ -24,7 +24,7 @@ mermaid: false
 | 5. 객체와 배열 | instanceof·delete·in 같은 연산자와 push·pop·shift·slice·splice·sort는 무엇을 하는가 |
 | 6. DOM·출력 메서드·이벤트 | DOM은 무엇이고, getElementById·innerHTML·console.log·document.write·alert은 어떻게 다른가 |
 
-> <b style="color:#e03131">붉은 글씨</b>는 2026년 필기 기출(1·2회 문제지)과 2026년 1~3회 응시 후기에서 확인한 키워드입니다. 시험 직전에는 붉은 글씨부터 외웁니다.
+> <b style="color:#e03131">붉은 글씨</b>는 2026년 필기 기출(1·2회 문제지), 이기적 CBT 기출 20회분, 2026년 1~3회 응시 후기에서 확인한 키워드입니다. 시험 직전에는 붉은 글씨부터 외웁니다.
 {: .prompt-danger }
 
 
@@ -41,6 +41,33 @@ mermaid: false
 | **JavaScript** | 클릭 처리, 내용 바꾸기 같은 동작 | 전기 배선과 스위치 |
 
 ![HTML은 구조와 내용, CSS는 글꼴·색·배치, JavaScript는 클릭 처리 같은 동작을 맡는 웹 페이지의 세 층](/assets/img/posts/2026-12-12-oa-47-web-layers.svg){: width="660" height="236" }
+
+**[기출 보충] HTML 특수 문자와 HTML5 의미 요소** — 자바스크립트가 다루는 HTML 문서 쪽에서도 문제가 나옵니다. HTML은 공백을 여러 칸 써도 한 칸으로 줄여 보여 주고, `<`·`>`는 태그 기호로 쓰이므로 이런 글자는 **특수 문자(엔티티, `&이름;`)** 로 씁니다.
+
+| 특수 문자 | 화면에 보이는 것 | 뜻 |
+|---|---|---|
+| <code style="color:#e03131">&amp;nbsp;</code> | (공백) | <b style="color:#e03131">줄바꿈 없는 공백</b>(Non-Breaking SPace). 여러 칸 띄우거나 줄이 바뀌어도 앞뒤를 붙여 둠 |
+| `&lt;` / `&gt;` | `<` / `>` | 작다(less than) / 크다(greater than) |
+| `&amp;` | `&` | 앰퍼샌드 |
+| `&quot;` | `"` | 큰따옴표 |
+| `&copy;` | `©` | 저작권 기호 |
+
+HTML5는 `<div>`로만 나누던 화면 구역에 뜻이 드러나는 이름을 붙인 **의미(시맨틱) 요소**를 추가했습니다.
+
+| 요소 | 나타내는 구역 |
+|---|---|
+| <code style="color:#e03131">&lt;header&gt;</code> | 페이지나 섹션의 <b style="color:#e03131">시작(머리) 부분</b>. 로고·제목·검색 |
+| `<nav>` | 주요 메뉴(내비게이션 링크) 묶음 |
+| `<section>` | 주제별로 묶은 구역. 보통 제목(h1~h6)을 포함 |
+| `<article>` | 떼어 내도 뜻이 통하는 독립된 글(게시물·기사·댓글) |
+| `<aside>` | 본문 옆의 보조 내용(광고·관련 링크) |
+| `<figure>` | 그림·도표·코드 같은 독립 콘텐츠와 그 설명(`<figcaption>`) |
+| `<footer>` | 페이지나 섹션의 끝 부분. 저작권·연락처 |
+
+![HTML5 의미 요소 header, nav, section, article, figure, aside, footer가 웹 페이지의 어느 구역을 맡는지와 head는 화면에 보이는 머리글이 아니라는 설명](/assets/img/posts/2026-12-12-oa-47-x-html5-semantic.svg){: width="680" height="400" }
+
+> **[기출 보충]** `<head>`는 HTML5 이전부터 있던 **문서 정보 영역**(title·meta·script 연결)으로 화면에 보이지 않습니다. 화면 맨 위의 머리글 구역은 <code style="color:#e03131">&lt;header&gt;</code>입니다. 보기에 head와 header가 함께 나오면 이름을 끝까지 확인합니다.
+{: .prompt-info }
 
 ## 1.2 자바스크립트의 특징
 
@@ -325,7 +352,7 @@ true false true false true false false
 | `if ~ else` | 조건에 따라 분기 |
 | `switch ~ case` | 입력된 값에 따라 해당 case로 분기 |
 | `while` | 조건이 참인 동안 반복(처음부터 거짓이면 한 번도 실행 안 함) |
-| `for` | 초기값부터 조건이 맞는 동안 증감하며 반복 |
+| <code style="color:#e03131">for</code> | <b style="color:#e03131">초기값부터 조건이 맞는 동안 증감하며 반복</b> |
 | `do ~ while` | 실행문을 **먼저 한 번 실행한 다음** 조건을 검사하고, 조건이 참이면 계속 반복 |
 
 ```javascript
@@ -348,6 +375,10 @@ console.log(j);
 {: .prompt-tip }
 
 ![while(j < 5)는 조건부터 검사해 본문을 0번 실행하고 j = 10, do-while은 본문을 먼저 실행해 i = 11이 되는 순서도 비교](/assets/img/posts/2026-12-12-oa-47-do-while.svg){: width="660" height="260" }
+
+기출은 for 안에 `if (i % 2 == 0)`이나 `if (i % 7 == 0)` 같은 나머지 조건을 넣고 변수 값을 누적해 결과를 묻습니다. 반복마다 **i, 조건의 참·거짓, 바뀐 변수**를 한 줄씩 표로 적으면 틀리지 않습니다. 곱셈으로 누적하는 변수는 1에서 시작한다는 점도 확인합니다.
+
+![var a = 2, let b = 1에서 i = 1~4 동안 홀수 i는 a에 더하고 짝수 i는 b에 곱해 a = 6, b = 8, a + b = 14가 되는 실행 추적 표](/assets/img/posts/2026-12-12-oa-47-x-js-loop-trace.svg){: width="680" height="461" }
 
 **switch와 break** — case에 `break`가 없으면 그 아래 case들도 **이어서 실행**됩니다(fall-through).
 
@@ -714,7 +745,25 @@ document.getElementById("btn").addEventListener("click", function () {
 ![버튼 클릭 이벤트를 onclick 속성으로 연결하는 방법과 addEventListener("click", 함수)로 연결하는 방법](/assets/img/posts/2026-12-12-oa-47-event-handler.svg){: width="660" height="236" }
 
 
-# 7. 확인 문제
+# 7. 기출 유형 분석
+
+기출 20회분(1,200문항) 가운데 이 강의 범위에서 **6문항**이 나왔습니다. 가장 많이 나온 것은 **for 문 안의 if 누적 계산(2문항)** 입니다.
+
+| 출제 주제 | 문항 수 | 주로 묻는 방식 | 핵심 포인트 |
+|---|---|---|---|
+| for 문 안의 if 누적 계산 | 2 | 코드 | 1~19 중 7의 배수 합은 **7 + 14 = 21**, 반복마다 i와 변수 값을 표로 추적 |
+| 배열 push() | 1 | 명령어 | 배열 **맨 끝에 추가**는 push(), 맨 끝 삭제는 pop() |
+| 화살표 함수 | 1 | 코드 | `(x, y) => { return x + y; }`는 일반 함수와 같이 **return 값**을 돌려줌 |
+| HTML 특수 문자 | 1 | 정의 | 줄바꿈 없는 공백은 **&amp;nbsp;**, `&lt;`·`&gt;`는 부등호, `&copy;`는 © |
+| HTML5 의미 요소 | 1 | 구분 | 페이지·섹션의 시작 부분은 **header 요소**(문서 정보용 head와 구별) |
+
+> **기출에서 자주 걸리는 함정**
+> - `i < 20`은 20을 포함하지 않습니다. 끝 조건이 `<`인지 `<=`인지 먼저 봅니다.
+> - push·pop·shift·unshift를 섞어 냅니다. **push/pop은 맨 끝**, **unshift/shift는 맨 앞**입니다.
+> - 기출 보기에 "head 요소"가 머리글 구역의 답처럼 나온 적이 있지만, HTML5 의미 요소의 정확한 이름은 **header**입니다. head는 화면에 보이지 않는 문서 정보 영역입니다.
+{: .prompt-warning }
+
+# 8. 확인 문제
 
 > **1.** 문서 객체 모델(DOM)을 이용하여 웹 페이지 안의 요소를 제어하고, 다양한 대화형(인터랙티브) 기능을 구현하는 클라이언트 측 스크립트 언어는? (단답형)
 {: .prompt-tip }
@@ -874,3 +923,61 @@ document.getElementById("btn").addEventListener("click", function () {
 {: .prompt-tip }
 
 **정답과 해설:** **④** pop()으로 25가 빠져 `[5, 10, 15, 20]`이 되고, splice(1, 2)가 10과 15를 삭제하므로 arr는 `[5, 20]`이다. 따라서 length는 2이다. 실행 결과는 `25 [ 10, 15 ] 5-20 2`이다(5.2절, 5.3절).
+
+**▶ 기출 20회분 변형 문제**
+
+> **15.** 다음 자바스크립트 코드의 실행 결과는?
+>
+> ```javascript
+> var a = 1;
+> let b = 2;
+> for (let i = 1; i < 6; i++) {
+>     if (i % 2 == 0) { a += i; }
+>     else { b *= i; }
+> }
+> console.log(a + b);
+> ```
+>
+>    ① 21  
+>    ② 31  
+>    ③ 37  
+>    ④ 45
+{: .prompt-tip }
+
+**정답과 해설:** **③** i = 1, 3, 5(홀수)일 때 b는 2 → 2 → 6 → 30, i = 2, 4(짝수)일 때 a는 1 → 3 → 7이 된다. a + b = 7 + 30 = 37이다(4.1절).
+
+> **16.** 다음 자바스크립트 코드의 실행 결과는?
+>
+> ```javascript
+> let s = 0;
+> for (let i = 3; i <= 20; i++) {
+>     if (i % 6 == 0) s += i;
+> }
+> console.log(s);
+> ```
+>
+>    ① 18  
+>    ② 30  
+>    ③ 36  
+>    ④ 54
+{: .prompt-tip }
+
+**정답과 해설:** **③** 3부터 20까지 6의 배수는 6, 12, 18이고 합은 36이다. 24는 20을 넘으므로 들어가지 않는다(4.1절).
+
+> **17.** HTML 문서에서 공백을 여러 칸 그대로 보이게 하거나, 줄이 바뀌어도 앞뒤 단어가 떨어지지 않게 할 때 쓰는 특수 문자는?  
+>    ① `&lt;`  
+>    ② `&amp;`  
+>    ③ `&nbsp;`  
+>    ④ `&quot;`
+{: .prompt-tip }
+
+**정답과 해설:** **③** `&nbsp;`는 줄바꿈 없는 공백(Non-Breaking SPace)이다. `&lt;`는 `<`, `&amp;`는 `&`, `&quot;`는 큰따옴표를 나타낸다(1.1절 기출 보충).
+
+> **18.** HTML5 의미 요소 중 페이지나 섹션의 머리 부분(로고·제목·검색창)을 나타내는 것은?  
+>    ① `<head>`  
+>    ② `<header>`  
+>    ③ `<nav>`  
+>    ④ `<aside>`
+{: .prompt-tip }
+
+**정답과 해설:** **②** 화면 맨 위의 머리글 구역은 header 요소이다. head는 title·meta를 담는 문서 정보 영역으로 화면에 보이지 않고, nav는 메뉴 링크 묶음, aside는 본문 옆 보조 내용이다(1.1절 기출 보충).

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="Malgun Gothic, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker></defs>
+<!-- formula bar -->
+<rect x="20" y="14" width="56" height="28" fill="#F4F6F8" stroke="#9BAABD"/>
+<text x="48" y="33" font-size="13" fill="#222" text-anchor="middle">F2</text>
+<text x="92" y="33" font-size="13" font-style="italic" fill="#5B6B7F" text-anchor="middle">fx</text>
+<rect x="108" y="14" width="552" height="28" fill="#ffffff" stroke="#9BAABD"/>
+<text x="118" y="33" font-size="14" font-family="Consolas, monospace" fill="#e03131">=IF(E2&gt;=150,"상",IF(E2&gt;=110,"중","하"))</text>
+<!-- column headers -->
+<rect x="20" y="58" width="30" height="24" fill="#E3E7EC" stroke="#9BAABD"/>
+<rect x="50" y="58" width="62" height="24" fill="#E3E7EC" stroke="#9BAABD"/><text x="81" y="75" font-size="13" fill="#5B6B7F" text-anchor="middle">A</text>
+<rect x="112" y="58" width="62" height="24" fill="#E3E7EC" stroke="#9BAABD"/><text x="143" y="75" font-size="13" fill="#5B6B7F" text-anchor="middle">B</text>
+<rect x="174" y="58" width="62" height="24" fill="#E3E7EC" stroke="#9BAABD"/><text x="205" y="75" font-size="13" fill="#5B6B7F" text-anchor="middle">C</text>
+<rect x="236" y="58" width="62" height="24" fill="#E3E7EC" stroke="#9BAABD"/><text x="267" y="75" font-size="13" fill="#5B6B7F" text-anchor="middle">D</text>
+<rect x="298" y="58" width="62" height="24" fill="#E3E7EC" stroke="#9BAABD"/><text x="329" y="75" font-size="13" fill="#5B6B7F" text-anchor="middle">E</text>
+<rect x="360" y="58" width="62" height="24" fill="#E3E7EC" stroke="#9BAABD"/><text x="391" y="75" font-size="13" fill="#5B6B7F" text-anchor="middle">F</text>
+<!-- row numbers -->
+<rect x="20" y="82" width="30" height="28" fill="#E3E7EC" stroke="#9BAABD"/><text x="35" y="101" font-size="13" fill="#5B6B7F" text-anchor="middle">1</text>
+<rect x="20" y="110" width="30" height="28" fill="#E3E7EC" stroke="#9BAABD"/><text x="35" y="129" font-size="13" fill="#5B6B7F" text-anchor="middle">2</text>
+<rect x="20" y="138" width="30" height="28" fill="#E3E7EC" stroke="#9BAABD"/><text x="35" y="157" font-size="13" fill="#5B6B7F" text-anchor="middle">3</text>
+<rect x="20" y="166" width="30" height="28" fill="#E3E7EC" stroke="#9BAABD"/><text x="35" y="185" font-size="13" fill="#5B6B7F" text-anchor="middle">4</text>
+<rect x="20" y="194" width="30" height="28" fill="#E3E7EC" stroke="#9BAABD"/><text x="35" y="213" font-size="13" fill="#5B6B7F" text-anchor="middle">5</text>
+<!-- header row -->
+<g font-size="13" font-weight="bold" fill="#222" text-anchor="middle">
+<rect x="50" y="82" width="62" height="28" fill="#F4F6F8" stroke="#9BAABD"/><text x="81" y="101">번호</text>
+<rect x="112" y="82" width="62" height="28" fill="#F4F6F8" stroke="#9BAABD"/><text x="143" y="101">이름</text>
+<rect x="174" y="82" width="62" height="28" fill="#F4F6F8" stroke="#9BAABD"/><text x="205" y="101">필기</text>
+<rect x="236" y="82" width="62" height="28" fill="#F4F6F8" stroke="#9BAABD"/><text x="267" y="101">실기</text>
+<rect x="298" y="82" width="62" height="28" fill="#F4F6F8" stroke="#9BAABD"/><text x="329" y="101">총점</text>
+<rect x="360" y="82" width="62" height="28" fill="#F4F6F8" stroke="#9BAABD"/><text x="391" y="101">판정</text>
+</g>
+<!-- data -->
+<g font-size="13" fill="#222" text-anchor="middle" stroke="none">
+<g fill="#ffffff" stroke="#9BAABD">
+<rect x="50" y="110" width="62" height="28"/><rect x="112" y="110" width="62" height="28"/><rect x="174" y="110" width="62" height="28"/><rect x="236" y="110" width="62" height="28"/><rect x="298" y="110" width="62" height="28"/><rect x="360" y="110" width="62" height="28"/>
+<rect x="50" y="138" width="62" height="28"/><rect x="112" y="138" width="62" height="28"/><rect x="174" y="138" width="62" height="28"/><rect x="236" y="138" width="62" height="28"/><rect x="298" y="138" width="62" height="28"/><rect x="360" y="138" width="62" height="28"/>
+<rect x="50" y="166" width="62" height="28"/><rect x="112" y="166" width="62" height="28"/><rect x="174" y="166" width="62" height="28"/><rect x="236" y="166" width="62" height="28"/><rect x="298" y="166" width="62" height="28"/><rect x="360" y="166" width="62" height="28"/>
+<rect x="50" y="194" width="62" height="28"/><rect x="112" y="194" width="62" height="28"/><rect x="174" y="194" width="62" height="28"/><rect x="236" y="194" width="62" height="28"/><rect x="298" y="194" width="62" height="28"/><rect x="360" y="194" width="62" height="28"/>
+</g>
+<text x="81" y="129">1</text><text x="143" y="129">가람</text><text x="205" y="129">92</text><text x="267" y="129">70</text><text x="329" y="129">162</text><text x="391" y="129" font-weight="bold" fill="#e03131">상</text>
+<text x="81" y="157">2</text><text x="143" y="157">나래</text><text x="205" y="157">60</text><text x="267" y="157">55</text><text x="329" y="157">115</text><text x="391" y="157" font-weight="bold" fill="#e03131">중</text>
+<text x="81" y="185">3</text><text x="143" y="185">다온</text><text x="205" y="185">48</text><text x="267" y="185">50</text><text x="329" y="185">98</text><text x="391" y="185" font-weight="bold" fill="#e03131">하</text>
+<text x="81" y="213">4</text><text x="143" y="213">라온</text><text x="205" y="213">75</text><text x="267" y="213">75</text><text x="329" y="213">150</text><text x="391" y="213" font-weight="bold" fill="#e03131">상</text>
+</g>
+<rect x="360" y="110" width="62" height="28" fill="none" stroke="#244F83" stroke-width="2.5"/>
+<!-- decision flow -->
+<rect x="448" y="64" width="124" height="34" rx="6" fill="#EAF1FB" stroke="#244F83"/>
+<text x="510" y="86" font-size="13" fill="#244F83" text-anchor="middle">E2 &gt;= 150 ?</text>
+<line x1="572" y1="81" x2="606" y2="81" stroke="#244F83" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="589" y="74" font-size="11" fill="#5B6B7F" text-anchor="middle">예</text>
+<rect x="610" y="64" width="50" height="34" rx="6" fill="#ffffff" stroke="#e03131"/>
+<text x="635" y="86" font-size="14" font-weight="bold" fill="#e03131" text-anchor="middle">상</text>
+<line x1="510" y1="98" x2="510" y2="128" stroke="#244F83" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="518" y="118" font-size="11" fill="#5B6B7F">아니오</text>
+<rect x="448" y="132" width="124" height="34" rx="6" fill="#EAF1FB" stroke="#244F83"/>
+<text x="510" y="154" font-size="13" fill="#244F83" text-anchor="middle">E2 &gt;= 110 ?</text>
+<line x1="572" y1="149" x2="606" y2="149" stroke="#244F83" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="589" y="142" font-size="11" fill="#5B6B7F" text-anchor="middle">예</text>
+<rect x="610" y="132" width="50" height="34" rx="6" fill="#ffffff" stroke="#e03131"/>
+<text x="635" y="154" font-size="14" font-weight="bold" fill="#e03131" text-anchor="middle">중</text>
+<line x1="510" y1="166" x2="510" y2="196" stroke="#244F83" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="518" y="186" font-size="11" fill="#5B6B7F">아니오</text>
+<rect x="485" y="200" width="50" height="34" rx="6" fill="#ffffff" stroke="#e03131"/>
+<text x="510" y="222" font-size="14" font-weight="bold" fill="#e03131" text-anchor="middle">하</text>
+<!-- notes -->
+<text x="20" y="258" font-size="13" fill="#e03131">라온의 총점 150은 "150 이상"에 들어가므로 상입니다(이상은 &gt;=, 경계값 포함).</text>
+<text x="20" y="282" font-size="13" fill="#5B6B7F">F2에 입력하고 F5까지 채우면, 큰 기준(150)부터 검사하여 범위를 차례로 좁혀 갑니다.</text>
+</svg>

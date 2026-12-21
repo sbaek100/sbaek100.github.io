@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" width="680" height="330" font-family="Malgun Gothic, sans-serif">
+<rect width="680" height="330" fill="#ffffff"/>
+<text x="340" y="28" font-size="17" font-weight="bold" fill="#244F83" text-anchor="middle">for 문 안의 continue 와 break 추적</text>
+<rect x="15" y="42" width="650" height="56" rx="6" fill="#F4F6F8" stroke="#C9D2DC"/>
+<text x="30" y="64" font-size="14" font-family="Consolas, monospace" fill="#222">for (i = 1; i &lt;= 9; i++) {  if (i % 3 == 0) continue;</text>
+<text x="30" y="88" xml:space="preserve" font-size="14" font-family="Consolas, monospace" fill="#222">                           if (i &gt; 7) break;   sum += i;  }</text>
+<text x="30" y="128" font-size="14" fill="#5B6B7F">i</text>
+<text x="30" y="188" font-size="14" fill="#5B6B7F">처리</text>
+<text x="30" y="246" font-size="14" fill="#5B6B7F">sum</text>
+<rect x="85" y="108" width="70" height="34" rx="5" fill="#EAF1FB" stroke="#244F83"/>
+<text x="120.0" y="131" font-size="17" font-family="Consolas, monospace" text-anchor="middle" fill="#222" font-weight="bold">1</text>
+<rect x="85" y="166" width="70" height="34" rx="5" fill="#EAF1FB" stroke="#244F83"/>
+<text x="120.0" y="188" font-size="13" text-anchor="middle" fill="#244F83">더함</text>
+<text x="120.0" y="246" font-size="16" font-family="Consolas, monospace" text-anchor="middle" fill="#222">1</text>
+<rect x="157" y="108" width="70" height="34" rx="5" fill="#EAF1FB" stroke="#244F83"/>
+<text x="192.0" y="131" font-size="17" font-family="Consolas, monospace" text-anchor="middle" fill="#222" font-weight="bold">2</text>
+<rect x="157" y="166" width="70" height="34" rx="5" fill="#EAF1FB" stroke="#244F83"/>
+<text x="192.0" y="188" font-size="13" text-anchor="middle" fill="#244F83">더함</text>
+<text x="192.0" y="246" font-size="16" font-family="Consolas, monospace" text-anchor="middle" fill="#222">3</text>
+<rect x="229" y="108" width="70" height="34" rx="5" fill="#F4F6F8" stroke="#9BAABD"/>
+<text x="264.0" y="131" font-size="17" font-family="Consolas, monospace" text-anchor="middle" fill="#222" font-weight="bold">3</text>
+<rect x="229" y="166" width="70" height="34" rx="5" fill="#F4F6F8" stroke="#9BAABD"/>
+<text x="264.0" y="188" font-size="13" text-anchor="middle" fill="#5B6B7F">continue</text>
+<text x="264.0" y="246" font-size="16" font-family="Consolas, monospace" text-anchor="middle" fill="#9BAABD">3</text>
+<rect x="301" y="108" width="70" height="34" rx="5" fill="#EAF1FB" stroke="#244F83"/>
+<text x="336.0" y="131" font-size="17" font-family="Consolas, monospace" text-anchor="middle" fill="#222" font-weight="bold">4</text>
+<rect x="301" y="166" width="70" height="34" rx="5" fill="#EAF1FB" stroke="#244F83"/>
+<text x="336.0" y="188" font-size="13" text-anchor="middle" fill="#244F83">더함</text>
+<text x="336.0" y="246" font-size="16" font-family="Consolas, monospace" text-anchor="middle" fill="#222">7</text>
+<rect x="373" y="108" width="70" height="34" rx="5" fill="#EAF1FB" stroke="#244F83"/>
+<text x="408.0" y="131" font-size="17" font-family="Consolas, monospace" text-anchor="middle" fill="#222" font-weight="bold">5</text>
+<rect x="373" y="166" width="70" height="34" rx="5" fill="#EAF1FB" stroke="#244F83"/>
+<text x="408.0" y="188" font-size="13" text-anchor="middle" fill="#244F83">더함</text>
+<text x="408.0" y="246" font-size="16" font-family="Consolas, monospace" text-anchor="middle" fill="#222">12</text>
+<rect x="445" y="108" width="70" height="34" rx="5" fill="#F4F6F8" stroke="#9BAABD"/>
+<text x="480.0" y="131" font-size="17" font-family="Consolas, monospace" text-anchor="middle" fill="#222" font-weight="bold">6</text>
+<rect x="445" y="166" width="70" height="34" rx="5" fill="#F4F6F8" stroke="#9BAABD"/>
+<text x="480.0" y="188" font-size="13" text-anchor="middle" fill="#5B6B7F">continue</text>
+<text x="480.0" y="246" font-size="16" font-family="Consolas, monospace" text-anchor="middle" fill="#9BAABD">12</text>
+<rect x="517" y="108" width="70" height="34" rx="5" fill="#EAF1FB" stroke="#244F83"/>
+<text x="552.0" y="131" font-size="17" font-family="Consolas, monospace" text-anchor="middle" fill="#222" font-weight="bold">7</text>
+<rect x="517" y="166" width="70" height="34" rx="5" fill="#EAF1FB" stroke="#244F83"/>
+<text x="552.0" y="188" font-size="13" text-anchor="middle" fill="#244F83">더함</text>
+<text x="552.0" y="246" font-size="16" font-family="Consolas, monospace" text-anchor="middle" fill="#222">19</text>
+<rect x="589" y="108" width="70" height="34" rx="5" fill="#ffffff" stroke="#e03131"/>
+<text x="624.0" y="131" font-size="17" font-family="Consolas, monospace" text-anchor="middle" fill="#222" font-weight="bold">8</text>
+<rect x="589" y="166" width="70" height="34" rx="5" fill="#ffffff" stroke="#e03131" stroke-width="2"/>
+<text x="624.0" y="188" font-size="13" text-anchor="middle" fill="#e03131">break</text>
+<text x="624.0" y="246" font-size="16" font-family="Consolas, monospace" text-anchor="middle" fill="#e03131" font-weight="bold">19</text>
+<line x1="85" y1="258" x2="659" y2="258" stroke="#C9D2DC"/>
+<text x="30" y="290" font-size="14" fill="#222">3·6 은 3 의 배수라 continue 로 더하지 않고, 8 은 8 &gt; 7 이라 break 로 반복을 끝낸다.</text>
+<text x="30" y="314" font-size="14" fill="#222">sum = 1 + 2 + 4 + 5 + 7 = <tspan font-weight="bold" fill="#e03131">19</tspan>   (i = 9 는 실행되지 않음)</text>
+</svg>

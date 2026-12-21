@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 310" width="680" height="310" font-family="Malgun Gothic, sans-serif">
+  <rect width="680" height="310" fill="#ffffff"/>
+  <text x="340" y="26" text-anchor="middle" font-size="15" font-weight="bold" fill="#244F83">최소 해밍 거리 4인 두 부호어 0000과 1111 사이</text>
+  <!-- path -->
+  <line x1="90" y1="96" x2="590" y2="96" stroke="#5B6B7F" stroke-width="2"/>
+  <g font-family="monospace" font-size="16" text-anchor="middle" font-weight="bold">
+    <circle cx="90" cy="96" r="34" fill="#244F83"/>
+    <text x="90" y="102" fill="#ffffff">0000</text>
+    <circle cx="215" cy="96" r="30" fill="#EAF1FB" stroke="#244F83"/>
+    <text x="215" y="102" fill="#244F83">0001</text>
+    <circle cx="340" cy="96" r="30" fill="#F7EDE2" stroke="#B77A3E"/>
+    <text x="340" y="102" fill="#B77A3E">0011</text>
+    <circle cx="465" cy="96" r="30" fill="#EAF1FB" stroke="#244F83"/>
+    <text x="465" y="102" fill="#244F83">0111</text>
+    <circle cx="590" cy="96" r="34" fill="#244F83"/>
+    <text x="590" y="102" fill="#ffffff">1111</text>
+  </g>
+  <g font-size="12" fill="#5B6B7F" text-anchor="middle">
+    <text x="90" y="148">유효 부호어</text>
+    <text x="215" y="148">1비트 오류</text>
+    <text x="340" y="148">2비트 오류</text>
+    <text x="465" y="148">3비트 오류</text>
+    <text x="590" y="148">유효 부호어</text>
+    <text x="152" y="84">1</text><text x="277" y="84">1</text><text x="402" y="84">1</text><text x="527" y="84">1</text>
+  </g>
+  <g font-size="13">
+    <rect x="20" y="166" width="315" height="92" rx="6" fill="#EAF1FB" stroke="#244F83"/>
+    <text x="34" y="190" font-weight="bold" fill="#244F83">정정: 가장 가까운 부호어로 고침</text>
+    <text x="34" y="214" fill="#5B6B7F">0001 → 0000에 더 가까움 → 0000으로 정정</text>
+    <text x="34" y="238" fill="#5B6B7F">0011 → 양쪽 거리 2로 같음 → 정정 불가</text>
+    <rect x="345" y="166" width="315" height="92" rx="6" fill="#F4F6F8" stroke="#5B6B7F"/>
+    <text x="359" y="190" font-weight="bold" fill="#244F83">검출: 유효 부호어가 아니면 오류</text>
+    <text x="359" y="214" fill="#5B6B7F">1·2·3비트가 깨져도 1111이 되지 않음</text>
+    <text x="359" y="238" fill="#5B6B7F">4비트가 깨지면 1111로 보여 놓침</text>
+  </g>
+  <rect x="20" y="268" width="640" height="32" rx="5" fill="#ffffff" stroke="#e03131" stroke-width="1.5"/>
+  <text x="340" y="289" text-anchor="middle" font-size="13.5" fill="#e03131">d = 4 → 검출 d − 1 = 3비트, 정정 (d − 1) ÷ 2 = 1.5 → 소수점 버려 1비트</text>
+</svg>

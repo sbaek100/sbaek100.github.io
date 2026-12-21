@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" width="680" height="330" font-family="Malgun Gothic, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+  </defs>
+  <text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">C의 동적 메모리 함수 4가지 (힙 영역, stdlib.h)</text>
+
+  <!-- malloc -->
+  <text x="20" y="66" font-size="14" fill="#e03131" font-family="Consolas, monospace" font-weight="bold">p = malloc(4 * sizeof(int));</text>
+  <rect x="380" y="48" width="60" height="28" fill="#F4F6F8" stroke="#5B6B7F"/>
+  <rect x="440" y="48" width="60" height="28" fill="#F4F6F8" stroke="#5B6B7F"/>
+  <rect x="500" y="48" width="60" height="28" fill="#F4F6F8" stroke="#5B6B7F"/>
+  <rect x="560" y="48" width="60" height="28" fill="#F4F6F8" stroke="#5B6B7F"/>
+  <text x="410" y="67" font-size="13" fill="#5B6B7F" text-anchor="middle">?</text>
+  <text x="470" y="67" font-size="13" fill="#5B6B7F" text-anchor="middle">?</text>
+  <text x="530" y="67" font-size="13" fill="#5B6B7F" text-anchor="middle">?</text>
+  <text x="590" y="67" font-size="13" fill="#5B6B7F" text-anchor="middle">?</text>
+  <text x="20" y="90" font-size="12" fill="#1F2D3D">지정한 바이트 수만큼 할당, 초기화하지 않음(쓰레기 값 ?)</text>
+
+  <!-- calloc -->
+  <text x="20" y="136" font-size="14" fill="#e03131" font-family="Consolas, monospace" font-weight="bold">p = calloc(4, sizeof(int));</text>
+  <rect x="380" y="118" width="60" height="28" fill="#EAF1FB" stroke="#244F83"/>
+  <rect x="440" y="118" width="60" height="28" fill="#EAF1FB" stroke="#244F83"/>
+  <rect x="500" y="118" width="60" height="28" fill="#EAF1FB" stroke="#244F83"/>
+  <rect x="560" y="118" width="60" height="28" fill="#EAF1FB" stroke="#244F83"/>
+  <text x="410" y="137" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">0</text>
+  <text x="470" y="137" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">0</text>
+  <text x="530" y="137" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">0</text>
+  <text x="590" y="137" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">0</text>
+  <text x="20" y="160" font-size="12" fill="#1F2D3D">개수 × 크기만큼 할당하고 모든 비트를 0으로 초기화</text>
+
+  <!-- realloc -->
+  <text x="20" y="206" font-size="14" fill="#e03131" font-family="Consolas, monospace" font-weight="bold">p = realloc(p, 6 * sizeof(int));</text>
+  <rect x="380" y="188" width="40" height="28" fill="#EAF1FB" stroke="#244F83"/>
+  <rect x="420" y="188" width="40" height="28" fill="#EAF1FB" stroke="#244F83"/>
+  <rect x="460" y="188" width="40" height="28" fill="#EAF1FB" stroke="#244F83"/>
+  <rect x="500" y="188" width="40" height="28" fill="#EAF1FB" stroke="#244F83"/>
+  <rect x="540" y="188" width="40" height="28" fill="#FCE8D8" stroke="#B77A3E"/>
+  <rect x="580" y="188" width="40" height="28" fill="#FCE8D8" stroke="#B77A3E"/>
+  <text x="400" y="207" font-size="12" fill="#244F83" text-anchor="middle">0</text>
+  <text x="440" y="207" font-size="12" fill="#244F83" text-anchor="middle">0</text>
+  <text x="480" y="207" font-size="12" fill="#244F83" text-anchor="middle">0</text>
+  <text x="520" y="207" font-size="12" fill="#244F83" text-anchor="middle">0</text>
+  <text x="560" y="207" font-size="12" fill="#B77A3E" text-anchor="middle">?</text>
+  <text x="600" y="207" font-size="12" fill="#B77A3E" text-anchor="middle">?</text>
+  <text x="20" y="230" font-size="12" fill="#1F2D3D">이미 받은 블록의 크기를 늘리거나 줄임, 기존 값은 유지(늘어난 칸은 초기화 안 됨)</text>
+  <text x="20" y="248" font-size="12" fill="#B77A3E">블록이 다른 주소로 옮겨질 수 있어 반환된 포인터를 다시 받아 씀</text>
+
+  <!-- free -->
+  <text x="20" y="292" font-size="14" fill="#e03131" font-family="Consolas, monospace" font-weight="bold">free(p);</text>
+  <rect x="380" y="274" width="240" height="28" fill="#ffffff" stroke="#9BAABD" stroke-dasharray="5 4"/>
+  <text x="500" y="293" font-size="12" fill="#5B6B7F" text-anchor="middle">반환됨(다시 쓸 수 있는 빈 공간)</text>
+  <text x="20" y="316" font-size="12" fill="#1F2D3D">할당받은 메모리를 반환, 빠뜨리면 메모리 누수(C++의 delete와 구별)</text>
+</svg>

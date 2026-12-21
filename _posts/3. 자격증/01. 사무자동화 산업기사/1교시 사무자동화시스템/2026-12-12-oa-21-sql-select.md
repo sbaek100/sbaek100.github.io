@@ -24,7 +24,7 @@ mermaid: false
 | 5. 하위 질의 | 질의 안에 질의를 넣으면 어떤 순서로 실행되는가 |
 | 6. 조인 | 두 테이블을 공통 열로 어떻게 연결하는가 |
 
-> <b style="color:#e03131">붉은 글씨</b>는 2026년 필기 기출(1·2회 문제지)과 2026년 1~3회 응시 후기에서 확인한 키워드입니다. 시험 직전에는 붉은 글씨부터 외웁니다.
+> <b style="color:#e03131">붉은 글씨</b>는 2026년 필기 기출(1·2회 문제지), 이기적 CBT 기출 20회분, 2026년 1~3회 응시 후기에서 확인한 키워드입니다. 시험 직전에는 붉은 글씨부터 외웁니다.
 {: .prompt-danger }
 
 **예제 데이터** — 이 글의 모든 예제는 다음 두 테이블을 씁니다. STUDENT는 학생(학번 sno, 이름 name, 학년 year, 학과 dept, 사는 곳 city), ENROLL은 수강 성적(학번 sno, 과목번호 cno, 과목이름 cname, 학점 grade, 점수 score)입니다. 106번 Han은 사는 곳이 비어 있고(NULL), 아무 과목도 듣지 않습니다.
@@ -82,7 +82,7 @@ FROM table_list
 | 키워드 | 뜻 |
 |---|---|
 | **ALL** | 중복된 행도 모두 검색(생략하면 ALL) |
-| **DISTINCT** | **중복된 행을 제거**하고 한 번씩만 검색 |
+| **DISTINCT** | <b style="color:#e03131">중복된 행을 제거</b>하고 한 번씩만 검색 |
 | **\*** | 모든 열 |
 | **AS** | 결과 열에 별칭(새 이름)을 붙임 |
 
@@ -148,7 +148,7 @@ SELECT의 계산은 **결과에만** 반영되며 테이블의 실제 값은 바
 | 비교 연산자 | 뜻 | 논리 연산자 | 뜻 |
 |---|---|---|---|
 | `=` | 같다 | **NOT** | 조건의 반대 |
-| `<>` | 같지 않다 | **AND** | 두 조건을 **모두** 만족 |
+| `<>` | 같지 않다 | **AND** | 두 조건을 <b style="color:#e03131">모두</b> 만족 |
 | `>`, `>=` | 크다, 크거나 같다 | **OR** | 두 조건 중 **하나라도** 만족 |
 | `<`, `<=` | 작다, 작거나 같다 | | |
 
@@ -224,8 +224,8 @@ LIKE에서는 두 가지 **와일드카드(대표 문자)** 를 씁니다.
 
 | 기호 | 뜻 |
 |---|---|
-| **%** | **0개 이상의 아무 문자**(길이 상관없음) |
-| **_** | **정확히 1개의 아무 문자** |
+| **%** | <b style="color:#e03131">0개 이상의 아무 문자</b>(길이 상관없음) |
+| **_** | <b style="color:#e03131">정확히 1개의 아무 문자</b> |
 
 | 패턴 | 뜻 | STUDENT에서 맞는 이름 |
 |---|---|---|
@@ -329,6 +329,20 @@ SELECT sno, name FROM STUDENT WHERE city IS NULL;
 
 ![city IS NULL은 106 Han 1행, IS NOT NULL은 5행, city = NULL은 참이 되는 행이 없어 0행이다](/assets/img/posts/2026-12-12-oa-21-is-null.svg){: width="660" height="260" }
 
+> **[기출 보충] COALESCE — NULL을 다른 값으로 바꾸어 보여 주기** — <code style="color:#e03131">COALESCE(값1, 값2, ...)</code> 는 인수를 왼쪽부터 차례로 보고 <b style="color:#e03131">NULL이 아닌 첫 번째 값</b>을 돌려주는 표준 SQL 함수입니다. 그래서 `COALESCE(열, 대체값)` 처럼 쓰면 <b style="color:#e03131">NULL을 원하는 값으로 대체</b>하여 보여 줄 수 있습니다. 같은 일을 하는 DBMS 전용 함수로 Oracle의 **NVL**, SQL Server의 **ISNULL**이 있지만, "표준 함수", "NULL이 아닌 첫 번째 값"이라는 표현이 나오면 답은 **COALESCE**입니다. 이름이 비슷한 **NULLIF(a, b)** 는 반대로 a와 b가 같으면 NULL을 돌려줍니다.
+{: .prompt-info }
+
+```sql
+SELECT name, COALESCE(city, 'unknown') AS city FROM STUDENT WHERE year = 3;
+```
+
+| name | city |
+|---|---|
+| Jung | Seoul |
+| Han | unknown |
+
+Han의 city는 NULL이므로 두 번째 인수 'unknown'이 대신 나옵니다. `COALESCE(NULL, NULL, 'A', 'B')` 의 결과는 NULL이 아닌 첫 값인 'A'입니다.
+
 
 # 3. 정렬 — ORDER BY
 
@@ -376,8 +390,16 @@ ORDER BY year DESC, name ASC;
 
 ![ORDER BY year DESC, name ASC: 학년을 3→2→1로 먼저 정렬하고, 같은 학년 안에서만 이름을 알파벳순으로 정렬한다](/assets/img/posts/2026-12-12-oa-21-order-by-two.svg){: width="620" height="260" }
 
+시험에서는 정렬된 결과 화면을 보여 주고 "이 결과를 만든 SQL 문"을 고르게 합니다. 결과의 **첫 번째 기준 열이 어느 방향으로 늘어서는지** 먼저 보고, 그 값이 같은 행끼리 **두 번째 열의 순서**를 확인합니다.
+
+![도서정보 6행을 ORDER BY 출간연도 ASC, 저자 ASC로 정렬하면 2023 → 2024 → 2025 순으로 늘어서고, 같은 2024년 세 권은 저자 김도윤 → 박서연 → 이하준 순이 된다](/assets/img/posts/2026-12-12-oa-21-x-order-two-keys.svg){: width="700" height="330" }
+
 > ORDER BY는 **항상 SELECT 문의 맨 마지막**에 씁니다. "오름차순 정렬 시 생략 가능한 키워드"를 물으면 **ASC**입니다.
 {: .prompt-tip }
+
+**기출 유형 연습 — 조건과 정렬을 함께 쓰는 질의.** 테이블 하나를 주고 BETWEEN·AND 조건으로 고른 뒤 정렬하거나 개수를 세는 문제가 자주 나옵니다. WHERE로 행을 먼저 고르고, 남은 행을 ORDER BY로 늘어세운다는 처리 순서(1절)를 그대로 따라가면 됩니다.
+
+![MEMBER 6행에 BETWEEN 400 AND 900과 ORDER BY POINT DESC를 적용하면 하은·지호·예린·민준 순, POINT >= 700의 COUNT(*)는 3, POINT >= 500 AND ID > 3은 2행이다](/assets/img/posts/2026-12-12-oa-21-x-where-between-order.svg){: width="700" height="280" }
 
 
 # 4. 집계 함수와 그룹
@@ -418,7 +440,7 @@ SELECT AVG(score) FROM ENROLL WHERE cno = 'C20';
 
 WHERE로 98, 84, 94 세 행만 남긴 뒤 평균을 내므로 (98 + 84 + 94) ÷ 3 = 276 ÷ 3 = **92** 입니다.
 
-**예제 3 — COUNT(\*)와 COUNT(열)의 차이.** 집계 함수는 **NULL을 빼고** 계산합니다. 단 COUNT(\*)는 행 자체를 세므로 NULL이 있어도 셉니다.
+**예제 3 — COUNT(\*)와 COUNT(열)의 차이.** 집계 함수는 **NULL을 빼고** 계산합니다. 단 <b style="color:#e03131">COUNT(\*)는 행 자체를 세므로 NULL이 있어도 셉니다</b>.
 
 ```sql
 SELECT COUNT(*), COUNT(city), COUNT(DISTINCT dept) FROM STUDENT;
@@ -437,7 +459,7 @@ Han의 city가 NULL이어서 COUNT(city)는 5입니다. COUNT(DISTINCT dept)는 
 
 ## 4.2 GROUP BY와 HAVING
 
-**GROUP BY** 는 지정한 열의 값이 **같은 행끼리 그룹**으로 묶고, 그룹마다 집계 함수를 계산합니다. **HAVING** 은 GROUP BY로 만든 **그룹에 대한 조건**을 지정하며, SUM·AVG·COUNT·MAX·MIN 같은 집계 함수와 함께 씁니다.
+**GROUP BY** 는 지정한 열의 값이 **같은 행끼리 그룹**으로 묶고, 그룹마다 집계 함수를 계산합니다. **HAVING** 은 GROUP BY로 만든 <b style="color:#e03131">그룹에 대한 조건</b>을 지정하며, SUM·AVG·COUNT·MAX·MIN 같은 집계 함수와 함께 씁니다.
 
 | 구분 | WHERE | HAVING |
 |---|---|---|
@@ -518,10 +540,18 @@ HAVING AVG(score) >= 90;
 > GROUP BY를 쓰면 SELECT 절에는 **GROUP BY에 쓴 열**과 **집계 함수**만 올 수 있습니다. 예제 1에서 `SELECT cno, sno, COUNT(*)` 처럼 sno를 넣으면, 한 그룹 안에 sno가 여러 개라 무엇을 보여 줄지 정할 수 없어 오류가 납니다.
 {: .prompt-tip }
 
+**기출 유형 연습 — 결과 레코드 수 세기.** "결과 레코드가 3개인 질의는?"처럼 물으면, GROUP BY 열의 **서로 다른 값의 개수**가 곧 결과 행 수입니다. 여기에 WHERE가 있으면 먼저 행을 지운 뒤 묶고, HAVING이 있으면 묶은 뒤 그룹을 지웁니다.
+
+![판매현황 8행에 대해 GROUP BY 부서는 3행, GROUP BY 성별은 2행, HAVING COUNT(*) >= 3은 영업부 1행, WHERE 판매액 >= 1000000 뒤 GROUP BY 부서는 2행이 된다](/assets/img/posts/2026-12-12-oa-21-x-groupby-rowcount.svg){: width="720" height="366" }
+
+부서별 합계에 조건을 거는 문제도 같은 방법으로 풉니다. 그룹마다 합계를 먼저 계산해 적어 두고, HAVING 조건과 비교합니다.
+
+![SALES 7행을 DEPT별로 묶으면 A 330, B 340, C 170이고, HAVING SUM(AMOUNT) >= 300을 통과하는 A와 B만 결과에 남는다](/assets/img/posts/2026-12-12-oa-21-x-having-sum.svg){: width="700" height="370" }
+
 
 # 5. 하위 질의
 
-**하위 질의(Sub Query)** 는 SELECT 문 안에 들어 있는 또 하나의 SELECT 문입니다. **안쪽 질의를 먼저 수행**하고, 그 결과값을 바깥 질의의 WHERE 절 조건에 넣어 사용합니다.
+**하위 질의(Sub Query)** 는 SELECT 문 안에 들어 있는 또 하나의 SELECT 문입니다. <b style="color:#e03131">안쪽 질의를 먼저 수행</b>하고, 그 결과값을 바깥 질의의 WHERE 절 조건에 넣어 사용합니다.
 
 | 하위 질의의 결과 | 바깥에서 쓰는 연산자 |
 |---|---|
@@ -596,6 +626,10 @@ WHERE sno = (SELECT sno FROM ENROLL
 > 하위 질의는 **안쪽부터** 풀고, 그 결과를 괄호 자리에 **값으로 바꿔 넣어** 읽으면 됩니다. 결과가 여러 개인데 `=` 를 쓰면 오류이므로, 여러 값일 때는 **IN**을 씁니다.
 {: .prompt-tip }
 
+**기출 유형 연습 — 두 테이블과 하위 질의.** 시험에서는 테이블 두 개와 하위 질의를 주고 최종 값을 묻습니다. 안쪽 질의의 결과를 먼저 찾아 괄호 자리에 적어 넣으면 바깥 질의는 단순한 WHERE 검색이 됩니다.
+
+![도서 테이블에서 책명이 자료구조인 책번호 2102를 안쪽 질의로 먼저 찾고, 바깥 질의가 도서가격 테이블에서 책번호 2102의 가격 21000을 돌려준다](/assets/img/posts/2026-12-12-oa-21-x-subquery-steps.svg){: width="700" height="330" }
+
 
 # 6. 조인(JOIN)
 
@@ -603,10 +637,10 @@ WHERE sno = (SELECT sno FROM ENROLL
 
 | 조인 종류 | 뜻 |
 |---|---|
-| **동등 조인(Equi Join)** | 공통 열의 값이 **같은 행끼리** 연결(`=` 조건). 가장 흔한 조인 |
+| **동등 조인(Equi Join)** | 공통 열의 값이 <b style="color:#e03131">같은 행끼리</b> 연결(`=` 조건). 가장 흔한 조인 |
 | **자연 조인(Natural Join)** | 동등 조인에서 **중복되는 공통 열을 하나만** 남긴 것 |
-| **외부 조인(Outer Join)** | 짝이 없는 행도 버리지 않고 **NULL로 채워** 함께 보여 줌(LEFT·RIGHT·FULL) |
-| **교차 조인(Cross Join)** | 조인 조건 없이 **모든 행을 모든 행과** 짝지음(카티션 곱) |
+| **외부 조인(Outer Join)** | 짝이 없는 행도 버리지 않고 <b style="color:#e03131">NULL로 채워</b> 함께 보여 줌(LEFT·RIGHT·FULL) |
+| **교차 조인(Cross Join)** | 조인 조건 없이 <b style="color:#e03131">모든 행을 모든 행과</b> 짝지음(카티션 곱) |
 | **셀프 조인(Self Join)** | 한 테이블을 자기 자신과 조인 |
 
 ![INNER·LEFT OUTER·RIGHT OUTER·FULL OUTER 조인이 두 테이블에서 남기는 부분을 원으로 비교한 그림](/assets/img/posts/2026-12-12-oa-21-join-venn.svg){: width="700" height="270" }
@@ -655,6 +689,10 @@ WHERE S.sno = E.sno AND S.dept = 'CS' AND S.name = 'Choi';
 
 > 조건이 **모두** 맞아야 하면 AND, **하나만** 맞아도 되면 OR입니다. 조인 문제에서는 `S.sno = E.sno`(조인 조건)와 검색 조건을 **AND**로 잇습니다.
 {: .prompt-tip }
+
+같은 이름의 학생이 두 명 있을 때 학과 조건을 빼면 엉뚱한 과목까지 결과에 섞입니다. 기출에서는 결과 표를 보여 주고 이를 만드는 WHERE 절을 고르게 합니다.
+
+![R1의 학번 11 서지우(정보통신)와 R2를 학번으로 이으면 K10 자료구조, K30 네트워크 두 행이 결과가 되고, 학과가 경영인 13번 서지우는 빠진다](/assets/img/posts/2026-12-12-oa-21-x-join-where-result.svg){: width="700" height="380" }
 
 **예제 2 — INNER JOIN ... ON.** ME 학과 학생의 이름·과목이름·점수를 구합니다.
 
@@ -709,6 +747,10 @@ FROM STUDENT S LEFT OUTER JOIN ENROLL E ON S.sno = E.sno;
 
 ![STUDENT와 ENROLL을 sno로 연결하면 INNER JOIN은 짝이 없는 Han이 빠져 7행, LEFT OUTER JOIN은 Han이 NULL과 짝지어 남아 8행이 된다](/assets/img/posts/2026-12-12-oa-21-join-compare.svg){: width="700" height="300" }
 
+**기출 유형 연습 — INNER JOIN 결과 행 수.** 왼쪽 테이블의 행마다 오른쪽에서 짝이 몇 개인지 세어 더합니다. 짝이 없는 행은 양쪽 모두 결과에서 빠지고, 한 행에 짝이 둘이면 두 행이 나옵니다.
+
+![EMP 5행과 DEPT 3행을 DID로 INNER JOIN하면 DID 10 두 명과 DID 20 두 명이 짝지어 4행이 되고, 짝이 없는 DID 30과 DID 40은 빠진다](/assets/img/posts/2026-12-12-oa-21-x-inner-join-count.svg){: width="700" height="330" }
+
 **[참고] 조인 조건을 빠뜨리면** — `SELECT * FROM STUDENT, ENROLL;` 처럼 조인 조건 없이 두 테이블을 나열하면 **교차 조인(카티션 곱)** 이 되어 STUDENT 6행 × ENROLL 7행 = **42행**이 나옵니다. Kim이 남의 성적과도 모두 짝지어지므로 의미 없는 결과입니다.
 
 ![STUDENT 6행과 ENROLL 7행의 모든 짝 42칸 가운데 S.sno = E.sno를 만족하는 7칸만 동등 조인 결과가 된다](/assets/img/posts/2026-12-12-oa-21-cross-join.svg){: width="700" height="330" }
@@ -742,7 +784,32 @@ SELECT sno FROM ENROLL WHERE cno = 'C20';
 ![CS 학과 학번 {101, 104}와 C20 수강 학번 {102, 103, 104}에 UNION·UNION ALL·INTERSECT·EXCEPT를 적용한 결과](/assets/img/posts/2026-12-12-oa-21-set-ops.svg){: width="700" height="290" }
 
 
-# 7. 확인 문제
+# 7. 기출 유형 분석
+
+기출 20회분(1,200문항) 가운데 이 강의 범위에서 **41문항**이 나왔습니다. 가장 많이 나온 것은 **집계 함수·COUNT(\*)와 GROUP BY·HAVING(각 6문항)** 입니다. 41문항 가운데 12문항이 테이블 그림을 주고 실행 결과를 묻는 문제였습니다.
+
+| 출제 주제 | 문항 수 | 주로 묻는 방식 | 핵심 포인트 |
+|---|---|---|---|
+| <b style="color:#e03131">집계 함수·COUNT(\*)</b> | 6 | 구분·명령어·그림 | 집계 함수는 **COUNT·SUM·AVG·MAX·MIN**(TOT·CREATE는 아님), COUNT(\*)는 **행 수 하나**를 돌려줌 |
+| <b style="color:#e03131">GROUP BY·HAVING</b> | 6 | 그림·명령어·비교 | 그룹 조건은 **HAVING**, WHERE는 **그룹화 전** 행 조건, 결과 행 수 = **남은 그룹 수** |
+| <b style="color:#e03131">조인(내부·외부·교차)</b> | 5 | 정의·그림 | INNER JOIN은 **짝이 맞는 행만**, LEFT OUTER는 **왼쪽 전부**(없으면 NULL), 교차 조인은 **카티션 곱** |
+| <b style="color:#e03131">WHERE 조건(AND·BETWEEN)과 결과</b> | 5 | 그림·명령어·구분 | BETWEEN a AND b는 **양 끝 포함**, AND는 **두 조건 모두** 만족 |
+| <b style="color:#e03131">ORDER BY(ASC·DESC·다중 정렬)</b> | 4 | 명령어·그림 | 내림차순 **DESC**, 생략하면 ASC, 두 번째 기준은 **첫 기준 값이 같을 때만** 적용 |
+| <b style="color:#e03131">집합 연산(UNION·UNION ALL·INTERSECT)</b> | 4 | 정의 | UNION은 **중복 제거**, UNION ALL은 **중복 포함**, INTERSECT는 **공통 행만** |
+| <b style="color:#e03131">DISTINCT·SELECT 절 예약어</b> | 4 | 구분·정의 | DISTINCT는 **SELECT 바로 뒤**에 써서 중복 행 제거(WHERE에 쓰지 않음), ORDER BY는 HAVING 없이도 사용 |
+| <b style="color:#e03131">LIKE 와일드카드(_·%)</b> | 3 | 명령어·그림 | `_` = **정확히 한 글자**, `%` = **0개 이상**. '김'으로 시작하는 3글자는 `'김__'`, 두 번째 글자가 A는 `'_A%'` |
+| COALESCE | 2 | 정의 | 인수 중 **NULL이 아닌 첫 번째 값** 반환, NULL을 **대체값**으로 바꿀 때 사용 |
+| 하위 질의(서브쿼리) | 2 | 그림·정의 | **안쪽 질의부터** 풀어 값으로 바꿔 넣음 |
+
+> **기출에서 자주 걸리는 함정**
+> - `WHERE SUM(판매액) >= 200` 처럼 집계 함수를 WHERE에 쓴 보기는 오류입니다. 집계 조건은 GROUP BY 뒤의 HAVING에 씁니다.
+> - "중복을 없애려면 WHERE 절에 DISTINCT"는 틀린 문장입니다. DISTINCT의 자리는 SELECT 바로 뒤입니다.
+> - BETWEEN 결과 문제는 경계값(500, 999 등)을 가진 행이 일부러 들어 있습니다. 양 끝을 포함해서 셉니다.
+> - INNER JOIN 행 수 문제에서 한쪽에 같은 키가 두 번 나오면 결과도 두 행입니다. 짝 없는 행은 빼고 셉니다.
+{: .prompt-warning }
+
+
+# 8. 확인 문제
 
 > **1.** CLUB 테이블에 CS 학과 학생 30명, EE 학과 학생 20명, ME 학과 학생 30명의 정보가 있다(dept 열은 학과명). 다음 두 SQL 문의 실행 결과 행 수는? (단답형)
 >
@@ -912,3 +979,50 @@ SELECT sno FROM ENROLL WHERE cno = 'C20';
 {: .prompt-tip }
 
 **정답과 해설:** **④** UNION은 합집합이며 중복 행을 한 번만 출력한다. 교차곱은 카티션 곱(교차 조인)이다(6절 [참고]).
+
+**▶ 기출 20회분 변형 문제**
+
+> **18.** `COALESCE(NULL, NULL, '서울', '부산')` 의 결과는?  
+>    ① NULL  
+>    ② '서울'  
+>    ③ '부산'  
+>    ④ '서울부산'
+{: .prompt-tip }
+
+**정답과 해설:** **②** COALESCE는 인수를 왼쪽부터 보고 NULL이 아닌 첫 번째 값을 돌려준다. 그래서 열 값이 NULL일 때 대체값을 보여 주는 데 쓴다(2.2절 [기출 보충]).
+
+> **19.** EMP 테이블의 DID 값이 10, 10, 20, 30, 30, 40인 6개 행이 있고, DEPT 테이블의 DID 값은 10, 30, 50의 3개이다. `SELECT * FROM EMP E INNER JOIN DEPT D ON E.DID = D.DID;` 의 결과 행 수는?  
+>    ① 2  
+>    ② 3  
+>    ③ 4  
+>    ④ 6
+{: .prompt-tip }
+
+**정답과 해설:** **③** DID 10인 사원 2명과 DID 30인 사원 2명이 각각 짝을 찾아 4행이다. DID 20·40인 사원과 DID 50인 부서는 짝이 없어 빠진다(6절).
+
+> **20.** ORDERS(CUST, AMT) 테이블에 (K1, 100), (K2, 250), (K1, 180), (K3, 90), (K2, 40), (K3, 200), (K1, 30)의 7개 행이 있다. `SELECT CUST FROM ORDERS GROUP BY CUST HAVING SUM(AMT) > 290;` 의 결과는?  
+>    ① K1  
+>    ② K1, K2  
+>    ③ K2, K3  
+>    ④ K1, K2, K3
+{: .prompt-tip }
+
+**정답과 해설:** **①** 합계는 K1 = 100 + 180 + 30 = 310, K2 = 250 + 40 = 290, K3 = 90 + 200 = 290이다. `>` 는 290을 포함하지 않으므로 K1만 남는다(4.2절).
+
+> **21.** 상품(name, price) 테이블에 (볼펜, 1500), (공책, 2000), (가위, 1500), (풀, 800)이 있다. `SELECT name FROM 상품 ORDER BY price DESC, name ASC;` 의 결과 순서는?  
+>    ① 공책, 볼펜, 가위, 풀  
+>    ② 공책, 가위, 볼펜, 풀  
+>    ③ 풀, 가위, 볼펜, 공책  
+>    ④ 가위, 공책, 볼펜, 풀
+{: .prompt-tip }
+
+**정답과 해설:** **②** 가격 내림차순으로 2000(공책) → 1500 → 800(풀)이고, 가격이 같은 볼펜과 가위는 이름 오름차순으로 가위가 먼저 온다(3절).
+
+> **22.** MEMBER(NAME, POINT) 테이블에 (가온, 300), (나래, 700), (다솜, 500), (라온, 1000), (마루, 699)가 있다. `SELECT NAME FROM MEMBER WHERE POINT BETWEEN 500 AND 700 ORDER BY POINT DESC;` 의 결과 순서는?  
+>    ① 다솜, 마루, 나래  
+>    ② 나래, 마루, 다솜  
+>    ③ 나래, 다솜  
+>    ④ 라온, 나래, 마루, 다솜
+{: .prompt-tip }
+
+**정답과 해설:** **②** BETWEEN은 양 끝을 포함하므로 700, 699, 500인 나래·마루·다솜이 남고, POINT 내림차순으로 나래(700) → 마루(699) → 다솜(500)이 된다(2.2절, 3절).

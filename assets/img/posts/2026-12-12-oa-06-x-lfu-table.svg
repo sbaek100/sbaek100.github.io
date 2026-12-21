@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="Malgun Gothic, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="20" y="26" font-size="15" font-weight="bold" fill="#244F83">LFU 교체 추적표 — 프레임 3개, 참조 순서 7, 5, 7, 3, 5, 7, 4, 5, 2</text>
+<g stroke="#C9D3DF" stroke-width="1">
+<rect x="20" y="42" width="110" height="34" fill="#244F83"/>
+<rect x="130" y="42" width="56" height="34" fill="#244F83"/><rect x="186" y="42" width="56" height="34" fill="#244F83"/><rect x="242" y="42" width="56" height="34" fill="#244F83"/><rect x="298" y="42" width="56" height="34" fill="#244F83"/><rect x="354" y="42" width="56" height="34" fill="#244F83"/><rect x="410" y="42" width="56" height="34" fill="#244F83"/><rect x="466" y="42" width="56" height="34" fill="#244F83"/><rect x="522" y="42" width="56" height="34" fill="#244F83"/><rect x="578" y="42" width="56" height="34" fill="#244F83"/>
+<rect x="20" y="76" width="614" height="34" fill="#ffffff"/>
+<rect x="20" y="110" width="614" height="34" fill="#F4F6F8"/>
+<rect x="20" y="144" width="614" height="34" fill="#ffffff"/>
+<rect x="20" y="178" width="614" height="34" fill="#F4F6F8"/>
+</g>
+<g stroke="#C9D3DF" stroke-width="1">
+<path d="M130,76 V212 M186,76 V212 M242,76 V212 M298,76 V212 M354,76 V212 M410,76 V212 M466,76 V212 M522,76 V212 M578,76 V212"/>
+</g>
+<rect x="131" y="77" width="54" height="32" fill="#FDECEC"/><rect x="187" y="111" width="54" height="32" fill="#FDECEC"/><rect x="299" y="145" width="54" height="32" fill="#FDECEC"/><rect x="467" y="145" width="54" height="32" fill="#FDECEC"/><rect x="579" y="145" width="54" height="32" fill="#FDECEC"/>
+<g font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">
+<text x="75" y="64">참조 페이지</text>
+<text x="158" y="64">7</text><text x="214" y="64">5</text><text x="270" y="64">7</text><text x="326" y="64">3</text><text x="382" y="64">5</text><text x="438" y="64">7</text><text x="494" y="64">4</text><text x="550" y="64">5</text><text x="606" y="64">2</text>
+</g>
+<g font-size="14" text-anchor="middle" fill="#222">
+<text x="75" y="98" font-weight="bold" fill="#244F83">프레임 1</text>
+<text x="158" y="98">7</text><text x="214" y="98">7</text><text x="270" y="98">7</text><text x="326" y="98">7</text><text x="382" y="98">7</text><text x="438" y="98">7</text><text x="494" y="98">7</text><text x="550" y="98">7</text><text x="606" y="98">7</text>
+<text x="75" y="132" font-weight="bold" fill="#244F83">프레임 2</text>
+<text x="214" y="132">5</text><text x="270" y="132">5</text><text x="326" y="132">5</text><text x="382" y="132">5</text><text x="438" y="132">5</text><text x="494" y="132">5</text><text x="550" y="132">5</text><text x="606" y="132">5</text>
+<text x="75" y="166" font-weight="bold" fill="#244F83">프레임 3</text>
+<text x="326" y="166">3</text><text x="382" y="166">3</text><text x="438" y="166">3</text><text x="494" y="166" fill="#e03131" font-weight="bold">4</text><text x="550" y="166">4</text><text x="606" y="166" fill="#e03131" font-weight="bold">2</text>
+<text x="75" y="200" font-weight="bold" fill="#244F83">부재 발생</text>
+<text x="158" y="200" fill="#e03131">●</text><text x="214" y="200" fill="#e03131">●</text><text x="326" y="200" fill="#e03131">●</text><text x="494" y="200" fill="#e03131">●</text><text x="606" y="200" fill="#e03131">●</text>
+</g>
+<g font-size="13" fill="#222">
+<text x="20" y="238">• 4를 넣을 때 참조 횟수 7: 3회, 5: 2회, <tspan fill="#e03131" font-weight="bold">3: 1회</tspan> → 가장 적게 쓴 3을 교체</text>
+<text x="20" y="260">• 2를 넣을 때 참조 횟수 7: 3회, 5: 3회, <tspan fill="#e03131" font-weight="bold">4: 1회</tspan> → 가장 적게 쓴 4를 교체</text>
+<text x="20" y="286" font-size="14" font-weight="bold" fill="#244F83">페이지 부재 = <tspan fill="#e03131">5번</tspan> (처음 빈 프레임을 채운 3번 포함)</text>
+</g>
+</svg>

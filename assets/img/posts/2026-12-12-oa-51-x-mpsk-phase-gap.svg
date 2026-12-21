@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" width="680" height="320" font-family="Malgun Gothic, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+</defs>
+<text x="340" y="24" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">M진 PSK: 원(2π)을 M칸으로 똑같이 나눈다 → 위상차 2π/M, 비트 수 log₂M</text>
+<circle cx="170" cy="170" r="88" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<line x1="70" y1="170" x2="270" y2="170" stroke="#C8D2DE" stroke-width="1"/>
+<line x1="170" y1="70" x2="170" y2="270" stroke="#C8D2DE" stroke-width="1"/>
+<line x1="170" y1="170" x2="232.2" y2="107.8" stroke="#e03131" stroke-width="2"/>
+<line x1="170" y1="170" x2="107.8" y2="107.8" stroke="#e03131" stroke-width="2"/>
+<path d="M196.9,143.1 A38,38 0 0,0 143.1,143.1" fill="none" stroke="#e03131" stroke-width="2"/>
+<text x="170.0" y="114.0" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">2π/4</text>
+<circle cx="232.2" cy="107.8" r="6" fill="#244F83"/>
+<text x="247.8" y="96.2" font-size="11" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">00</text>
+<circle cx="107.8" cy="107.8" r="6" fill="#244F83"/>
+<text x="92.2" y="96.2" font-size="11" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">01</text>
+<circle cx="107.8" cy="232.2" r="6" fill="#244F83"/>
+<text x="92.2" y="251.8" font-size="11" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">11</text>
+<circle cx="232.2" cy="232.2" r="6" fill="#244F83"/>
+<text x="247.8" y="251.8" font-size="11" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">10</text>
+<text x="170" y="302" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">4진 PSK: 2π/4 = π/2 (90°), log₂4 = 2비트</text>
+<circle cx="510" cy="170" r="88" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<line x1="410" y1="170" x2="610" y2="170" stroke="#C8D2DE" stroke-width="1"/>
+<line x1="510" y1="70" x2="510" y2="270" stroke="#C8D2DE" stroke-width="1"/>
+<line x1="510" y1="170" x2="598.0" y2="170.0" stroke="#e03131" stroke-width="2"/>
+<line x1="510" y1="170" x2="572.2" y2="107.8" stroke="#e03131" stroke-width="2"/>
+<path d="M548.0,170.0 A38,38 0 0,0 536.9,143.1" fill="none" stroke="#e03131" stroke-width="2"/>
+<text x="565.4" y="151.0" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">2π/8</text>
+<circle cx="598.0" cy="170.0" r="6" fill="#244F83"/>
+<text x="620.0" y="174.0" font-size="11" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">000</text>
+<circle cx="572.2" cy="107.8" r="6" fill="#244F83"/>
+<text x="587.8" y="96.2" font-size="11" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">001</text>
+<circle cx="510.0" cy="82.0" r="6" fill="#244F83"/>
+<text x="510.0" y="64.0" font-size="11" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">011</text>
+<circle cx="447.8" cy="107.8" r="6" fill="#244F83"/>
+<text x="432.2" y="96.2" font-size="11" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">010</text>
+<circle cx="422.0" cy="170.0" r="6" fill="#244F83"/>
+<text x="400.0" y="174.0" font-size="11" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">110</text>
+<circle cx="447.8" cy="232.2" r="6" fill="#244F83"/>
+<text x="432.2" y="251.8" font-size="11" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">111</text>
+<circle cx="510.0" cy="258.0" r="6" fill="#244F83"/>
+<text x="510.0" y="284.0" font-size="11" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">101</text>
+<circle cx="572.2" cy="232.2" r="6" fill="#244F83"/>
+<text x="587.8" y="251.8" font-size="11" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">100</text>
+<text x="510" y="302" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">8진 PSK: 2π/8 = π/4 (45°), log₂8 = 3비트</text>
+</svg>

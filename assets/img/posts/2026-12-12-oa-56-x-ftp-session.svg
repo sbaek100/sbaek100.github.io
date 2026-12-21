@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" width="680" height="330" font-family="Malgun Gothic, sans-serif">
+  <rect width="680" height="330" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ahr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+  </defs>
+  <text x="340" y="26" text-anchor="middle" font-size="15" font-weight="bold" fill="#244F83">FTP는 연결 두 개를 쓴다: 명령은 21번, 파일 내용은 20번</text>
+  <rect x="20" y="50" width="130" height="150" rx="8" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text x="85" y="80" text-anchor="middle" font-size="15" font-weight="bold" fill="#244F83">FTP 클라이언트</text>
+  <text x="85" y="104" text-anchor="middle" font-size="12.5" fill="#5B6B7F">(내 PC)</text>
+  <rect x="530" y="50" width="130" height="150" rx="8" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text x="595" y="80" text-anchor="middle" font-size="15" font-weight="bold" fill="#244F83">FTP 서버</text>
+  <text x="595" y="104" text-anchor="middle" font-size="12.5" fill="#5B6B7F">계정 로그인</text>
+  <text x="595" y="124" text-anchor="middle" font-size="12.5" fill="#5B6B7F">또는 anonymous</text>
+  <!-- control -->
+  <line x1="152" y1="90" x2="526" y2="90" stroke="#244F83" stroke-width="2" marker-end="url(#ah)"/>
+  <line x1="526" y1="104" x2="154" y2="104" stroke="#244F83" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#ah)"/>
+  <text x="340" y="80" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#e03131">제어 연결 TCP 21 : 명령과 응답</text>
+  <text x="340" y="124" text-anchor="middle" font-size="12.5" font-family="monospace" fill="#244F83">user · ls · get · put · ascii · bin · bye</text>
+  <!-- data -->
+  <line x1="152" y1="170" x2="526" y2="170" stroke="#B77A3E" stroke-width="3" marker-end="url(#ahr)"/>
+  <line x1="526" y1="184" x2="154" y2="184" stroke="#B77A3E" stroke-width="3" marker-end="url(#ahr)"/>
+  <text x="340" y="160" text-anchor="middle" font-size="13.5" font-weight="bold" fill="#B77A3E">데이터 연결 TCP 20 : 파일 내용</text>
+  <!-- commands table -->
+  <g font-size="12.5">
+    <rect x="20" y="214" width="315" height="104" rx="6" fill="#F4F6F8" stroke="#5B6B7F"/>
+    <text x="34" y="236" font-weight="bold" fill="#244F83">명령 예시</text>
+    <text x="34" y="258" fill="#5B6B7F"><tspan font-family="monospace" fill="#244F83">get memo.txt</tspan>  서버 → 내 PC (내려받기)</text>
+    <text x="34" y="280" fill="#5B6B7F"><tspan font-family="monospace" fill="#244F83">put logo.png</tspan>  내 PC → 서버 (올리기)</text>
+    <text x="34" y="302" fill="#5B6B7F"><tspan font-family="monospace" fill="#244F83">ls</tspan>  서버의 파일 목록 보기</text>
+    <rect x="345" y="214" width="315" height="104" rx="6" fill="#F4F6F8" stroke="#5B6B7F"/>
+    <text x="359" y="236" font-weight="bold" fill="#244F83">전송 모드</text>
+    <text x="359" y="258" fill="#5B6B7F"><tspan font-family="monospace" fill="#244F83">ascii</tspan>  텍스트 파일(.txt, .html)</text>
+    <text x="359" y="280" fill="#5B6B7F"><tspan font-family="monospace" fill="#e03131">bin</tspan>  <tspan fill="#e03131">그림·동영상·실행·압축 파일</tspan></text>
+    <text x="359" y="302" fill="#5B6B7F">서버의 프로그램을 그 자리에서 실행 불가</text>
+  </g>
+</svg>

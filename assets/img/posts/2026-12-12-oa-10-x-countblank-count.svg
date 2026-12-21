@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" width="680" height="340" font-family="Malgun Gothic, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="20" y="14" width="400" height="28" fill="#F4F6F8" stroke="#C9D3DF"/>
+<rect x="20" y="14" width="44" height="28" fill="#EAF1FB" stroke="#C9D3DF"/>
+<text x="42" y="33" font-size="13" fill="#244F83" text-anchor="middle" font-style="italic">fx</text>
+<text x="74" y="33" font-size="13" font-family="Consolas, monospace" fill="#222">=COUNTBLANK(A1:A8)+COUNT(A1:A8)</text>
+<g stroke="#C9D3DF" stroke-width="1">
+<rect x="20" y="54" width="34" height="24" fill="#F4F6F8"/>
+<rect x="54" y="54" width="140" height="24" fill="#F4F6F8"/><rect x="194" y="54" width="60" height="24" fill="#F4F6F8"/><rect x="254" y="54" width="90" height="24" fill="#F4F6F8"/>
+</g>
+<g font-size="13" fill="#5B6B7F" text-anchor="middle"><text x="124" y="71">A</text><text x="224" y="71">B</text><text x="299" y="71">C</text></g>
+<g stroke="#C9D3DF" stroke-width="1" fill="#ffffff">
+<rect x="54" y="78" width="140" height="28"/><rect x="194" y="78" width="60" height="28"/><rect x="254" y="78" width="90" height="28"/>
+<rect x="54" y="106" width="140" height="28"/><rect x="194" y="106" width="60" height="28"/><rect x="254" y="106" width="90" height="28"/>
+<rect x="54" y="134" width="140" height="28" fill="#FFF6E5"/><rect x="194" y="134" width="60" height="28"/><rect x="254" y="134" width="90" height="28"/>
+<rect x="54" y="162" width="140" height="28"/><rect x="194" y="162" width="60" height="28"/><rect x="254" y="162" width="90" height="28"/>
+<rect x="54" y="190" width="140" height="28"/><rect x="194" y="190" width="60" height="28"/><rect x="254" y="190" width="90" height="28"/>
+<rect x="54" y="218" width="140" height="28" fill="#FFF6E5"/><rect x="194" y="218" width="60" height="28"/><rect x="254" y="218" width="90" height="28"/>
+<rect x="54" y="246" width="140" height="28" fill="#FFF6E5"/><rect x="194" y="246" width="60" height="28"/><rect x="254" y="246" width="90" height="28"/>
+<rect x="54" y="274" width="140" height="28"/><rect x="194" y="274" width="60" height="28"/><rect x="254" y="274" width="90" height="28"/>
+</g>
+<g stroke="#C9D3DF" stroke-width="1" fill="#F4F6F8">
+<rect x="20" y="78" width="34" height="28"/><rect x="20" y="106" width="34" height="28"/><rect x="20" y="134" width="34" height="28"/><rect x="20" y="162" width="34" height="28"/><rect x="20" y="190" width="34" height="28"/><rect x="20" y="218" width="34" height="28"/><rect x="20" y="246" width="34" height="28"/><rect x="20" y="274" width="34" height="28"/>
+</g>
+<g font-size="13" fill="#5B6B7F" text-anchor="middle"><text x="37" y="97">1</text><text x="37" y="125">2</text><text x="37" y="153">3</text><text x="37" y="181">4</text><text x="37" y="209">5</text><text x="37" y="237">6</text><text x="37" y="265">7</text><text x="37" y="293">8</text></g>
+<rect x="254" y="106" width="90" height="28" fill="#EAF1FB" stroke="#244F83" stroke-width="2"/>
+<g font-size="14" fill="#222">
+<text x="60" y="97">품목</text>
+<text x="188" y="125" text-anchor="end">15</text>
+<text x="60" y="181">펜</text>
+<text x="188" y="209" text-anchor="end">2026-03-05</text>
+<text x="188" y="293" text-anchor="end">7.5</text>
+<text x="260" y="97">결과</text>
+<text x="338" y="125" text-anchor="end" font-weight="bold" fill="#244F83">6</text>
+</g>
+<rect x="370" y="60" width="295" height="250" rx="8" fill="#F4F6F8" stroke="#5B6B7F"/>
+<g font-size="14" fill="#222">
+<text x="386" y="88" font-weight="bold" fill="#B77A3E">COUNTBLANK(A1:A8)</text>
+<text x="386" y="110">빈 셀 A3, A6, A7 → <tspan font-weight="bold" fill="#e03131">3</tspan></text>
+<text x="386" y="146" font-weight="bold" fill="#244F83">COUNT(A1:A8)</text>
+<text x="386" y="168">숫자 셀 A2, A5, A8 → <tspan font-weight="bold" fill="#e03131">3</tspan></text>
+<text x="386" y="190" font-size="12" fill="#5B6B7F">날짜(A5)도 내부는 숫자라서 셈</text>
+<text x="386" y="226" font-weight="bold" fill="#244F83">결과 = 3 + 3 = <tspan fill="#e03131">6</tspan></text>
+<text x="386" y="262" font-size="13" fill="#5B6B7F">참고: COUNTA(A1:A8) = 5</text>
+<text x="386" y="282" font-size="13" fill="#5B6B7F">(비어 있지 않은 셀, 문자 포함)</text>
+</g>
+<text x="20" y="326" font-size="12" fill="#5B6B7F">문자는 왼쪽, 숫자·날짜는 오른쪽에 붙어 있다. 노란 칸이 빈 셀이다.</text>
+</svg>

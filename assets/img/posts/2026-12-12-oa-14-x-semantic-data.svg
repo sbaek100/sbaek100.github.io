@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 270" width="680" height="270" font-family="Malgun Gothic, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker></defs>
+<!-- left: plain data -->
+<text x="20" y="30" font-size="13" font-weight="bold" fill="#5B6B7F">일반 데이터: 값만 있음</text>
+<g font-size="13" text-anchor="middle">
+<rect x="20" y="48" width="80" height="30" fill="#F4F6F8" stroke="#9BAABD"/><text x="60" y="68" fill="#222">김하나</text>
+<rect x="100" y="48" width="80" height="30" fill="#F4F6F8" stroke="#9BAABD"/><text x="140" y="68" fill="#222">대전</text>
+<rect x="180" y="48" width="80" height="30" fill="#F4F6F8" stroke="#9BAABD"/><text x="220" y="68" fill="#222">한빛대</text>
+</g>
+<text x="20" y="106" font-size="12" fill="#5B6B7F">컴퓨터에는 글자 세 개일 뿐,</text>
+<text x="20" y="124" font-size="12" fill="#5B6B7F">"대전"이 사는 곳인지 학교 위치인지</text>
+<text x="20" y="142" font-size="12" fill="#5B6B7F">알 수 없음</text>
+<line x1="290" y1="30" x2="290" y2="200" stroke="#D5DCE4" stroke-width="1.5"/>
+<!-- right: semantic graph -->
+<text x="310" y="30" font-size="13" font-weight="bold" fill="#e03131">시맨틱 데이터: 값 + 의미(관계)</text>
+<g font-size="13" text-anchor="middle">
+<ellipse cx="370" cy="110" rx="48" ry="22" fill="#EAF1FB" stroke="#244F83"/><text x="370" y="115" fill="#222">김하나</text>
+<ellipse cx="590" cy="70" rx="44" ry="20" fill="#EAF1FB" stroke="#244F83"/><text x="590" y="75" fill="#222">대전</text>
+<ellipse cx="590" cy="160" rx="44" ry="20" fill="#EAF1FB" stroke="#244F83"/><text x="590" y="165" fill="#222">한빛대</text>
+<ellipse cx="420" cy="200" rx="40" ry="18" fill="#F4F6F8" stroke="#9BAABD"/><text x="420" y="205" fill="#222">학생</text>
+</g>
+<g stroke="#244F83" stroke-width="1.5" marker-end="url(#a)">
+<line x1="416" y1="103" x2="544" y2="76"/>
+<line x1="416" y1="118" x2="544" y2="154"/>
+<line x1="590" y1="140" x2="590" y2="92"/>
+<line x1="380" y1="132" x2="408" y2="181"/>
+</g>
+<g font-size="12" font-weight="bold" fill="#e03131" text-anchor="middle">
+<text x="478" y="80">사는 곳</text>
+<text x="478" y="170">다니는 학교</text>
+<text x="630" y="120">위치</text>
+<text x="370" y="168">종류</text>
+</g>
+<!-- bottom notes -->
+<rect x="20" y="222" width="640" height="40" rx="6" fill="#F4F6F8"/>
+<text x="32" y="240" font-size="12" fill="#222">주어-관계-대상(예: 김하나 -사는 곳→ 대전) 묶음으로 <tspan fill="#e03131" font-weight="bold">데이터의 의미</tspan>를 표현해 기계가 추론·검색</text>
+<text x="32" y="256" font-size="12" fill="#5B6B7F">메타데이터는 "데이터에 대한 데이터"(형식·크기·작성일 등 설명)로, 시맨틱 데이터와 구별합니다.</text>
+</svg>

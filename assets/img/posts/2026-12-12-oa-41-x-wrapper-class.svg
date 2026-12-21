@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" width="680" height="330" font-family="Malgun Gothic, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker></defs>
+  <text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">래퍼 클래스: 기본형 값을 객체로 감싼다</text>
+  <rect x="40" y="58" width="120" height="60" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text x="100" y="84" font-size="13" fill="#5B6B7F" text-anchor="middle">기본형 int</text>
+  <text x="100" y="106" font-size="18" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">5</text>
+  <rect x="430" y="50" width="210" height="76" rx="10" fill="#FCE8D8" stroke="#e03131" stroke-width="2"/>
+  <text x="535" y="70" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">Integer 객체 (참조형)</text>
+  <rect x="495" y="80" width="80" height="36" rx="4" fill="#EAF1FB" stroke="#244F83"/>
+  <text x="535" y="104" font-size="18" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">5</text>
+  <line x1="165" y1="76" x2="425" y2="76" stroke="#B77A3E" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="295" y="68" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">박싱(Boxing)  Integer x = 5;</text>
+  <line x1="425" y1="104" x2="165" y2="104" stroke="#B77A3E" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="295" y="124" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">언박싱(Unboxing)  int y = x;</text>
+  <text x="340" y="166" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">기본형 8가지와 래퍼 클래스의 짝</text>
+  <rect x="20" y="180" width="80" height="40" fill="#F4F6F8" stroke="#9BAABD"/>
+  <text x="60.0" y="205" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">byte</text>
+  <line x1="60.0" y1="222" x2="60.0" y2="244" stroke="#B77A3E" stroke-width="1.5" marker-end="url(#ah)"/>
+  <rect x="20" y="248" width="80" height="40" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+  <text x="60.0" y="273" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">Byte</text>
+  <rect x="100" y="180" width="80" height="40" fill="#F4F6F8" stroke="#9BAABD"/>
+  <text x="140.0" y="205" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">short</text>
+  <line x1="140.0" y1="222" x2="140.0" y2="244" stroke="#B77A3E" stroke-width="1.5" marker-end="url(#ah)"/>
+  <rect x="100" y="248" width="80" height="40" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+  <text x="140.0" y="273" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">Short</text>
+  <rect x="180" y="180" width="80" height="40" fill="#F4F6F8" stroke="#9BAABD"/>
+  <text x="220.0" y="205" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">int</text>
+  <line x1="220.0" y1="222" x2="220.0" y2="244" stroke="#B77A3E" stroke-width="1.5" marker-end="url(#ah)"/>
+  <rect x="180" y="248" width="80" height="40" fill="#FCE8D8" stroke="#e03131" stroke-width="2.2"/>
+  <text x="220.0" y="273" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">Integer</text>
+  <rect x="260" y="180" width="80" height="40" fill="#F4F6F8" stroke="#9BAABD"/>
+  <text x="300.0" y="205" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">long</text>
+  <line x1="300.0" y1="222" x2="300.0" y2="244" stroke="#B77A3E" stroke-width="1.5" marker-end="url(#ah)"/>
+  <rect x="260" y="248" width="80" height="40" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+  <text x="300.0" y="273" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">Long</text>
+  <rect x="340" y="180" width="80" height="40" fill="#F4F6F8" stroke="#9BAABD"/>
+  <text x="380.0" y="205" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">float</text>
+  <line x1="380.0" y1="222" x2="380.0" y2="244" stroke="#B77A3E" stroke-width="1.5" marker-end="url(#ah)"/>
+  <rect x="340" y="248" width="80" height="40" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+  <text x="380.0" y="273" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">Float</text>
+  <rect x="420" y="180" width="80" height="40" fill="#F4F6F8" stroke="#9BAABD"/>
+  <text x="460.0" y="205" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">double</text>
+  <line x1="460.0" y1="222" x2="460.0" y2="244" stroke="#B77A3E" stroke-width="1.5" marker-end="url(#ah)"/>
+  <rect x="420" y="248" width="80" height="40" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+  <text x="460.0" y="273" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">Double</text>
+  <rect x="500" y="180" width="80" height="40" fill="#F4F6F8" stroke="#9BAABD"/>
+  <text x="540.0" y="205" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">char</text>
+  <line x1="540.0" y1="222" x2="540.0" y2="244" stroke="#B77A3E" stroke-width="1.5" marker-end="url(#ah)"/>
+  <rect x="500" y="248" width="80" height="40" fill="#FCE8D8" stroke="#e03131" stroke-width="2.2"/>
+  <text x="540.0" y="273" font-size="12.5" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">Character</text>
+  <rect x="580" y="180" width="80" height="40" fill="#F4F6F8" stroke="#9BAABD"/>
+  <text x="620.0" y="205" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">boolean</text>
+  <line x1="620.0" y1="222" x2="620.0" y2="244" stroke="#B77A3E" stroke-width="1.5" marker-end="url(#ah)"/>
+  <rect x="580" y="248" width="80" height="40" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+  <text x="620.0" y="273" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">Boolean</text>
+  <text x="340" y="314" font-size="13" fill="#5B6B7F" text-anchor="middle">첫 글자만 대문자로 바꾸면 되지만, int → Integer, char → Character 두 개만 이름이 다르다</text>
+</svg>

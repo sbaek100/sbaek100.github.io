@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="Malgun Gothic, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+  </defs>
+  <text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">해제한 메모리를 계속 가리키면 댕글링 포인터</text>
+  <!-- step 1 -->
+  <rect x="15" y="48" width="210" height="236" rx="8" fill="#F4F6F8" stroke="#9BAABD"/>
+  <text x="120" y="72" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">① 할당 직후</text>
+  <text x="120" y="94" font-size="12.5" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">p = malloc(sizeof(int));</text>
+  <rect x="35" y="125" width="70" height="40" fill="#FCE8D8" stroke="#5B6B7F"/>
+  <text x="70" y="151" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">0x500</text>
+  <text x="70" y="182" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">p</text>
+  <rect x="140" y="125" width="70" height="40" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text x="175" y="151" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">7</text>
+  <text x="175" y="118" font-size="12" fill="#5B6B7F" text-anchor="middle" font-family="Consolas, monospace">0x500</text>
+  <line x1="105" y1="145" x2="137" y2="145" stroke="#B77A3E" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="120" y="222" font-size="13" fill="#1F2D3D" text-anchor="middle">p가 유효한 블록을 가리킴</text>
+  <text x="120" y="244" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">*p 사용 가능</text>
+  <!-- step 2 -->
+  <rect x="235" y="48" width="210" height="236" rx="8" fill="#FFF5F5" stroke="#e03131"/>
+  <text x="340" y="72" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">② free(p) 뒤</text>
+  <text x="340" y="94" font-size="12.5" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">free(p);</text>
+  <rect x="255" y="125" width="70" height="40" fill="#FCE8D8" stroke="#5B6B7F"/>
+  <text x="290" y="151" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">0x500</text>
+  <text x="290" y="182" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">p</text>
+  <rect x="360" y="125" width="70" height="40" fill="#ffffff" stroke="#9BAABD" stroke-dasharray="5 4"/>
+  <text x="395" y="151" font-size="13" fill="#5B6B7F" text-anchor="middle">해제됨</text>
+  <text x="395" y="118" font-size="12" fill="#5B6B7F" text-anchor="middle" font-family="Consolas, monospace">0x500</text>
+  <line x1="325" y1="145" x2="357" y2="145" stroke="#e03131" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#ahr)"/>
+  <text x="340" y="222" font-size="13" fill="#1F2D3D" text-anchor="middle">주소 0x500은 그대로 남음</text>
+  <text x="340" y="244" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">댕글링 포인터 (*p 위험)</text>
+  <!-- step 3 -->
+  <rect x="455" y="48" width="210" height="236" rx="8" fill="#F4F6F8" stroke="#9BAABD"/>
+  <text x="560" y="72" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">③ NULL로 바꾸기</text>
+  <text x="560" y="94" font-size="12.5" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">p = NULL;</text>
+  <rect x="475" y="125" width="70" height="40" fill="#FCE8D8" stroke="#5B6B7F"/>
+  <text x="510" y="151" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">NULL</text>
+  <text x="510" y="182" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">p</text>
+  <text x="605" y="151" font-size="13" fill="#5B6B7F" text-anchor="middle">가리키는</text>
+  <text x="605" y="168" font-size="13" fill="#5B6B7F" text-anchor="middle">곳 없음</text>
+  <text x="560" y="222" font-size="13" fill="#1F2D3D" text-anchor="middle">if (p != NULL)로 검사 가능</text>
+  <text x="560" y="244" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">널 포인터 (안전)</text>
+</svg>

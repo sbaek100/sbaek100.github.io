@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 280" width="680" height="280" font-family="Malgun Gothic, sans-serif">
+  <rect x="0" y="0" width="680" height="280" fill="#ffffff"/>
+  <text x="340" y="24" text-anchor="middle" font-size="16" font-weight="bold" fill="#244F83">크로스 사이트 스크립팅(XSS) — 스크립트는 다른 사용자의 브라우저에서 실행된다</text>
+
+  <!-- attacker -->
+  <rect x="20" y="60" width="130" height="56" rx="8" fill="#ffffff" stroke="#e03131" stroke-width="2"/>
+  <text x="85" y="84" text-anchor="middle" font-size="13" font-weight="bold" fill="#e03131">공격자</text>
+  <text x="85" y="103" text-anchor="middle" font-size="10" fill="#5B6B7F">게시글에 스크립트 삽입</text>
+
+  <!-- web server -->
+  <rect x="270" y="50" width="160" height="80" rx="8" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text x="350" y="74" text-anchor="middle" font-size="13" font-weight="bold" fill="#244F83">취약한 웹 서버</text>
+  <text x="350" y="92" text-anchor="middle" font-size="10" fill="#5B6B7F">입력값을 걸러내지 않고</text>
+  <text x="350" y="106" text-anchor="middle" font-size="10" fill="#5B6B7F">게시판에 그대로 저장</text>
+  <rect x="290" y="112" width="120" height="14" fill="#ffffff"/>
+  <text x="350" y="123" text-anchor="middle" font-size="9" font-family="monospace" fill="#e03131">&lt;script&gt;...&lt;/script&gt;</text>
+
+  <!-- victim -->
+  <rect x="520" y="60" width="140" height="56" rx="8" fill="#ffffff" stroke="#244F83" stroke-width="1.5"/>
+  <text x="590" y="84" text-anchor="middle" font-size="13" font-weight="bold" fill="#244F83">일반 사용자</text>
+  <text x="590" y="103" text-anchor="middle" font-size="10" fill="#5B6B7F">게시글을 열람</text>
+
+  <!-- attacker collect server -->
+  <rect x="270" y="180" width="160" height="50" rx="8" fill="#F4F6F8" stroke="#e03131"/>
+  <text x="350" y="202" text-anchor="middle" font-size="12" font-weight="bold" fill="#e03131">공격자 수집 서버</text>
+  <text x="350" y="220" text-anchor="middle" font-size="10" fill="#5B6B7F">쿠키·세션 정보 수신</text>
+
+  <!-- arrows -->
+  <line x1="150" y1="88" x2="264" y2="88" stroke="#e03131" stroke-width="2"/>
+  <polygon points="268,88 258,83 258,93" fill="#e03131"/>
+  <text x="208" y="80" text-anchor="middle" font-size="11" font-weight="bold" fill="#e03131">① 글 등록</text>
+
+  <line x1="430" y1="88" x2="514" y2="88" stroke="#244F83" stroke-width="2"/>
+  <polygon points="518,88 508,83 508,93" fill="#244F83"/>
+  <text x="474" y="80" text-anchor="middle" font-size="11" font-weight="bold" fill="#244F83">② 페이지 응답</text>
+
+  <rect x="520" y="130" width="140" height="40" rx="6" fill="#ffffff" stroke="#B77A3E"/>
+  <text x="590" y="147" text-anchor="middle" font-size="11" font-weight="bold" fill="#B77A3E">③ 브라우저에서</text>
+  <text x="590" y="162" text-anchor="middle" font-size="11" font-weight="bold" fill="#B77A3E">스크립트 실행</text>
+
+  <path d="M 590 170 L 590 205 L 436 205" fill="none" stroke="#e03131" stroke-width="2"/>
+  <polygon points="432,205 442,200 442,210" fill="#e03131"/>
+  <text x="512" y="198" text-anchor="middle" font-size="11" font-weight="bold" fill="#e03131">④ 쿠키 전송</text>
+
+  <rect x="20" y="244" width="640" height="28" rx="6" fill="#F4F6F8"/>
+  <text x="340" y="263" text-anchor="middle" font-size="11" fill="#244F83">대책: 입력값 검증, &lt; &gt; 같은 HTML 특수 문자 치환(이스케이프), XSS 방지 라이브러리, 콘텐츠 보안 정책(CSP)</text>
+</svg>

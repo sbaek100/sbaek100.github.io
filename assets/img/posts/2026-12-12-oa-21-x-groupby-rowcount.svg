@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 366" width="720" height="366" font-family="Malgun Gothic, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="360.0" y="26.0" font-size="16" fill="#244F83" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">GROUP BY 결과의 레코드 수 = 남은 그룹의 수</text>
+<text x="16.0" y="58.0" font-size="13" fill="#244F83" text-anchor="start" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">판매현황</text>
+<rect x="16.0" y="66.0" width="54.0" height="28.0" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="43.0" y="84.7" font-size="13" fill="#244F83" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">이름</text>
+<rect x="70.0" y="66.0" width="64.0" height="28.0" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="102.0" y="84.7" font-size="13" fill="#244F83" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">부서</text>
+<rect x="134.0" y="66.0" width="46.0" height="28.0" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="157.0" y="84.7" font-size="13" fill="#244F83" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">성별</text>
+<rect x="180.0" y="66.0" width="98.0" height="28.0" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="229.0" y="84.7" font-size="13" fill="#244F83" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">판매액</text>
+<rect x="16.0" y="94.0" width="54.0" height="28.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="43.0" y="112.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">한결</text>
+<rect x="70.0" y="94.0" width="64.0" height="28.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="102.0" y="112.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">영업부</text>
+<rect x="134.0" y="94.0" width="46.0" height="28.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="157.0" y="112.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">남</text>
+<rect x="180.0" y="94.0" width="98.0" height="28.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="229.0" y="112.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">1,300,000</text>
+<rect x="16.0" y="122.0" width="54.0" height="28.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="43.0" y="140.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">다온</text>
+<rect x="70.0" y="122.0" width="64.0" height="28.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="102.0" y="140.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">기획부</text>
+<rect x="134.0" y="122.0" width="46.0" height="28.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="157.0" y="140.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">여</text>
+<rect x="180.0" y="122.0" width="98.0" height="28.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="229.0" y="140.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">700,000</text>
+<rect x="16.0" y="150.0" width="54.0" height="28.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="43.0" y="168.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">미르</text>
+<rect x="70.0" y="150.0" width="64.0" height="28.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="102.0" y="168.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">영업부</text>
+<rect x="134.0" y="150.0" width="46.0" height="28.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="157.0" y="168.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">여</text>
+<rect x="180.0" y="150.0" width="98.0" height="28.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="229.0" y="168.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">950,000</text>
+<rect x="16.0" y="178.0" width="54.0" height="28.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="43.0" y="196.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">누리</text>
+<rect x="70.0" y="178.0" width="64.0" height="28.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="102.0" y="196.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">총무부</text>
+<rect x="134.0" y="178.0" width="46.0" height="28.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="157.0" y="196.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">남</text>
+<rect x="180.0" y="178.0" width="98.0" height="28.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="229.0" y="196.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">400,000</text>
+<rect x="16.0" y="206.0" width="54.0" height="28.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="43.0" y="224.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">가람</text>
+<rect x="70.0" y="206.0" width="64.0" height="28.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="102.0" y="224.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">기획부</text>
+<rect x="134.0" y="206.0" width="46.0" height="28.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="157.0" y="224.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">남</text>
+<rect x="180.0" y="206.0" width="98.0" height="28.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="229.0" y="224.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">1,100,000</text>
+<rect x="16.0" y="234.0" width="54.0" height="28.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="43.0" y="252.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">보람</text>
+<rect x="70.0" y="234.0" width="64.0" height="28.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="102.0" y="252.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">영업부</text>
+<rect x="134.0" y="234.0" width="46.0" height="28.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="157.0" y="252.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">남</text>
+<rect x="180.0" y="234.0" width="98.0" height="28.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="229.0" y="252.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">600,000</text>
+<rect x="16.0" y="262.0" width="54.0" height="28.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="43.0" y="280.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">아라</text>
+<rect x="70.0" y="262.0" width="64.0" height="28.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="102.0" y="280.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">총무부</text>
+<rect x="134.0" y="262.0" width="46.0" height="28.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="157.0" y="280.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">여</text>
+<rect x="180.0" y="262.0" width="98.0" height="28.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="229.0" y="280.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">850,000</text>
+<rect x="16.0" y="290.0" width="54.0" height="28.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="43.0" y="308.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">이든</text>
+<rect x="70.0" y="290.0" width="64.0" height="28.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="102.0" y="308.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">영업부</text>
+<rect x="134.0" y="290.0" width="46.0" height="28.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="157.0" y="308.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">여</text>
+<rect x="180.0" y="290.0" width="98.0" height="28.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="229.0" y="308.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">1,200,000</text>
+<text x="298.0" y="70.0" font-size="14" fill="#244F83" text-anchor="start" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">①</text>
+<rect x="318.0" y="48.0" width="388.0" height="70.0" rx="5" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="328.0" y="68.0" font-size="12" fill="#1F2D3D" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">SELECT 부서, SUM(판매액) FROM 판매현황</text>
+<text x="328.0" y="86.0" font-size="12" fill="#1F2D3D" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">GROUP BY 부서;</text>
+<text x="328.0" y="108.0" font-size="13" fill="#e03131" text-anchor="start" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">→ 3행 (영업부·기획부·총무부)</text>
+<text x="298.0" y="148.0" font-size="14" fill="#244F83" text-anchor="start" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">②</text>
+<rect x="318.0" y="126.0" width="388.0" height="70.0" rx="5" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="328.0" y="146.0" font-size="12" fill="#1F2D3D" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">SELECT 성별, AVG(판매액) FROM 판매현황</text>
+<text x="328.0" y="164.0" font-size="12" fill="#1F2D3D" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">GROUP BY 성별;</text>
+<text x="328.0" y="186.0" font-size="13" fill="#e03131" text-anchor="start" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">→ 2행 (남·여)</text>
+<text x="298.0" y="226.0" font-size="14" fill="#244F83" text-anchor="start" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">③</text>
+<rect x="318.0" y="204.0" width="388.0" height="70.0" rx="5" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="328.0" y="224.0" font-size="12" fill="#1F2D3D" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">SELECT 부서, COUNT(*) FROM 판매현황</text>
+<text x="328.0" y="242.0" font-size="12" fill="#1F2D3D" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">GROUP BY 부서 HAVING COUNT(*) &gt;= 3;</text>
+<text x="328.0" y="264.0" font-size="13" fill="#e03131" text-anchor="start" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">→ 1행 (영업부 4명만)</text>
+<text x="298.0" y="304.0" font-size="14" fill="#244F83" text-anchor="start" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">④</text>
+<rect x="318.0" y="282.0" width="388.0" height="70.0" rx="5" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="328.0" y="302.0" font-size="12" fill="#1F2D3D" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">SELECT 부서, COUNT(*) FROM 판매현황</text>
+<text x="328.0" y="320.0" font-size="12" fill="#1F2D3D" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">WHERE 판매액 &gt;= 1000000 GROUP BY 부서;</text>
+<text x="328.0" y="342.0" font-size="13" fill="#e03131" text-anchor="start" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">→ 2행 (100만 이상: 영업부 2명, 기획부 1명)</text>
+</svg>

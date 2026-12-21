@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" width="680" height="330" font-family="Malgun Gothic, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+  </defs>
+  <text x="20" y="24" font-size="13" fill="#5B6B7F">들어오는 전원의 문제</text>
+  <text x="20" y="152" font-size="13" fill="#5B6B7F">보호 장비</text>
+  <text x="20" y="236" font-size="13" fill="#5B6B7F">나가는 전원</text>
+  <!-- column template: x0 = 20 + i*162, width 150 -->
+  <!-- col 1: surge -->
+  <g>
+    <rect x="20" y="32" width="150" height="80" rx="5" fill="#F4F6F8" stroke="#9BAABD"/>
+    <polyline points="30,72 40,60 50,72 60,84 70,72 76,72 80,36 84,72 90,60 100,72 110,84 120,72 130,60 140,72 150,84 160,72" fill="none" stroke="#e03131" stroke-width="1.8"/>
+    <text x="95" y="106" font-size="12.5" fill="#1F2D3D" text-anchor="middle">순간 과전압(서지·낙뢰)</text>
+    <line x1="95" y1="114" x2="95" y2="132" stroke="#244F83" stroke-width="1.5" marker-end="url(#ab)"/>
+    <rect x="20" y="136" width="150" height="52" rx="5" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+    <text x="95" y="158" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">서지 보호기</text>
+    <text x="95" y="178" font-size="12" fill="#5B6B7F" text-anchor="middle">Surge Protector</text>
+    <line x1="95" y1="190" x2="95" y2="208" stroke="#244F83" stroke-width="1.5" marker-end="url(#ab)"/>
+    <rect x="20" y="212" width="150" height="60" rx="5" fill="#ffffff" stroke="#9BAABD"/>
+    <text x="95" y="236" font-size="12.5" fill="#1F2D3D" text-anchor="middle">순간 고전압을</text>
+    <text x="95" y="256" font-size="12.5" fill="#1F2D3D" text-anchor="middle">걸러 장비 손상 방지</text>
+  </g>
+  <!-- col 2: AVR -->
+  <g>
+    <rect x="182" y="32" width="150" height="80" rx="5" fill="#F4F6F8" stroke="#9BAABD"/>
+    <polyline points="192,72 200,62 208,72 216,82 224,72 232,52 240,72 248,92 256,72 264,66 272,72 280,78 288,72 296,56 304,72 312,88 320,72" fill="none" stroke="#B77A3E" stroke-width="1.8"/>
+    <text x="257" y="106" font-size="12.5" fill="#1F2D3D" text-anchor="middle">전압이 오르내림</text>
+    <line x1="257" y1="114" x2="257" y2="132" stroke="#244F83" stroke-width="1.5" marker-end="url(#ab)"/>
+    <rect x="182" y="136" width="150" height="52" rx="5" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+    <text x="257" y="158" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">AVR</text>
+    <text x="257" y="178" font-size="12" fill="#5B6B7F" text-anchor="middle">자동 전압 조정기</text>
+    <line x1="257" y1="190" x2="257" y2="208" stroke="#244F83" stroke-width="1.5" marker-end="url(#ab)"/>
+    <rect x="182" y="212" width="150" height="60" rx="5" fill="#ffffff" stroke="#9BAABD"/>
+    <text x="257" y="236" font-size="12.5" fill="#1F2D3D" text-anchor="middle">출력 <tspan fill="#e03131" font-weight="bold">전압</tspan>을</text>
+    <text x="257" y="256" font-size="12.5" fill="#1F2D3D" text-anchor="middle">일정하게 유지</text>
+  </g>
+  <!-- col 3: CVCF -->
+  <g>
+    <rect x="344" y="32" width="150" height="80" rx="5" fill="#F4F6F8" stroke="#9BAABD"/>
+    <polyline points="354,72 358,62 362,72 366,82 370,72 380,50 390,72 400,94 410,72 412,66 414,72 416,78 418,72 432,56 446,72 460,88 474,72 478,66 482,72 486,78" fill="none" stroke="#B77A3E" stroke-width="1.8"/>
+    <text x="419" y="106" font-size="12.5" fill="#1F2D3D" text-anchor="middle">전압·주파수가 흔들림</text>
+    <line x1="419" y1="114" x2="419" y2="132" stroke="#244F83" stroke-width="1.5" marker-end="url(#ab)"/>
+    <rect x="344" y="136" width="150" height="52" rx="5" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+    <text x="419" y="158" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">CVCF</text>
+    <text x="419" y="178" font-size="12" fill="#5B6B7F" text-anchor="middle">정전압 정주파 장치</text>
+    <line x1="419" y1="190" x2="419" y2="208" stroke="#244F83" stroke-width="1.5" marker-end="url(#ab)"/>
+    <rect x="344" y="212" width="150" height="60" rx="5" fill="#ffffff" stroke="#9BAABD"/>
+    <text x="419" y="236" font-size="12.5" fill="#1F2D3D" text-anchor="middle"><tspan fill="#e03131" font-weight="bold">전압과 주파수</tspan>를</text>
+    <text x="419" y="256" font-size="12.5" fill="#1F2D3D" text-anchor="middle">모두 일정하게 유지</text>
+  </g>
+  <!-- col 4: UPS -->
+  <g>
+    <rect x="506" y="32" width="154" height="80" rx="5" fill="#F4F6F8" stroke="#9BAABD"/>
+    <polyline points="516,72 526,60 536,72 546,84 556,72 566,60 576,72 580,72 650,72" fill="none" stroke="#e03131" stroke-width="1.8"/>
+    <text x="616" y="64" font-size="12" fill="#e03131" text-anchor="middle">전원 끊김</text>
+    <text x="583" y="106" font-size="12.5" fill="#1F2D3D" text-anchor="middle">정전</text>
+    <line x1="583" y1="114" x2="583" y2="132" stroke="#244F83" stroke-width="1.5" marker-end="url(#ab)"/>
+    <rect x="506" y="136" width="154" height="52" rx="5" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+    <text x="583" y="158" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">UPS</text>
+    <text x="583" y="178" font-size="12" fill="#5B6B7F" text-anchor="middle">무정전 전원 공급 장치</text>
+    <line x1="583" y1="190" x2="583" y2="208" stroke="#244F83" stroke-width="1.5" marker-end="url(#ab)"/>
+    <rect x="506" y="212" width="154" height="60" rx="5" fill="#ffffff" stroke="#9BAABD"/>
+    <text x="583" y="236" font-size="12.5" fill="#1F2D3D" text-anchor="middle">내장 <tspan fill="#e03131" font-weight="bold">배터리</tspan>로</text>
+    <text x="583" y="256" font-size="12.5" fill="#1F2D3D" text-anchor="middle">일정 시간 전원 공급</text>
+  </g>
+  <rect x="20" y="286" width="640" height="32" rx="4" fill="#ffffff" stroke="#e03131" stroke-width="1.2"/>
+  <text x="340" y="307" font-size="13.5" fill="#e03131" text-anchor="middle" font-weight="bold">AGP·RAID·MODEM은 전원 보호 장비가 아니다(AGP는 그래픽 카드 연결 규격)</text>
+</svg>

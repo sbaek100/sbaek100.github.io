@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="393" viewBox="0 0 680 393">
+<rect x="0" y="0" width="680" height="393" fill="#ffffff"/>
+<defs><marker id="ar" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#5B6B7F"/></marker><marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#e03131"/></marker></defs>
+<text xml:space="preserve" x="20" y="30" font-family="Malgun Gothic, sans-serif" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold">실행 추적 — split으로 나누고 join으로 잇기</text>
+<rect x="20" y="42" width="640" height="115" rx="6" fill="#F4F6F8" stroke="#C9D2DD" stroke-width="1"/>
+<text xml:space="preserve" x="34" y="64" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">s = '10/20/30/40'</text>
+<text xml:space="preserve" x="34" y="83" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">p = s.split('/')</text>
+<text xml:space="preserve" x="34" y="102" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">r = '-'.join(p[1:3])</text>
+<text xml:space="preserve" x="34" y="121" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">k = int(p[0]) + int(p[3])</text>
+<text xml:space="preserve" x="34" y="140" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">print(r, k)</text>
+<rect x="20" y="169" width="640" height="32" rx="0" fill="#244F83" stroke="#244F83" stroke-width="1"/>
+<text xml:space="preserve" x="55.0" y="190" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">단계</text>
+<text xml:space="preserve" x="215.0" y="190" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">실행 코드</text>
+<text xml:space="preserve" x="500.0" y="190" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">변수 상태</text>
+<rect x="20" y="201" width="640" height="30" rx="0" fill="#fff" stroke="#C9D2DD" stroke-width="1"/>
+<text xml:space="preserve" x="55.0" y="221" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">1단계</text>
+<text xml:space="preserve" x="100" y="221" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">s = '10/20/30/40'</text>
+<text xml:space="preserve" x="350" y="221" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">s = '10/20/30/40'  (문자열)</text>
+<rect x="20" y="231" width="640" height="30" rx="0" fill="#EAF1FB" stroke="#C9D2DD" stroke-width="1"/>
+<text xml:space="preserve" x="55.0" y="251" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">2단계</text>
+<text xml:space="preserve" x="100" y="251" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">p = s.split('/')</text>
+<text xml:space="preserve" x="350" y="251" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">p = <tspan fill="#e03131" font-weight="bold">['10', '20', '30', '40']</tspan></text>
+<rect x="20" y="261" width="640" height="30" rx="0" fill="#fff" stroke="#C9D2DD" stroke-width="1"/>
+<text xml:space="preserve" x="55.0" y="281" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">3단계</text>
+<text xml:space="preserve" x="100" y="281" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">r = '-'.join(p[1:3])</text>
+<text xml:space="preserve" x="350" y="281" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">p[1:3] = ['20','30'] → r = <tspan fill="#e03131" font-weight="bold">'20-30'</tspan></text>
+<rect x="20" y="291" width="640" height="30" rx="0" fill="#EAF1FB" stroke="#C9D2DD" stroke-width="1"/>
+<text xml:space="preserve" x="55.0" y="311" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">4단계</text>
+<text xml:space="preserve" x="100" y="311" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">k = int(p[0]) + int(p[3])</text>
+<text xml:space="preserve" x="350" y="311" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">k = 10 + 40 = <tspan fill="#e03131" font-weight="bold">50</tspan>  (숫자 덧셈)</text>
+<rect x="20" y="321" width="640" height="30" rx="0" fill="#FDECEC" stroke="#C9D2DD" stroke-width="1"/>
+<text xml:space="preserve" x="55.0" y="341" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">최종</text>
+<text xml:space="preserve" x="100" y="341" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#5B6B7F" text-anchor="start">출력 결과</text>
+<text xml:space="preserve" x="350" y="341" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start"><tspan fill="#e03131" font-weight="bold">20-30 50</tspan></text>
+<line x1="90" y1="169" x2="90" y2="351" stroke="#C9D2DD" stroke-width="1"/>
+<line x1="340" y1="169" x2="340" y2="351" stroke="#C9D2DD" stroke-width="1"/>
+<text xml:space="preserve" x="20" y="371" font-family="Malgun Gothic, sans-serif" font-size="12.5" fill="#5B6B7F" text-anchor="start">split의 결과는 문자열 리스트입니다. int()로 바꾸지 않고 p[0] + p[3]을 하면 '1040'이 됩니다.</text>
+</svg>

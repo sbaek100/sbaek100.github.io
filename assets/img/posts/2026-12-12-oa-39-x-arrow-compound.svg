@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="Malgun Gothic, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+  </defs>
+  <text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">p-&gt;멤버 복합 대입: 앞 줄에서 바뀐 값이 다음 줄에 쓰인다</text>
+  <!-- panel 1 -->
+  <rect x="12" y="48" width="212" height="236" rx="8" fill="#F4F6F8" stroke="#9BAABD"/>
+  <text x="118" y="72" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">① 선언</text>
+  <text x="118" y="94" font-size="12.5" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">struct T t = {5, 2};</text>
+  <!-- panel 2 -->
+  <rect x="234" y="48" width="212" height="236" rx="8" fill="#F4F6F8" stroke="#9BAABD"/>
+  <text x="340" y="72" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">② m에 n을 더함</text>
+  <text x="340" y="94" font-size="12.5" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">p-&gt;m += p-&gt;n;</text>
+  <!-- panel 3 -->
+  <rect x="456" y="48" width="212" height="236" rx="8" fill="#F4F6F8" stroke="#9BAABD"/>
+  <text x="562" y="72" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold">③ n에 3을 곱함</text>
+  <text x="562" y="94" font-size="12.5" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">p-&gt;n *= 3;</text>
+  <!-- common: p box and struct t -->
+  <g>
+    <rect x="27" y="140" width="50" height="36" rx="4" fill="#FCE8D8" stroke="#5B6B7F"/>
+    <text x="52" y="164" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">p</text>
+    <line x1="77" y1="158" x2="105" y2="158" stroke="#B77A3E" stroke-width="2" marker-end="url(#ah)"/>
+    <rect x="108" y="112" width="100" height="92" rx="4" fill="#ffffff" stroke="#244F83" stroke-width="1.5"/>
+    <text x="158" y="128" font-size="12" fill="#5B6B7F" text-anchor="middle">t</text>
+    <rect x="118" y="134" width="80" height="30" fill="#EAF1FB" stroke="#5B6B7F"/>
+    <text x="158" y="155" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">m = 5</text>
+    <rect x="118" y="166" width="80" height="30" fill="#EAF1FB" stroke="#5B6B7F"/>
+    <text x="158" y="187" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">n = 2</text>
+  </g>
+  <g>
+    <rect x="249" y="140" width="50" height="36" rx="4" fill="#FCE8D8" stroke="#5B6B7F"/>
+    <text x="274" y="164" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">p</text>
+    <line x1="299" y1="158" x2="327" y2="158" stroke="#B77A3E" stroke-width="2" marker-end="url(#ah)"/>
+    <rect x="330" y="112" width="100" height="92" rx="4" fill="#ffffff" stroke="#244F83" stroke-width="1.5"/>
+    <text x="380" y="128" font-size="12" fill="#5B6B7F" text-anchor="middle">t</text>
+    <rect x="340" y="134" width="80" height="30" fill="#FCE8D8" stroke="#e03131" stroke-width="2"/>
+    <text x="380" y="155" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">m = 7</text>
+    <rect x="340" y="166" width="80" height="30" fill="#EAF1FB" stroke="#5B6B7F"/>
+    <text x="380" y="187" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">n = 2</text>
+  </g>
+  <g>
+    <rect x="471" y="140" width="50" height="36" rx="4" fill="#FCE8D8" stroke="#5B6B7F"/>
+    <text x="496" y="164" font-size="14" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">p</text>
+    <line x1="521" y1="158" x2="549" y2="158" stroke="#B77A3E" stroke-width="2" marker-end="url(#ah)"/>
+    <rect x="552" y="112" width="100" height="92" rx="4" fill="#ffffff" stroke="#244F83" stroke-width="1.5"/>
+    <text x="602" y="128" font-size="12" fill="#5B6B7F" text-anchor="middle">t</text>
+    <rect x="562" y="134" width="80" height="30" fill="#EAF1FB" stroke="#5B6B7F"/>
+    <text x="602" y="155" font-size="14" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">m = 7</text>
+    <rect x="562" y="166" width="80" height="30" fill="#FCE8D8" stroke="#e03131" stroke-width="2"/>
+    <text x="602" y="187" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">n = 6</text>
+  </g>
+  <text x="118" y="236" font-size="13" fill="#1F2D3D" text-anchor="middle">p는 t의 주소를 가짐</text>
+  <text x="118" y="258" font-size="13" fill="#5B6B7F" text-anchor="middle" font-family="Consolas, monospace">p-&gt;m 은 (*p).m</text>
+  <text x="340" y="236" font-size="13" fill="#1F2D3D" text-anchor="middle">m = 5 + 2 = 7</text>
+  <text x="562" y="236" font-size="13" fill="#1F2D3D" text-anchor="middle">n = 2 × 3 = 6</text>
+  <text x="562" y="262" font-size="14" fill="#e03131" text-anchor="middle" font-weight="bold">출력 7 + 6 = 13</text>
+</svg>

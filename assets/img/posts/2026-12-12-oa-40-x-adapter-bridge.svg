@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" width="680" height="320" font-family="Malgun Gothic, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+    <marker id="aho" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+  </defs>
+  <text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">Adapter는 맞춰 주기, Bridge는 떼어 놓고 잇기</text>
+  <!-- Adapter panel -->
+  <rect x="12" y="46" width="320" height="262" rx="8" fill="#F4F6F8" stroke="#9BAABD"/>
+  <text x="172" y="70" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold">Adapter (구조 패턴)</text>
+  <rect x="28" y="110" width="80" height="50" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text x="68" y="132" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">사용하는</text>
+  <text x="68" y="150" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">코드</text>
+  <rect x="132" y="110" width="80" height="50" rx="6" fill="#FCE8D8" stroke="#e03131" stroke-width="2"/>
+  <text x="172" y="132" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">Adapter</text>
+  <text x="172" y="150" font-size="12" fill="#1F2D3D" text-anchor="middle">변환기</text>
+  <rect x="236" y="110" width="80" height="50" rx="6" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text x="276" y="132" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">기존</text>
+  <text x="276" y="150" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">클래스</text>
+  <line x1="108" y1="135" x2="129" y2="135" stroke="#5B6B7F" stroke-width="2" marker-end="url(#ah)"/>
+  <line x1="212" y1="135" x2="233" y2="135" stroke="#5B6B7F" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="68" y="182" font-size="12" fill="#5B6B7F" text-anchor="middle" font-family="Consolas, monospace">request()</text>
+  <text x="276" y="182" font-size="12" fill="#5B6B7F" text-anchor="middle" font-family="Consolas, monospace">oldCall()</text>
+  <text x="172" y="222" font-size="13" fill="#1F2D3D" text-anchor="middle">모양(인터페이스)이 안 맞는 기존 클래스를</text>
+  <text x="172" y="244" font-size="13" fill="#1F2D3D" text-anchor="middle">중간에서 맞춰 주어 그대로 재사용</text>
+  <text x="172" y="278" font-size="13" fill="#B77A3E" text-anchor="middle" font-weight="bold">예: 220V 기기를 110V 콘센트에 꽂는 변환 플러그</text>
+  <!-- Bridge panel -->
+  <rect x="348" y="46" width="320" height="262" rx="8" fill="#F4F6F8" stroke="#9BAABD"/>
+  <text x="508" y="70" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold">Bridge (구조 패턴)</text>
+  <text x="418" y="94" font-size="12.5" fill="#244F83" text-anchor="middle" font-weight="bold">기능 계층</text>
+  <text x="598" y="94" font-size="12.5" fill="#244F83" text-anchor="middle" font-weight="bold">구현 계층</text>
+  <rect x="368" y="102" width="100" height="34" rx="5" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text x="418" y="124" font-size="13" fill="#1F2D3D" text-anchor="middle">리모컨</text>
+  <rect x="368" y="160" width="100" height="30" rx="5" fill="#ffffff" stroke="#5B6B7F"/>
+  <text x="418" y="180" font-size="12" fill="#1F2D3D" text-anchor="middle">기본 리모컨</text>
+  <rect x="368" y="198" width="100" height="30" rx="5" fill="#ffffff" stroke="#5B6B7F"/>
+  <text x="418" y="218" font-size="12" fill="#1F2D3D" text-anchor="middle">음성 리모컨</text>
+  <line x1="418" y1="160" x2="418" y2="138" stroke="#5B6B7F" stroke-width="1.5" marker-end="url(#ah)"/>
+  <rect x="548" y="102" width="100" height="34" rx="5" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+  <text x="598" y="124" font-size="13" fill="#1F2D3D" text-anchor="middle">TV</text>
+  <rect x="548" y="160" width="100" height="30" rx="5" fill="#ffffff" stroke="#5B6B7F"/>
+  <text x="598" y="180" font-size="12" fill="#1F2D3D" text-anchor="middle">A사 TV</text>
+  <rect x="548" y="198" width="100" height="30" rx="5" fill="#ffffff" stroke="#5B6B7F"/>
+  <text x="598" y="218" font-size="12" fill="#1F2D3D" text-anchor="middle">B사 TV</text>
+  <line x1="598" y1="160" x2="598" y2="138" stroke="#5B6B7F" stroke-width="1.5" marker-end="url(#ah)"/>
+  <line x1="468" y1="119" x2="545" y2="119" stroke="#B77A3E" stroke-width="3" marker-end="url(#aho)"/>
+  <text x="507" y="112" font-size="12" fill="#B77A3E" text-anchor="middle" font-weight="bold">다리</text>
+  <text x="508" y="256" font-size="13" fill="#1F2D3D" text-anchor="middle">기능과 구현을 분리해 양쪽을</text>
+  <text x="508" y="278" font-size="13" fill="#1F2D3D" text-anchor="middle">서로 영향 없이 따로 늘리고 바꿈</text>
+</svg>

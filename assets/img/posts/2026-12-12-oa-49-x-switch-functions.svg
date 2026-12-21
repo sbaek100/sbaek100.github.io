@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 360" width="680" height="360" font-family="Malgun Gothic, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+</defs>
+<text x="340" y="26" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">스위치(브리지)의 4가지 기본 기능: PC1(MAC 11)이 PC3(MAC 33)에게 보낼 때</text>
+<g transform="translate(5,42)">
+<rect x="0" y="0" width="330" height="152" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="12" y="22" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">① 학습(Address Learning)</text>
+<rect x="20" y="36" width="180" height="30" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.3"/>
+<text x="110" y="56" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">스위치</text>
+<line x1="50" y1="66" x2="50" y2="106" stroke="#9BAABD" stroke-width="2"/>
+<text x="56" y="90" font-size="11" fill="#5B6B7F" text-anchor="start">P1</text>
+<rect x="25" y="106" width="50" height="26" rx="5" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<text x="50" y="124" font-size="12" fill="#244F83" text-anchor="middle">PC1</text>
+<line x1="110" y1="66" x2="110" y2="106" stroke="#9BAABD" stroke-width="2"/>
+<text x="116" y="90" font-size="11" fill="#5B6B7F" text-anchor="start">P2</text>
+<rect x="85" y="106" width="50" height="26" rx="5" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<text x="110" y="124" font-size="12" fill="#244F83" text-anchor="middle">PC2</text>
+<line x1="170" y1="66" x2="170" y2="106" stroke="#9BAABD" stroke-width="2"/>
+<text x="176" y="90" font-size="11" fill="#5B6B7F" text-anchor="start">P3</text>
+<rect x="145" y="106" width="50" height="26" rx="5" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<text x="170" y="124" font-size="12" fill="#244F83" text-anchor="middle">PC3</text>
+<line x1="42" y1="104" x2="42" y2="70" stroke="#e03131" stroke-width="2.4" marker-end="url(#ar)"/>
+<rect x="214" y="36" width="106" height="96" rx="5" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<text x="267" y="54" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">MAC 테이블</text>
+<line x1="220" y1="61" x2="314" y2="61" stroke="#9BAABD" stroke-width="1"/>
+<text x="267" y="80" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">11 → P1</text>
+<text x="267" y="125" font-size="11" fill="#B77A3E" text-anchor="middle" font-weight="bold">출발지 주소 기록</text>
+</g>
+<g transform="translate(345,42)">
+<rect x="0" y="0" width="330" height="152" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="12" y="22" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">② 플러딩(Flooding)</text>
+<rect x="20" y="36" width="180" height="30" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.3"/>
+<text x="110" y="56" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">스위치</text>
+<line x1="50" y1="66" x2="50" y2="106" stroke="#9BAABD" stroke-width="2"/>
+<text x="56" y="90" font-size="11" fill="#5B6B7F" text-anchor="start">P1</text>
+<rect x="25" y="106" width="50" height="26" rx="5" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<text x="50" y="124" font-size="12" fill="#244F83" text-anchor="middle">PC1</text>
+<line x1="110" y1="66" x2="110" y2="106" stroke="#9BAABD" stroke-width="2"/>
+<text x="116" y="90" font-size="11" fill="#5B6B7F" text-anchor="start">P2</text>
+<rect x="85" y="106" width="50" height="26" rx="5" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<text x="110" y="124" font-size="12" fill="#244F83" text-anchor="middle">PC2</text>
+<line x1="170" y1="66" x2="170" y2="106" stroke="#9BAABD" stroke-width="2"/>
+<text x="176" y="90" font-size="11" fill="#5B6B7F" text-anchor="start">P3</text>
+<rect x="145" y="106" width="50" height="26" rx="5" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<text x="170" y="124" font-size="12" fill="#244F83" text-anchor="middle">PC3</text>
+<line x1="42" y1="104" x2="42" y2="70" stroke="#244F83" stroke-width="2.4" marker-end="url(#ab)"/>
+<line x1="102" y1="70" x2="102" y2="104" stroke="#e03131" stroke-width="2.4" marker-end="url(#ar)"/>
+<line x1="162" y1="70" x2="162" y2="104" stroke="#e03131" stroke-width="2.4" marker-end="url(#ar)"/>
+<rect x="214" y="36" width="106" height="96" rx="5" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<text x="267" y="54" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">MAC 테이블</text>
+<line x1="220" y1="61" x2="314" y2="61" stroke="#9BAABD" stroke-width="1"/>
+<text x="267" y="80" font-size="12" fill="#5B6B7F" text-anchor="middle">11 → P1</text>
+<text x="267" y="100" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">33 → ?</text>
+<text x="267" y="125" font-size="11" fill="#B77A3E" text-anchor="middle" font-weight="bold">모르면 전체로</text>
+</g>
+<g transform="translate(5,202)">
+<rect x="0" y="0" width="330" height="152" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="12" y="22" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">③ 포워딩(Forwarding)</text>
+<rect x="20" y="36" width="180" height="30" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.3"/>
+<text x="110" y="56" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">스위치</text>
+<line x1="50" y1="66" x2="50" y2="106" stroke="#9BAABD" stroke-width="2"/>
+<text x="56" y="90" font-size="11" fill="#5B6B7F" text-anchor="start">P1</text>
+<rect x="25" y="106" width="50" height="26" rx="5" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<text x="50" y="124" font-size="12" fill="#244F83" text-anchor="middle">PC1</text>
+<line x1="110" y1="66" x2="110" y2="106" stroke="#9BAABD" stroke-width="2"/>
+<text x="116" y="90" font-size="11" fill="#5B6B7F" text-anchor="start">P2</text>
+<rect x="85" y="106" width="50" height="26" rx="5" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<text x="110" y="124" font-size="12" fill="#244F83" text-anchor="middle">PC2</text>
+<line x1="170" y1="66" x2="170" y2="106" stroke="#9BAABD" stroke-width="2"/>
+<text x="176" y="90" font-size="11" fill="#5B6B7F" text-anchor="start">P3</text>
+<rect x="145" y="106" width="50" height="26" rx="5" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<text x="170" y="124" font-size="12" fill="#244F83" text-anchor="middle">PC3</text>
+<line x1="162" y1="104" x2="162" y2="70" stroke="#244F83" stroke-width="2.4" marker-end="url(#ab)"/>
+<line x1="42" y1="70" x2="42" y2="104" stroke="#e03131" stroke-width="2.4" marker-end="url(#ar)"/>
+<rect x="214" y="36" width="106" height="96" rx="5" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<text x="267" y="54" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">MAC 테이블</text>
+<line x1="220" y1="61" x2="314" y2="61" stroke="#9BAABD" stroke-width="1"/>
+<text x="267" y="80" font-size="12" fill="#5B6B7F" text-anchor="middle">11 → P1</text>
+<text x="267" y="100" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">33 → P3</text>
+<text x="267" y="125" font-size="11" fill="#B77A3E" text-anchor="middle" font-weight="bold">PC3 응답은 P1로만</text>
+</g>
+<g transform="translate(345,202)">
+<rect x="0" y="0" width="330" height="152" rx="8" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="12" y="22" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">④ 필터링(Filtering)</text>
+<rect x="20" y="36" width="180" height="30" rx="6" fill="#EAF1FB" stroke="#244F83" stroke-width="1.3"/>
+<text x="110" y="56" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">스위치</text>
+<line x1="50" y1="66" x2="50" y2="106" stroke="#9BAABD" stroke-width="2"/>
+<text x="56" y="90" font-size="11" fill="#5B6B7F" text-anchor="start">P1</text>
+<rect x="25" y="106" width="50" height="26" rx="5" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<text x="50" y="124" font-size="12" fill="#244F83" text-anchor="middle">PC1</text>
+<line x1="110" y1="66" x2="110" y2="106" stroke="#9BAABD" stroke-width="2"/>
+<text x="116" y="90" font-size="11" fill="#5B6B7F" text-anchor="start">P2</text>
+<rect x="85" y="106" width="50" height="26" rx="5" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<text x="110" y="124" font-size="12" fill="#244F83" text-anchor="middle">PC2</text>
+<line x1="170" y1="66" x2="170" y2="106" stroke="#9BAABD" stroke-width="2"/>
+<text x="176" y="90" font-size="11" fill="#5B6B7F" text-anchor="start">P3</text>
+<rect x="145" y="106" width="50" height="26" rx="5" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<text x="170" y="124" font-size="12" fill="#244F83" text-anchor="middle">PC3</text>
+<line x1="42" y1="104" x2="42" y2="70" stroke="#244F83" stroke-width="2.4" marker-end="url(#ab)"/>
+<line x1="162" y1="70" x2="162" y2="104" stroke="#e03131" stroke-width="2.4" marker-end="url(#ar)"/>
+<line x1="101" y1="77" x2="119" y2="95" stroke="#e03131" stroke-width="3"/>
+<line x1="119" y1="77" x2="101" y2="95" stroke="#e03131" stroke-width="3"/>
+<rect x="214" y="36" width="106" height="96" rx="5" fill="#ffffff" stroke="#244F83" stroke-width="1.2"/>
+<text x="267" y="54" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">MAC 테이블</text>
+<line x1="220" y1="61" x2="314" y2="61" stroke="#9BAABD" stroke-width="1"/>
+<text x="267" y="80" font-size="12" fill="#5B6B7F" text-anchor="middle">11 → P1</text>
+<text x="267" y="100" font-size="12" fill="#5B6B7F" text-anchor="middle">33 → P3</text>
+<text x="267" y="125" font-size="11" fill="#B77A3E" text-anchor="middle" font-weight="bold">P2로는 안 보냄</text>
+</g>
+</svg>

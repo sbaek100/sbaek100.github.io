@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 330" width="700" height="330" font-family="Malgun Gothic, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="350.0" y="26.0" font-size="15" fill="#244F83" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">ORDER BY 출간연도 ASC, 저자 ASC — 두 번째 기준은 첫 기준이 같을 때만</text>
+<rect x="150.0" y="40.0" width="423.0" height="30.8" rx="5" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="160.0" y="59.6" font-size="13" fill="#1F2D3D" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">SELECT * FROM 도서정보 ORDER BY 출간연도 ASC, 저자 ASC;</text>
+<text x="16.0" y="104.0" font-size="13" fill="#244F83" text-anchor="start" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">입력 순서(정렬 전)</text>
+<rect x="16.0" y="112.0" width="112.0" height="26.0" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="72.0" y="129.7" font-size="13" fill="#244F83" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">도서명</text>
+<rect x="128.0" y="112.0" width="70.0" height="26.0" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="163.0" y="129.7" font-size="13" fill="#244F83" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">저자</text>
+<rect x="198.0" y="112.0" width="76.0" height="26.0" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="236.0" y="129.7" font-size="13" fill="#244F83" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">출간연도</text>
+<rect x="16.0" y="138.0" width="112.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="72.0" y="155.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">파이썬 첫걸음</text>
+<rect x="128.0" y="138.0" width="70.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="163.0" y="155.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">한지수</text>
+<rect x="198.0" y="138.0" width="76.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="236.0" y="155.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">2023</text>
+<rect x="16.0" y="164.0" width="112.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="72.0" y="181.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">C 언어</text>
+<rect x="128.0" y="164.0" width="70.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="163.0" y="181.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">최민아</text>
+<rect x="198.0" y="164.0" width="76.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="236.0" y="181.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">2025</text>
+<rect x="16.0" y="190.0" width="112.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="72.0" y="207.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">DB 입문</text>
+<rect x="128.0" y="190.0" width="70.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="163.0" y="207.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">박서연</text>
+<rect x="198.0" y="190.0" width="76.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="236.0" y="207.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">2024</text>
+<rect x="16.0" y="216.0" width="112.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="72.0" y="233.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">보안 개론</text>
+<rect x="128.0" y="216.0" width="70.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="163.0" y="233.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">강태오</text>
+<rect x="198.0" y="216.0" width="76.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="236.0" y="233.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">2025</text>
+<rect x="16.0" y="242.0" width="112.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="72.0" y="259.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">엑셀 실무</text>
+<rect x="128.0" y="242.0" width="70.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="163.0" y="259.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">김도윤</text>
+<rect x="198.0" y="242.0" width="76.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="236.0" y="259.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">2024</text>
+<rect x="16.0" y="268.0" width="112.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="72.0" y="285.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">네트워크 기초</text>
+<rect x="128.0" y="268.0" width="70.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="163.0" y="285.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">이하준</text>
+<rect x="198.0" y="268.0" width="76.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="236.0" y="285.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">2024</text>
+<line x1="290.0" y1="200.0" x2="410.0" y2="200.0" stroke="#244F83" stroke-width="2" marker-end="url(#ab)"/>
+<text x="350.0" y="190.0" font-size="13" fill="#244F83" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">정렬</text>
+<text x="424.0" y="104.0" font-size="13" fill="#244F83" text-anchor="start" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">실행 결과</text>
+<rect x="424.0" y="112.0" width="112.0" height="26.0" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="480.0" y="129.7" font-size="13" fill="#244F83" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">도서명</text>
+<rect x="536.0" y="112.0" width="70.0" height="26.0" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="571.0" y="129.7" font-size="13" fill="#244F83" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">저자</text>
+<rect x="606.0" y="112.0" width="76.0" height="26.0" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="644.0" y="129.7" font-size="13" fill="#244F83" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">출간연도</text>
+<rect x="424.0" y="138.0" width="112.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="480.0" y="155.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">파이썬 첫걸음</text>
+<rect x="536.0" y="138.0" width="70.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="571.0" y="155.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">한지수</text>
+<rect x="606.0" y="138.0" width="76.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="644.0" y="155.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">2023</text>
+<rect x="424.0" y="164.0" width="112.0" height="26.0" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="480.0" y="181.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">엑셀 실무</text>
+<rect x="536.0" y="164.0" width="70.0" height="26.0" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="571.0" y="181.7" font-size="13" fill="#e03131" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">김도윤</text>
+<rect x="606.0" y="164.0" width="76.0" height="26.0" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="644.0" y="181.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">2024</text>
+<rect x="424.0" y="190.0" width="112.0" height="26.0" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="480.0" y="207.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">DB 입문</text>
+<rect x="536.0" y="190.0" width="70.0" height="26.0" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="571.0" y="207.7" font-size="13" fill="#e03131" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">박서연</text>
+<rect x="606.0" y="190.0" width="76.0" height="26.0" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="644.0" y="207.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">2024</text>
+<rect x="424.0" y="216.0" width="112.0" height="26.0" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="480.0" y="233.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">네트워크 기초</text>
+<rect x="536.0" y="216.0" width="70.0" height="26.0" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="571.0" y="233.7" font-size="13" fill="#e03131" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">이하준</text>
+<rect x="606.0" y="216.0" width="76.0" height="26.0" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="644.0" y="233.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">2024</text>
+<rect x="424.0" y="242.0" width="112.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="480.0" y="259.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">보안 개론</text>
+<rect x="536.0" y="242.0" width="70.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="571.0" y="259.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">강태오</text>
+<rect x="606.0" y="242.0" width="76.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="644.0" y="259.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">2025</text>
+<rect x="424.0" y="268.0" width="112.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="480.0" y="285.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">C 언어</text>
+<rect x="536.0" y="268.0" width="70.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="571.0" y="285.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">최민아</text>
+<rect x="606.0" y="268.0" width="76.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="644.0" y="285.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">2025</text>
+<text x="350.0" y="312.0" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">연도는 2023 → 2024 → 2025, 같은 2024년 세 권은 저자 가나다순(김 → 박 → 이)</text>
+</svg>

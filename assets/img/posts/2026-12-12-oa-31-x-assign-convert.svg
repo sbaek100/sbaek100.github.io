@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 350" width="680" height="350" font-family="Malgun Gothic, sans-serif">
+  <rect width="680" height="350" fill="#ffffff"/>
+  <text x="340" y="28" font-size="17" font-weight="bold" fill="#244F83" text-anchor="middle">대입이 들어 있는 식 Y=P*Q-R 의 전위·후위 변환</text>
+  <rect x="15" y="45" width="240" height="255" rx="8" fill="#F4F6F8" stroke="#C9D2DC"/>
+  <text x="135" y="68" font-size="13" fill="#5B6B7F" text-anchor="middle">식 트리 (위로 갈수록 나중에 계산)</text>
+  <g stroke="#5B6B7F" stroke-width="1.6">
+    <line x1="135" y1="100" x2="75" y2="150"/>
+    <line x1="135" y1="100" x2="195" y2="150"/>
+    <line x1="195" y1="160" x2="155" y2="210"/>
+    <line x1="195" y1="160" x2="235" y2="210"/>
+    <line x1="155" y1="220" x2="120" y2="268"/>
+    <line x1="155" y1="220" x2="190" y2="268"/>
+  </g>
+  <g font-size="16" text-anchor="middle" font-family="monospace" font-weight="bold">
+    <circle cx="135" cy="95" r="18" fill="#e03131"/><text x="135" y="101" fill="#ffffff">=</text>
+    <circle cx="75" cy="155" r="18" fill="#EAF1FB" stroke="#244F83"/><text x="75" y="161" fill="#244F83">Y</text>
+    <circle cx="195" cy="155" r="18" fill="#244F83"/><text x="195" y="161" fill="#ffffff">-</text>
+    <circle cx="155" cy="215" r="18" fill="#244F83"/><text x="155" y="221" fill="#ffffff">*</text>
+    <circle cx="235" cy="215" r="18" fill="#EAF1FB" stroke="#244F83"/><text x="235" y="221" fill="#244F83">R</text>
+    <circle cx="120" cy="273" r="18" fill="#EAF1FB" stroke="#244F83"/><text x="120" y="279" fill="#244F83">P</text>
+    <circle cx="190" cy="273" r="18" fill="#EAF1FB" stroke="#244F83"/><text x="190" y="279" fill="#244F83">Q</text>
+  </g>
+  <rect x="275" y="45" width="390" height="65" rx="8" fill="#EAF1FB" stroke="#244F83"/>
+  <text x="290" y="68" font-size="14" font-weight="bold" fill="#244F83">① 우선순위대로 괄호로 묶기</text>
+  <text x="290" y="96" font-size="17" font-family="monospace" fill="#222">(Y=((P*Q)-R))</text>
+  <rect x="275" y="122" width="390" height="85" rx="8" fill="#ffffff" stroke="#244F83"/>
+  <text x="290" y="145" font-size="14" font-weight="bold" fill="#244F83">② 전위: 연산자를 자기 괄호 앞으로</text>
+  <text x="290" y="172" font-size="15" font-family="monospace" fill="#5B6B7F">=(Y-(*(PQ)R))</text>
+  <text x="290" y="197" font-size="17" font-family="monospace" font-weight="bold" fill="#e03131">→ =Y-*PQR</text>
+  <rect x="275" y="219" width="390" height="81" rx="8" fill="#ffffff" stroke="#B77A3E"/>
+  <text x="290" y="242" font-size="14" font-weight="bold" fill="#B77A3E">③ 후위: 연산자를 자기 괄호 뒤로</text>
+  <text x="290" y="268" font-size="15" font-family="monospace" fill="#5B6B7F">(Y((PQ)*R)-)=</text>
+  <text x="290" y="292" font-size="17" font-family="monospace" font-weight="bold" fill="#e03131">→ YPQ*R-=</text>
+  <text x="340" y="332" font-size="14" fill="#5B6B7F" text-anchor="middle">대입 = 은 우선순위가 가장 낮아 가장 바깥 괄호가 되므로 전위에서는 맨 앞, 후위에서는 맨 뒤에 온다</text>
+</svg>

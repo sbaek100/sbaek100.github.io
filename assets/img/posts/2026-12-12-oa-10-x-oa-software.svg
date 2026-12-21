@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" width="680" height="330" font-family="Malgun Gothic, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<rect x="20" y="14" width="640" height="58" rx="8" fill="#244F83"/>
+<text x="340" y="38" font-size="15" font-weight="bold" fill="#ffffff" text-anchor="middle">사무자동화(OA) 도입 목적</text>
+<text x="340" y="60" font-size="14" fill="#ffffff" text-anchor="middle">정보의 생산·유통·활용을 효율화 → 사무 생산성과 의사결정의 질 향상</text>
+<rect x="20" y="90" width="310" height="225" rx="8" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+<rect x="350" y="90" width="310" height="225" rx="8" fill="#FDECEC" stroke="#e03131" stroke-width="1.5"/>
+<text x="175" y="116" font-size="15" font-weight="bold" fill="#244F83" text-anchor="middle">OA 응용 소프트웨어</text>
+<text x="175" y="134" font-size="12" fill="#244F83" text-anchor="middle">사무 업무를 직접 처리</text>
+<text x="505" y="116" font-size="15" font-weight="bold" fill="#e03131" text-anchor="middle">시스템 소프트웨어 (OA 응용 아님)</text>
+<text x="505" y="134" font-size="12" fill="#e03131" text-anchor="middle">컴퓨터를 운영하거나 프로그램을 번역</text>
+<g font-size="14" fill="#222">
+<rect x="40" y="146" width="270" height="30" rx="4" fill="#ffffff" stroke="#C9D3DF"/><text x="54" y="166">워드프로세서 (문서 작성)</text>
+<rect x="40" y="182" width="270" height="30" rx="4" fill="#ffffff" stroke="#C9D3DF"/><text x="54" y="202">스프레드시트 (표 계산)</text>
+<rect x="40" y="218" width="270" height="30" rx="4" fill="#ffffff" stroke="#C9D3DF"/><text x="54" y="238">프레젠테이션 (발표 자료)</text>
+<rect x="40" y="254" width="270" height="30" rx="4" fill="#ffffff" stroke="#C9D3DF"/><text x="54" y="274">데이터베이스 관리 (예: Access)</text>
+<rect x="370" y="146" width="270" height="30" rx="4" fill="#ffffff" stroke="#e03131"/><text x="384" y="166"><tspan font-weight="bold" fill="#e03131">운영체제</tspan> (Windows, Linux)</text>
+<rect x="370" y="182" width="270" height="30" rx="4" fill="#ffffff" stroke="#e03131"/><text x="384" y="202"><tspan font-weight="bold" fill="#e03131">컴파일러</tspan>, 인터프리터</text>
+<rect x="370" y="218" width="270" height="30" rx="4" fill="#ffffff" stroke="#e03131"/><text x="384" y="238"><tspan font-weight="bold" fill="#e03131">어셈블러</tspan> (언어 번역 프로그램)</text>
+<rect x="370" y="254" width="270" height="30" rx="4" fill="#ffffff" stroke="#C9D3DF"/><text x="384" y="274">로더, 링커</text>
+</g>
+<text x="40" y="304" font-size="12" fill="#5B6B7F">그 밖에 전자결재·그룹웨어·전자우편도 OA 응용</text>
+<text x="370" y="304" font-size="12" fill="#5B6B7F">"OA 응용이 아닌 것"의 답이 되는 쪽</text>
+</svg>

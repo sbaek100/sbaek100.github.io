@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" width="680" height="420" font-family="Malgun Gothic, sans-serif">
+  <rect width="680" height="420" fill="#ffffff"/>
+  <text x="340" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#244F83">문제 속 단서 단어로 OSI 계층 찾기</text>
+  <g font-size="14">
+    <!-- row 7 -->
+    <rect x="20" y="46" width="160" height="40" rx="5" fill="#244F83"/>
+    <text x="100" y="71" text-anchor="middle" fill="#ffffff" font-weight="bold">7 응용 계층</text>
+    <rect x="190" y="46" width="470" height="40" rx="5" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1"/>
+    <text x="205" y="71" fill="#5B6B7F">사용자에게 서비스 제공 · HTTP · FTP · SMTP · DNS</text>
+    <!-- row 6 -->
+    <rect x="20" y="92" width="160" height="40" rx="5" fill="#244F83"/>
+    <text x="100" y="117" text-anchor="middle" fill="#ffffff" font-weight="bold">6 표현 계층</text>
+    <rect x="190" y="92" width="470" height="40" rx="5" fill="#EAF1FB" stroke="#244F83" stroke-width="1"/>
+    <text x="205" y="117" fill="#244F83"><tspan fill="#e03131" font-weight="bold">암호화·복호화 · 압축 · 코드 변환</tspan> · JPEG · MPEG</text>
+    <!-- row 5 -->
+    <rect x="20" y="138" width="160" height="40" rx="5" fill="#244F83"/>
+    <text x="100" y="163" text-anchor="middle" fill="#ffffff" font-weight="bold">5 세션 계층</text>
+    <rect x="190" y="138" width="470" height="40" rx="5" fill="#EAF1FB" stroke="#244F83" stroke-width="1"/>
+    <text x="205" y="163" fill="#244F83"><tspan fill="#e03131" font-weight="bold">대화 제어 · 동기점(복구)</tspan> · 세션 설정·유지·종료</text>
+    <!-- row 4 -->
+    <rect x="20" y="184" width="160" height="40" rx="5" fill="#244F83"/>
+    <text x="100" y="209" text-anchor="middle" fill="#ffffff" font-weight="bold">4 전송 계층</text>
+    <rect x="190" y="184" width="470" height="40" rx="5" fill="#EAF1FB" stroke="#244F83" stroke-width="1"/>
+    <text x="205" y="209" fill="#244F83"><tspan fill="#e03131" font-weight="bold">종단 간(End-to-End)</tspan> 흐름·오류 제어 · 세그먼트 · TCP · UDP</text>
+    <!-- row 3 -->
+    <rect x="20" y="230" width="160" height="40" rx="5" fill="#244F83"/>
+    <text x="100" y="255" text-anchor="middle" fill="#ffffff" font-weight="bold">3 네트워크 계층</text>
+    <rect x="190" y="230" width="470" height="40" rx="5" fill="#EAF1FB" stroke="#244F83" stroke-width="1"/>
+    <text x="205" y="255" fill="#244F83"><tspan fill="#e03131" font-weight="bold">경로 설정(라우팅) · 논리 주소(IP)</tspan> · 패킷 · 라우터</text>
+    <!-- row 2 -->
+    <rect x="20" y="276" width="160" height="40" rx="5" fill="#244F83"/>
+    <text x="100" y="301" text-anchor="middle" fill="#ffffff" font-weight="bold">2 데이터 링크 계층</text>
+    <rect x="190" y="276" width="470" height="40" rx="5" fill="#EAF1FB" stroke="#244F83" stroke-width="1"/>
+    <text x="205" y="301" fill="#244F83"><tspan fill="#e03131" font-weight="bold">인접 노드 · 프레임 동기화 · 흐름·오류 제어</tspan> · 스위치</text>
+    <!-- row 1 -->
+    <rect x="20" y="322" width="160" height="40" rx="5" fill="#244F83"/>
+    <text x="100" y="347" text-anchor="middle" fill="#ffffff" font-weight="bold">1 물리 계층</text>
+    <rect x="190" y="322" width="470" height="40" rx="5" fill="#EAF1FB" stroke="#244F83" stroke-width="1"/>
+    <text x="205" y="347" fill="#244F83"><tspan fill="#e03131" font-weight="bold">최하위 · 기계적·전기적·절차적 특성</tspan> · 비트 · RS-232C</text>
+  </g>
+  <rect x="20" y="374" width="640" height="34" rx="5" fill="#ffffff" stroke="#e03131" stroke-width="1.5"/>
+  <text x="340" y="396" text-anchor="middle" font-size="13.5" fill="#e03131">함정: '경로 설정'은 3계층 기능이므로 "데이터 링크 계층의 기능이 아닌 것"의 정답이 된다</text>
+</svg>

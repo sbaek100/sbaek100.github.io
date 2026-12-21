@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 270" width="680" height="270" font-family="Malgun Gothic, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker></defs>
+<!-- sheet -->
+<rect x="20" y="40" width="30" height="24" fill="#E3E7EC" stroke="#9BAABD"/>
+<rect x="50" y="40" width="80" height="24" fill="#E3E7EC" stroke="#9BAABD"/><text x="90" y="57" font-size="13" fill="#5B6B7F" text-anchor="middle">A</text>
+<rect x="130" y="40" width="80" height="24" fill="#E3E7EC" stroke="#9BAABD"/><text x="170" y="57" font-size="13" fill="#5B6B7F" text-anchor="middle">B</text>
+<rect x="210" y="40" width="80" height="24" fill="#E3E7EC" stroke="#9BAABD"/><text x="250" y="57" font-size="13" fill="#5B6B7F" text-anchor="middle">C</text>
+<g font-size="13" fill="#5B6B7F" text-anchor="middle">
+<rect x="20" y="64" width="30" height="30" fill="#E3E7EC" stroke="#9BAABD"/><text x="35" y="84">1</text>
+<rect x="20" y="94" width="30" height="30" fill="#E3E7EC" stroke="#9BAABD"/><text x="35" y="114">2</text>
+<rect x="20" y="124" width="30" height="30" fill="#E3E7EC" stroke="#9BAABD"/><text x="35" y="144">3</text>
+<rect x="20" y="154" width="30" height="30" fill="#E3E7EC" stroke="#9BAABD"/><text x="35" y="174">4</text>
+</g>
+<g stroke="#9BAABD">
+<rect x="50" y="64" width="80" height="30" fill="#F4F6F8"/><rect x="130" y="64" width="80" height="30" fill="#F4F6F8"/><rect x="210" y="64" width="80" height="30" fill="#F4F6F8"/>
+<rect x="50" y="94" width="80" height="30" fill="#ffffff"/><rect x="130" y="94" width="80" height="30" fill="#ffffff"/><rect x="210" y="94" width="80" height="30" fill="#ffffff"/>
+<rect x="50" y="124" width="80" height="30" fill="#ffffff"/><rect x="130" y="124" width="80" height="30" fill="#EAF1FB"/><rect x="210" y="124" width="80" height="30" fill="#ffffff"/>
+<rect x="50" y="154" width="80" height="30" fill="#ffffff"/><rect x="130" y="154" width="80" height="30" fill="#ffffff"/><rect x="210" y="154" width="80" height="30" fill="#ffffff"/>
+</g>
+<g font-size="13" fill="#222" text-anchor="middle">
+<text x="90" y="84" font-weight="bold">월</text><text x="170" y="84" font-weight="bold">판매</text><text x="250" y="84" font-weight="bold">재고</text>
+<text x="90" y="114">1월</text><text x="170" y="114">40</text><text x="250" y="114">12</text>
+<text x="90" y="144">2월</text><text x="170" y="144" font-weight="bold" fill="#e03131">55</text><text x="250" y="144">9</text>
+<text x="90" y="174">3월</text><text x="170" y="174">62</text><text x="250" y="174">15</text>
+</g>
+<!-- OFFSET path A1 -> A3 -> B3 -->
+<polyline points="60,80 60,149 150,149" fill="none" stroke="#e03131" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#r)"/>
+<circle cx="60" cy="80" r="4" fill="#e03131"/>
+<text x="20" y="208" font-size="12" fill="#e03131">OFFSET(A1,2,1): A1에서 아래로 2행 ↓,</text>
+<text x="20" y="226" font-size="12" fill="#e03131">오른쪽으로 1열 → 이동한 B3을 참조</text>
+<!-- formulas -->
+<text x="320" y="28" font-size="13" font-weight="bold" fill="#244F83">수식</text>
+<text x="572" y="28" font-size="13" font-weight="bold" fill="#244F83">결과</text>
+<g font-size="13">
+<rect x="315" y="38" width="355" height="40" rx="5" fill="#EAF1FB"/>
+<text x="325" y="55" font-family="Consolas, monospace" fill="#222">=INDIRECT("B3")</text><text x="580" y="56" font-weight="bold" fill="#e03131">55</text>
+<text x="325" y="71" font-size="11" fill="#5B6B7F">문자열 "B3"을 실제 셀 참조로 바꿈</text>
+<rect x="315" y="82" width="355" height="40" rx="5" fill="#EAF1FB"/>
+<text x="325" y="99" font-family="Consolas, monospace" fill="#222">=INDIRECT("C"&amp;4)</text><text x="580" y="100" font-weight="bold" fill="#e03131">15</text>
+<text x="325" y="115" font-size="11" fill="#5B6B7F">"C"와 4를 이어 "C4"라는 주소를 만든 뒤 참조</text>
+<rect x="315" y="126" width="355" height="40" rx="5" fill="#F4F6F8"/>
+<text x="325" y="143" font-family="Consolas, monospace" fill="#222">=OFFSET(A1,2,1)</text><text x="580" y="144" font-weight="bold" fill="#e03131">55</text>
+<text x="325" y="159" font-size="11" fill="#5B6B7F">기준 셀에서 행·열만큼 떨어진 셀(B3)의 참조</text>
+<rect x="315" y="170" width="355" height="40" rx="5" fill="#F4F6F8"/>
+<text x="325" y="187" font-family="Consolas, monospace" fill="#222">=INDEX(A1:C4,4,2)</text><text x="580" y="188" font-weight="bold" fill="#e03131">62</text>
+<text x="325" y="203" font-size="11" fill="#5B6B7F">범위의 4번째 행, 2번째 열에 있는 값</text>
+<rect x="315" y="214" width="355" height="40" rx="5" fill="#F4F6F8"/>
+<text x="325" y="231" font-family="Consolas, monospace" fill="#222">=MATCH("2월",A1:A4,0)</text><text x="580" y="232" font-weight="bold" fill="#e03131">3</text>
+<text x="325" y="247" font-size="11" fill="#5B6B7F">"2월"이 범위에서 몇 번째에 있는지(위치)</text>
+</g>
+</svg>

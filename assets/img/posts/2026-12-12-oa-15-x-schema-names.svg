@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 250" width="680" height="250" font-family="Malgun Gothic, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="20" y="26" font-size="13" font-weight="bold" fill="#244F83">3단계 스키마(이것만 3단계)</text>
+<!-- external -->
+<rect x="20" y="38" width="420" height="58" rx="6" fill="#EAF1FB" stroke="#244F83"/>
+<text x="34" y="62" font-size="14" font-weight="bold" fill="#e03131">외부 스키마</text>
+<text x="128" y="62" font-size="12" fill="#5B6B7F">= 서브 스키마, 사용자 뷰</text>
+<text x="34" y="84" font-size="12" fill="#222">사용자·응용 프로그램마다 필요한 <tspan font-weight="bold">일부분</tspan>, 여러 개</text>
+<!-- conceptual -->
+<rect x="20" y="104" width="420" height="58" rx="6" fill="#EAF1FB" stroke="#244F83"/>
+<text x="34" y="128" font-size="14" font-weight="bold" fill="#e03131">개념 스키마</text>
+<text x="128" y="128" font-size="12" fill="#5B6B7F">= 전체 뷰, 조직 전체(범기관적)</text>
+<text x="34" y="150" font-size="12" fill="#222">DB <tspan font-weight="bold">전체</tspan> 논리 구조, 하나, 접근 권한·보안·무결성 규칙</text>
+<!-- internal -->
+<rect x="20" y="170" width="420" height="58" rx="6" fill="#EAF1FB" stroke="#244F83"/>
+<text x="34" y="194" font-size="14" font-weight="bold" fill="#e03131">내부 스키마</text>
+<text x="128" y="194" font-size="12" fill="#5B6B7F">= 저장 스키마, 저장 장치 관점</text>
+<text x="34" y="216" font-size="12" fill="#222">레코드 형식·물리적 순서·인덱스 등 <tspan font-weight="bold">실제 저장 방법</tspan></text>
+<!-- trap -->
+<rect x="465" y="70" width="200" height="130" rx="6" fill="#FFF5F5" stroke="#e03131" stroke-dasharray="6,3"/>
+<text x="565" y="96" font-size="14" font-weight="bold" fill="#e03131" text-anchor="middle">관계 스키마</text>
+<line x1="510" y1="91" x2="620" y2="91" stroke="#e03131" stroke-width="2"/>
+<text x="565" y="120" font-size="12" fill="#222" text-anchor="middle">3단계 스키마가 아님</text>
+<text x="565" y="146" font-size="12" fill="#5B6B7F" text-anchor="middle">관계형 모델에서</text>
+<text x="565" y="164" font-size="12" fill="#5B6B7F" text-anchor="middle">릴레이션 이름 + 속성 이름</text>
+<text x="565" y="182" font-size="12" fill="#5B6B7F" text-anchor="middle">(예: 학생(학번, 이름))</text>
+</svg>

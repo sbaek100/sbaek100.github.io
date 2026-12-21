@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 280" width="680" height="280" font-family="Malgun Gothic, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker></defs>
+<!-- degree bracket -->
+<line x1="80" y1="44" x2="380" y2="44" stroke="#e03131" stroke-width="1.5" marker-start="url(#r)" marker-end="url(#r)"/>
+<text x="230" y="34" font-size="13" font-weight="bold" fill="#e03131" text-anchor="middle">차수(Degree) = 속성(열)의 수 = 3</text>
+<!-- table -->
+<g font-size="13" text-anchor="middle">
+<rect x="80" y="56" width="100" height="30" fill="#E3E7EC" stroke="#9BAABD"/><text x="130" y="76" font-weight="bold" fill="#222">사번</text>
+<rect x="180" y="56" width="100" height="30" fill="#E3E7EC" stroke="#9BAABD"/><text x="230" y="76" font-weight="bold" fill="#222">성명</text>
+<rect x="280" y="56" width="100" height="30" fill="#E3E7EC" stroke="#9BAABD"/><text x="330" y="76" font-weight="bold" fill="#222">직급</text>
+<g fill="#ffffff" stroke="#9BAABD">
+<rect x="80" y="86" width="100" height="30"/><rect x="180" y="86" width="100" height="30"/><rect x="280" y="86" width="100" height="30"/>
+<rect x="80" y="116" width="100" height="30"/><rect x="180" y="116" width="100" height="30"/><rect x="280" y="116" width="100" height="30"/>
+<rect x="80" y="146" width="100" height="30"/><rect x="180" y="146" width="100" height="30"/><rect x="280" y="146" width="100" height="30"/>
+<rect x="80" y="176" width="100" height="30"/><rect x="180" y="176" width="100" height="30"/><rect x="280" y="176" width="100" height="30"/>
+<rect x="80" y="206" width="100" height="30"/><rect x="180" y="206" width="100" height="30"/><rect x="280" y="206" width="100" height="30"/>
+</g>
+<g fill="#222">
+<text x="130" y="106">E01</text><text x="230" y="106">강하늘</text><text x="330" y="106">대리</text>
+<text x="130" y="136">E02</text><text x="230" y="136">윤바다</text><text x="330" y="136">사원</text>
+<text x="130" y="166">E03</text><text x="230" y="166">서보라</text><text x="330" y="166">과장</text>
+<text x="130" y="196">E04</text><text x="230" y="196">한가람</text><text x="330" y="196">사원</text>
+<text x="130" y="226">E05</text><text x="230" y="226">문솔</text><text x="330" y="226">부장</text>
+</g>
+</g>
+<!-- row count -->
+<g font-size="11" fill="#5B6B7F" text-anchor="middle">
+<text x="60" y="105">1</text><text x="60" y="135">2</text><text x="60" y="165">3</text><text x="60" y="195">4</text><text x="60" y="225">5</text>
+</g>
+<!-- cardinality bracket -->
+<line x1="396" y1="86" x2="396" y2="236" stroke="#e03131" stroke-width="1.5" marker-start="url(#r)" marker-end="url(#r)"/>
+<text x="410" y="150" font-size="13" font-weight="bold" fill="#e03131">카디널리티(Cardinality)</text>
+<text x="410" y="170" font-size="13" font-weight="bold" fill="#e03131">= 튜플(행)의 수 = 5</text>
+<!-- note -->
+<rect x="410" y="56" width="255" height="54" rx="6" fill="#F4F6F8"/>
+<text x="420" y="78" font-size="12" fill="#222">제목 줄(속성 이름)은 튜플이 아니므로</text>
+<text x="420" y="98" font-size="12" fill="#222">카디널리티에 넣지 않습니다.</text>
+<rect x="410" y="190" width="255" height="54" rx="6" fill="#EAF1FB"/>
+<text x="420" y="212" font-size="12" fill="#222">차수 ↔ 카디널리티를 바꿔 쓴 보기</text>
+<text x="420" y="232" font-size="12" fill="#222">(Degree 5, Cardinality 3)가 함정입니다.</text>
+<text x="80" y="262" font-size="12" fill="#5B6B7F">사원 릴레이션: 속성 3개 × 튜플 5개 (곱한 15는 셀 개수일 뿐 차수·카디널리티가 아님)</text>
+</svg>

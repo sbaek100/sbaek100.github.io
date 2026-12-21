@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" width="680" height="340" font-family="Malgun Gothic, sans-serif">
+  <rect width="680" height="340" fill="#ffffff"/>
+  <text x="340" y="26" text-anchor="middle" font-size="15" font-weight="bold" fill="#244F83">198.51.100.75/29 의 네트워크·브로드캐스트 주소 (4번째 칸만 계산)</text>
+  <!-- column header -->
+  <g font-size="12" fill="#5B6B7F" text-anchor="middle">
+    <text x="215" y="56">네트워크 부분 5비트</text>
+    <text x="355" y="56">호스트 부분 3비트</text>
+  </g>
+  <rect x="140" y="62" width="150" height="232" fill="#EAF1FB"/>
+  <rect x="290" y="62" width="90" height="232" fill="#F7EDE2"/>
+  <g font-size="13.5" fill="#244F83">
+    <text x="20" y="92">마스크 /29</text>
+    <text x="20" y="140">IP 주소 75</text>
+    <text x="20" y="196" font-weight="bold">AND 결과</text>
+    <text x="20" y="252" font-weight="bold">호스트 모두 1</text>
+  </g>
+  <g font-family="monospace" font-size="18" text-anchor="middle">
+    <!-- mask 11111000 -->
+    <g fill="#244F83"><text x="155" y="94">1</text><text x="185" y="94">1</text><text x="215" y="94">1</text><text x="245" y="94">1</text><text x="275" y="94">1</text></g>
+    <g fill="#B77A3E"><text x="305" y="94">0</text><text x="335" y="94">0</text><text x="365" y="94">0</text></g>
+    <!-- 75 = 01001011 -->
+    <g fill="#244F83"><text x="155" y="142">0</text><text x="185" y="142">1</text><text x="215" y="142">0</text><text x="245" y="142">0</text><text x="275" y="142">1</text></g>
+    <g fill="#B77A3E"><text x="305" y="142">0</text><text x="335" y="142">1</text><text x="365" y="142">1</text></g>
+    <!-- AND 01001000 -->
+    <g fill="#244F83" font-weight="bold"><text x="155" y="198">0</text><text x="185" y="198">1</text><text x="215" y="198">0</text><text x="245" y="198">0</text><text x="275" y="198">1</text></g>
+    <g fill="#e03131" font-weight="bold"><text x="305" y="198">0</text><text x="335" y="198">0</text><text x="365" y="198">0</text></g>
+    <!-- bcast 01001111 -->
+    <g fill="#244F83" font-weight="bold"><text x="155" y="254">0</text><text x="185" y="254">1</text><text x="215" y="254">0</text><text x="245" y="254">0</text><text x="275" y="254">1</text></g>
+    <g fill="#e03131" font-weight="bold"><text x="305" y="254">1</text><text x="335" y="254">1</text><text x="365" y="254">1</text></g>
+  </g>
+  <line x1="140" y1="162" x2="380" y2="162" stroke="#5B6B7F" stroke-width="1.5"/>
+  <g font-size="13.5">
+    <text x="395" y="92" fill="#5B6B7F">= 248 (255.255.255.248)</text>
+    <text x="395" y="140" fill="#5B6B7F">= 75</text>
+    <text x="395" y="196" fill="#e03131" font-weight="bold">= 72 → 네트워크 주소 .72</text>
+    <text x="395" y="252" fill="#e03131" font-weight="bold">= 79 → 브로드캐스트 주소 .79</text>
+  </g>
+  <rect x="20" y="300" width="640" height="32" rx="5" fill="#F4F6F8" stroke="#5B6B7F"/>
+  <text x="340" y="321" text-anchor="middle" font-size="13.5" fill="#244F83">블록 크기 256 − 248 = 8 → 72 ~ 79, 장치에 줄 수 있는 주소는 .73 ~ .78 (2^3 − 2 = 6개)</text>
+</svg>

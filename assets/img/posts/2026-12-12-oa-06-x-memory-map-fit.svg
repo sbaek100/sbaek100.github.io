@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" width="680" height="340" font-family="Malgun Gothic, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<pattern id="h" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#E3E7EC"/><path d="M0,0 V8" stroke="#9BAABD" stroke-width="2"/></pattern>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+</defs>
+<text x="20" y="26" font-size="15" font-weight="bold" fill="#244F83">10K 프로그램을 배치할 때 세 가지 배치 전략이 고르는 공백</text>
+<rect x="30" y="156" width="130" height="44" rx="6" fill="#F6E7D7" stroke="#B77A3E" stroke-width="1.5"/>
+<text x="95" y="183" font-size="15" font-weight="bold" fill="#B77A3E" text-anchor="middle">10K 요청</text>
+<path d="M162,178 H192" stroke="#B77A3E" stroke-width="2" stroke-dasharray="4 3"/>
+<g stroke="#5B6B7F" stroke-width="1.2">
+<rect x="200" y="40" width="200" height="34" fill="#244F83"/>
+<rect x="200" y="74" width="200" height="34" fill="url(#h)"/>
+<rect x="200" y="108" width="200" height="34" fill="#ffffff"/>
+<rect x="200" y="142" width="200" height="34" fill="url(#h)"/>
+<rect x="200" y="176" width="200" height="34" fill="#ffffff"/>
+<rect x="200" y="210" width="200" height="34" fill="url(#h)"/>
+<rect x="200" y="244" width="200" height="34" fill="#ffffff"/>
+<rect x="200" y="278" width="200" height="34" fill="url(#h)"/>
+</g>
+<g font-size="14" text-anchor="middle">
+<text x="300" y="62" fill="#ffffff" font-weight="bold">운영체제</text>
+<text x="300" y="96" fill="#5B6B7F">사용 중</text>
+<text x="300" y="130" fill="#244F83" font-weight="bold">24K 공백</text>
+<text x="300" y="164" fill="#5B6B7F">사용 중</text>
+<text x="300" y="198" fill="#244F83" font-weight="bold">12K 공백</text>
+<text x="300" y="232" fill="#5B6B7F">사용 중</text>
+<text x="300" y="266" fill="#244F83" font-weight="bold">40K 공백</text>
+<text x="300" y="300" fill="#5B6B7F">사용 중</text>
+</g>
+<g stroke="#244F83" stroke-width="2" marker-end="url(#a)">
+<path d="M440,125 H408"/><path d="M440,193 H408"/><path d="M440,261 H408"/>
+</g>
+<g font-size="14">
+<text x="448" y="122" font-weight="bold" fill="#244F83">최초 적합 (First Fit)</text>
+<text x="448" y="140" fill="#222">처음 들어가는 24K <tspan fill="#e03131">남는 14K</tspan></text>
+<text x="448" y="190" font-weight="bold" fill="#244F83">최적 적합 (Best Fit)</text>
+<text x="448" y="208" fill="#222">크기가 가장 맞는 12K <tspan fill="#e03131">남는 2K</tspan></text>
+<text x="448" y="258" font-weight="bold" fill="#244F83">최악 적합 (Worst Fit)</text>
+<text x="448" y="276" fill="#222">가장 큰 40K <tspan fill="#e03131">남는 30K</tspan></text>
+</g>
+<text x="20" y="332" font-size="12" fill="#5B6B7F">위에서 아래로 낮은 주소 → 높은 주소. 빗금은 사용 중인 공간이며 배치 후보가 아님</text>
+</svg>

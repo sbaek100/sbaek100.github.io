@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 360" width="680" height="360" font-family="Malgun Gothic, sans-serif">
+  <rect width="680" height="360" fill="#ffffff"/>
+  <defs>
+    <marker id="c1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+  </defs>
+  <text x="340" y="28" font-size="17" font-weight="bold" fill="#244F83" text-anchor="middle">정수 나눗셈·나머지와 단축 평가 추적</text>
+  <!-- left -->
+  <rect x="15" y="45" width="320" height="300" rx="8" fill="#F4F6F8" stroke="#C9D2DC"/>
+  <text x="175" y="70" font-size="15" font-weight="bold" fill="#244F83" text-anchor="middle">① / 와 % (n = 38)</text>
+  <g font-size="14" font-family="monospace" fill="#222">
+    <text x="30" y="100">int q = n / 5;</text>
+    <text x="30" y="124">int r = n % 5;</text>
+    <text x="30" y="148">q -= r;</text>
+  </g>
+  <g font-size="14">
+    <rect x="30" y="165" width="290" height="44" rx="6" fill="#ffffff" stroke="#244F83"/>
+    <text x="42" y="192" fill="#222">38 ÷ 5 = 7.6 → 소수점 버림 q = <tspan font-weight="bold" fill="#e03131">7</tspan></text>
+    <rect x="30" y="217" width="290" height="44" rx="6" fill="#ffffff" stroke="#244F83"/>
+    <text x="42" y="244" fill="#222">38 = 5 × 7 + 3 → 나머지 r = <tspan font-weight="bold" fill="#e03131">3</tspan></text>
+    <rect x="30" y="269" width="290" height="44" rx="6" fill="#EAF1FB" stroke="#244F83"/>
+    <text x="42" y="296" fill="#222">q = q − r = 7 − 3 = <tspan font-weight="bold" fill="#e03131">4</tspan></text>
+  </g>
+  <text x="175" y="334" font-size="13" fill="#5B6B7F" text-anchor="middle">정수 ÷ 정수 는 몫만 남는다</text>
+  <!-- right -->
+  <rect x="345" y="45" width="320" height="300" rx="8" fill="#ffffff" stroke="#B77A3E"/>
+  <text x="505" y="70" font-size="15" font-weight="bold" fill="#B77A3E" text-anchor="middle">② &amp;&amp; 단축 평가 (x = 0, y = 9)</text>
+  <g font-size="14" font-family="monospace" fill="#222">
+    <text x="360" y="100">if (x != 0 &amp;&amp; y / x &gt; 2)</text>
+    <text x="360" y="124" xml:space="preserve">    y *= 2;</text>
+    <text x="360" y="148">else  y -= 4;</text>
+  </g>
+  <rect x="360" y="165" width="130" height="50" rx="6" fill="#EAF1FB" stroke="#244F83"/>
+  <text x="425" y="186" font-size="13" font-family="monospace" fill="#244F83" text-anchor="middle">x != 0</text>
+  <text x="425" y="206" font-size="14" font-weight="bold" fill="#e03131" text-anchor="middle">거짓(0)</text>
+  <rect x="520" y="165" width="130" height="50" rx="6" fill="#F4F6F8" stroke="#9BAABD" stroke-dasharray="5 3"/>
+  <text x="585" y="186" font-size="13" font-family="monospace" fill="#9BAABD" text-anchor="middle">y / x &gt; 2</text>
+  <text x="585" y="206" font-size="13" fill="#9BAABD" text-anchor="middle">계산 안 함</text>
+  <line x1="490" y1="190" x2="518" y2="190" stroke="#9BAABD" stroke-width="1.5"/>
+  <line x1="497" y1="182" x2="511" y2="198" stroke="#e03131" stroke-width="2"/>
+  <line x1="511" y1="182" x2="497" y2="198" stroke="#e03131" stroke-width="2"/>
+  <line x1="425" y1="217" x2="425" y2="250" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#c1)"/>
+  <rect x="360" y="255" width="290" height="44" rx="6" fill="#EAF1FB" stroke="#244F83"/>
+  <text x="372" y="282" font-size="14" fill="#222">else 실행: y = 9 − 4 = <tspan font-weight="bold" fill="#e03131">5</tspan></text>
+  <text x="505" y="322" font-size="13" fill="#5B6B7F" text-anchor="middle">왼쪽이 거짓이라 0 으로 나누는 계산이</text>
+  <text x="505" y="340" font-size="13" fill="#5B6B7F" text-anchor="middle">일어나지 않아 오류 없이 5 가 출력된다</text>
+</svg>

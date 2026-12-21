@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 340" width="680" height="340" font-family="Malgun Gothic, sans-serif">
+  <rect width="680" height="340" fill="#ffffff"/>
+  <defs>
+    <marker id="a1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="10" markerHeight="10" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+  </defs>
+  <text x="340" y="28" font-size="17" font-weight="bold" fill="#244F83" text-anchor="middle">C++ 매개변수 int r 과 int &amp;r 의 차이 (n = 4 를 넘기고 r = r + 6)</text>
+  <!-- left -->
+  <rect x="15" y="45" width="315" height="280" rx="8" fill="#F4F6F8" stroke="#C9D2DC"/>
+  <text x="172" y="70" font-size="15" font-weight="bold" fill="#5B6B7F" text-anchor="middle">값 호출 (Call by Value)</text>
+  <rect x="30" y="82" width="285" height="66" rx="6" fill="#ffffff" stroke="#C9D2DC"/>
+  <text x="42" y="105" font-size="14" font-family="monospace" fill="#222">void incv(int r) { r = r + 6; }</text>
+  <text x="42" y="132" font-size="14" font-family="monospace" fill="#222">int n = 4;  incv(n);</text>
+  <rect x="45" y="175" width="100" height="56" rx="6" fill="#EAF1FB" stroke="#244F83"/>
+  <text x="95" y="168" font-size="14" fill="#244F83" text-anchor="middle" font-family="monospace">n (main)</text>
+  <text x="95" y="210" font-size="20" font-weight="bold" fill="#244F83" text-anchor="middle" font-family="monospace">4</text>
+  <rect x="200" y="175" width="100" height="56" rx="6" fill="#ffffff" stroke="#5B6B7F" stroke-dasharray="5 3"/>
+  <text x="250" y="168" font-size="14" fill="#5B6B7F" text-anchor="middle" font-family="monospace">r (복사본)</text>
+  <text x="250" y="210" font-size="18" fill="#5B6B7F" text-anchor="middle" font-family="monospace">4 → 10</text>
+  <line x1="147" y1="203" x2="196" y2="203" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#a1)"/>
+  <text x="172" y="196" font-size="12" fill="#5B6B7F" text-anchor="middle">복사</text>
+  <text x="172" y="268" font-size="14" fill="#222" text-anchor="middle">함수 안에서 복사본 r 만 10 이 된다</text>
+  <text x="172" y="300" font-size="17" font-weight="bold" fill="#5B6B7F" text-anchor="middle">호출 뒤 n = 4 (그대로)</text>
+  <!-- right -->
+  <rect x="350" y="45" width="315" height="280" rx="8" fill="#ffffff" stroke="#244F83"/>
+  <text x="507" y="70" font-size="15" font-weight="bold" fill="#244F83" text-anchor="middle">참조 호출 (Call by Reference)</text>
+  <rect x="365" y="82" width="285" height="66" rx="6" fill="#EAF1FB" stroke="#244F83"/>
+  <text x="377" y="105" font-size="14" font-family="monospace" fill="#222">void incr(int <tspan fill="#e03131" font-weight="bold">&amp;r</tspan>) { r = r + 6; }</text>
+  <text x="377" y="132" font-size="14" font-family="monospace" fill="#222">int n = 4;  incr(n);</text>
+  <rect x="440" y="175" width="135" height="56" rx="6" fill="#EAF1FB" stroke="#e03131" stroke-width="2"/>
+  <text x="507" y="168" font-size="14" fill="#e03131" text-anchor="middle" font-family="monospace">n = r (같은 칸)</text>
+  <text x="507" y="210" font-size="20" font-weight="bold" fill="#e03131" text-anchor="middle" font-family="monospace">4 → 10</text>
+  <text x="507" y="268" font-size="14" fill="#222" text-anchor="middle">r 은 n 의 별명이라 r 을 바꾸면 n 이 바뀐다</text>
+  <text x="507" y="300" font-size="17" font-weight="bold" fill="#e03131" text-anchor="middle">호출 뒤 n = 10</text>
+</svg>

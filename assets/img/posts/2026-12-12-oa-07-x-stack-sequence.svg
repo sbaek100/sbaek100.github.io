@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" width="680" height="320" font-family="Malgun Gothic, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="20" y="26" font-size="15" font-weight="bold" fill="#244F83">입력 순서 P → Q → R → S 를 스택에 넣고 뺄 때</text>
+<rect x="20" y="40" width="310" height="268" rx="8" fill="#EAF1FB" stroke="#244F83" stroke-width="1.5"/>
+<rect x="350" y="40" width="310" height="268" rx="8" fill="#FDECEC" stroke="#e03131" stroke-width="1.5"/>
+<text x="175" y="66" font-size="15" font-weight="bold" fill="#244F83" text-anchor="middle">가능한 출력: R, Q, S, P</text>
+<text x="505" y="66" font-size="15" font-weight="bold" fill="#e03131" text-anchor="middle">불가능한 출력: R, S, P, Q</text>
+<g font-size="13" font-family="Consolas, monospace" fill="#222">
+<text x="40" y="96">push P, push Q, push R</text>
+<text x="40" y="118">pop  → <tspan fill="#e03131" font-weight="bold">R</tspan></text>
+<text x="40" y="140">pop  → <tspan fill="#e03131" font-weight="bold">Q</tspan></text>
+<text x="40" y="162">push S</text>
+<text x="40" y="184">pop  → <tspan fill="#e03131" font-weight="bold">S</tspan></text>
+<text x="40" y="206">pop  → <tspan fill="#e03131" font-weight="bold">P</tspan></text>
+</g>
+<text x="40" y="240" font-size="13" fill="#244F83">꺼낼 때마다 스택 맨 위(Top)에 있는</text>
+<text x="40" y="260" font-size="13" fill="#244F83">값만 나오므로 순서대로 만들 수 있다.</text>
+<g font-size="13" font-family="Consolas, monospace" fill="#222">
+<text x="370" y="96">push P, push Q, push R</text>
+<text x="370" y="118">pop  → R</text>
+<text x="370" y="140">push S, pop → S</text>
+</g>
+<g stroke="#5B6B7F" stroke-width="2" fill="none"><path d="M380,160 V280 H480 V160"/></g>
+<rect x="388" y="236" width="84" height="38" fill="#ffffff" stroke="#5B6B7F"/>
+<rect x="388" y="196" width="84" height="38" fill="#ffffff" stroke="#e03131" stroke-width="2"/>
+<text x="430" y="261" font-size="16" font-weight="bold" fill="#222" text-anchor="middle">P</text>
+<text x="430" y="221" font-size="16" font-weight="bold" fill="#e03131" text-anchor="middle">Q</text>
+<text x="430" y="190" font-size="12" fill="#5B6B7F" text-anchor="middle">Top</text>
+<g font-size="13" fill="#e03131">
+<text x="492" y="210">다음에 꺼낼 수 있는 것은</text>
+<text x="492" y="230">Top의 <tspan font-weight="bold">Q</tspan>뿐이므로</text>
+<text x="492" y="250"><tspan font-weight="bold">P를 먼저</tspan> 꺼낼 수 없다.</text>
+</g>
+</svg>

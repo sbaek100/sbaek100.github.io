@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 300" width="700" height="300" font-family="Malgun Gothic, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+  </defs>
+  <text x="350" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">바인딩 시간: 로드(적재)까지는 정적, 실행 중은 동적</text>
+
+  <rect x="15" y="44" width="550" height="28" rx="6" fill="#244F83"/>
+  <text x="290" y="63" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">정적 바인딩(실행 이전) — 효율↑ 융통성↓, 컴파일 방식</text>
+  <rect x="572" y="44" width="113" height="28" rx="6" fill="#B77A3E"/>
+  <text x="628" y="63" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="bold">동적(실행 중)</text>
+
+  <line x1="20" y1="98" x2="690" y2="98" stroke="#5B6B7F" stroke-width="2" marker-end="url(#ag)"/>
+  <circle cx="70" cy="98" r="7" fill="#244F83"/>
+  <circle cx="170" cy="98" r="7" fill="#244F83"/>
+  <circle cx="270" cy="98" r="7" fill="#244F83"/>
+  <circle cx="370" cy="98" r="7" fill="#244F83"/>
+  <circle cx="490" cy="98" r="7" fill="#e03131"/>
+  <circle cx="625" cy="98" r="7" fill="#B77A3E"/>
+
+  <text x="70" y="126" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">언어 정의</text>
+  <text x="70" y="148" font-size="12" fill="#5B6B7F" text-anchor="middle">자료 구조,</text>
+  <text x="70" y="166" font-size="12" fill="#5B6B7F" text-anchor="middle">프로그램 구조</text>
+  <text x="70" y="184" font-size="12" fill="#5B6B7F" text-anchor="middle">(+ 는 덧셈)</text>
+
+  <text x="170" y="126" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">언어 구현</text>
+  <text x="170" y="148" font-size="12" fill="#e03131" text-anchor="middle">정수의 자릿수,</text>
+  <text x="170" y="166" font-size="12" fill="#e03131" text-anchor="middle">실수 유효 자릿수</text>
+  <text x="170" y="184" font-size="12" fill="#5B6B7F" text-anchor="middle">(int = 4바이트)</text>
+
+  <text x="270" y="126" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">번역(컴파일)</text>
+  <text x="270" y="148" font-size="12" fill="#5B6B7F" text-anchor="middle">변수의 자료형</text>
+  <text x="270" y="166" font-size="12" fill="#5B6B7F" text-anchor="middle">(count는 int)</text>
+
+  <text x="370" y="126" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">링크</text>
+  <text x="370" y="148" font-size="12" fill="#5B6B7F" text-anchor="middle">라이브러리 함수</text>
+  <text x="370" y="166" font-size="12" fill="#5B6B7F" text-anchor="middle">연결(printf)</text>
+
+  <text x="490" y="126" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">로드(적재)</text>
+  <text x="490" y="148" font-size="12" fill="#5B6B7F" text-anchor="middle">전역·static 변수를</text>
+  <text x="490" y="166" font-size="12" fill="#5B6B7F" text-anchor="middle">메모리 셀에 묶음</text>
+
+  <text x="625" y="126" font-size="13" fill="#1F2D3D" text-anchor="middle" font-weight="bold">실행</text>
+  <text x="625" y="148" font-size="12" fill="#5B6B7F" text-anchor="middle">지역 변수 주소,</text>
+  <text x="625" y="166" font-size="12" fill="#5B6B7F" text-anchor="middle">변수의 값(10)</text>
+
+  <rect x="15" y="204" width="670" height="76" rx="8" fill="#F4F6F8" stroke="#9BAABD"/>
+  <text x="30" y="232" font-size="13" fill="#244F83" font-weight="bold">정적 바인딩 시간: 언어 정의 · 언어 구현 · 번역 · 링크 · 로드(적재) 시간</text>
+  <text x="30" y="262" font-size="13" fill="#B77A3E" font-weight="bold">동적 바인딩 시간: 실행 시간 = 프로그램 호출 · 모듈 기동 · 실행 중 객체 사용 시점</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="470" viewBox="0 0 680 470">
+<rect x="0" y="0" width="680" height="470" fill="#ffffff"/>
+<defs><marker id="ar" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#5B6B7F"/></marker><marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#e03131"/></marker></defs>
+<text xml:space="preserve" x="20" y="30" font-family="Malgun Gothic, sans-serif" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">Java 예외 처리 — throw는 던지고, throws는 넘긴다고 선언하고, try·catch·finally는 받는다</text>
+<rect x="20" y="44" width="640" height="148" rx="6" fill="#F4F6F8" stroke="#C9D2DD" stroke-width="1"/>
+<text xml:space="preserve" x="32" y="66" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#222" text-anchor="start">static int div(int a, int b)</text>
+<text xml:space="preserve" x="32" y="88" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#e03131" text-anchor="start" font-weight="bold">        throws ArithmeticException {</text>
+<text xml:space="preserve" x="32" y="110" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#222" text-anchor="start">    if (b == 0)</text>
+<text xml:space="preserve" x="32" y="132" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#e03131" text-anchor="start" font-weight="bold">        throw new ArithmeticException("zero");</text>
+<text xml:space="preserve" x="32" y="154" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#222" text-anchor="start">    return a / b;</text>
+<text xml:space="preserve" x="32" y="176" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#222" text-anchor="start">}</text>
+<text xml:space="preserve" x="648" y="88" font-family="Malgun Gothic, sans-serif" font-size="11.5" fill="#B77A3E" text-anchor="end" font-weight="bold">← throws: 이 메소드는 예외를 호출한 쪽에 넘김(선언부)</text>
+<text xml:space="preserve" x="648" y="132" font-family="Malgun Gothic, sans-serif" font-size="11.5" fill="#B77A3E" text-anchor="end" font-weight="bold">← throw: 예외 객체를 지금 발생시킴(실행문)</text>
+<text xml:space="preserve" x="20" y="220" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#222" text-anchor="start">호출하는 쪽:  try { div(12, b) }  catch (ArithmeticException e) { … }  finally { … }</text>
+<rect x="30" y="290" width="130" height="54" rx="8" fill="#EAF1FB" stroke="#244F83" stroke-width="1.4"/>
+<text xml:space="preserve" x="95.0" y="314" font-family="Consolas, Menlo, monospace" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">try</text>
+<text xml:space="preserve" x="95.0" y="334" font-family="Malgun Gothic, sans-serif" font-size="11.5" fill="#5B6B7F" text-anchor="middle">div(12, b) 호출</text>
+<rect x="215" y="290" width="130" height="54" rx="8" fill="#FDECEC" stroke="#e03131" stroke-width="1.4"/>
+<text xml:space="preserve" x="280.0" y="314" font-family="Consolas, Menlo, monospace" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold">catch</text>
+<text xml:space="preserve" x="280.0" y="334" font-family="Malgun Gothic, sans-serif" font-size="11.5" fill="#5B6B7F" text-anchor="middle">예외를 받아 처리</text>
+<rect x="400" y="290" width="130" height="54" rx="8" fill="#F8EFE6" stroke="#B77A3E" stroke-width="1.4"/>
+<text xml:space="preserve" x="465.0" y="314" font-family="Consolas, Menlo, monospace" font-size="15" fill="#B77A3E" text-anchor="middle" font-weight="bold">finally</text>
+<text xml:space="preserve" x="465.0" y="334" font-family="Malgun Gothic, sans-serif" font-size="11.5" fill="#5B6B7F" text-anchor="middle">항상 실행</text>
+<rect x="565" y="290" width="95" height="54" rx="8" fill="#F4F6F8" stroke="#5B6B7F" stroke-width="1.4"/>
+<text xml:space="preserve" x="612.5" y="314" font-family="Malgun Gothic, sans-serif" font-size="15" fill="#5B6B7F" text-anchor="middle" font-weight="bold">다음 문장</text>
+<line x1="160" y1="317" x2="212" y2="317" stroke="#e03131" stroke-width="1.8" marker-end="url(#arr)"/>
+<line x1="345" y1="317" x2="397" y2="317" stroke="#e03131" stroke-width="1.8" marker-end="url(#arr)"/>
+<line x1="530" y1="317" x2="562" y2="317" stroke="#5B6B7F" stroke-width="1.6" marker-end="url(#ar)"/>
+<path d="M95,290 C95,260 465,260 465,287" fill="none" stroke="#244F83" stroke-width="1.8" marker-end="url(#ar)"/>
+<text xml:space="preserve" x="280" y="258" font-family="Malgun Gothic, sans-serif" font-size="12" fill="#244F83" text-anchor="middle" font-weight="bold">b = 4: 예외 없음 → catch 건너뜀</text>
+<text xml:space="preserve" x="186" y="370" font-family="Malgun Gothic, sans-serif" font-size="12" fill="#e03131" text-anchor="middle" font-weight="bold">b = 0: 예외 발생</text>
+<rect x="20" y="386" width="640" height="74" rx="8" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text xml:space="preserve" x="36" y="410" font-family="Consolas, Menlo, monospace" font-size="13" fill="#244F83" text-anchor="start" font-weight="bold">b = 4  →  try 3 / finally</text>
+<text xml:space="preserve" x="36" y="432" font-family="Consolas, Menlo, monospace" font-size="13" fill="#e03131" text-anchor="start" font-weight="bold">b = 0  →  catch zero / finally</text>
+<text xml:space="preserve" x="36" y="452" font-family="Malgun Gothic, sans-serif" font-size="12" fill="#222" text-anchor="start">finally는 예외가 나든 안 나든, try나 catch 안에서 return을 만나도 마지막에 실행됩니다.</text>
+</svg>

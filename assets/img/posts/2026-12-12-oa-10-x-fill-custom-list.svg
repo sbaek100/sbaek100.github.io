@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 310" width="680" height="310" font-family="Malgun Gothic, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker></defs>
+<text x="20" y="26" font-size="14" font-weight="bold" fill="#244F83">A1:D1을 선택하고 채우기 핸들을 5행까지 끌기</text>
+<g stroke="#C9D3DF" stroke-width="1">
+<rect x="20" y="40" width="30" height="24" fill="#F4F6F8"/>
+<rect x="50" y="40" width="50" height="24" fill="#F4F6F8"/><rect x="100" y="40" width="50" height="24" fill="#F4F6F8"/><rect x="150" y="40" width="50" height="24" fill="#F4F6F8"/><rect x="200" y="40" width="50" height="24" fill="#F4F6F8"/>
+<rect x="20" y="64" width="30" height="30" fill="#F4F6F8"/>
+<rect x="50" y="64" width="200" height="30" fill="#EAF1FB"/>
+</g>
+<rect x="50" y="64" width="200" height="30" fill="none" stroke="#244F83" stroke-width="2"/>
+<rect x="245" y="89" width="9" height="9" fill="#244F83"/>
+<g font-size="13" fill="#5B6B7F" text-anchor="middle"><text x="75" y="57">A</text><text x="125" y="57">B</text><text x="175" y="57">C</text><text x="225" y="57">D</text><text x="35" y="84">1</text></g>
+<g font-size="15" fill="#222" text-anchor="middle"><text x="75" y="85">다</text><text x="125" y="85">을</text><text x="175" y="85">화</text><text x="225" y="85">축</text></g>
+<text x="135" y="122" font-size="12" fill="#5B6B7F" text-anchor="middle">채우기 핸들(■)을 아래로 드래그</text>
+<path d="M265,170 H335" stroke="#244F83" stroke-width="2.5" marker-end="url(#a)"/>
+<g stroke="#C9D3DF" stroke-width="1">
+<rect x="350" y="40" width="30" height="24" fill="#F4F6F8"/>
+<rect x="380" y="40" width="70" height="24" fill="#F4F6F8"/><rect x="450" y="40" width="70" height="24" fill="#F4F6F8"/><rect x="520" y="40" width="70" height="24" fill="#F4F6F8"/><rect x="590" y="40" width="70" height="24" fill="#F4F6F8"/>
+<rect x="350" y="64" width="30" height="30" fill="#F4F6F8"/><rect x="350" y="94" width="30" height="30" fill="#F4F6F8"/><rect x="350" y="124" width="30" height="30" fill="#F4F6F8"/><rect x="350" y="154" width="30" height="30" fill="#F4F6F8"/><rect x="350" y="184" width="30" height="30" fill="#F4F6F8"/>
+<rect x="380" y="64" width="70" height="150" fill="#FDECEC"/>
+<rect x="450" y="64" width="70" height="150" fill="#ffffff"/><rect x="520" y="64" width="70" height="150" fill="#ffffff"/><rect x="590" y="64" width="70" height="150" fill="#ffffff"/>
+<path d="M380,94 H660 M380,124 H660 M380,154 H660 M380,184 H660"/>
+</g>
+<g font-size="13" fill="#5B6B7F" text-anchor="middle"><text x="415" y="57">A</text><text x="485" y="57">B</text><text x="555" y="57">C</text><text x="625" y="57">D</text>
+<text x="365" y="84">1</text><text x="365" y="114">2</text><text x="365" y="144">3</text><text x="365" y="174">4</text><text x="365" y="204">5</text></g>
+<g font-size="15" text-anchor="middle">
+<g fill="#e03131" font-weight="bold"><text x="415" y="85">다</text><text x="415" y="115">다</text><text x="415" y="145">다</text><text x="415" y="175">다</text><text x="415" y="205">다</text></g>
+<g fill="#222"><text x="485" y="85">을</text><text x="485" y="115">병</text><text x="485" y="145">정</text><text x="485" y="175">무</text><text x="485" y="205">기</text>
+<text x="555" y="85">화</text><text x="555" y="115">수</text><text x="555" y="145">목</text><text x="555" y="175">금</text><text x="555" y="205">토</text>
+<text x="625" y="85">축</text><text x="625" y="115">인</text><text x="625" y="145">묘</text><text x="625" y="175">진</text><text x="625" y="205">사</text></g>
+</g>
+<g font-size="11" text-anchor="middle">
+<text x="415" y="234" fill="#e03131" font-weight="bold">목록에 없음</text><text x="415" y="250" fill="#e03131">→ 복사</text>
+<text x="485" y="234" fill="#244F83">천간 목록</text><text x="485" y="250" fill="#244F83">갑을병정…</text>
+<text x="555" y="234" fill="#244F83">요일 목록</text><text x="555" y="250" fill="#244F83">일월화수…</text>
+<text x="625" y="234" fill="#244F83">지지 목록</text><text x="625" y="250" fill="#244F83">자축인묘…</text>
+</g>
+<text x="20" y="290" font-size="13" fill="#222">사용자 지정 목록([파일] → [옵션] → [고급] → [사용자 지정 목록 편집])에 있는 값만 목록 순서대로 이어진다.</text>
+</svg>

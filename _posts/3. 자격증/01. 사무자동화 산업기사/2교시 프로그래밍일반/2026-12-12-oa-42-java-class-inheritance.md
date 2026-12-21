@@ -24,7 +24,7 @@ mermaid: false
 | 5. 추상 클래스와 인터페이스 | abstract와 interface는 어떻게 다른가 |
 | 6. 코드 실행 추적 | 정적 변수·오버라이딩·참조 전달이 섞인 코드의 결과를 어떻게 구하는가 |
 
-> <b style="color:#e03131">붉은 글씨</b>는 2026년 필기 기출(1·2회 문제지)과 2026년 1~3회 응시 후기에서 확인한 키워드입니다. 시험 직전에는 붉은 글씨부터 외웁니다.
+> <b style="color:#e03131">붉은 글씨</b>는 2026년 필기 기출(1·2회 문제지), 이기적 CBT 기출 20회분, 2026년 1~3회 응시 후기에서 확인한 키워드입니다. 시험 직전에는 붉은 글씨부터 외웁니다.
 {: .prompt-danger }
 
 
@@ -217,7 +217,7 @@ false true
 
 | 표현 | 뜻 | 쓰는 곳 |
 |---|---|---|
-| **this** | **객체 자기 자신**을 가리키는 참조 | 필드와 매개 변수의 이름이 같을 때 `this.x = x;`처럼 필드를 구별 |
+| <code style="color:#e03131">this</code> | <b style="color:#e03131">객체 자기 자신</b>을 가리키는 참조 | 필드와 매개 변수의 이름이 같을 때 `this.x = x;`처럼 필드를 구별 |
 | **this()** | **같은 클래스의 다른 생성자**를 호출 | 생성자 안에서 **첫 줄**에만 쓸 수 있음 |
 
 ```java
@@ -288,7 +288,7 @@ Point(int,int)
 
 ![private(같은 클래스) ⊂ default(같은 패키지) ⊂ protected(+다른 패키지 하위 클래스) ⊂ public(모든 곳)의 범위](/assets/img/posts/2026-12-12-oa-42-access-scope.svg){: width="680" height="330" }
 
-> 넓은 순서로 "**public > protected > default > private**"입니다. Java의 접근 제어자는 이 네 가지뿐이므로 `internal`, `friend`, `global` 같은 단어가 보기에 나오면 Java의 접근 제어자가 아닙니다(`internal`은 C#에서 씁니다).
+> 넓은 순서로 "**public > protected > default > private**"입니다. <b style="color:#e03131">Java의 접근 제어자는 이 네 가지뿐</b>이므로 `internal`, `friend`, `global` 같은 단어가 보기에 나오면 Java의 접근 제어자가 아닙니다(`internal`은 C#에서 씁니다).
 {: .prompt-tip }
 
 ## 3.2 static — 클래스 변수와 클래스 메소드
@@ -403,7 +403,7 @@ class Child extends Parent {
 | 표현 | 뜻 |
 |---|---|
 | **super.필드**, **super.메소드()** | 자식에서 가려진 **부모의 필드·메소드**를 사용 |
-| **super()** | **부모의 생성자**를 호출. 자식 생성자의 **첫 줄**에만 쓸 수 있음 |
+| **super()** | <b style="color:#e03131">부모의 생성자</b>를 호출. 자식 생성자의 **첫 줄**에만 쓸 수 있음 |
 
 **생성자 호출 순서** — 자식 객체를 만들면 **부모 생성자가 먼저** 실행되고 자식 생성자가 나중에 실행됩니다. 자식 생성자에 `super(...)`를 쓰지 않으면 컴파일러가 첫 줄에 **`super()`(부모의 기본 생성자 호출)를 자동으로** 넣습니다.
 
@@ -547,7 +547,7 @@ Phone+App
 
 ![SmartPhone의 info()가 super.info()로 Phone의 "Phone"을 받아 "+App"을 붙여 "Phone+App"을 만드는 과정](/assets/img/posts/2026-12-12-oa-42-super-method.svg){: width="640" height="240" }
 
-**동적 바인딩** — 부모형 참조 변수에 자식 객체를 넣을 수 있습니다(`Parent p = new Child();`). 이때 **메소드는 실제 객체(자식)의 것**이 실행되지만, **필드와 static 메소드는 참조 변수의 형(부모)** 을 따릅니다.
+**동적 바인딩** — 부모형 참조 변수에 자식 객체를 넣을 수 있습니다(`Parent p = new Child();`). 이때 <b style="color:#e03131">메소드는 실제 객체(자식)의 것</b>이 실행되지만, **필드와 static 메소드는 참조 변수의 형(부모)** 을 따릅니다.
 
 ```java
 class P {
@@ -674,7 +674,7 @@ area=7
 
 ![추상 클래스 Shape의 추상 메소드 area()를 Rect와 Tri가 구현해 print()가 area=12, area=7을 출력하는 구조](/assets/img/posts/2026-12-12-oa-42-abstract-shape.svg){: width="660" height="350" }
 
-**인터페이스(Interface)** 는 구현할 메소드의 **목록(약속)** 만 정해 둔 것입니다. 클래스는 **`implements`** 로 인터페이스를 구현하며, **여러 인터페이스를 동시에** 구현할 수 있어 Java의 단일 상속 제약을 보완합니다.
+**인터페이스(Interface)** 는 구현할 메소드의 **목록(약속)** 만 정해 둔 것입니다. 클래스는 <code style="color:#e03131">implements</code> 로 <b style="color:#e03131">인터페이스를 구현</b>하며, **여러 인터페이스를 동시에** 구현할 수 있어 Java의 단일 상속 제약을 보완합니다.
 
 ```java
 interface Flyable {
@@ -716,6 +716,77 @@ Duck swims
 
 > 인터페이스의 메소드는 자동으로 `public`이므로, 구현하는 클래스에서도 반드시 **public**을 붙여야 합니다(접근 범위를 좁힐 수 없다는 오버라이딩 규칙). 위 예에서 `public void fly()`의 public을 빼면 컴파일 오류입니다.
 {: .prompt-tip }
+
+
+**[기출 보충] 예외 처리 — try · catch · finally · throw · throws**
+
+**예외(Exception)** 는 0으로 나누기, 배열 범위 초과처럼 프로그램이 실행되는 도중에 생기는 오류입니다. 예외를 처리하지 않으면 프로그램이 그 자리에서 멈추므로, Java는 다음 다섯 예약어로 예외를 발생시키고 받아 처리합니다.
+
+| 예약어 | 하는 일 | 쓰는 자리 |
+|---|---|---|
+| <code style="color:#e03131">try</code> | <b style="color:#e03131">예외가 생길 수 있는 코드</b>를 감쌈 | 블록 |
+| <code style="color:#e03131">catch</code> | try에서 생긴 <b style="color:#e03131">예외를 받아 처리</b> | try 바로 뒤 블록(여러 개 가능) |
+| <code style="color:#e03131">finally</code> | 예외가 생기든 안 생기든 <b style="color:#e03131">항상 마지막에 실행</b>(파일 닫기 같은 정리 작업) | catch 뒤 블록(생략 가능) |
+| <code style="color:#e03131">throw</code> | 예외 객체를 <b style="color:#e03131">직접 발생시킴</b> | 메소드 본문 안의 실행문 |
+| <code style="color:#e03131">throws</code> | 그 메소드에서 처리하지 않고 <b style="color:#e03131">호출한 쪽에 넘긴다고 선언</b> | 메소드 선언부 끝 |
+
+```java
+public class Main {
+    static int div(int a, int b) throws ArithmeticException {
+        if (b == 0) throw new ArithmeticException("zero");
+        return a / b;
+    }
+
+    public static void main(String[] args) {
+        int[] bs = {4, 0};
+        for (int b : bs) {
+            try {
+                System.out.println("try " + div(12, b));
+            } catch (ArithmeticException e) {
+                System.out.println("catch " + e.getMessage());
+            } finally {
+                System.out.println("finally");
+            }
+        }
+    }
+}
+```
+
+```text
+try 3
+finally
+catch zero
+finally
+```
+
+b = 4일 때는 예외가 없어 catch를 건너뛰고 finally로 갑니다. b = 0일 때는 div 안의 `throw`가 예외를 던지므로 `"try " + …` 출력은 실행되지 않고 catch가 예외를 받으며, 이어서 finally가 실행됩니다.
+
+![div(12, b)를 try로 감싸 b = 4이면 try에서 finally로, b = 0이면 throw로 던진 예외를 catch가 받은 뒤 finally로 가는 흐름과 throw·throws의 위치](/assets/img/posts/2026-12-12-oa-42-x-java-exception.svg){: width="680" height="470" }
+
+**[기출 보충] 람다식** — <b style="color:#e03131">람다식(Lambda Expression)</b>은 추상 메소드가 하나뿐인 인터페이스(함수형 인터페이스)를 `(매개변수) -> 식` 모양으로 짧게 구현하는 문법입니다(Java 8부터). 이름 없는 메소드를 값처럼 변수에 담거나 다른 메소드에 넘길 수 있습니다.
+
+```java
+interface Calc {
+    int apply(int x);
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Calc f = x -> x * 3;
+        Calc g = (x) -> { int y = x + 2; return y * y; };
+        System.out.println(f.apply(5) + " " + g.apply(1));
+    }
+}
+```
+
+```text
+15 9
+```
+
+![Calc f = x -> x * 3에서 x는 매개변수, ->는 화살표, x * 3은 반환할 식이며 f.apply(5)가 15, 여러 줄 본문 g.apply(1)이 9가 되는 람다식 구조](/assets/img/posts/2026-12-12-oa-42-x-java-lambda.svg){: width="680" height="300" }
+
+> **[기출 보충]** <code style="color:#e03131">throw</code>(s 없음)는 **지금 예외를 발생시키는 실행문**이고, <code style="color:#e03131">throws</code>는 **메소드 선언부에 붙여 처리 책임을 호출자에게 넘기는 선언**입니다. `final`(상수·상속 금지)은 예외 처리와 관계없는 예약어이고, `except`는 Python의 예외 처리 예약어(46번)입니다. 람다 본문에서 던진 예외도 그 람다를 호출한 쪽의 try·catch가 받습니다.
+{: .prompt-info }
 
 
 # 6. 코드 실행 추적
@@ -884,7 +955,28 @@ main()이 static이므로, 객체를 만들지 않고 바로 부르려면 `make(
 ![make()가 돌려준 배열 {0, 2, 4, 6, 8}에서 i = 1, 3일 때 r[1] = 2, r[3] = 6을 출력하고 i = 5에서 끝나는 모습](/assets/img/posts/2026-12-12-oa-42-make-array.svg){: width="640" height="266" }
 
 
-# 7. 확인 문제
+# 7. 기출 유형 분석
+
+기출 20회분(1,200문항) 가운데 이 강의 범위에서 **24문항**이 나왔습니다. 가장 많이 나온 것은 **super 키워드(7문항)** 이고, 그다음이 **예외 처리 예약어(6문항)** 입니다.
+
+| 출제 주제 | 문항 수 | 주로 묻는 방식 | 핵심 포인트 |
+|---|---|---|---|
+| <b style="color:#e03131">super 키워드</b> | 7 | 정의 | 하위 클래스에서 **상위 클래스의 멤버·생성자를 참조**하는 키워드는 **super** |
+| <b style="color:#e03131">예외 처리 예약어(try·catch·finally·throw·throws)</b> | 6 | 정의 | 예외가 생길 코드는 **try**, 처리는 **catch**, 항상 실행은 **finally**, 발생은 **throw**, 호출자에게 넘김은 **throws** |
+| <b style="color:#e03131">오버라이딩과 업캐스팅 실행 결과</b> | 4 | 코드·정의 | `Parent p = new Child()`에서 메소드는 **실제 객체(자식)의 것**이 실행됨, 재정의는 **오버라이딩** |
+| <b style="color:#e03131">extends·implements·this 키워드</b> | 3 | 정의 | 상속은 **extends**, 인터페이스 구현은 **implements**, 자기 자신 참조는 **this** |
+| 접근 제어자 종류 | 2 | 구분 | public·protected·default·private 네 가지뿐, **internal은 C#** |
+| 람다식과 try-catch | 1 | 코드 | 람다 본문에서 던진 예외를 호출한 메소드의 **catch가 받아** 그 값을 반환 |
+| static 메소드 호출 계산 | 1 | 코드 | static 메소드는 객체 없이 **클래스이름.메소드()** 로 호출 |
+
+> **기출에서 자주 걸리는 함정**
+> - super와 this가 같은 보기에 나옵니다. **부모 쪽은 super, 자기 자신은 this**이고, Python의 self나 current는 Java 예약어가 아닙니다.
+> - throw와 throws를 바꿔 냅니다. 실행문으로 **던지는 것은 throw**, 선언부에서 **넘긴다고 알리는 것은 throws**입니다.
+> - "반드시 실행되는 블록"에 final을 섞어 냅니다. 답은 **finally**이고 final은 상수·상속 금지 예약어입니다.
+> - 업캐스팅 코드에서 변수의 형(부모)을 보고 부모 메소드를 고르면 틀립니다. 오버라이딩된 메소드는 **동적 바인딩으로 자식 것**이 실행됩니다.
+{: .prompt-warning }
+
+# 8. 확인 문제
 
 > **1.** Java에서 클래스를 상속할 때 사용하는 예약어는? (단답형)
 {: .prompt-tip }
@@ -1121,3 +1213,76 @@ main()이 static이므로, 객체를 만들지 않고 바로 부르려면 `make(
 {: .prompt-tip }
 
 **정답과 해설:** **②** equals는 대소문자를 구분하므로 "Data"와 "data"는 false, equalsIgnoreCase는 대소문자를 무시하므로 true이다. compareTo는 두 문자열이 같으면 0을 반환한다(1.4절).
+
+**▶ 기출 20회분 변형 문제**
+
+> **16.** Java에서 try 블록의 예외 발생 여부와 상관없이 맨 마지막에 실행되어, 파일 닫기 같은 정리 작업을 맡기기에 알맞은 블록은?  
+>    ① catch  
+>    ② throw  
+>    ③ finally  
+>    ④ throws
+{: .prompt-tip }
+
+**정답과 해설:** **③** finally 블록은 예외가 나든 안 나든 마지막에 실행된다. catch는 예외가 났을 때만 실행되고, throw는 예외를 발생시키는 실행문, throws는 예외를 넘긴다는 선언이다(5절 기출 보충).
+
+> **17.** Java 메소드 선언부의 매개변수 목록 뒤에 붙여, 그 메소드 안에서 생길 수 있는 예외를 직접 처리하지 않고 호출한 쪽으로 넘긴다는 뜻을 나타내는 예약어는?  
+>    ① throw  
+>    ② throws  
+>    ③ try  
+>    ④ final
+{: .prompt-tip }
+
+**정답과 해설:** **②** `int read() throws IOException`처럼 선언부에 쓰는 것은 throws이다. throw는 메소드 본문 안에서 예외 객체를 실제로 던지는 실행문이다(5절 기출 보충).
+
+> **18.** 다음 Java 프로그램의 실행 결과는?
+>
+> ```java
+> interface G { int get(int x) throws Exception; }
+> public class Main {
+>     static int call(G g, int v) {
+>         try { return g.get(v) * 2; }
+>         catch (Exception e) { return -1; }
+>         finally { System.out.print("F"); }
+>     }
+>     public static void main(String[] args) {
+>         G g = x -> { if (x > 5) throw new Exception(); return x + 1; };
+>         System.out.print(call(g, 3));
+>         System.out.print(call(g, 9));
+>     }
+> }
+> ```
+>
+>    ① 8-1  
+>    ② 8F-1F  
+>    ③ F8F-1  
+>    ④ F8-1
+{: .prompt-tip }
+
+**정답과 해설:** **③** call(g, 3)은 예외 없이 (3 + 1) × 2 = 8을 반환하려 하지만 반환 직전에 finally가 F를 먼저 출력하고, main이 8을 출력한다. call(g, 9)는 람다가 예외를 던져 catch가 -1을 반환하고, 역시 finally의 F가 먼저 찍힌 뒤 -1이 출력된다. 그래서 F8F-1이다(5절 기출 보충).
+
+> **19.** 다음 Java 프로그램의 실행 결과는?
+>
+> ```java
+> class A {
+>     int f() { return 2; }
+>     int g() { return f() + 1; }
+> }
+> class B extends A {
+>     int f() { return 5; }
+>     int g() { return super.g() * 2; }
+> }
+> public class Main {
+>     public static void main(String[] args) {
+>         A a = new B();
+>         System.out.print(a.g());
+>     }
+> }
+> ```
+>
+>    ① 4  
+>    ② 6  
+>    ③ 10  
+>    ④ 12
+{: .prompt-tip }
+
+**정답과 해설:** **④** a는 B 객체이므로 B의 g()가 실행되고, super.g()로 A의 g()를 부른다. A의 g() 안의 f()는 동적 바인딩으로 B가 재정의한 f()가 실행되어 5 + 1 = 6이고, B의 g()가 6 × 2 = 12를 반환한다(4.1절, 4.2절).

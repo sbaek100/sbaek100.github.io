@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" width="680" height="380" font-family="Malgun Gothic, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+    <marker id="tri" viewBox="0 0 12 12" refX="11" refY="6" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M1,1 L11,6 L1,11 z" fill="#ffffff" stroke="#244F83" stroke-width="1.4"/></marker>
+  </defs>
+  <text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">유스케이스 다이어그램의 관계 4가지 (예: 도서관 시스템)</text>
+
+  <!-- panel 1: association -->
+  <rect x="20" y="45" width="315" height="145" rx="8" fill="#F4F6F8" stroke="#9BAABD"/>
+  <text x="32" y="66" font-size="14" fill="#244F83" font-weight="bold">① 연관(Association) — 실선</text>
+  <circle cx="72" cy="98" r="9" fill="#ffffff" stroke="#1F2D3D" stroke-width="1.6"/>
+  <line x1="72" y1="107" x2="72" y2="132" stroke="#1F2D3D" stroke-width="1.6"/>
+  <line x1="56" y1="115" x2="88" y2="115" stroke="#1F2D3D" stroke-width="1.6"/>
+  <line x1="72" y1="132" x2="60" y2="150" stroke="#1F2D3D" stroke-width="1.6"/>
+  <line x1="72" y1="132" x2="84" y2="150" stroke="#1F2D3D" stroke-width="1.6"/>
+  <text x="72" y="168" font-size="12" fill="#1F2D3D" text-anchor="middle">회원(액터)</text>
+  <ellipse cx="240" cy="122" rx="62" ry="22" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+  <text x="240" y="127" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">도서 대출</text>
+  <line x1="94" y1="120" x2="178" y2="122" stroke="#244F83" stroke-width="1.8"/>
+  <text x="232" y="174" font-size="12" fill="#5B6B7F" text-anchor="middle">액터와 유스케이스가 상호작용함</text>
+
+  <!-- panel 2: include -->
+  <rect x="345" y="45" width="315" height="145" rx="8" fill="#F4F6F8" stroke="#9BAABD"/>
+  <text x="357" y="66" font-size="14" fill="#244F83" font-weight="bold">② 포함(Include) — 점선 «include»</text>
+  <ellipse cx="425" cy="112" rx="58" ry="22" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+  <text x="425" y="117" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">도서 대출</text>
+  <ellipse cx="585" cy="112" rx="58" ry="22" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.6"/>
+  <text x="585" y="117" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">회원 확인</text>
+  <line x1="483" y1="112" x2="525" y2="112" stroke="#244F83" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#ab)"/>
+  <text x="504" y="96" font-size="11" fill="#244F83" text-anchor="middle" font-weight="bold">«include»</text>
+  <text x="502" y="160" font-size="12" fill="#5B6B7F" text-anchor="middle">대출하려면 회원 확인이 항상 먼저 필요</text>
+  <text x="502" y="178" font-size="12" fill="#5B6B7F" text-anchor="middle">(실행을 전제로 함, 기본 → 포함 대상)</text>
+
+  <!-- panel 3: extend -->
+  <rect x="20" y="200" width="315" height="145" rx="8" fill="#F4F6F8" stroke="#9BAABD"/>
+  <text x="32" y="221" font-size="14" fill="#B77A3E" font-weight="bold">③ 확장(Extend) — 점선 «extend»</text>
+  <ellipse cx="100" cy="267" rx="58" ry="22" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+  <text x="100" y="272" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">도서 반납</text>
+  <ellipse cx="260" cy="267" rx="62" ry="22" fill="#FCE8D8" stroke="#B77A3E" stroke-width="1.6"/>
+  <text x="260" y="272" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">연체료 납부</text>
+  <line x1="198" y1="267" x2="160" y2="267" stroke="#B77A3E" stroke-width="1.6" stroke-dasharray="6 4" marker-end="url(#ao)"/>
+  <text x="179" y="251" font-size="11" fill="#B77A3E" text-anchor="middle" font-weight="bold">«extend»</text>
+  <text x="177" y="315" font-size="12" fill="#5B6B7F" text-anchor="middle">연체했을 때만(조건에 따라) 덧붙음</text>
+  <text x="177" y="333" font-size="12" fill="#5B6B7F" text-anchor="middle">(확장 기능 → 확장 대상)</text>
+
+  <!-- panel 4: generalization -->
+  <rect x="345" y="200" width="315" height="145" rx="8" fill="#F4F6F8" stroke="#9BAABD"/>
+  <text x="357" y="221" font-size="14" fill="#244F83" font-weight="bold">④ 일반화(Generalization) — 빈 삼각형</text>
+  <ellipse cx="490" cy="250" rx="52" ry="18" fill="#EAF1FB" stroke="#244F83" stroke-width="1.6"/>
+  <text x="490" y="255" font-size="14" fill="#1F2D3D" text-anchor="middle" font-weight="bold">연체료 결제</text>
+  <ellipse cx="425" cy="318" rx="58" ry="18" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.6"/>
+  <text x="425" y="323" font-size="13" fill="#1F2D3D" text-anchor="middle">카드 결제</text>
+  <ellipse cx="582" cy="318" rx="58" ry="18" fill="#ffffff" stroke="#5B6B7F" stroke-width="1.6"/>
+  <text x="582" y="323" font-size="13" fill="#1F2D3D" text-anchor="middle">계좌 이체</text>
+  <line x1="440" y1="300" x2="475" y2="268" stroke="#244F83" stroke-width="1.6" marker-end="url(#tri)"/>
+  <line x1="566" y1="300" x2="507" y2="268" stroke="#244F83" stroke-width="1.6" marker-end="url(#tri)"/>
+  <text x="650" y="246" font-size="11" fill="#5B6B7F" text-anchor="end">상위 개념</text>
+  <text x="650" y="262" font-size="11" fill="#5B6B7F" text-anchor="end">(묶음)</text>
+
+  <text x="340" y="368" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">관계는 연관·포함·확장·일반화 네 가지 — "구체화"·"집합"은 유스케이스 관계가 아님</text>
+</svg>

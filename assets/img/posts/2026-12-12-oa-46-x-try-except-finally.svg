@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="420" viewBox="0 0 680 420">
+<rect x="0" y="0" width="680" height="420" fill="#ffffff"/>
+<defs><marker id="ar" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#5B6B7F"/></marker><marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#e03131"/></marker></defs>
+<text xml:space="preserve" x="20" y="30" font-family="Malgun Gothic, sans-serif" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold">try · except · finally — 예외가 없을 때와 있을 때 실행되는 줄</text>
+<rect x="20" y="48" width="300" height="286" rx="6" fill="#F4F6F8" stroke="#C9D2DD" stroke-width="1"/>
+<text xml:space="preserve" x="34" y="76" font-family="Consolas, Menlo, monospace" font-size="14" fill="#222" text-anchor="start">def conv(s):</text>
+<text xml:space="preserve" x="34" y="106" font-family="Consolas, Menlo, monospace" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">    try:</text>
+<text xml:space="preserve" x="34" y="136" font-family="Consolas, Menlo, monospace" font-size="14" fill="#222" text-anchor="start">        n = int(s)</text>
+<text xml:space="preserve" x="34" y="166" font-family="Consolas, Menlo, monospace" font-size="14" fill="#222" text-anchor="start">        r = n // 4</text>
+<text xml:space="preserve" x="34" y="196" font-family="Consolas, Menlo, monospace" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">    except ValueError:</text>
+<text xml:space="preserve" x="34" y="226" font-family="Consolas, Menlo, monospace" font-size="14" fill="#222" text-anchor="start">        r = -1</text>
+<text xml:space="preserve" x="34" y="256" font-family="Consolas, Menlo, monospace" font-size="14" fill="#244F83" text-anchor="start" font-weight="bold">    finally:</text>
+<text xml:space="preserve" x="34" y="286" font-family="Consolas, Menlo, monospace" font-size="14" fill="#222" text-anchor="start">        r += 10</text>
+<text xml:space="preserve" x="34" y="316" font-family="Consolas, Menlo, monospace" font-size="14" fill="#222" text-anchor="start">    return r</text>
+<text xml:space="preserve" x="430" y="52" font-family="Consolas, Menlo, monospace" font-size="13.5" fill="#244F83" text-anchor="middle" font-weight="bold">conv('18')</text>
+<text xml:space="preserve" x="590" y="52" font-family="Consolas, Menlo, monospace" font-size="13.5" fill="#e03131" text-anchor="middle" font-weight="bold">conv('1a')</text>
+<rect x="380" y="90" width="100" height="22" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text xml:space="preserve" x="430" y="106" font-family="Malgun Gothic, sans-serif" font-size="12.5" fill="#244F83" text-anchor="middle">실행</text>
+<rect x="540" y="90" width="100" height="22" rx="4" fill="#FDECEC" stroke="#e03131" stroke-width="1.2"/>
+<text xml:space="preserve" x="590" y="106" font-family="Malgun Gothic, sans-serif" font-size="12.5" fill="#e03131" text-anchor="middle">실행</text>
+<rect x="380" y="120" width="100" height="22" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text xml:space="preserve" x="430" y="136" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#244F83" text-anchor="middle" font-weight="bold">n = 18</text>
+<rect x="540" y="120" width="100" height="22" rx="4" fill="#FDECEC" stroke="#e03131" stroke-width="1.2"/>
+<text xml:space="preserve" x="590" y="136" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#e03131" text-anchor="middle" font-weight="bold">ValueError!</text>
+<rect x="380" y="150" width="100" height="22" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text xml:space="preserve" x="430" y="166" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#244F83" text-anchor="middle" font-weight="bold">r = 4</text>
+<rect x="540" y="150" width="100" height="22" rx="4" fill="#fff" stroke="#D5DBE3" stroke-width="1" stroke-dasharray="3,3"/>
+<text xml:space="preserve" x="590" y="166" font-family="Malgun Gothic, sans-serif" font-size="12" fill="#9AA5B1" text-anchor="middle">건너뜀</text>
+<rect x="380" y="180" width="100" height="22" rx="4" fill="#fff" stroke="#D5DBE3" stroke-width="1" stroke-dasharray="3,3"/>
+<text xml:space="preserve" x="430" y="196" font-family="Malgun Gothic, sans-serif" font-size="12" fill="#9AA5B1" text-anchor="middle">건너뜀</text>
+<rect x="540" y="180" width="100" height="22" rx="4" fill="#FDECEC" stroke="#e03131" stroke-width="1.2"/>
+<text xml:space="preserve" x="590" y="196" font-family="Malgun Gothic, sans-serif" font-size="12.5" fill="#e03131" text-anchor="middle" font-weight="bold">잡음</text>
+<rect x="380" y="210" width="100" height="22" rx="4" fill="#fff" stroke="#D5DBE3" stroke-width="1" stroke-dasharray="3,3"/>
+<text xml:space="preserve" x="430" y="226" font-family="Malgun Gothic, sans-serif" font-size="12" fill="#9AA5B1" text-anchor="middle">건너뜀</text>
+<rect x="540" y="210" width="100" height="22" rx="4" fill="#FDECEC" stroke="#e03131" stroke-width="1.2"/>
+<text xml:space="preserve" x="590" y="226" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#e03131" text-anchor="middle" font-weight="bold">r = -1</text>
+<rect x="380" y="240" width="100" height="22" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text xml:space="preserve" x="430" y="256" font-family="Malgun Gothic, sans-serif" font-size="12.5" fill="#244F83" text-anchor="middle">실행</text>
+<rect x="540" y="240" width="100" height="22" rx="4" fill="#FDECEC" stroke="#e03131" stroke-width="1.2"/>
+<text xml:space="preserve" x="590" y="256" font-family="Malgun Gothic, sans-serif" font-size="12.5" fill="#e03131" text-anchor="middle">실행</text>
+<rect x="380" y="270" width="100" height="22" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text xml:space="preserve" x="430" y="286" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#244F83" text-anchor="middle" font-weight="bold">r = 14</text>
+<rect x="540" y="270" width="100" height="22" rx="4" fill="#FDECEC" stroke="#e03131" stroke-width="1.2"/>
+<text xml:space="preserve" x="590" y="286" font-family="Consolas, Menlo, monospace" font-size="12.5" fill="#e03131" text-anchor="middle" font-weight="bold">r = 9</text>
+<rect x="380" y="300" width="100" height="22" rx="4" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text xml:space="preserve" x="430" y="316" font-family="Malgun Gothic, sans-serif" font-size="12.5" fill="#244F83" text-anchor="middle" font-weight="bold">14 반환</text>
+<rect x="540" y="300" width="100" height="22" rx="4" fill="#FDECEC" stroke="#e03131" stroke-width="1.2"/>
+<text xml:space="preserve" x="590" y="316" font-family="Malgun Gothic, sans-serif" font-size="12.5" fill="#e03131" text-anchor="middle" font-weight="bold">9 반환</text>
+<rect x="20" y="346" width="640" height="56" rx="8" fill="#EAF1FB" stroke="#244F83" stroke-width="1.2"/>
+<text xml:space="preserve" x="36" y="370" font-family="Consolas, Menlo, monospace" font-size="14" fill="#e03131" text-anchor="start" font-weight="bold">print(conv('18'), conv('1a'))  →  14 9</text>
+<text xml:space="preserve" x="36" y="392" font-family="Malgun Gothic, sans-serif" font-size="12.5" fill="#222" text-anchor="start">예외가 난 줄의 아래(r = n // 4)는 건너뛰고 except로 갑니다. finally는 두 경우 모두 실행됩니다.</text>
+</svg>

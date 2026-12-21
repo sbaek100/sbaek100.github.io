@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 320" width="680" height="320" font-family="Malgun Gothic, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+  <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker></defs>
+  <text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">끝에서 출발한 포인터: *(p - 3)은 읽기만, p -= 2는 이동</text>
+  <text x="20" y="80" font-size="14" fill="#244F83" font-weight="bold">① r = *p + *(p - 3)</text>
+  <rect x="150" y="110" width="80" height="40" fill="#FCE8D8" stroke="#e03131" stroke-width="2.5"/>
+  <text x="190" y="136" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">5</text>
+  <text x="190" y="168" font-size="12.5" fill="#5B6B7F" text-anchor="middle" font-family="Consolas, monospace">a[0]</text>
+  <rect x="240" y="110" width="80" height="40" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text x="280" y="136" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">8</text>
+  <text x="280" y="168" font-size="12.5" fill="#5B6B7F" text-anchor="middle" font-family="Consolas, monospace">a[1]</text>
+  <rect x="330" y="110" width="80" height="40" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text x="370" y="136" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">11</text>
+  <text x="370" y="168" font-size="12.5" fill="#5B6B7F" text-anchor="middle" font-family="Consolas, monospace">a[2]</text>
+  <rect x="420" y="110" width="80" height="40" fill="#FCE8D8" stroke="#e03131" stroke-width="2.5"/>
+  <text x="460" y="136" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">14</text>
+  <text x="460" y="168" font-size="12.5" fill="#5B6B7F" text-anchor="middle" font-family="Consolas, monospace">a[3]</text>
+  <rect x="20" y="110" width="70" height="40" rx="4" fill="#F4F6F8" stroke="#244F83" stroke-width="1.5"/>
+  <text x="55" y="136" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">p</text>
+  <path d="M90,130 C110,85 420,85 460,107" fill="none" stroke="#B77A3E" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="530" y="126" font-size="13" fill="#1F2D3D">14 + 5</text>
+  <text x="530" y="148" font-size="13.5" fill="#e03131" font-weight="bold">r = 19</text>
+  <text x="20" y="210" font-size="14" fill="#244F83" font-weight="bold">② p -= 2;  r += *p</text>
+  <rect x="150" y="240" width="80" height="40" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text x="190" y="266" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">5</text>
+  <text x="190" y="298" font-size="12.5" fill="#5B6B7F" text-anchor="middle" font-family="Consolas, monospace">a[0]</text>
+  <rect x="240" y="240" width="80" height="40" fill="#FCE8D8" stroke="#e03131" stroke-width="2.5"/>
+  <text x="280" y="266" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">8</text>
+  <text x="280" y="298" font-size="12.5" fill="#5B6B7F" text-anchor="middle" font-family="Consolas, monospace">a[1]</text>
+  <rect x="330" y="240" width="80" height="40" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text x="370" y="266" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">11</text>
+  <text x="370" y="298" font-size="12.5" fill="#5B6B7F" text-anchor="middle" font-family="Consolas, monospace">a[2]</text>
+  <rect x="420" y="240" width="80" height="40" fill="#EAF1FB" stroke="#5B6B7F" stroke-width="1.5"/>
+  <text x="460" y="266" font-size="16" fill="#1F2D3D" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">14</text>
+  <text x="460" y="298" font-size="12.5" fill="#5B6B7F" text-anchor="middle" font-family="Consolas, monospace">a[3]</text>
+  <rect x="20" y="240" width="70" height="40" rx="4" fill="#F4F6F8" stroke="#244F83" stroke-width="1.5"/>
+  <text x="55" y="266" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold" font-family="Consolas, monospace">p</text>
+  <path d="M90,260 C110,215 240,215 280,237" fill="none" stroke="#B77A3E" stroke-width="2" marker-end="url(#ah)"/>
+  <text x="530" y="256" font-size="13" fill="#1F2D3D">19 + 8</text>
+  <text x="530" y="278" font-size="13.5" fill="#e03131" font-weight="bold">r = 27</text>
+</svg>

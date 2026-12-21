@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 350" width="680" height="350" font-family="Malgun Gothic, sans-serif">
+  <rect width="680" height="350" fill="#ffffff"/>
+  <text x="340" y="28" font-size="17" font-weight="bold" fill="#244F83" text-anchor="middle">후위 x++ 와 전위 ++x 가 섞인 코드의 실행 추적</text>
+  <!-- header -->
+  <rect x="15" y="45" width="650" height="34" fill="#244F83"/>
+  <g font-size="14" font-weight="bold" fill="#ffffff" text-anchor="middle">
+    <text x="105" y="67">문장</text><text x="330" y="67">이 문장에서 일어나는 일</text>
+    <text x="520" y="67">x</text><text x="560" y="67">a</text><text x="600" y="67">b</text><text x="640" y="67">c</text>
+  </g>
+  <g font-size="14">
+    <rect x="15" y="79" width="650" height="46" fill="#F4F6F8"/>
+    <text x="25" y="107" font-family="monospace" fill="#222">int x = 4;</text>
+    <text x="210" y="107" fill="#5B6B7F">x 에 4 저장</text>
+    <rect x="15" y="125" width="650" height="56" fill="#ffffff"/>
+    <text x="25" y="158" font-family="monospace" fill="#222">int a = x++;</text>
+    <text x="210" y="148" fill="#222">후위: 지금 값 <tspan fill="#e03131" font-weight="bold">4</tspan> 를 a 에 먼저 넣고</text>
+    <text x="210" y="170" fill="#222">그다음 x 를 5 로 증가</text>
+    <rect x="15" y="181" width="650" height="56" fill="#F4F6F8"/>
+    <text x="25" y="214" font-family="monospace" fill="#222">int b = ++x;</text>
+    <text x="210" y="204" fill="#222">전위: x 를 먼저 <tspan fill="#e03131" font-weight="bold">6</tspan> 으로 증가시킨 뒤</text>
+    <text x="210" y="226" fill="#222">그 값 6 을 b 에 넣음</text>
+    <rect x="15" y="237" width="650" height="46" fill="#ffffff"/>
+    <text x="25" y="265" font-family="monospace" fill="#222">int c = a*b - x;</text>
+    <text x="210" y="265" fill="#222">4 × 6 − 6 = <tspan fill="#e03131" font-weight="bold">18</tspan></text>
+    <rect x="15" y="283" width="650" height="46" fill="#EAF1FB"/>
+    <text x="25" y="311" font-family="monospace" fill="#222">printf("%d", c);</text>
+    <text x="210" y="311" font-weight="bold" fill="#e03131">출력 18</text>
+  </g>
+  <g font-size="16" font-family="monospace" text-anchor="middle">
+    <text x="520" y="107" fill="#222">4</text>
+    <text x="520" y="158" fill="#e03131" font-weight="bold">5</text><text x="560" y="158" fill="#e03131" font-weight="bold">4</text>
+    <text x="520" y="214" fill="#e03131" font-weight="bold">6</text><text x="560" y="214" fill="#5B6B7F">4</text><text x="600" y="214" fill="#e03131" font-weight="bold">6</text>
+    <text x="520" y="265" fill="#5B6B7F">6</text><text x="560" y="265" fill="#5B6B7F">4</text><text x="600" y="265" fill="#5B6B7F">6</text><text x="640" y="265" fill="#e03131" font-weight="bold">18</text>
+    <text x="520" y="311" fill="#5B6B7F">6</text><text x="560" y="311" fill="#5B6B7F">4</text><text x="600" y="311" fill="#5B6B7F">6</text><text x="640" y="311" fill="#222">18</text>
+  </g>
+  <g stroke="#C9D2DC" stroke-width="1">
+    <line x1="195" y1="45" x2="195" y2="329"/><line x1="500" y1="45" x2="500" y2="329"/>
+    <rect x="15" y="45" width="650" height="284" fill="none" stroke="#5B6B7F"/>
+  </g>
+  <text x="340" y="344" font-size="12" fill="#5B6B7F" text-anchor="middle">붉은 숫자 = 그 문장에서 새로 정해진 값</text>
+</svg>

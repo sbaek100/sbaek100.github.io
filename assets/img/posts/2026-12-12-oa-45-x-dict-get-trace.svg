@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="404" viewBox="0 0 680 404">
+<rect x="0" y="0" width="680" height="404" fill="#ffffff"/>
+<defs><marker id="ar" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#5B6B7F"/></marker><marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#e03131"/></marker></defs>
+<text xml:space="preserve" x="20" y="30" font-family="Malgun Gothic, sans-serif" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold">실행 추적 — get(키, 기본값)으로 개수 세기</text>
+<rect x="20" y="42" width="640" height="96" rx="6" fill="#F4F6F8" stroke="#C9D2DD" stroke-width="1"/>
+<text xml:space="preserve" x="34" y="64" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">d = {'x': 1}</text>
+<text xml:space="preserve" x="34" y="83" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">for k in ['y', 'x', 'y', 'y']:</text>
+<text xml:space="preserve" x="34" y="102" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">    d[k] = d.get(k, 0) + 1</text>
+<text xml:space="preserve" x="34" y="121" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">print(d['x'] * d['y'])</text>
+<rect x="20" y="150" width="640" height="32" rx="0" fill="#244F83" stroke="#244F83" stroke-width="1"/>
+<text xml:space="preserve" x="58.0" y="171" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">단계</text>
+<text xml:space="preserve" x="196.0" y="171" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">실행 코드</text>
+<text xml:space="preserve" x="478.0" y="171" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">변수 상태</text>
+<rect x="20" y="182" width="640" height="30" rx="0" fill="#fff" stroke="#C9D2DD" stroke-width="1"/>
+<text xml:space="preserve" x="58.0" y="202" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">시작</text>
+<text xml:space="preserve" x="106" y="202" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">d = {'x': 1}</text>
+<text xml:space="preserve" x="306" y="202" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">d = {'x': 1}</text>
+<rect x="20" y="212" width="640" height="30" rx="0" fill="#EAF1FB" stroke="#C9D2DD" stroke-width="1"/>
+<text xml:space="preserve" x="58.0" y="232" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">k = 'y'</text>
+<text xml:space="preserve" x="106" y="232" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">d.get('y', 0) + 1</text>
+<text xml:space="preserve" x="306" y="232" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">없는 키 → 0 + 1 → d = {'x': 1, <tspan fill="#e03131" font-weight="bold">'y': 1</tspan>}</text>
+<rect x="20" y="242" width="640" height="30" rx="0" fill="#fff" stroke="#C9D2DD" stroke-width="1"/>
+<text xml:space="preserve" x="58.0" y="262" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">k = 'x'</text>
+<text xml:space="preserve" x="106" y="262" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">d.get('x', 0) + 1</text>
+<text xml:space="preserve" x="306" y="262" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">1 + 1 → d = {<tspan fill="#e03131" font-weight="bold">'x': 2</tspan>, 'y': 1}</text>
+<rect x="20" y="272" width="640" height="30" rx="0" fill="#EAF1FB" stroke="#C9D2DD" stroke-width="1"/>
+<text xml:space="preserve" x="58.0" y="292" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">k = 'y'</text>
+<text xml:space="preserve" x="106" y="292" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">d.get('y', 0) + 1</text>
+<text xml:space="preserve" x="306" y="292" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">1 + 1 → d = {'x': 2, <tspan fill="#e03131" font-weight="bold">'y': 2</tspan>}</text>
+<rect x="20" y="302" width="640" height="30" rx="0" fill="#fff" stroke="#C9D2DD" stroke-width="1"/>
+<text xml:space="preserve" x="58.0" y="322" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">k = 'y'</text>
+<text xml:space="preserve" x="106" y="322" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">d.get('y', 0) + 1</text>
+<text xml:space="preserve" x="306" y="322" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">2 + 1 → d = {'x': 2, <tspan fill="#e03131" font-weight="bold">'y': 3</tspan>}</text>
+<rect x="20" y="332" width="640" height="30" rx="0" fill="#FDECEC" stroke="#C9D2DD" stroke-width="1"/>
+<text xml:space="preserve" x="58.0" y="352" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">최종</text>
+<text xml:space="preserve" x="106" y="352" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#5B6B7F" text-anchor="start">출력 결과</text>
+<text xml:space="preserve" x="306" y="352" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">d['x'] * d['y'] = 2 * 3 = <tspan fill="#e03131" font-weight="bold">6</tspan></text>
+<line x1="96" y1="150" x2="96" y2="362" stroke="#C9D2DD" stroke-width="1"/>
+<line x1="296" y1="150" x2="296" y2="362" stroke="#C9D2DD" stroke-width="1"/>
+<text xml:space="preserve" x="20" y="382" font-family="Malgun Gothic, sans-serif" font-size="12.5" fill="#5B6B7F" text-anchor="start">d['y']처럼 없는 키를 바로 읽으면 KeyError이지만, get은 오류 대신 기본값(여기서는 0)을 돌려줍니다.</text>
+</svg>

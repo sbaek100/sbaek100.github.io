@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 360" width="680" height="360" font-family="Malgun Gothic, sans-serif">
+<rect width="680" height="360" fill="#ffffff"/>
+<text x="340" y="28" font-size="17" font-weight="bold" fill="#244F83" text-anchor="middle">정수가 2Byte 인 int b[3][4] 의 원소 주소 (첫 원소 2000번지)</text>
+<text x="157.5" y="52" font-size="13" fill="#5B6B7F" text-anchor="middle">0열</text>
+<text x="252.5" y="52" font-size="13" fill="#5B6B7F" text-anchor="middle">1열</text>
+<text x="347.5" y="52" font-size="13" fill="#5B6B7F" text-anchor="middle">2열</text>
+<text x="442.5" y="52" font-size="13" fill="#5B6B7F" text-anchor="middle">3열</text>
+<text x="98" y="86" font-size="13" fill="#5B6B7F" text-anchor="end">0행</text>
+<rect x="110" y="60" width="95" height="40" fill="#EAF1FB" stroke="#244F83"/>
+<text x="157.5" y="78" font-size="13" font-family="Consolas, monospace" fill="#222" text-anchor="middle">b[0][0]</text>
+<text x="157.5" y="94" font-size="12" font-family="Consolas, monospace" fill="#222" text-anchor="middle">2000</text>
+<rect x="205" y="60" width="95" height="40" fill="#EAF1FB" stroke="#244F83"/>
+<text x="252.5" y="78" font-size="13" font-family="Consolas, monospace" fill="#222" text-anchor="middle">b[0][1]</text>
+<text x="252.5" y="94" font-size="12" font-family="Consolas, monospace" fill="#222" text-anchor="middle">2002</text>
+<rect x="300" y="60" width="95" height="40" fill="#EAF1FB" stroke="#244F83"/>
+<text x="347.5" y="78" font-size="13" font-family="Consolas, monospace" fill="#222" text-anchor="middle">b[0][2]</text>
+<text x="347.5" y="94" font-size="12" font-family="Consolas, monospace" fill="#222" text-anchor="middle">2004</text>
+<rect x="395" y="60" width="95" height="40" fill="#EAF1FB" stroke="#244F83"/>
+<text x="442.5" y="78" font-size="13" font-family="Consolas, monospace" fill="#222" text-anchor="middle">b[0][3]</text>
+<text x="442.5" y="94" font-size="12" font-family="Consolas, monospace" fill="#222" text-anchor="middle">2006</text>
+<text x="98" y="126" font-size="13" fill="#5B6B7F" text-anchor="end">1행</text>
+<rect x="110" y="100" width="95" height="40" fill="#EAF1FB" stroke="#244F83"/>
+<text x="157.5" y="118" font-size="13" font-family="Consolas, monospace" fill="#222" text-anchor="middle">b[1][0]</text>
+<text x="157.5" y="134" font-size="12" font-family="Consolas, monospace" fill="#222" text-anchor="middle">2008</text>
+<rect x="205" y="100" width="95" height="40" fill="#EAF1FB" stroke="#244F83"/>
+<text x="252.5" y="118" font-size="13" font-family="Consolas, monospace" fill="#222" text-anchor="middle">b[1][1]</text>
+<text x="252.5" y="134" font-size="12" font-family="Consolas, monospace" fill="#222" text-anchor="middle">2010</text>
+<rect x="300" y="100" width="95" height="40" fill="#EAF1FB" stroke="#244F83"/>
+<text x="347.5" y="118" font-size="13" font-family="Consolas, monospace" fill="#222" text-anchor="middle">b[1][2]</text>
+<text x="347.5" y="134" font-size="12" font-family="Consolas, monospace" fill="#222" text-anchor="middle">2012</text>
+<rect x="395" y="100" width="95" height="40" fill="#EAF1FB" stroke="#244F83"/>
+<text x="442.5" y="118" font-size="13" font-family="Consolas, monospace" fill="#222" text-anchor="middle">b[1][3]</text>
+<text x="442.5" y="134" font-size="12" font-family="Consolas, monospace" fill="#222" text-anchor="middle">2014</text>
+<text x="98" y="166" font-size="13" fill="#5B6B7F" text-anchor="end">2행</text>
+<rect x="110" y="140" width="95" height="40" fill="#EAF1FB" stroke="#244F83"/>
+<text x="157.5" y="158" font-size="13" font-family="Consolas, monospace" fill="#222" text-anchor="middle">b[2][0]</text>
+<text x="157.5" y="174" font-size="12" font-family="Consolas, monospace" fill="#222" text-anchor="middle">2016</text>
+<rect x="205" y="140" width="95" height="40" fill="#e03131" stroke="#244F83"/>
+<text x="252.5" y="158" font-size="13" font-family="Consolas, monospace" fill="#ffffff" text-anchor="middle">b[2][1]</text>
+<text x="252.5" y="174" font-size="12" font-family="Consolas, monospace" fill="#ffffff" text-anchor="middle">2018</text>
+<rect x="300" y="140" width="95" height="40" fill="#ffffff" stroke="#244F83"/>
+<text x="347.5" y="158" font-size="13" font-family="Consolas, monospace" fill="#222" text-anchor="middle">b[2][2]</text>
+<text x="347.5" y="174" font-size="12" font-family="Consolas, monospace" fill="#222" text-anchor="middle">2020</text>
+<rect x="395" y="140" width="95" height="40" fill="#ffffff" stroke="#244F83"/>
+<text x="442.5" y="158" font-size="13" font-family="Consolas, monospace" fill="#222" text-anchor="middle">b[2][3]</text>
+<text x="442.5" y="174" font-size="12" font-family="Consolas, monospace" fill="#222" text-anchor="middle">2022</text>
+<text x="510" y="80" font-size="13" fill="#5B6B7F">연파랑 = b[2][1] 앞에</text>
+<text x="510" y="100" font-size="13" fill="#5B6B7F">놓인 원소 9개</text>
+<text x="510" y="130" font-size="13" fill="#5B6B7F">각 칸 아래 숫자</text>
+<text x="510" y="150" font-size="13" fill="#5B6B7F">= 그 원소의 주소</text>
+<text x="20" y="198" font-size="14" font-weight="bold" fill="#244F83">기억장치에는 행 우선으로 한 줄로 저장</text>
+<rect x="20" y="210" width="53" height="36" fill="#EAF1FB" stroke="#244F83"/>
+<text x="46.5" y="233" font-size="12" font-family="Consolas, monospace" fill="#222" text-anchor="middle">[0][0]</text>
+<text x="46.5" y="264" font-size="11" font-family="Consolas, monospace" fill="#5B6B7F" text-anchor="middle">2000</text>
+<rect x="73" y="210" width="53" height="36" fill="#EAF1FB" stroke="#244F83"/>
+<text x="99.5" y="233" font-size="12" font-family="Consolas, monospace" fill="#222" text-anchor="middle">[0][1]</text>
+<text x="99.5" y="264" font-size="11" font-family="Consolas, monospace" fill="#5B6B7F" text-anchor="middle">2002</text>
+<rect x="126" y="210" width="53" height="36" fill="#EAF1FB" stroke="#244F83"/>
+<text x="152.5" y="233" font-size="12" font-family="Consolas, monospace" fill="#222" text-anchor="middle">[0][2]</text>
+<text x="152.5" y="264" font-size="11" font-family="Consolas, monospace" fill="#5B6B7F" text-anchor="middle">2004</text>
+<rect x="179" y="210" width="53" height="36" fill="#EAF1FB" stroke="#244F83"/>
+<text x="205.5" y="233" font-size="12" font-family="Consolas, monospace" fill="#222" text-anchor="middle">[0][3]</text>
+<text x="205.5" y="264" font-size="11" font-family="Consolas, monospace" fill="#5B6B7F" text-anchor="middle">2006</text>
+<rect x="232" y="210" width="53" height="36" fill="#EAF1FB" stroke="#244F83"/>
+<text x="258.5" y="233" font-size="12" font-family="Consolas, monospace" fill="#222" text-anchor="middle">[1][0]</text>
+<text x="258.5" y="264" font-size="11" font-family="Consolas, monospace" fill="#5B6B7F" text-anchor="middle">2008</text>
+<rect x="285" y="210" width="53" height="36" fill="#EAF1FB" stroke="#244F83"/>
+<text x="311.5" y="233" font-size="12" font-family="Consolas, monospace" fill="#222" text-anchor="middle">[1][1]</text>
+<text x="311.5" y="264" font-size="11" font-family="Consolas, monospace" fill="#5B6B7F" text-anchor="middle">2010</text>
+<rect x="338" y="210" width="53" height="36" fill="#EAF1FB" stroke="#244F83"/>
+<text x="364.5" y="233" font-size="12" font-family="Consolas, monospace" fill="#222" text-anchor="middle">[1][2]</text>
+<text x="364.5" y="264" font-size="11" font-family="Consolas, monospace" fill="#5B6B7F" text-anchor="middle">2012</text>
+<rect x="391" y="210" width="53" height="36" fill="#EAF1FB" stroke="#244F83"/>
+<text x="417.5" y="233" font-size="12" font-family="Consolas, monospace" fill="#222" text-anchor="middle">[1][3]</text>
+<text x="417.5" y="264" font-size="11" font-family="Consolas, monospace" fill="#5B6B7F" text-anchor="middle">2014</text>
+<rect x="444" y="210" width="53" height="36" fill="#EAF1FB" stroke="#244F83"/>
+<text x="470.5" y="233" font-size="12" font-family="Consolas, monospace" fill="#222" text-anchor="middle">[2][0]</text>
+<text x="470.5" y="264" font-size="11" font-family="Consolas, monospace" fill="#5B6B7F" text-anchor="middle">2016</text>
+<rect x="497" y="210" width="53" height="36" fill="#e03131" stroke="#244F83"/>
+<text x="523.5" y="233" font-size="12" font-family="Consolas, monospace" fill="#ffffff" text-anchor="middle">[2][1]</text>
+<text x="523.5" y="264" font-size="11" font-family="Consolas, monospace" fill="#5B6B7F" text-anchor="middle">2018</text>
+<rect x="550" y="210" width="53" height="36" fill="#ffffff" stroke="#244F83"/>
+<text x="576.5" y="233" font-size="12" font-family="Consolas, monospace" fill="#222" text-anchor="middle">[2][2]</text>
+<text x="576.5" y="264" font-size="11" font-family="Consolas, monospace" fill="#5B6B7F" text-anchor="middle">2020</text>
+<rect x="603" y="210" width="53" height="36" fill="#ffffff" stroke="#244F83"/>
+<text x="629.5" y="233" font-size="12" font-family="Consolas, monospace" fill="#222" text-anchor="middle">[2][3]</text>
+<text x="629.5" y="264" font-size="11" font-family="Consolas, monospace" fill="#5B6B7F" text-anchor="middle">2022</text>
+<path d="M20,274 v8 h477 v-8" fill="none" stroke="#B77A3E" stroke-width="1.6"/>
+<text x="258.5" y="300" font-size="13" fill="#B77A3E" text-anchor="middle">앞에 9칸 × 2Byte = 18Byte</text>
+<rect x="20" y="318" width="640" height="34" rx="6" fill="#F4F6F8" stroke="#C9D2DC"/>
+<text x="340" y="341" font-size="15" text-anchor="middle" fill="#222">b[2][1] 의 주소 = 2000 + (2 × 4 + 1) × 2 = <tspan font-weight="bold" fill="#e03131">2018</tspan></text>
+</svg>

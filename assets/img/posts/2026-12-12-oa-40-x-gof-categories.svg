@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 380" width="680" height="380" font-family="Malgun Gothic, sans-serif">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <text x="340" y="28" font-size="17" fill="#244F83" text-anchor="middle" font-weight="bold">GoF 디자인 패턴 23개 = 생성 5 + 구조 7 + 행위 11</text>
+  <rect x="250" y="44" width="180" height="36" rx="18" fill="#244F83"/>
+  <text x="340" y="68" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="bold">목적(Purpose)으로 분류</text>
+  <line x1="340" y1="80" x2="119.0" y2="104" stroke="#9BAABD" stroke-width="1.5"/>
+  <rect x="15" y="104" width="208" height="262" rx="8" fill="#FFF5F5" stroke="#e03131" stroke-width="1.8"/>
+  <text x="119.0" y="128" font-size="15" fill="#e03131" text-anchor="middle" font-weight="bold">생성 패턴 (5)</text>
+  <text x="119.0" y="148" font-size="12" fill="#5B6B7F" text-anchor="middle">객체를 어떻게 만들까</text>
+  <line x1="27" y1="158" x2="211" y2="158" stroke="#e03131" stroke-opacity="0.4"/>
+  <text x="119.0" y="182" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">Abstract Factory</text>
+  <text x="119.0" y="208" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">Builder</text>
+  <text x="119.0" y="234" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">Factory Method</text>
+  <text x="119.0" y="260" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">Prototype</text>
+  <text x="119.0" y="286" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">Singleton</text>
+  <line x1="340" y1="80" x2="340.0" y2="104" stroke="#9BAABD" stroke-width="1.5"/>
+  <rect x="236" y="104" width="208" height="262" rx="8" fill="#FBF3EA" stroke="#B77A3E" stroke-width="1.8"/>
+  <text x="340.0" y="128" font-size="15" fill="#B77A3E" text-anchor="middle" font-weight="bold">구조 패턴 (7)</text>
+  <text x="340.0" y="148" font-size="12" fill="#5B6B7F" text-anchor="middle">클래스·객체를 어떻게 조합할까</text>
+  <line x1="248" y1="158" x2="432" y2="158" stroke="#B77A3E" stroke-opacity="0.4"/>
+  <text x="340.0" y="182" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">Adapter</text>
+  <text x="340.0" y="208" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">Bridge</text>
+  <text x="340.0" y="234" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">Composite</text>
+  <text x="340.0" y="260" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">Decorator</text>
+  <text x="340.0" y="286" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">Facade</text>
+  <text x="340.0" y="312" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">Flyweight</text>
+  <text x="340.0" y="338" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">Proxy</text>
+  <line x1="340" y1="80" x2="561.0" y2="104" stroke="#9BAABD" stroke-width="1.5"/>
+  <rect x="457" y="104" width="208" height="262" rx="8" fill="#EAF1FB" stroke="#244F83" stroke-width="1.8"/>
+  <text x="561.0" y="128" font-size="15" fill="#244F83" text-anchor="middle" font-weight="bold">행위 패턴 (11)</text>
+  <text x="561.0" y="148" font-size="12" fill="#5B6B7F" text-anchor="middle">객체끼리 어떻게 협력·책임 분배할까</text>
+  <line x1="469" y1="158" x2="653" y2="158" stroke="#244F83" stroke-opacity="0.4"/>
+  <text x="561.0" y="176" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">Chain of Responsibility</text>
+  <text x="561.0" y="194" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">Command</text>
+  <text x="561.0" y="212" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">Interpreter</text>
+  <text x="561.0" y="230" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">Iterator</text>
+  <text x="561.0" y="248" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">Mediator</text>
+  <text x="561.0" y="266" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">Memento</text>
+  <text x="561.0" y="284" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">Observer</text>
+  <text x="561.0" y="302" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">State</text>
+  <text x="561.0" y="320" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">Strategy</text>
+  <text x="561.0" y="338" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">Template Method</text>
+  <text x="561.0" y="356" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Consolas, monospace">Visitor</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" width="680" height="300" font-family="Malgun Gothic, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker></defs>
+<text x="340" y="26" font-size="14" fill="#5B6B7F" text-anchor="middle">정렬 전 (키 오름차순으로 정렬, 키가 같은 5가 두 개)</text>
+<g stroke-width="1.5">
+<rect x="235" y="40" width="70" height="46" fill="#EAF1FB" stroke="#244F83"/>
+<rect x="305" y="40" width="70" height="46" fill="#F6E7D7" stroke="#B77A3E"/>
+<rect x="375" y="40" width="70" height="46" fill="#F4F6F8" stroke="#5B6B7F"/>
+</g>
+<g font-size="15" text-anchor="middle" font-weight="bold">
+<text x="270" y="60" fill="#244F83">5</text><text x="270" y="79" font-size="13" fill="#244F83">김</text>
+<text x="340" y="60" fill="#B77A3E">5</text><text x="340" y="79" font-size="13" fill="#B77A3E">이</text>
+<text x="410" y="60" fill="#222">2</text><text x="410" y="79" font-size="13" fill="#222">박</text>
+</g>
+<g stroke="#5B6B7F" stroke-width="2" marker-end="url(#a)"><path d="M290,92 L170,150"/><path d="M390,92 L510,150"/></g>
+<text x="40" y="146" font-size="14" font-weight="bold" fill="#244F83">안정 정렬</text>
+<text x="40" y="166" font-size="12" fill="#244F83">삽입·버블·합병·기수</text>
+<text x="640" y="146" font-size="14" font-weight="bold" fill="#e03131" text-anchor="end">불안정 정렬</text>
+<text x="640" y="166" font-size="12" fill="#e03131" text-anchor="end">선택 정렬: 2와 맨 앞 5(김)를 교환</text>
+<g stroke-width="1.5">
+<rect x="65" y="180" width="70" height="46" fill="#F4F6F8" stroke="#5B6B7F"/>
+<rect x="135" y="180" width="70" height="46" fill="#EAF1FB" stroke="#244F83"/>
+<rect x="205" y="180" width="70" height="46" fill="#F6E7D7" stroke="#B77A3E"/>
+<rect x="405" y="180" width="70" height="46" fill="#F4F6F8" stroke="#5B6B7F"/>
+<rect x="475" y="180" width="70" height="46" fill="#F6E7D7" stroke="#B77A3E"/>
+<rect x="545" y="180" width="70" height="46" fill="#EAF1FB" stroke="#244F83"/>
+</g>
+<g font-size="15" text-anchor="middle" font-weight="bold">
+<text x="100" y="200" fill="#222">2</text><text x="100" y="219" font-size="13" fill="#222">박</text>
+<text x="170" y="200" fill="#244F83">5</text><text x="170" y="219" font-size="13" fill="#244F83">김</text>
+<text x="240" y="200" fill="#B77A3E">5</text><text x="240" y="219" font-size="13" fill="#B77A3E">이</text>
+<text x="440" y="200" fill="#222">2</text><text x="440" y="219" font-size="13" fill="#222">박</text>
+<text x="510" y="200" fill="#B77A3E">5</text><text x="510" y="219" font-size="13" fill="#B77A3E">이</text>
+<text x="580" y="200" fill="#244F83">5</text><text x="580" y="219" font-size="13" fill="#244F83">김</text>
+</g>
+<text x="170" y="252" font-size="14" fill="#244F83" text-anchor="middle">김 → 이 순서가 그대로 (유지)</text>
+<text x="510" y="252" font-size="14" fill="#e03131" text-anchor="middle">이 → 김으로 순서가 뒤바뀜</text>
+<text x="340" y="286" font-size="13" fill="#5B6B7F" text-anchor="middle">불안정 정렬: 선택·퀵·힙·셸 정렬</text>
+</svg>

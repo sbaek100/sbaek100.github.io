@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="416" viewBox="0 0 680 416">
+<rect x="0" y="0" width="680" height="416" fill="#ffffff"/>
+<defs><marker id="ar" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#5B6B7F"/></marker><marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#e03131"/></marker></defs>
+<text xml:space="preserve" x="20" y="30" font-family="Malgun Gothic, sans-serif" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold">실행 추적 — 슬라이싱·역순·replace·count</text>
+<rect x="20" y="42" width="640" height="134" rx="6" fill="#F4F6F8" stroke="#C9D2DD" stroke-width="1"/>
+<text xml:space="preserve" x="34" y="64" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">s = 'LEMONADE'</text>
+<text xml:space="preserve" x="34" y="83" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">a = s[2:6]</text>
+<text xml:space="preserve" x="34" y="102" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">b = a[::-1]</text>
+<text xml:space="preserve" x="34" y="121" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">c = s.replace('E', '*', 1)</text>
+<text xml:space="preserve" x="34" y="140" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">n = c.count('E')</text>
+<text xml:space="preserve" x="34" y="159" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">print(b, n)</text>
+<rect x="20" y="188" width="640" height="32" rx="0" fill="#244F83" stroke="#244F83" stroke-width="1"/>
+<text xml:space="preserve" x="55.0" y="209" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">단계</text>
+<text xml:space="preserve" x="215.0" y="209" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">실행 코드</text>
+<text xml:space="preserve" x="500.0" y="209" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">변수 상태</text>
+<rect x="20" y="220" width="640" height="30" rx="0" fill="#fff" stroke="#C9D2DD" stroke-width="1"/>
+<text xml:space="preserve" x="55.0" y="240" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">1단계</text>
+<text xml:space="preserve" x="100" y="240" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">s = 'LEMONADE'</text>
+<text xml:space="preserve" x="350" y="240" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">s = 'LEMONADE'</text>
+<rect x="20" y="250" width="640" height="30" rx="0" fill="#EAF1FB" stroke="#C9D2DD" stroke-width="1"/>
+<text xml:space="preserve" x="55.0" y="270" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">2단계</text>
+<text xml:space="preserve" x="100" y="270" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">a = s[2:6]</text>
+<text xml:space="preserve" x="350" y="270" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">a = <tspan fill="#e03131" font-weight="bold">'MONA'</tspan>   (인덱스 2~5)</text>
+<rect x="20" y="280" width="640" height="30" rx="0" fill="#fff" stroke="#C9D2DD" stroke-width="1"/>
+<text xml:space="preserve" x="55.0" y="300" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">3단계</text>
+<text xml:space="preserve" x="100" y="300" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">b = a[::-1]</text>
+<text xml:space="preserve" x="350" y="300" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">b = <tspan fill="#e03131" font-weight="bold">'ANOM'</tspan>   (거꾸로)</text>
+<rect x="20" y="310" width="640" height="30" rx="0" fill="#EAF1FB" stroke="#C9D2DD" stroke-width="1"/>
+<text xml:space="preserve" x="55.0" y="330" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">4단계</text>
+<text xml:space="preserve" x="100" y="330" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">c = s.replace('E','*',1)</text>
+<text xml:space="preserve" x="350" y="330" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">c = <tspan fill="#e03131" font-weight="bold">'L*MONADE'</tspan>  (첫 E 하나만)</text>
+<rect x="20" y="340" width="640" height="30" rx="0" fill="#fff" stroke="#C9D2DD" stroke-width="1"/>
+<text xml:space="preserve" x="55.0" y="360" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">5단계</text>
+<text xml:space="preserve" x="100" y="360" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">n = c.count('E')</text>
+<text xml:space="preserve" x="350" y="360" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">n = <tspan fill="#e03131" font-weight="bold">1</tspan>   (남은 E는 끝의 1개)</text>
+<rect x="20" y="370" width="640" height="30" rx="0" fill="#FDECEC" stroke="#C9D2DD" stroke-width="1"/>
+<text xml:space="preserve" x="55.0" y="390" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">최종</text>
+<text xml:space="preserve" x="100" y="390" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#5B6B7F" text-anchor="start">출력 결과</text>
+<text xml:space="preserve" x="350" y="390" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start"><tspan fill="#e03131" font-weight="bold">ANOM 1</tspan></text>
+<line x1="90" y1="188" x2="90" y2="400" stroke="#C9D2DD" stroke-width="1"/>
+<line x1="340" y1="188" x2="340" y2="400" stroke="#C9D2DD" stroke-width="1"/>
+</svg>

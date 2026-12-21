@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 380" width="700" height="380" font-family="Malgun Gothic, sans-serif">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<defs>
+<marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#244F83"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#e03131"/></marker>
+<marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B6B7F"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#B77A3E"/></marker>
+</defs>
+<text x="350.0" y="26.0" font-size="16" fill="#244F83" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">조인 조건과 검색 조건을 AND로 이어 원하는 행만 고른다</text>
+<text x="16.0" y="56.0" font-size="13" fill="#244F83" text-anchor="start" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">[R1] 학생</text>
+<rect x="16.0" y="64.0" width="50.0" height="26.0" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="41.0" y="81.7" font-size="13" fill="#244F83" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">학번</text>
+<rect x="66.0" y="64.0" width="70.0" height="26.0" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="101.0" y="81.7" font-size="13" fill="#244F83" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">이름</text>
+<rect x="136.0" y="64.0" width="84.0" height="26.0" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="178.0" y="81.7" font-size="13" fill="#244F83" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">학과</text>
+<rect x="16.0" y="90.0" width="50.0" height="26.0" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="41.0" y="107.7" font-size="13" fill="#e03131" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">11</text>
+<rect x="66.0" y="90.0" width="70.0" height="26.0" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="101.0" y="107.7" font-size="13" fill="#e03131" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">서지우</text>
+<rect x="136.0" y="90.0" width="84.0" height="26.0" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="178.0" y="107.7" font-size="13" fill="#e03131" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">정보통신</text>
+<rect x="16.0" y="116.0" width="50.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="41.0" y="133.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">12</text>
+<rect x="66.0" y="116.0" width="70.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="101.0" y="133.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">문가온</text>
+<rect x="136.0" y="116.0" width="84.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="178.0" y="133.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">경영</text>
+<rect x="16.0" y="142.0" width="50.0" height="26.0" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="41.0" y="159.7" font-size="13" fill="#9AA5B1" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">13</text>
+<rect x="66.0" y="142.0" width="70.0" height="26.0" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="101.0" y="159.7" font-size="13" fill="#9AA5B1" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">서지우</text>
+<rect x="136.0" y="142.0" width="84.0" height="26.0" rx="0" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="178.0" y="159.7" font-size="13" fill="#9AA5B1" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">경영</text>
+<rect x="16.0" y="168.0" width="50.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="41.0" y="185.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">14</text>
+<rect x="66.0" y="168.0" width="70.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="101.0" y="185.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">윤하린</text>
+<rect x="136.0" y="168.0" width="84.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="178.0" y="185.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">정보통신</text>
+<rect x="16.0" y="194.0" width="50.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="41.0" y="211.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">15</text>
+<rect x="66.0" y="194.0" width="70.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="101.0" y="211.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">장도현</text>
+<rect x="136.0" y="194.0" width="84.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="178.0" y="211.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">전기</text>
+<text x="246.0" y="56.0" font-size="13" fill="#244F83" text-anchor="start" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">[R2] 수강</text>
+<rect x="246.0" y="64.0" width="50.0" height="26.0" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="271.0" y="81.7" font-size="13" fill="#244F83" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">학번</text>
+<rect x="296.0" y="64.0" width="72.0" height="26.0" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="332.0" y="81.7" font-size="13" fill="#244F83" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">과목번호</text>
+<rect x="368.0" y="64.0" width="88.0" height="26.0" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="412.0" y="81.7" font-size="13" fill="#244F83" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">과목이름</text>
+<rect x="246.0" y="90.0" width="50.0" height="26.0" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="271.0" y="107.7" font-size="13" fill="#e03131" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">11</text>
+<rect x="296.0" y="90.0" width="72.0" height="26.0" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="332.0" y="107.7" font-size="13" fill="#e03131" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">K10</text>
+<rect x="368.0" y="90.0" width="88.0" height="26.0" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="412.0" y="107.7" font-size="13" fill="#e03131" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">자료구조</text>
+<rect x="246.0" y="116.0" width="50.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="271.0" y="133.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">12</text>
+<rect x="296.0" y="116.0" width="72.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="332.0" y="133.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">K20</text>
+<rect x="368.0" y="116.0" width="88.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="412.0" y="133.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">회계원리</text>
+<rect x="246.0" y="142.0" width="50.0" height="26.0" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="271.0" y="159.7" font-size="13" fill="#e03131" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">11</text>
+<rect x="296.0" y="142.0" width="72.0" height="26.0" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="332.0" y="159.7" font-size="13" fill="#e03131" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">K30</text>
+<rect x="368.0" y="142.0" width="88.0" height="26.0" rx="0" fill="#FDECEC" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="412.0" y="159.7" font-size="13" fill="#e03131" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">네트워크</text>
+<rect x="246.0" y="168.0" width="50.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="271.0" y="185.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">13</text>
+<rect x="296.0" y="168.0" width="72.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="332.0" y="185.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">K20</text>
+<rect x="368.0" y="168.0" width="88.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="412.0" y="185.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">회계원리</text>
+<rect x="246.0" y="194.0" width="50.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="271.0" y="211.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">14</text>
+<rect x="296.0" y="194.0" width="72.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="332.0" y="211.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">K10</text>
+<rect x="368.0" y="194.0" width="88.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="412.0" y="211.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">자료구조</text>
+<rect x="246.0" y="220.0" width="50.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="271.0" y="237.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">15</text>
+<rect x="296.0" y="220.0" width="72.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="332.0" y="237.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">K40</text>
+<rect x="368.0" y="220.0" width="88.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="412.0" y="237.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">전기기기</text>
+<text x="500.0" y="104.0" font-size="13" fill="#244F83" text-anchor="start" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">[실행 결과]</text>
+<rect x="500.0" y="112.0" width="84.0" height="26.0" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="542.0" y="129.7" font-size="13" fill="#244F83" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">과목번호</text>
+<rect x="584.0" y="112.0" width="100.0" height="26.0" rx="0" fill="#EAF1FB" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="634.0" y="129.7" font-size="13" fill="#244F83" text-anchor="middle" font-family="Malgun Gothic, sans-serif" font-weight="bold" xml:space="preserve">과목이름</text>
+<rect x="500.0" y="138.0" width="84.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="542.0" y="155.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">K10</text>
+<rect x="584.0" y="138.0" width="100.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="634.0" y="155.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">자료구조</text>
+<rect x="500.0" y="164.0" width="84.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="542.0" y="181.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">K30</text>
+<rect x="584.0" y="164.0" width="100.0" height="26.0" rx="0" fill="#ffffff" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="634.0" y="181.7" font-size="13" fill="#1F2D3D" text-anchor="middle" font-family="Malgun Gothic, sans-serif" xml:space="preserve">네트워크</text>
+<line x1="458.0" y1="140.0" x2="494.0" y2="140.0" stroke="#e03131" stroke-width="1.8" marker-end="url(#ar)"/>
+<rect x="16.0" y="262.0" width="420.0" height="68.5" rx="5" fill="#F4F6F8" stroke="#9BAABD" stroke-width="1.2"/>
+<text x="26.0" y="281.6" font-size="13" fill="#1F2D3D" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">SELECT 과목번호, 과목이름 FROM R1, R2</text>
+<text x="26.0" y="300.4" font-size="13" fill="#1F2D3D" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">WHERE R1.학번 = R2.학번</text>
+<text x="26.0" y="319.3" font-size="13" fill="#1F2D3D" text-anchor="start" font-family="Consolas, monospace" xml:space="preserve">  AND R1.학과 = '정보통신' AND R1.이름 = '서지우';</text>
+<text x="450.0" y="284.0" font-size="13" fill="#1F2D3D" text-anchor="start" font-family="Malgun Gothic, sans-serif" xml:space="preserve">13번 서지우는 학과가 경영이라 빠진다.</text>
+<text x="450.0" y="306.0" font-size="13" fill="#5B6B7F" text-anchor="start" font-family="Malgun Gothic, sans-serif" xml:space="preserve">이름 조건만 쓰면 K20 회계원리까지</text>
+<text x="450.0" y="326.0" font-size="13" fill="#5B6B7F" text-anchor="start" font-family="Malgun Gothic, sans-serif" xml:space="preserve">3행이 나온다.</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="461" viewBox="0 0 680 461">
+<rect x="0" y="0" width="680" height="461" fill="#ffffff"/>
+<defs><marker id="ar" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#5B6B7F"/></marker><marker id="arr" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#e03131"/></marker></defs>
+<text xml:space="preserve" x="20" y="30" font-family="Malgun Gothic, sans-serif" font-size="15" fill="#244F83" text-anchor="start" font-weight="bold">실행 추적 — for 안의 if·else로 두 변수 누적</text>
+<rect x="20" y="42" width="640" height="153" rx="6" fill="#F4F6F8" stroke="#C9D2DD" stroke-width="1"/>
+<text xml:space="preserve" x="34" y="64" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">var a = 2;</text>
+<text xml:space="preserve" x="34" y="83" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">let b = 1;</text>
+<text xml:space="preserve" x="34" y="102" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">for (let i = 1; i &lt;= 4; i++) {</text>
+<text xml:space="preserve" x="34" y="121" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">    if (i % 2 == 1) { a += i; }</text>
+<text xml:space="preserve" x="34" y="140" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">    else { b *= i; }</text>
+<text xml:space="preserve" x="34" y="159" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">}</text>
+<text xml:space="preserve" x="34" y="178" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">console.log(a + b);</text>
+<rect x="20" y="207" width="640" height="32" rx="0" fill="#244F83" stroke="#244F83" stroke-width="1"/>
+<text xml:space="preserve" x="55.0" y="228" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">단계</text>
+<text xml:space="preserve" x="225.0" y="228" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">실행 코드</text>
+<text xml:space="preserve" x="510.0" y="228" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">변수 상태</text>
+<rect x="20" y="239" width="640" height="30" rx="0" fill="#fff" stroke="#C9D2DD" stroke-width="1"/>
+<text xml:space="preserve" x="55.0" y="259" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">i = 1</text>
+<text xml:space="preserve" x="100" y="259" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">1 % 2 == 1 참 → a += 1</text>
+<text xml:space="preserve" x="370" y="259" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">a = 2 + 1 = <tspan fill="#e03131" font-weight="bold">3</tspan>     b = 1</text>
+<rect x="20" y="269" width="640" height="30" rx="0" fill="#EAF1FB" stroke="#C9D2DD" stroke-width="1"/>
+<text xml:space="preserve" x="55.0" y="289" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">i = 2</text>
+<text xml:space="preserve" x="100" y="289" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">2 % 2 == 1 거짓 → b *= 2</text>
+<text xml:space="preserve" x="370" y="289" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">a = 3     b = 1 * 2 = <tspan fill="#e03131" font-weight="bold">2</tspan></text>
+<rect x="20" y="299" width="640" height="30" rx="0" fill="#fff" stroke="#C9D2DD" stroke-width="1"/>
+<text xml:space="preserve" x="55.0" y="319" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">i = 3</text>
+<text xml:space="preserve" x="100" y="319" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">3 % 2 == 1 참 → a += 3</text>
+<text xml:space="preserve" x="370" y="319" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">a = 3 + 3 = <tspan fill="#e03131" font-weight="bold">6</tspan>     b = 2</text>
+<rect x="20" y="329" width="640" height="30" rx="0" fill="#EAF1FB" stroke="#C9D2DD" stroke-width="1"/>
+<text xml:space="preserve" x="55.0" y="349" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">i = 4</text>
+<text xml:space="preserve" x="100" y="349" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">4 % 2 == 1 거짓 → b *= 4</text>
+<text xml:space="preserve" x="370" y="349" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">a = 6     b = 2 * 4 = <tspan fill="#e03131" font-weight="bold">8</tspan></text>
+<rect x="20" y="359" width="640" height="30" rx="0" fill="#fff" stroke="#C9D2DD" stroke-width="1"/>
+<text xml:space="preserve" x="55.0" y="379" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#244F83" text-anchor="middle" font-weight="bold">i = 5</text>
+<text xml:space="preserve" x="100" y="379" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">5 &lt;= 4 거짓</text>
+<text xml:space="preserve" x="370" y="379" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">반복 끝</text>
+<rect x="20" y="389" width="640" height="30" rx="0" fill="#FDECEC" stroke="#C9D2DD" stroke-width="1"/>
+<text xml:space="preserve" x="55.0" y="409" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#e03131" text-anchor="middle" font-weight="bold">최종</text>
+<text xml:space="preserve" x="100" y="409" font-family="Malgun Gothic, sans-serif" font-size="13" fill="#5B6B7F" text-anchor="start">출력 결과</text>
+<text xml:space="preserve" x="370" y="409" font-family="Consolas, Menlo, monospace" font-size="13" fill="#222" text-anchor="start">a + b = 6 + 8 = <tspan fill="#e03131" font-weight="bold">14</tspan></text>
+<line x1="90" y1="207" x2="90" y2="419" stroke="#C9D2DD" stroke-width="1"/>
+<line x1="360" y1="207" x2="360" y2="419" stroke="#C9D2DD" stroke-width="1"/>
+<text xml:space="preserve" x="20" y="439" font-family="Malgun Gothic, sans-serif" font-size="12.5" fill="#5B6B7F" text-anchor="start">홀수 i는 a에 더하고 짝수 i는 b에 곱합니다. 곱셈 누적 변수는 0이 아닌 1에서 시작합니다.</text>
+</svg>
